@@ -27,3 +27,13 @@ credentials.json
 secrets.json
 Thumbs.db
 Desktop.ini
+
+# Local symbol caches; keep the portable project.yml only.
+.serena/cache/
+.serena/logs/
+.serena/memories/
+.serena/project.local.yml
+/LocalAI_Out/
+/LocalAI_Queue/
+__pycache__/
+*.pyc

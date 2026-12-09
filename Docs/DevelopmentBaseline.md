@@ -1,4 +1,18 @@
-# 開発基準の固定 — 2026年10月20日
+# 開発基準 — 2026年12月10日更新（1.7.5033 rev1153 移行）
+
+## 現行基準（2026年12月10日〜）
+
+ユーザー指示により、開発・ビルド・今後の検証基準を Steam 実装版 **RimWorld 1.7.5033 rev1153**（WaylithCLR / .NET 10.0）へ更新した。
+
+- 基準本体：`C:\Program Files (x86)\Steam\steamapps\common\RimWorld`（`Version.txt`: `1.7.5033 rev1153`）
+- `Assembly-CSharp.dll` SHA256：`ABD53DA71C9362109CA95DE3700B0FAD8CC8414718C8541738D70BCB4667A696`
+- ビルドスクリプト：[Build-1.7.ps1](../Build/Build-1.7.ps1)（C# 5 `/langversion:5`・固定 `csc.exe`・30参照。`Core` / `World` / `Colony` / Smoke 3種 診断 0 ビルド確認済み）
+- 対象 DLC：Royalty / Ideology / Biotech / Odyssey（Anomaly 除外を維持）
+- 実機起動・保存互換・UI描画・HAR・4 DLC 進行の実検証は未完（ビルド成功を 1.7 正式対応宣言と扱わない）。
+
+---
+
+## 旧固定基準（2026年10月20日〜11月・履歴保全）
 
 ユーザー指定により、開発途中のRimWorld 1.7更新への継続追従を停止する。MODの実装を先に進め、完成後にその時点の1.7との差分修正と最終互換試験をまとめて行う。この方針は過去の「最新版へ追従」という再開指示より優先する。
 
