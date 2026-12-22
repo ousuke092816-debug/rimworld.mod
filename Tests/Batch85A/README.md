@@ -1,0 +1,11 @@
+# Batch 85A contract
+
+This detached planning model consumes caller-supplied physical stock, stock targets, caravans, and fixed direct routes. It does not reserve game inventory or vehicles: callers must reconcile the snapshot and commit the resulting plan atomically with the native transfer system. It supports direct cities and delegated sites without DLC dependencies.
+
+Surplus is initial physical stock above both reserve and target; each unit can be allocated only once across the complete plan. Previously scheduled arrivals never become new exports in the same plan. Deficits are initial target shortfalls, reduced immediately by planned shipments, including those arriving after the horizon. Alerts report unallocated shortfall, not a proven root cause or actual delivery. No consumption, production, in-transit stock, route disruption or caravan relocation is inferred.
+
+Routes have an inclusive departure horizon, first departure and fixed positive interval. Opportunities are processed by time, then ordinal route ID, then ordinal caravan ID. Each eligible caravan makes at most one single-item shipment per opportunity, returns to its home origin, and is reusable exactly at its return tick. Unit weight and unit slots are positive integers, and both caps apply. Winter is explicitly supplied per route; one-way travel is ceiling(base ticks * multiplier basis points / 10000), with the same duration on the return. These greedy rules are deterministic, but do not guarantee a globally optimal allocation or fairness. A caller needing priorities can choose route IDs accordingly.
+
+Input is limited to 1,000 entries per collection, 100,000 route opportunities and 100,000 dispatches; XML is limited to 64 million characters. The strict canonical System.Xml codec prohibits DTDs and external resolution, hashes the complete canonical state including computed dispatches and alerts with SHA-256, and replays the plan before accepting the exact serialized representation. The digest detects accidental inconsistency and is not authentication. Oversized XML is rejected by both codec directions.
+
+The fixed-list `Build/Run-PureTests.ps1` does not include this model. Run `powershell -NoProfile -ExecutionPolicy Bypass -File Tests/Batch85A/Run.ps1` separately. Native integration, actual gameplay and save compatibility are outside this standalone model.

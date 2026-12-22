@@ -20,19 +20,22 @@ namespace Inheritance.Colony
         {
             var b = RequireBase(baseId);
             if (b.mode != BaseMode.Direct) throw new InvalidOperationException("Physical transport requires a direct destination map");
-            return Find.Maps.Single(m => m.uniqueID == b.mapId && m.ParentFaction == Faction.OfPlayer);
+            Map home = HomeById(b.mapId);
+            if (home == null || DepartureRecovery.Blocks(core,b.mapId,baseId))
+                throw new InvalidOperationException("Original direct map is unavailable");
+            return home;
         }
         private Pawn NativePawn(string nativeId)
         {
-            return Find.Maps.SelectMany(m => m.mapPawns.AllPawns).Concat(Find.WorldPawns.AllPawnsAliveOrDead)
-                .Concat(Find.WorldObjects.Caravans.SelectMany(c => c.PawnsListForReading)).Concat(core.GetDirectlyHeldThings().Cast<Pawn>()).Distinct().SingleOrDefault(p => p.GetUniqueLoadID() == nativeId);
+            return Find.Maps.Where(m => m != null && m.mapPawns != null).SelectMany(m => m.mapPawns.AllPawns).Concat(Find.WorldPawns.AllPawnsAliveOrDead)
+                .Concat(Find.WorldObjects.Caravans.Where(c => c != null && c.PawnsListForReading != null).SelectMany(c => c.PawnsListForReading)).Concat(core.GetDirectlyHeldThings().Cast<Pawn>()).Distinct().SingleOrDefault(p => p != null && p.def != null && p.RaceProps != null && p.GetUniqueLoadID() == nativeId);
         }
         private Pawn[] Party(PhysicalTransportRecord r)
         { return r.party.Select(id => NativePawn(state.people.Single(p => p.id == id).nativeId)).Concat(r.animals.Select(id => NativePawn(state.animals.Single(a => a.id == id).nativeId))).ToArray(); }
         private CargoSelection[] Selections(PhysicalTransportRecord r)
         {
             Map map = DirectMap(r.sourceId);
-            return r.cargo.Select(c => new CargoSelection(map.listerThings.AllThings.SingleOrDefault(t => t.GetUniqueLoadID() == c.sourceNativeId && t.def.defName == c.defName),c.count,c.journeySupply)).ToArray();
+            return r.cargo.Select(c => new CargoSelection(map.listerThings.AllThings.SingleOrDefault(t => t != null && t.def != null && t.GetUniqueLoadID() == c.sourceNativeId && t.def.defName == c.defName),c.count,c.journeySupply)).ToArray();
         }
         private PhysicalTransportRecord PhysicalJob(string cause)
         { var r = state.physical.SingleOrDefault(p => p.cause == cause); if (r == null) throw new InvalidOperationException("Unknown physical transport"); return r; }
@@ -66,6 +69,18 @@ namespace Inheritance.Colony
         }
         private bool ActivePhysical(PhysicalTransportRecord r)
         { return r.stage != PhysicalStage.Arrived && r.stage != PhysicalStage.Cancelled || ActiveDelegatedReturn(r); }
+        internal bool HoldsPaymentStock(string id)
+        {
+            foreach (PhysicalTransportRecord record in state.physical)
+            {
+                if (!ActivePhysical(record)) continue;
+                foreach (var cargo in record.cargo)
+                    if (cargo.cargoNativeId == id ||
+                        (record.caravanId == null && record.departureReceipt == null && cargo.sourceNativeId == id))
+                        return true;
+            }
+            return false;
+        }
         private PlanetTile PhysicalDestination(PhysicalTransportRecord r)
         { return r.destinationTile >= 0 ? new PlanetTile(r.destinationTile,0) : DirectMap(r.destinationId).Tile; }
         private bool PhysicalTransitMatches(PhysicalTransportRecord r)
@@ -89,12 +104,13 @@ namespace Inheritance.Colony
             if (prior != null)
             {
                 if (prior.sourceId != sourceId || prior.destinationId != destinationId ||
-                    party.Any(p => p == null) || !prior.party.Select(id => state.people.Single(p => p.id == id).nativeId).SequenceEqual(party.Where(p => p.RaceProps.Humanlike).Select(p => p.GetUniqueLoadID())) ||
+                    party.Any(p => p == null || p.def == null || p.RaceProps == null) || !prior.party.Select(id => state.people.Single(p => p.id == id).nativeId).SequenceEqual(party.Where(p => p.RaceProps.Humanlike).Select(p => p.GetUniqueLoadID())) ||
                     !prior.animals.Select(id => state.animals.Single(a => a.id == id).nativeId).SequenceEqual(party.Where(p => p.RaceProps.Animal).Select(p => p.GetUniqueLoadID())) || party.Any(p => !p.RaceProps.Humanlike && !p.RaceProps.Animal) ||
-                    !prior.cargo.Select(c => c.sourceNativeId + "/" + c.count.ToString(CultureInfo.InvariantCulture) + "/" + c.journeySupply).SequenceEqual(cargo.Select(c => c == null || c.Source == null ? null : c.Source.GetUniqueLoadID() + "/" + c.Count.ToString(CultureInfo.InvariantCulture) + "/" + c.JourneySupply)))
+                    !prior.cargo.Select(c => c.sourceNativeId + "/" + c.count.ToString(CultureInfo.InvariantCulture) + "/" + c.journeySupply).SequenceEqual(cargo.Select(c => c == null || c.Source == null || c.Source.def == null ? null : c.Source.GetUniqueLoadID() + "/" + c.Count.ToString(CultureInfo.InvariantCulture) + "/" + c.JourneySupply)))
                     throw new InvalidOperationException("Physical cause was reused for a different request");
                 return prior.shipmentId;
             }
+            RequireRoute(sourceId,destinationId);
             Map origin = DirectMap(sourceId);
             var destination=RequireBase(destinationId);
             int targetTile=-1;
@@ -177,7 +193,8 @@ namespace Inheritance.Colony
             try
             {
                 var party = Party(r); Thing[] moved;
-                var caravan = PhysicalCaravanAdapter.Depart(core,DirectMap(r.sourceId),party,Selections(r),out moved); r.caravanId=caravan.GetUniqueLoadID();
+                var caravan = PhysicalCaravanAdapter.Depart(core,DirectMap(r.sourceId),party,Selections(r),RequireBase(r.destinationId),out moved);
+                r.caravanId=caravan.GetUniqueLoadID();
                 for (int i=0; i<r.cargo.Count; i++)
                 {
                     var item = moved[i];
@@ -230,6 +247,7 @@ namespace Inheritance.Colony
         {
             Gate(); PhysicalGate(); var r=PhysicalJob(cause);
             if (r.stage == PhysicalStage.Cancelled) return;
+            RequireRoute(r.sourceId,r.destinationId);
             if (r.stage != PhysicalStage.Reserved && !(r.stage == PhysicalStage.NeedsAttention && r.caravanId == null && r.departureReceipt == null)) throw new InvalidOperationException("Only an undeparted physical transport can be cancelled");
             r.cancelReceipt=Create("physical-cancel/" + r.cause,new EntitySpec("lease",ownerId:state.communityId,identityKey:"physical-cancel:" + r.shipmentId));
             r.stage=PhysicalStage.Cancelled; r.problem=null; Validate();

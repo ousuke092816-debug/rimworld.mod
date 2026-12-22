@@ -50,6 +50,11 @@ namespace Inheritance.Colony
             RestorePhysical();
             RestoreDelegatedReturns();
             Validate();
+            HomeDeliveryPayment.TransportReserved = delegate(string id)
+            {
+                ColonyService service = ColonyMod.Current;
+                return service == null || service.ReservedForDelivery(id);
+            };
             Log.Message("[Inheritance-Colony] Ready; bases=" + state.bases.Count + "; transports=" + state.transports.Count);
         }
         public IEnumerable<BaseSnapshot> Bases { get { return state.bases.Select(b => new BaseSnapshot(b)).ToArray(); } }
@@ -65,11 +70,11 @@ namespace Inheritance.Colony
         { if (state.communityId == null) state.communityId = Create("colony-community",new EntitySpec("community","連絡局共同体",identityKey:"colony-community")); }
         public string RegisterDirectMap(Map map)
         {
-            if (map == null || !Find.Maps.Contains(map) || map.ParentFaction != RimWorld.Faction.OfPlayer) throw new InvalidOperationException("Only active player maps can be registered");
+            if (!IsRegisteredHome(map)) throw new InvalidOperationException("Only active player homes can be registered");
             if (state.bases.Any(b => b.tile >= 0 && map.Tile == new RimWorld.Planet.PlanetTile(b.tile,0))) throw new InvalidOperationException("Map tile already belongs to a delegated site");
             var prior = state.bases.SingleOrDefault(b => b.mode == BaseMode.Direct && b.mapId == map.uniqueID);
             if (prior != null) { Gate(); return prior.cityId; }
-            return RegisterBase("map/" + map.uniqueID,map.Parent.LabelCap.ToString(),BaseMode.Direct,map.uniqueID);
+            return RegisterBase("map/" + map.uniqueID.ToString(CultureInfo.InvariantCulture),map.Parent.LabelCap.ToString(),BaseMode.Direct,map.uniqueID);
         }
         public string RegisterDelegatedBase(string key, string name)
         { return RegisterBase(key,name,BaseMode.Delegated,-1); }
@@ -86,7 +91,35 @@ namespace Inheritance.Colony
             if (mode == BaseMode.Direct && state.bases.Any(b => b.mapId == mapId)) throw new InvalidOperationException("Map already belongs to a base");
             EnsureCommunity();
             string city = Create("base/" + key,new EntitySpec("city",name,controllerId:state.communityId,ownerId:state.communityId,communityId:state.communityId,identityKey:key));
-            state.bases.Add(new BaseRecord { key = key, name = name, mode = mode, mapId = mapId, cityId = city, tile = tile }); Validate(); return city;
+            state.bases.Add(new BaseRecord { key = key, name = name, mode = mode, mapId = mapId, cityId = city, tile = tile });
+            Validate();
+            if (mode == BaseMode.Delegated && ColonyMod.Current == this && core.IsReady)
+            {
+                Action notify = RimWorld17CrossModBridgeHub.DelegatedBaseRegistered;
+                if (notify != null)
+                {
+                    try { notify(); }
+                    catch (Exception error) { Log.Warning("[Inheritance-Colony] Chronicle notice failed: " + error); }
+                }
+            }
+            return city;
+        }
+        internal bool HasLiveDelegatedBase()
+        {
+            if (!core.IsReady || Find.World == null || Find.World.GetComponent<CoreWorldComponent>() != core) return false;
+            foreach (BaseRecord site in state.bases)
+            {
+                if (site == null || site.mode != BaseMode.Delegated || String.IsNullOrEmpty(site.cityId)) continue;
+                // A failed registration may have appended a row before validation threw.
+                try { Validate(); }
+                catch (InvalidOperationException error)
+                {
+                    Log.Warning("[Inheritance-Colony] Skipping unverified base: " + error.Message);
+                    return false;
+                }
+                return true;
+            }
+            return false;
         }
         // This is an explicit abstract-stock import API, not a physical-item conversion API.
         // The first prototype invokes it only from the development test mod.
@@ -100,9 +133,49 @@ namespace Inheritance.Colony
                 if (prior.baseId != baseId || prior.itemKey != itemKey || prior.initialQuantity != quantity) throw new InvalidOperationException("Stock import key was reused");
                 return prior.lotId;
             }
+            if (!AvailableBase(RequireBase(baseId))) throw new InvalidOperationException("Stock endpoint unavailable");
             core.AssertNoActiveSupplyTransfer(cityId:baseId); string lot = Create("stock/" + key,new EntitySpec("lot",ownerId:state.communityId,custodyId:baseId,quantity:quantity,itemKey:itemKey,identityKey:key));
             state.stocks.Add(new StockRecord { key = key, baseId = baseId, lotId = lot, itemKey = itemKey, initialQuantity = quantity }); Validate(); return lot;
         }
+        private bool ReservedForDelivery(string id)
+        {
+            foreach (var r in state.physical)
+                if (ActivePhysical(r))
+                    foreach (var c in r.cargo)
+                        if (c.sourceNativeId == id || c.cargoNativeId == id) return true;
+            return false;
+        }
+
+        internal bool CanCreditFood(string key, string site)
+        {
+            Gate();
+            if (RequireBase(site).mode != BaseMode.Delegated || HasFoodCredit(key)) return false;
+            core.AssertNoActiveSupplyTransfer(cityId:site);
+            return true;
+        }
+
+        private bool HasFoodCredit(string key)
+        {
+            foreach (StockRecord stock in state.stocks) if (stock.key == key) return true;
+            return ledger.FindOperation(Actor, "create", "stock/" + key) != null;
+        }
+
+        internal bool CreditNewFood(string key, string site, string item, int units)
+        {
+            try
+            {
+                if (!CanCreditFood(key, site)) return false;
+                RegisterAbstractStock(key, site, item, units);
+                return true;
+            }
+            catch
+            {
+                // A prepared or committed create must be reconciled, never refunded on a guess.
+                if (HasFoodCredit(key)) throw;
+                return false;
+            }
+        }
+
         public long Inventory(string baseId, string itemKey) { RequireBase(baseId); return ledger.Inventory(baseId,itemKey); }
         public long Reserved(string lotId) { return ledger.Reserved(lotId); }
         public string ReserveTransport(string cause, string lotId, string destinationId, long amount, long dueTick)
@@ -120,6 +193,7 @@ namespace Inheritance.Colony
             var lot = ledger.GetEntity(lotId); RequireBase(lot.CustodyId); RequireBase(destinationId);
             if (lot.Provider != Actor || lot.Authority != SimulationAuthority.Abstract || lot.CustodyId == destinationId || ledger.Available(lotId) < amount)
                 throw new InvalidOperationException("Transport stock is unavailable");
+            RequireRoute(lot.CustodyId,destinationId);
             core.AssertNoActiveSupplyTransfer(cityId:lot.CustodyId); core.AssertNoActiveSupplyTransfer(cityId:destinationId);
             var r = new TransportRecord { cause = cause, sourceId = lot.CustodyId, destinationId = destinationId, sourceLotId = lotId,
                 amount = amount, dueTick = dueTick, sourceRevision = lot.Revision, stage = TransportStage.Planning };
@@ -128,6 +202,7 @@ namespace Inheritance.Colony
         private void CompletePlanning(TransportRecord r)
         {
             Gate();
+            RequireRoute(r.sourceId,r.destinationId);
             if (NeedsAbstractProof("create","shipment/"+r.cause) || NeedsAbstractProof("reserve","reserve/"+r.cause)) AssertAbstractSupplyFree(r);
             string shipment = Create("shipment/" + r.cause,new EntitySpec("shipment",r.cause,ownerId:state.communityId,identityKey:ManifestIdentity(r)));
             if (r.shipmentId != null && r.shipmentId != shipment) throw new InvalidOperationException("Shipment ID changed"); r.shipmentId = shipment;
@@ -147,6 +222,7 @@ namespace Inheritance.Colony
             Gate(); var r = Job(cause);
             if (r.stage == TransportStage.InTransit || r.stage == TransportStage.Arrived) return;
             if (r.stage != TransportStage.Reserved && r.stage != TransportStage.Departing) throw new InvalidOperationException("Transport cannot depart");
+            RequireRoute(r.sourceId,r.destinationId);
             if (NeedsAbstractProof("depart","depart/"+r.cause)) AssertAbstractSupplyFree(r); r.stage = TransportStage.Departing; CompleteDeparture(r); Validate();
         }
         private void CompleteDeparture(TransportRecord r)
@@ -165,6 +241,7 @@ namespace Inheritance.Colony
             if (r.stage == TransportStage.Arrived) return;
             if (r.stage != TransportStage.InTransit && r.stage != TransportStage.Arriving) throw new InvalidOperationException("Transport is not in transit");
             if (Find.TickManager.TicksGame < r.dueTick) throw new InvalidOperationException("Transport has not reached its arrival time");
+            RequireRoute(r.sourceId,r.destinationId);
             if (NeedsAbstractProof("move","arrive/"+r.cause)) AssertAbstractSupplyFree(r); if (r.stage == TransportStage.InTransit) r.cargoRevision = ledger.GetEntity(r.cargoId).Revision;
             r.stage = TransportStage.Arriving; CompleteArrival(r); Validate();
         }
@@ -181,6 +258,7 @@ namespace Inheritance.Colony
             Gate(); var r = Job(cause);
             if (r.stage == TransportStage.Cancelled) return;
             if (r.stage != TransportStage.Reserved && r.stage != TransportStage.Cancelling) throw new InvalidOperationException("Only a shipment that has not departed can be cancelled");
+            RequireRoute(r.sourceId,r.destinationId);
             if (NeedsAbstractProof("release","cancel/"+r.cause)) AssertAbstractCancellationSupplyFree(r); r.stage = TransportStage.Cancelling; CompleteCancellation(r); Validate();
         }
         private void CompleteCancellation(TransportRecord r)
@@ -193,7 +271,7 @@ namespace Inheritance.Colony
         public void Tick()
         {
             foreach (var r in state.transports.Where(r => r.stage == TransportStage.InTransit && r.dueTick <= Find.TickManager.TicksGame).ToArray())
-                if (!AbstractSupplyBusy(r)) Arrive(r.cause);
+                if (RouteAvailable(r.sourceId,r.destinationId) && !AbstractSupplyBusy(r)) Arrive(r.cause);
             TickPhysical();
             TickDelegatedReturns();
             TickDelegatedMaintenance();
@@ -201,6 +279,7 @@ namespace Inheritance.Colony
         public string SaveSnapshot(CoreWorldComponent caller)
         {
             if (caller != core || Find.World.GetComponent<CoreWorldComponent>() != core) throw new InvalidOperationException("Colony snapshot belongs to another world");
+            if (DepartureRecovery.Pending(core)) throw new InvalidOperationException("Resolve original departure objects before saving");
             if (state.bases.Count == 0 && state.communityId == null) return null;
             if (state.transports.Any(r => r.stage == TransportStage.Planning || r.stage == TransportStage.Departing || r.stage == TransportStage.Arriving || r.stage == TransportStage.Cancelling)) ValidateStructure();
             else Validate();
@@ -248,9 +327,13 @@ namespace Inheritance.Colony
                 state.transports.Any(x => x == null || string.IsNullOrEmpty(x.cause) || x.amount <= 0 || x.dueTick < 0 || x.sourceRevision < 0 || !Enum.IsDefined(typeof(TransportStage),x.stage)) ||
                 state.transports.Select(x => x.cause).Distinct().Count() != state.transports.Count)
                 throw new InvalidOperationException("Invalid or duplicate Colony records");
+            ValidateDirectBases();
             foreach (var r in state.transports)
             {
                 RequireBase(r.sourceId); RequireBase(r.destinationId);
+                if (r.stage == TransportStage.Planning || r.stage == TransportStage.Departing ||
+                    r.stage == TransportStage.Arriving || r.stage == TransportStage.Cancelling)
+                    RequireRoute(r.sourceId,r.destinationId);
                 var source = ledger.GetEntity(r.sourceLotId);
                 if (r.sourceId == r.destinationId || source.Provider != Actor || source.Kind != "lot" || source.Authority != SimulationAuthority.Abstract)
                     throw new InvalidOperationException("Transport source is invalid");
@@ -298,9 +381,25 @@ namespace Inheritance.Colony
             {
                 var city = ledger.GetEntity(b.cityId);
                 if (!known.Add(city.Id) || city.Provider != Actor || city.Kind != "city" || city.Name != b.name || city.IdentityKey != b.key || city.ControllerId != state.communityId || city.OwnerId != state.communityId ||
-                    (b.mode == BaseMode.Delegated && b.mapId != -1) || (b.mode == BaseMode.Direct && !Find.Maps.Any(m => m.uniqueID == b.mapId && m.ParentFaction == RimWorld.Faction.OfPlayer)))
+                    (b.mode == BaseMode.Delegated && b.mapId != -1))
                     throw new InvalidOperationException("Colony base or direct map mismatch");
             }
+            var balances = new Dictionary<string, long>(StringComparer.Ordinal);
+            foreach (var stockRow in state.stocks) balances.Add(stockRow.lotId, stockRow.initialQuantity);
+            foreach (var trip in state.transports)
+                if (trip.stage == TransportStage.InTransit || trip.stage == TransportStage.Arrived)
+                    balances.Add(trip.cargoId, trip.amount);
+            foreach (var trip in state.transports)
+            {
+                if (trip.stage != TransportStage.InTransit && trip.stage != TransportStage.Arrived) continue;
+                long available;
+                if (trip.amount <= 0 || !balances.TryGetValue(trip.sourceLotId, out available) || available < trip.amount)
+                    throw new InvalidOperationException("Invalid shipment source balance");
+                balances[trip.sourceLotId] = available - trip.amount;
+            }
+            foreach (var balance in balances)
+                if (ledger.GetEntity(balance.Key).Quantity != balance.Value)
+                    throw new InvalidOperationException("Colony lot balance mismatch for " + balance.Key);
             foreach (var stock in state.stocks)
             {
                 RequireBase(stock.baseId); var lot = ledger.GetEntity(stock.lotId);

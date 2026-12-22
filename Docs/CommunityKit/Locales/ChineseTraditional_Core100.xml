@@ -1,0 +1,103 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <INH_WorldTitle>繼承圈——世界</INH_WorldTitle>
+  <INH_WorldNewWorld>在新生成的世界中加入六國抽象城市</INH_WorldNewWorld>
+  <INH_WorldOverview>六國總覽</INH_WorldOverview>
+  <INH_WorldPeace>和平中</INH_WorldPeace>
+  <INH_WorldCapital>首都</INH_WorldCapital>
+  <INH_WorldTemporary>臨時首都</INH_WorldTemporary>
+  <INH_WorldLocation>世界座標 {0}</INH_WorldLocation>
+  <INH_Culture_starmound>星墓文化</INH_Culture_starmound>
+  <INH_Culture_irontree>鐵樹文化</INH_Culture_irontree>
+  <INH_Culture_forge>爐文化</INH_Culture_forge>
+  <INH_Culture_whitecrown>白冠文化</INH_Culture_whitecrown>
+  <INH_Culture_tidering>潮環文化</INH_Culture_tidering>
+  <INH_Culture_skymark>空標文化</INH_Culture_skymark>
+  <INH_CoreTitle>繼承圈——核心</INH_CoreTitle>
+  <INH_Modules>已載入的繼承圈模組：{0}</INH_Modules>
+  <INH_Diagnostics>啟用詳細診斷記錄</INH_Diagnostics>
+  <INH_SaveScope>世界識別碼：{0}</INH_SaveScope>
+  <INH_NoWorld>開始新世界時將指派存檔識別碼。</INH_NoWorld>
+  <INH_ColonyTitle>繼承圈——殖民地</INH_ColonyTitle>
+  <INH_ColonyRegisterMaps>向協調中心登記目前玩家的地圖</INH_ColonyRegisterMaps>
+  <INH_ColonyOverview>基地與運輸</INH_ColonyOverview>
+  <INH_ColonyDirect>直接控制</INH_ColonyDirect>
+  <INH_ColonyDelegated>委任管理</INH_ColonyDelegated>
+  <INH_ColonyNoTransport>尚未登記任何運輸。</INH_ColonyNoTransport>
+  <INH_ColonyMapStock>地圖上有 {0} 名殖民者、{1} 單位鋼材</INH_ColonyMapStock>
+  <INH_Transport_Planning>規劃中</INH_Transport_Planning>
+  <INH_Transport_Reserved>已預約</INH_Transport_Reserved>
+  <INH_Transport_Departing>出發中</INH_Transport_Departing>
+  <INH_Transport_InTransit>運送中</INH_Transport_InTransit>
+  <INH_Transport_Arriving>抵達中</INH_Transport_Arriving>
+  <INH_Transport_Arrived>已抵達</INH_Transport_Arrived>
+  <INH_Transport_Cancelling>取消中</INH_Transport_Cancelling>
+  <INH_Transport_Cancelled>已取消</INH_Transport_Cancelled>
+  <INH_ColonyPhysicalRow>{0} → {1}  |  實體運輸：{2} 個角色 / {3} 件訂購物資  |  {4}</INH_ColonyPhysicalRow>
+  <INH_ColonyPhysicalAttention>隊伍或貨物已變更。運輸暫停；請檢查原始物件。</INH_ColonyPhysicalAttention>
+  <INH_Physical_Reserved>已預約</INH_Physical_Reserved>
+  <INH_Physical_Departing>檢查出發狀態</INH_Physical_Departing>
+  <INH_Physical_InTransit>運送中</INH_Physical_InTransit>
+  <INH_Physical_Arriving>檢查抵達狀態</INH_Physical_Arriving>
+  <INH_Physical_Arrived>已抵達</INH_Physical_Arrived>
+  <INH_Physical_Cancelled>已取消</INH_Physical_Cancelled>
+  <INH_Physical_NeedsAttention>需要處理</INH_Physical_NeedsAttention>
+  <INH_ColonyEnablePhysical>啟用實體運輸原型</INH_ColonyEnablePhysical>
+  <INH_ColonyEnablePhysicalHint>在已登記的直接控制基地之間運送角色與貨物。目前無法實體運送至委任基地。</INH_ColonyEnablePhysicalHint>
+  <INH_ColonyNewPhysical>安排運輸</INH_ColonyNewPhysical>
+  <INH_ColonyDispatch>出發</INH_ColonyDispatch>
+  <INH_ColonyCancel>取消預約</INH_ColonyCancel>
+  <INH_ColonyResumeRoute>繼續路線</INH_ColonyResumeRoute>
+  <INH_ColonyEnter>進入目的地</INH_ColonyEnter>
+  <INH_ColonyCommandRefused>無法完成操作。請檢查運輸狀態、隊伍位置及剩餘貨物。已出發的商隊可從運輸清單繼續路線。</INH_ColonyCommandRefused>
+  <INH_ColonyOrderHelp>預約不會立即移動任何物件。請從運輸清單出發，將選定的角色與貨物編入商隊並開始旅行。</INH_ColonyOrderHelp>
+  <INH_ColonySource>出發地</INH_ColonySource>
+  <INH_ColonyDestination>目的地</INH_ColonyDestination>
+  <INH_ColonyChooseBase>選擇基地</INH_ColonyChooseBase>
+  <INH_ColonyNeedTwoBases>請向協調中心登記至少兩個由玩家直接控制的基地。</INH_ColonyNeedTwoBases>
+  <INH_ColonyChooseSource>請選擇出發地，以選取角色與貨物。</INH_ColonyChooseSource>
+  <INH_ColonyParty>旅行隊伍</INH_ColonyParty>
+  <INH_ColonyCargo>貨物與數量</INH_ColonyCargo>
+  <INH_ColonyNoParty>沒有角色準備出發。請檢查徵召、傷勢及其他預約。</INH_ColonyNoParty>
+  <INH_ColonyNoCargo>沒有可用的貨物。請檢查禁止使用的物品及其他預約。</INH_ColonyNoCargo>
+  <INH_ColonyAvailable>可用：{0}</INH_ColonyAvailable>
+  <INH_ColonyJourneySupply>旅途糧食</INH_ColonyJourneySupply>
+  <INH_ColonySupplyHint>旅途糧食可能被消耗。交付貨物缺失時，運輸將暫停。</INH_ColonySupplyHint>
+  <INH_ColonyOrderSummary>{0} 個角色，已選 {1} 件物品</INH_ColonyOrderSummary>
+  <INH_ColonyReserve>預約運輸</INH_ColonyReserve>
+  <INH_ColonySearchCargo>搜尋貨物</INH_ColonySearchCargo>
+  <INH_ColonyLossItem>{0}：約定 {1}，剩餘 {2}</INH_ColonyLossItem>
+  <INH_ColonyLossHelp>請檢查約定數量及原始貨物的剩餘數量。接受損失後可繼續運送餘貨，損失的物品不會補發。若貨物變更，請再次檢查。可從運輸清單繼續已停止的路線。</INH_ColonyLossHelp>
+  <INH_ColonyAcceptLoss>接受損失並繼續</INH_ColonyAcceptLoss>
+  <INH_ColonyInspectLoss>檢查交付損失</INH_ColonyInspectLoss>
+  <INH_ColonyRecheck>重新檢查</INH_ColonyRecheck>
+  <INH_ColonyLossAccepted>已確認交付損失：{0} 件物品</INH_ColonyLossAccepted>
+  <INH_ColonyLossTotal>待確認的新交付損失：{0} 件物品</INH_ColonyLossTotal>
+  <INH_ColonyKeepHeld>保持運輸暫停</INH_ColonyKeepHeld>
+  <INH_ColonyAnimals>動物（必須由殖民者陪同）</INH_ColonyAnimals>
+  <INH_ColonyAnimalParty>隨行動物：{0}</INH_ColonyAnimalParty>
+  <INH_ColonyAnimalOrderSummary>{0} 名殖民者、{1} 隻動物、已選 {2} 件物品</INH_ColonyAnimalOrderSummary>
+  <INH_ColonyMass>包含裝備與隨身物品的重量：{0} / {1} 公斤</INH_ColonyMass>
+  <INH_ColonyOverweight>減少貨物或增加搬運者</INH_ColonyOverweight>
+  <INH_ColonySelectionChanged>選定的角色或貨物已變更，請檢查選項。</INH_ColonySelectionChanged>
+  <INH_ColonyFoodDays>出發地糧食估計：約 {0} 天</INH_ColonyFoodDays>
+  <INH_ColonyFoodUnknown>請選擇隊伍以估計糧食。</INH_ColonyFoodUnknown>
+  <INH_ColonyFoodUnbounded>出發地糧食估計：短期內無限制</INH_ColonyFoodUnbounded>
+  <INH_ColonyFoodHint>地形與腐敗可能影響估計。交付糧食也可能被食用；標記旅途糧食可允許消耗而不暫停運輸。</INH_ColonyFoodHint>
+  <INH_ColonyEnableCustody>啟用冷凍保管原型</INH_ColonyEnableCustody>
+  <INH_ColonyCustody>本地冷凍保管</INH_ColonyCustody>
+  <INH_ColonyCustodyFrozenWarning>保管期間，一般進食、生理老化與生產會停止。實際年齡仍隨世界時間增長。</INH_ColonyCustodyFrozenWarning>
+  <INH_ColonyCustodyHelp>將一名殖民者或一隻動物連同裝備、衣物及隨身物品保管，並送回同一張已載入地圖的空格。每張有人的地圖至少須留下一名符合條件的殖民者。</INH_ColonyCustodyHelp>
+  <INH_ColonyCustodyUnavailable>請在模組設定中啟用冷凍保管並載入遊戲。</INH_ColonyCustodyUnavailable>
+  <INH_ColonyCustodyStoreDisabled>請在模組設定中啟用冷凍保管以繼續收容。已保管的對象仍可返回此地圖，等待中的操作也可重試。</INH_ColonyCustodyStoreDisabled>
+  <INH_ColonyCustodyNoBases>請先向協調中心登記一個已載入的玩家基地。</INH_ColonyCustodyNoBases>
+  <INH_ColonyCustodyBase>保管基地</INH_ColonyCustodyBase>
+  <INH_ColonyCustodyCandidates>此地圖上的可用對象</INH_ColonyCustodyCandidates>
+  <INH_ColonyCustodyStored>此基地已保管的對象</INH_ColonyCustodyStored>
+  <INH_ColonyCustodyNoCandidates>沒有可用的殖民者或動物。請檢查徵召、健康狀態及運輸預約。</INH_ColonyCustodyNoCandidates>
+  <INH_ColonyCustodyNoStored>此基地沒有保管殖民者或動物。</INH_ColonyCustodyNoStored>
+  <INH_ColonyCustodyPerson>殖民者</INH_ColonyCustodyPerson>
+  <INH_ColonyCustodyAnimal>動物</INH_ColonyCustodyAnimal>
+  <INH_ColonyCustodyDetails>{0} · 隨身物品：{1}</INH_ColonyCustodyDetails>
+  <INH_ColonyCustodyStore>保管</INH_ColonyCustodyStore>
+</LanguageData>

@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <INH_Challenge01_Title>還元群最終防衛線</INH_Challenge01_Title>
+  <INH_Challenge01_Subtitle>辺境の備え</INH_Challenge01_Subtitle>
+  <INH_Challenge01_Summary>限られた物資で要塞を築き、還元群に備える。</INH_Challenge01_Summary>
+  <INH_Challenge01_Introduction>継承圏の辺境に四人の防衛者が降り立つ。</INH_Challenge01_Introduction>
+  <INH_Challenge01_Objective>防衛線を築き、襲撃に備えよう。</INH_Challenge01_Objective>
+  <INH_Challenge01_Warning>資材と医薬品は限られている。</INH_Challenge01_Warning>
+  <INH_Challenge01_Prepare>食料と遮蔽物を確保する。</INH_Challenge01_Prepare>
+  <INH_Challenge01_Defend>負傷者を守り、防衛線を維持する。</INH_Challenge01_Defend>
+  <INH_Challenge01_Recovery>戦いの後は治療と補修を優先する。</INH_Challenge01_Recovery>
+  <INH_Challenge01_Enemy>還元群</INH_Challenge01_Enemy>
+  <INH_Challenge01_Location>辺境</INH_Challenge01_Location>
+  <INH_Challenge01_Supplies>初期物資</INH_Challenge01_Supplies>
+  <INH_Challenge01_Food>保存食を節約する。</INH_Challenge01_Food>
+  <INH_Challenge01_Steel>鋼材を防衛設備に使う。</INH_Challenge01_Steel>
+  <INH_Challenge01_Components>部品は補修のために残す。</INH_Challenge01_Components>
+  <INH_Challenge01_Medicine>医薬品は必要な時に使う。</INH_Challenge01_Medicine>
+  <INH_Challenge01_Roster>開始時の入植者は四人。</INH_Challenge01_Roster>
+  <INH_Challenge01_Timing>襲撃の時期は決まっていない。</INH_Challenge01_Timing>
+  <INH_Challenge01_Difficulty>厳しい物資制限に挑む。</INH_Challenge01_Difficulty>
+  <INH_Challenge01_Closing>この星の家を守るため、備えを続けよう。</INH_Challenge01_Closing>
+</LanguageData>

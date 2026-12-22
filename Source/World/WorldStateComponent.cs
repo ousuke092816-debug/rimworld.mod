@@ -35,7 +35,14 @@ namespace Inheritance.World
         {
             if (!ready || state.captures.Any(r => !r.applied)) return;
             var core = world.GetComponent<CoreWorldComponent>(); long tick = Find.TickManager.TicksGame;
-            if (core.IsReady && tick % 60000 == 0 && state.cities.All(c => c.lastIncomeTick < tick)) SettleIncomeTo(tick);
+            if (!core.IsReady || tick < 60000) return;
+            long boundary = tick - tick % 60000;
+            foreach (var city in state.cities)
+            {
+                if (city.lastIncomeTick >= boundary) continue;
+                SettleIncomeTo(boundary, true);
+                break;
+            }
         }
         public string SaveSnapshot(CoreWorldComponent core)
         {
@@ -58,8 +65,11 @@ namespace Inheritance.World
                 if (state == null) throw new InvalidOperationException("World payload is null");
                 state.MarkXmlLoaded();
             }
+            var live = world.GetComponent<RimWorld17LiveCampaignController>();
             if (!core.IsLoadedWorld && state.stage == WorldGenerationStage.Empty)
-                state = WorldPlanner.Build(world.info.seedString,world.grid.Surface.TilesCount,WorldPlanner.ReadTerrain(world),Find.TickManager.TicksGame);
+                state = live != null && live.HasSeedLayout
+                    ? live.BuildSeedState(WorldPlanner.ReadTerrain(world), Find.TickManager.TicksGame)
+                    : WorldPlanner.Build(world.info.seedString,world.grid.Surface.TilesCount,WorldPlanner.ReadTerrain(world),Find.TickManager.TicksGame);
             ValidatePlan();
             bool alreadyReady = state.stage == WorldGenerationStage.Ready;
             if (!alreadyReady)
@@ -78,7 +88,9 @@ namespace Inheritance.World
             ValidateEntities();
             ValidateCaptures();
             foreach (var capture in state.captures.Where(x => !x.applied).ToArray()) CompleteCapture(capture);
-            ValidateEconomy(); ValidateCapitals(); ready = true;
+            ValidateEconomy(); ValidateCapitals();
+            if (core.IsLoadedWorld && live != null && live.HasSeedLayout) live.RestoreSeedLayout(state);
+            ready = true;
             Log.Message("[Inheritance-World] Ready; nations=6; cities=24; plan=" + state.planFingerprint);
         }
         private string Materialize(string operationId, string resultId, string cause, EntitySpec spec, Action<string> remember)
@@ -93,6 +105,9 @@ namespace Inheritance.World
         public string RecomputePlanFingerprint()
         {
             RequireReady();
+            var live = world.GetComponent<RimWorld17LiveCampaignController>();
+            if (live != null && live.HasSeedLayout)
+                return live.BuildSeedState(WorldPlanner.ReadTerrain(world), state.startTick).planFingerprint;
             return WorldPlanner.Build(state.seed,world.grid.Surface.TilesCount,WorldPlanner.ReadTerrain(world),state.startTick).planFingerprint;
         }
         private void ValidatePlan()
@@ -123,7 +138,10 @@ namespace Inheritance.World
                     if (!keys.Add(c.generationKey) || c.culture != n.culture || c.lastIncomeTick < state.startTick || !tiles.Add(c.tile) ||
                         !state.terrain.Any(t => t.tile == c.tile && t.region == i)) throw new InvalidOperationException("City plan is invalid");
             }
-            if (state.terrain.Select(t => t.tile).Distinct().Count() != state.terrain.Count || state.terrain.Any(t => t.region < 0 || t.region >= 6))
+            int minRegion = RimWorld17LiveCampaignController.FreshLayoutReady ? -1 : 0;
+            var uniqueTiles = new HashSet<int>();
+            foreach (TerrainRecord terrain in state.terrain)
+                if (!uniqueTiles.Add(terrain.tile) || terrain.region < minRegion || terrain.region >= 6)
                 throw new InvalidOperationException("Region assignment is invalid");
         }
         private void ValidateEntities()
@@ -241,13 +259,23 @@ namespace Inheritance.World
         }
         public void SettleIncomeTo(long tick)
         {
+            SettleIncomeTo(tick, false);
+        }
+        private void SettleIncomeTo(long tick, bool catchUp)
+        {
             RequireReady(); ledger.AssertWriteAccess(Actor);
             if (state.captures.Any(x => !x.applied)) throw new InvalidOperationException("Income is held during pending capture");
             var additions = new List<IncomeRecord>();
-            foreach (var city in state.cities) additions.AddRange(Intervals(city,city.lastIncomeTick,tick));
+            foreach (var city in state.cities)
+            {
+                if (catchUp && city.lastIncomeTick >= tick) continue;
+                additions.AddRange(Intervals(city,city.lastIncomeTick,tick));
+            }
             state.income.Concat(additions).Aggregate(0L,(total,r) => checked(total+r.amount));
             if (additions.Any(r => state.income.Any(x => x.key == r.key))) throw new InvalidOperationException("Income interval was already settled");
-            state.income.AddRange(additions); foreach (var city in state.cities) city.lastIncomeTick = tick;
+            state.income.AddRange(additions);
+            foreach (var city in state.cities)
+                if (city.lastIncomeTick < tick) city.lastIncomeTick = tick;
         }
         private void ValidateEconomy()
         {

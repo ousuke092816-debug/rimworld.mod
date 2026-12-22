@@ -1,0 +1,7 @@
+# Batch 96A contract
+
+The model projects caller-supplied values; it does not read or alter gameplay, determine factors, round prices, verify external quotes, or connect to InfoCards. It uses invariant decimal text without rounding. Inputs are nonnegative and limited to four fractional digits; base values are at most 100000 and factors at most 10 (the culture discount factor at most 1). Those limits ensure exact decimal multiplication throughout. Gene metabolism and complexity are signed and nonnegative integers respectively; IDs are unique, sorted ordinally, and limited to 1000 entries.
+
+Trade's result is the unrounded product of the supplied factors. The supplied opposite quote is compared against this value, with spread = player buy minus player sell. A nonnegative spread is a same-quote check, not a guarantee across locations, times, exchange systems or rounded game prices. Genes expose metabolism as FinalValue and complexity as SecondaryValue; trade exposes spread as SecondaryValue. Each line contains both translations and a numeric operand and result. The SHA-256 covers a length-prefixed, invariant, versioned representation of all results, operations and text; it is a deterministic fingerprint, not an authentication signature.
+
+Run `powershell -NoProfile -ExecutionPolicy Bypass -File Tests/Batch96A/Run.ps1`. The required fixed-list `Build/Run-PureTests.ps1` does not include this new model or these tests.

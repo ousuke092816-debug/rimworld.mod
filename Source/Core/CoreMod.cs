@@ -1,4 +1,4 @@
-using System;
+﻿using System;
 using System.Linq;
 using UnityEngine;
 using Verse;
@@ -29,10 +29,18 @@ namespace Inheritance.Core
         public CoreMod(ModContentPack content) : base(content)
         {
             settings = GetSettings<CoreSettings>();
+            RimWorldAdapterContracts.RegisterCodecValidator(RimWorld17BlobCodec.RationSupplyDelivery, delegate(string xml) { RationSupplyDeliveryXmlCodec.Deserialize(xml); });
+            RimWorldAdapterContracts.RegisterCodecValidator(RimWorld17BlobCodec.SpentWitnessRetirement, delegate(string xml) { SpentWitnessRetirementXmlCodec.ImportXml(xml); });
+            RimWorld17CrossModBridgeHub.DlcSnapshotProvider = delegate
+            {
+                DlcEnvironmentSnapshot snap;
+                return RimWorld17DlcDetector.TryCapture(out snap) ? snap : DlcDetectionContract.Capture(false, false, false, false, false, false);
+            };
+            RimWorld17CrossModBridgeHub.HarActiveProvider = delegate { return RimWorld17DlcDetector.TryCaptureHarActive(); };
             LongEventHandler.ExecuteWhenFinished(delegate
             {
                 MainThreadId = System.Threading.Thread.CurrentThread.ManagedThreadId;
-                Log.Message("[Inheritance] Core 0.4.16 loaded; protocol=2; modules=" +
+                Log.Message("[Inheritance] Core 0.7.0-rc1 loaded; protocol=2; modules=" +
                     DefDatabase<ModuleDef>.AllDefs.Count());
                 if (settings.verboseDiagnostics)
                     Log.Message("[Inheritance] DLC active: Royalty=" + ModsConfig.RoyaltyActive +

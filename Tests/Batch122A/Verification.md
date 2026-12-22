@@ -1,0 +1,7 @@
+# Batch 122A verification
+
+- Dedicated `Tests/Batch122A/Run.ps1`: C# 5 compilation with warnings as errors succeeded; 25 checks passed in 188 ms. The fixture includes an independently calculated snapshot SHA-256, a 0..5000 replay with seven reloads, deterministic fault diagnostics, journal tampering, strict XML, ordering and overflow.
+- The requested `Build/Build-1.7.ps1 -WithWorld -WithColony -WithSmokeTests -OutputDir C:\Inheritance\work\build-175033-batch122a-verify` completed all six targets with no diagnostics, but reported installed **1.7.5036 rev31**, not required 1.7.5033 rev1153. The exact-version build is unverified.
+- The requested `Build/Run-PureTests.ps1` was attempted twice and failed to compile with CS0016 because `work/pure-tests/Inheritance.PureTests.exe` was locked by another process. An isolated copy of the runner with only its root and output path adjusted passed 11,347/11,347, 0 failed, in 79,279 ms. The fixed source list does not include Batch 122A.
+- Workflow preflight could not run because the WindowsApps Python alias is inaccessible; the input manifest is `work/batch122a/preflight-final-manifest.json`. `get_usage_limits` was unavailable; start/end observations are missing.
+- This is an offline synthetic counter-domain audit. Native save/reload, game behavior, exact-version verification, and Tier 1 final acceptance remain pending. It does not claim native save compatibility.

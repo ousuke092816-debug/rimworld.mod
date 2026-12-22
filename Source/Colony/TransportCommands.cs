@@ -15,6 +15,18 @@ namespace Inheritance.Colony
     }
     public sealed partial class ColonyService
     {
+        internal bool CanUseForTribute(string id)
+        {
+            if (!core.IsReady || String.IsNullOrEmpty(id)) return false;
+            foreach (PhysicalTransportRecord transport in state.physical)
+            {
+                if (!ActivePhysical(transport)) continue;
+                foreach (var cargo in transport.cargo)
+                    if (cargo.cargoNativeId == id || (transport.caravanId == null &&
+                        transport.departureReceipt == null && cargo.sourceNativeId == id)) return false;
+            }
+            return true;
+        }
         public bool CommandsReady { get { return core.IsReady && ColonyMod.PhysicalAllowed; } }
         public Pawn[] AvailableTransportPawns(string baseId)
         {

@@ -1,0 +1,11 @@
+# Batch 80A model contract
+
+This is a detached model, not native pawn, corpse, job, skill, DLC, or save integration. The caller is responsible for supplying authentic identities and a witnessed natural-death observation; a witness identifier is an opaque external reference and is not verified by this model. Recording a death claims neither to create a corpse nor to prove its existence. IDs are case-sensitive ASCII letters, digits, `_`, `-`, or `.`, at most 64 characters. Pawn and corpse IDs share one exclusive namespace for the lifetime of a state. No removal, resurrection, parent reassignment or corpse reassignment API exists.
+
+Provisional policy: one year is 60 days; adulthood and minimum parent age gap are 18 years; elder retirement and reported natural death require age 60 years. Registration requires known parents to have already been registered and to be at least 18 years older at registration. Ages of dead pawns are frozen, so historical registration may need to occur before recording the parent's death. These restrictions and thresholds require Tier 1 design review; they are not native-game rules. Living ages advance together by a positive number of days, with an atomic upper bound.
+
+An adult mentor must be older than the apprentice, alive, active and at the same site. Each apprentice has at most one mentor. A teaching action adds one or two levels of a named skill up to the mentor's current level and level 20, without changing that mentor. An eligible mentor can teach multiple apprentices. Retirement and death clear all affected pairings. Existing detached snapshots and their skill dictionaries are read-only.
+
+XML contains a canonical ordered event journal, version and a lowercase SHA-256 digest of the UTF-8 canonical `<events>` element. The parser prohibits DTDs and external resolution, limits XML to 4,000,000 characters and events to 10,000, replays each event through the same guards, and accepts only an exact canonical reserialization. The XML cap can prevent serialization of a very large otherwise valid journal. The hash detects accidental changes; it does not authenticate observations or prevent a deliberate author from constructing a different valid journal.
+
+Run `powershell -NoProfile -ExecutionPolicy Bypass -File Tests/Batch80A/Run.ps1`. The existing fixed-list pure test suite excludes this model.

@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <INH_Forge_MasterTrial_Title>名工の鍛造試練</INH_Forge_MasterTrial_Title>
+  <INH_Forge_MasterTrial_Story>炉の名工が、技を示すための作品を求めている。素材を選び、納得のいく一品を仕上げよう。</INH_Forge_MasterTrial_Story>
+  <INH_Forge_TemperTrial_Title>焼き入れの誓い</INH_Forge_TemperTrial_Title>
+  <INH_Forge_TemperTrial_Story>炉の職人たちが、厳しい焼き入れに耐える道具を求めている。失われかけた技を次の世代へ伝えよう。</INH_Forge_TemperTrial_Story>
+  <INH_Forge_RareVein_Title>希少鉱脈を守れ</INH_Forge_RareVein_Title>
+  <INH_Forge_RareVein_Story>炉の探鉱者が希少な鉱脈を見つけた。知らせを聞きつけた者たちから採掘地を守ろう。</INH_Forge_RareVein_Story>
+  <INH_Forge_VeinConvoy_Title>鉱脈からの帰路</INH_Forge_VeinConvoy_Title>
+  <INH_Forge_VeinConvoy_Story>炉の採掘隊は鉱石を運ぶ準備を整えた。襲撃に備え、隊が安全に帰れるよう支援しよう。</INH_Forge_VeinConvoy_Story>
+  <INH_Forge_CoreRepair_Title>冷えゆく炉心</INH_Forge_CoreRepair_Title>
+  <INH_Forge_CoreRepair_Story>炉の炉心に亀裂が生じた。職人たちは修復に必要な資材と助力を求めている。</INH_Forge_CoreRepair_Story>
+  <INH_Forge_CoreRenewal_Title>新たな火床</INH_Forge_CoreRenewal_Title>
+  <INH_Forge_CoreRenewal_Story>炉の職人たちは古い炉心を改修し、再び火を入れようとしている。その準備を助けよう。</INH_Forge_CoreRenewal_Story>
+</LanguageData>

@@ -1,0 +1,203 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <INH_445a_forge_L1_Landmark>Le petit four communal du village d’Orehearth témoigne de la vie de la région.</INH_445a_forge_L1_Landmark>
+  <INH_445a_forge_L1_Lore>La tradition locale raconte comment les villageois se relayaient pour entretenir le feu du four.</INH_445a_forge_L1_Lore>
+  <INH_445a_forge_L1_Specialty>Spécialité locale : morceaux de minerai.</INH_445a_forge_L1_Specialty>
+  <INH_445a_forge_L2_Landmark>Le four de Smithroad, dans la ville du même nom, témoigne de la vie de la région.</INH_445a_forge_L2_Landmark>
+  <INH_445a_forge_L2_Lore>La tradition locale raconte comment les forgerons réparaient les outils des voyageurs.</INH_445a_forge_L2_Lore>
+  <INH_445a_forge_L2_Specialty>Spécialité locale : outils forgés.</INH_445a_forge_L2_Specialty>
+  <INH_445a_forge_L3_Landmark>Les cheminées de la cité des Fonderies témoignent de la vie de la région.</INH_445a_forge_L3_Landmark>
+  <INH_445a_forge_L3_Lore>La tradition locale raconte comment les ateliers se répartissaient les commandes pour répondre à un besoin urgent.</INH_445a_forge_L3_Lore>
+  <INH_445a_forge_L3_Specialty>Spécialité locale : composants en acier.</INH_445a_forge_L3_Specialty>
+  <INH_445a_forge_L4_Landmark>Les fours de l’Anneau des mille fourneaux témoignent de la vie de la région.</INH_445a_forge_L4_Landmark>
+  <INH_445a_forge_L4_Lore>La tradition locale raconte comment les forgerons vendaient l’acier aux enchères à la lueur des fours.</INH_445a_forge_L4_Lore>
+  <INH_445a_forge_L4_Specialty>Spécialité locale : acier fin.</INH_445a_forge_L4_Specialty>
+  <INH_445a_irontree_L1_Landmark>Les terrasses des jeunes pousses du village de Seedroot témoignent de la vie de la région.</INH_445a_irontree_L1_Landmark>
+  <INH_445a_irontree_L1_Lore>La tradition locale raconte comment les villageois partageaient les jeunes plants pendant une saison sèche.</INH_445a_irontree_L1_Lore>
+  <INH_445a_irontree_L1_Specialty>Spécialité locale : jeunes plants.</INH_445a_irontree_L1_Specialty>
+  <INH_445a_irontree_L2_Landmark>La cour de récolte de sève de Sap Town témoigne de la vie de la région.</INH_445a_irontree_L2_Landmark>
+  <INH_445a_irontree_L2_Lore>La tradition locale raconte comment les récolteurs s’accordaient sur une rotation pour laisser les arbres se reposer.</INH_445a_irontree_L2_Lore>
+  <INH_445a_irontree_L2_Specialty>Spécialité locale : sirop de sève.</INH_445a_irontree_L2_Specialty>
+  <INH_445a_irontree_L3_Landmark>Le jardin de Seedring, dans la ville du même nom, témoigne de la vie de la région.</INH_445a_irontree_L3_Landmark>
+  <INH_445a_irontree_L3_Lore>La tradition locale raconte comment les voyageurs échangeaient des graines venues de contrées lointaines.</INH_445a_irontree_L3_Lore>
+  <INH_445a_irontree_L3_Specialty>Spécialité locale : graines conservées.</INH_445a_irontree_L3_Specialty>
+  <INH_445a_irontree_L4_Landmark>La terrasse de thé sous la canopée, dans le Jardin des dix mille racines, témoigne de la vie de la région.</INH_445a_irontree_L4_Landmark>
+  <INH_445a_irontree_L4_Lore>La tradition locale raconte comment les gardiens accueillaient les visiteurs parmi les branches des grands arbres.</INH_445a_irontree_L4_Lore>
+  <INH_445a_irontree_L4_Specialty>Spécialité locale : thé d’écorce.</INH_445a_irontree_L4_Specialty>
+  <INH_445a_skymark_L1_Landmark>La colline de Farview, dans le village du même nom, témoigne de la vie de la région.</INH_445a_skymark_L1_Landmark>
+  <INH_445a_skymark_L1_Lore>La tradition locale raconte comment un guetteur annonçait les voyageurs d’un coup de sifflet.</INH_445a_skymark_L1_Lore>
+  <INH_445a_skymark_L1_Specialty>Spécialité locale : sifflets de guet.</INH_445a_skymark_L1_Specialty>
+  <INH_445a_skymark_L2_Landmark>La balise relais de Relay Town témoigne de la vie de la région.</INH_445a_skymark_L2_Landmark>
+  <INH_445a_skymark_L2_Lore>La tradition locale raconte comment les gardiens entretenaient chaque nuit la chaîne de feux.</INH_445a_skymark_L2_Lore>
+  <INH_445a_skymark_L2_Specialty>Spécialité locale : huile à lampe.</INH_445a_skymark_L2_Specialty>
+  <INH_445a_skymark_L3_Landmark>La plateforme d’observation de la cité de l’Observatoire témoigne de la vie de la région.</INH_445a_skymark_L3_Landmark>
+  <INH_445a_skymark_L3_Lore>La tradition locale raconte comment les observateurs étudiaient le ciel à travers les éclaircies.</INH_445a_skymark_L3_Lore>
+  <INH_445a_skymark_L3_Specialty>Spécialité locale : instruments de mesure.</INH_445a_skymark_L3_Specialty>
+  <INH_445a_skymark_L4_Landmark>La terrasse des télescopes, sur la terrasse des Lanternes, témoigne de la vie de la région.</INH_445a_skymark_L4_Landmark>
+  <INH_445a_skymark_L4_Lore>La tradition locale raconte comment les observateurs mettaient leur huile en commun pour étudier le ciel nocturne.</INH_445a_skymark_L4_Lore>
+  <INH_445a_skymark_L4_Specialty>Spécialité locale : pièces de précision.</INH_445a_skymark_L4_Specialty>
+  <INH_445a_starmound_L1_Landmark>Les stèles brise-vent du village des Gardiens de stèles témoignent de la vie de la région.</INH_445a_starmound_L1_Landmark>
+  <INH_445a_starmound_L1_Lore>La tradition locale raconte comment les stèles indiquaient le chemin dans les blizzards.</INH_445a_starmound_L1_Lore>
+  <INH_445a_starmound_L1_Specialty>Spécialité locale : papier d’estampage.</INH_445a_starmound_L1_Specialty>
+  <INH_445a_starmound_L2_Landmark>La galerie des caveaux de pierre de Stonevault témoigne de la vie de la région.</INH_445a_starmound_L2_Landmark>
+  <INH_445a_starmound_L2_Lore>La tradition locale raconte comment les archives étaient réparties entre les caveaux pour être protégées.</INH_445a_starmound_L2_Lore>
+  <INH_445a_starmound_L2_Specialty>Spécialité locale : pigments minéraux.</INH_445a_starmound_L2_Specialty>
+  <INH_445a_starmound_L3_Landmark>L’atelier de restauration des stèles de la cité des Restaurateurs témoigne de la vie de la région.</INH_445a_starmound_L3_Landmark>
+  <INH_445a_starmound_L3_Lore>La tradition locale raconte comment les artisans comparaient les fragments d’inscriptions endommagées.</INH_445a_starmound_L3_Lore>
+  <INH_445a_starmound_L3_Specialty>Spécialité locale : pierre de restauration.</INH_445a_starmound_L3_Specialty>
+  <INH_445a_starmound_L4_Landmark>La cour des cartes stellaires de la Première Stèle témoigne de la vie de la région.</INH_445a_starmound_L4_Landmark>
+  <INH_445a_starmound_L4_Lore>La tradition locale raconte comment les scribes transmettaient leur lecture des anciennes cartes stellaires.</INH_445a_starmound_L4_Lore>
+  <INH_445a_starmound_L4_Specialty>Spécialité locale : estampages de cartes stellaires.</INH_445a_starmound_L4_Specialty>
+  <INH_445a_tidering_L1_Landmark>Le puits communal du village de Waterdraw témoigne de la vie de la région.</INH_445a_tidering_L1_Landmark>
+  <INH_445a_tidering_L1_Lore>La tradition locale raconte comment l’eau du puits était partagée à tour de rôle.</INH_445a_tidering_L1_Lore>
+  <INH_445a_tidering_L1_Specialty>Spécialité locale : seaux à eau.</INH_445a_tidering_L1_Specialty>
+  <INH_445a_tidering_L2_Landmark>Les canaux de distribution de Waterworks témoignent de la vie de la région.</INH_445a_tidering_L2_Landmark>
+  <INH_445a_tidering_L2_Lore>La tradition locale raconte comment les gardiens des canaux notaient l’ordre de distribution de l’eau.</INH_445a_tidering_L2_Lore>
+  <INH_445a_tidering_L2_Specialty>Spécialité locale : bouchons de canal.</INH_445a_tidering_L2_Specialty>
+  <INH_445a_tidering_L3_Landmark>Les bassins de purification de la cité de la Purification témoignent de la vie de la région.</INH_445a_tidering_L3_Landmark>
+  <INH_445a_tidering_L3_Lore>La tradition locale raconte comment les habitants remplaçaient les matériaux filtrants pour protéger l’approvisionnement en eau.</INH_445a_tidering_L3_Lore>
+  <INH_445a_tidering_L3_Specialty>Spécialité locale : sable filtrant.</INH_445a_tidering_L3_Specialty>
+  <INH_445a_tidering_L4_Landmark>Les écluses et les canaux de la cité des Eaux divisées témoignent de la vie de la région.</INH_445a_tidering_L4_Landmark>
+  <INH_445a_tidering_L4_Lore>La tradition locale raconte comment les équipages de bateaux faisaient la course à marée montante.</INH_445a_tidering_L4_Lore>
+  <INH_445a_tidering_L4_Specialty>Spécialité locale : provisions en conserve.</INH_445a_tidering_L4_Specialty>
+  <INH_445a_whitecrown_L1_Landmark>La place aux bannières cornues du village de Hornbanner témoigne de la vie de la région.</INH_445a_whitecrown_L1_Landmark>
+  <INH_445a_whitecrown_L1_Lore>La tradition locale raconte comment les villageois hissaient des bannières pour guider les voyageurs.</INH_445a_whitecrown_L1_Lore>
+  <INH_445a_whitecrown_L1_Specialty>Spécialité locale : bannières tissées.</INH_445a_whitecrown_L1_Specialty>
+  <INH_445a_whitecrown_L2_Landmark>La porte de Highway Town témoigne de la vie de la région.</INH_445a_whitecrown_L2_Landmark>
+  <INH_445a_whitecrown_L2_Lore>La tradition locale raconte comment les gardiens de la porte abritèrent des voyageurs une nuit de tempête.</INH_445a_whitecrown_L2_Lore>
+  <INH_445a_whitecrown_L2_Specialty>Spécialité locale : équipement de voyage.</INH_445a_whitecrown_L2_Specialty>
+  <INH_445a_whitecrown_L3_Landmark>La tour de guet de la cité de la Citadelle témoigne de la vie de la région.</INH_445a_whitecrown_L3_Landmark>
+  <INH_445a_whitecrown_L3_Lore>La tradition locale raconte comment les maçons s’unirent pour réparer les murs.</INH_445a_whitecrown_L3_Lore>
+  <INH_445a_whitecrown_L3_Specialty>Spécialité locale : outils de maçonnerie.</INH_445a_whitecrown_L3_Specialty>
+  <INH_445a_whitecrown_L4_Landmark>Le parvis de la chapelle de craie, au siège de Whitecrown, témoigne de la vie de la région.</INH_445a_whitecrown_L4_Landmark>
+  <INH_445a_whitecrown_L4_Lore>La tradition locale raconte comment des médecins itinérants soignaient les visiteurs sur le parvis.</INH_445a_whitecrown_L4_Lore>
+  <INH_445a_whitecrown_L4_Specialty>Spécialité locale : bottes d’herbes.</INH_445a_whitecrown_L4_Specialty>
+  <INH_AgriculturalVillage_Description>Un village agricole.</INH_AgriculturalVillage_Description>
+  <INH_AgriculturalVillage_Label>village agricole</INH_AgriculturalVillage_Label>
+  <INH_AncientRelicSite_Description>Un site de reliques anciennes.</INH_AncientRelicSite_Description>
+  <INH_AncientRelicSite_Label>site de reliques anciennes</INH_AncientRelicSite_Label>
+  <INH_Art_Forge_Description>Cette œuvre rend hommage aux traditions de Forge.</INH_Art_Forge_Description>
+  <INH_Art_Forge_Image>une forge rougeoyante et une enclume</INH_Art_Forge_Image>
+  <INH_Art_Forge_Label>œuvre commémorative de Forge</INH_Art_Forge_Label>
+  <INH_Art_Irontree_Description>Cette œuvre rend hommage aux traditions d’Irontree.</INH_Art_Irontree_Description>
+  <INH_Art_Irontree_Image>un arbre de fer aux racines profondes</INH_Art_Irontree_Image>
+  <INH_Art_Irontree_Label>œuvre commémorative d’Irontree</INH_Art_Irontree_Label>
+  <INH_Art_Skymark_Description>Cette œuvre rend hommage aux traditions de Skymark.</INH_Art_Skymark_Description>
+  <INH_Art_Skymark_Image>un haut repère à ciel ouvert</INH_Art_Skymark_Image>
+  <INH_Art_Skymark_Label>œuvre commémorative de Skymark</INH_Art_Skymark_Label>
+  <INH_Art_Starmound_Description>Cette œuvre rend hommage aux traditions de Starmound.</INH_Art_Starmound_Description>
+  <INH_Art_Starmound_Image>un cercle d’étoiles au-dessus d’un cairn</INH_Art_Starmound_Image>
+  <INH_Art_Starmound_Label>œuvre commémorative de Starmound</INH_Art_Starmound_Label>
+  <INH_Art_Tidering_Description>Cette œuvre rend hommage aux traditions de Tidering.</INH_Art_Tidering_Description>
+  <INH_Art_Tidering_Image>des anneaux d’eau autour d’un port</INH_Art_Tidering_Image>
+  <INH_Art_Tidering_Label>œuvre commémorative de Tidering</INH_Art_Tidering_Label>
+  <INH_Art_Whitecrown_Description>Cette œuvre rend hommage aux traditions de Whitecrown.</INH_Art_Whitecrown_Description>
+  <INH_Art_Whitecrown_Image>une couronne blanche au-dessus d’un abri</INH_Art_Whitecrown_Image>
+  <INH_Art_Whitecrown_Label>œuvre commémorative de Whitecrown</INH_Art_Whitecrown_Label>
+  <INH_CityDistrictVisit_Description>Une visite de quartier urbain.</INH_CityDistrictVisit_Description>
+  <INH_CityDistrictVisit_Label>visite de quartier urbain</INH_CityDistrictVisit_Label>
+  <INH_City_Forge_Tier1_Description>Une ville de Forge (niveau 1).</INH_City_Forge_Tier1_Description>
+  <INH_City_Forge_Tier1_Label>ville de Forge (niveau 1)</INH_City_Forge_Tier1_Label>
+  <INH_City_Forge_Tier2_Description>Une ville de Forge (niveau 2).</INH_City_Forge_Tier2_Description>
+  <INH_City_Forge_Tier2_Label>ville de Forge (niveau 2)</INH_City_Forge_Tier2_Label>
+  <INH_City_Forge_Tier3_Description>Une ville de Forge (niveau 3).</INH_City_Forge_Tier3_Description>
+  <INH_City_Forge_Tier3_Label>ville de Forge (niveau 3)</INH_City_Forge_Tier3_Label>
+  <INH_City_Forge_Tier4_Description>Une ville de Forge (niveau 4).</INH_City_Forge_Tier4_Description>
+  <INH_City_Forge_Tier4_Label>ville de Forge (niveau 4)</INH_City_Forge_Tier4_Label>
+  <INH_City_Irontree_Tier1_Description>Une ville d’Irontree (niveau 1).</INH_City_Irontree_Tier1_Description>
+  <INH_City_Irontree_Tier1_Label>ville d’Irontree (niveau 1)</INH_City_Irontree_Tier1_Label>
+  <INH_City_Irontree_Tier2_Description>Une ville d’Irontree (niveau 2).</INH_City_Irontree_Tier2_Description>
+  <INH_City_Irontree_Tier2_Label>ville d’Irontree (niveau 2)</INH_City_Irontree_Tier2_Label>
+  <INH_City_Irontree_Tier3_Description>Une ville d’Irontree (niveau 3).</INH_City_Irontree_Tier3_Description>
+  <INH_City_Irontree_Tier3_Label>ville d’Irontree (niveau 3)</INH_City_Irontree_Tier3_Label>
+  <INH_City_Irontree_Tier4_Description>Une ville d’Irontree (niveau 4).</INH_City_Irontree_Tier4_Description>
+  <INH_City_Irontree_Tier4_Label>ville d’Irontree (niveau 4)</INH_City_Irontree_Tier4_Label>
+  <INH_City_Skymark_Tier1_Description>Une ville de Skymark (niveau 1).</INH_City_Skymark_Tier1_Description>
+  <INH_City_Skymark_Tier1_Label>ville de Skymark (niveau 1)</INH_City_Skymark_Tier1_Label>
+  <INH_City_Skymark_Tier2_Description>Une ville de Skymark (niveau 2).</INH_City_Skymark_Tier2_Description>
+  <INH_City_Skymark_Tier2_Label>ville de Skymark (niveau 2)</INH_City_Skymark_Tier2_Label>
+  <INH_City_Skymark_Tier3_Description>Une ville de Skymark (niveau 3).</INH_City_Skymark_Tier3_Description>
+  <INH_City_Skymark_Tier3_Label>ville de Skymark (niveau 3)</INH_City_Skymark_Tier3_Label>
+  <INH_City_Skymark_Tier4_Description>Une ville de Skymark (niveau 4).</INH_City_Skymark_Tier4_Description>
+  <INH_City_Skymark_Tier4_Label>ville de Skymark (niveau 4)</INH_City_Skymark_Tier4_Label>
+  <INH_City_Starmound_Tier1_Description>Une ville de Starmound (niveau 1).</INH_City_Starmound_Tier1_Description>
+  <INH_City_Starmound_Tier1_Label>ville de Starmound (niveau 1)</INH_City_Starmound_Tier1_Label>
+  <INH_City_Starmound_Tier2_Description>Une ville de Starmound (niveau 2).</INH_City_Starmound_Tier2_Description>
+  <INH_City_Starmound_Tier2_Label>ville de Starmound (niveau 2)</INH_City_Starmound_Tier2_Label>
+  <INH_City_Starmound_Tier3_Description>Une ville de Starmound (niveau 3).</INH_City_Starmound_Tier3_Description>
+  <INH_City_Starmound_Tier3_Label>ville de Starmound (niveau 3)</INH_City_Starmound_Tier3_Label>
+  <INH_City_Starmound_Tier4_Description>Une ville de Starmound (niveau 4).</INH_City_Starmound_Tier4_Description>
+  <INH_City_Starmound_Tier4_Label>ville de Starmound (niveau 4)</INH_City_Starmound_Tier4_Label>
+  <INH_City_Tidering_Tier1_Description>Une ville de Tidering (niveau 1).</INH_City_Tidering_Tier1_Description>
+  <INH_City_Tidering_Tier1_Label>ville de Tidering (niveau 1)</INH_City_Tidering_Tier1_Label>
+  <INH_City_Tidering_Tier2_Description>Une ville de Tidering (niveau 2).</INH_City_Tidering_Tier2_Description>
+  <INH_City_Tidering_Tier2_Label>ville de Tidering (niveau 2)</INH_City_Tidering_Tier2_Label>
+  <INH_City_Tidering_Tier3_Description>Une ville de Tidering (niveau 3).</INH_City_Tidering_Tier3_Description>
+  <INH_City_Tidering_Tier3_Label>ville de Tidering (niveau 3)</INH_City_Tidering_Tier3_Label>
+  <INH_City_Tidering_Tier4_Description>Une ville de Tidering (niveau 4).</INH_City_Tidering_Tier4_Description>
+  <INH_City_Tidering_Tier4_Label>ville de Tidering (niveau 4)</INH_City_Tidering_Tier4_Label>
+  <INH_City_Whitecrown_Tier1_Description>Une ville de Whitecrown (niveau 1).</INH_City_Whitecrown_Tier1_Description>
+  <INH_City_Whitecrown_Tier1_Label>ville de Whitecrown (niveau 1)</INH_City_Whitecrown_Tier1_Label>
+  <INH_City_Whitecrown_Tier2_Description>Une ville de Whitecrown (niveau 2).</INH_City_Whitecrown_Tier2_Description>
+  <INH_City_Whitecrown_Tier2_Label>ville de Whitecrown (niveau 2)</INH_City_Whitecrown_Tier2_Label>
+  <INH_City_Whitecrown_Tier3_Description>Une ville de Whitecrown (niveau 3).</INH_City_Whitecrown_Tier3_Description>
+  <INH_City_Whitecrown_Tier3_Label>ville de Whitecrown (niveau 3)</INH_City_Whitecrown_Tier3_Label>
+  <INH_City_Whitecrown_Tier4_Description>Une ville de Whitecrown (niveau 4).</INH_City_Whitecrown_Tier4_Description>
+  <INH_City_Whitecrown_Tier4_Label>ville de Whitecrown (niveau 4)</INH_City_Whitecrown_Tier4_Label>
+  <INH_ColonyCustodyChanged>La base ou ses occupants ont changé. Choisissez à nouveau la base.</INH_ColonyCustodyChanged>
+  <INH_ColonyCustodyNoPending>Aucune action n’attend d’être terminée.</INH_ColonyCustodyNoPending>
+  <INH_ColonyCustodyPending>Actions en attente dans cette base</INH_ColonyCustodyPending>
+  <INH_ColonyCustodyPendingRow>{0} · {1} · en attente</INH_ColonyCustodyPendingRow>
+  <INH_ColonyCustodyRefused>L’action de stockage n’a pas pu être achevée. Vérifiez la santé du personnage, sa mobilisation et ses réservations de transport. Gardez au moins un colon admissible sur chaque carte occupée et une case libre pour les retours. Si une action ci-dessous est en attente, réessayez-la.</INH_ColonyCustodyRefused>
+  <INH_ColonyCustodyRelease>Retourner sur la carte</INH_ColonyCustodyRelease>
+  <INH_ColonyCustodyRetry>Réessayer cette action</INH_ColonyCustodyRetry>
+  <INH_ColonyPrototype>Prototype de coordination 0.4.9. Transportez des colons, des animaux et des marchandises entre les bases directes enregistrées. Le stockage local facultatif conserve individuellement les colons et les animaux avec leur équipement et leur inventaire, puis les ramène sur la même carte.</INH_ColonyPrototype>
+  <INH_CulturalRelayBeacon_Description>Une balise de relais culturel.</INH_CulturalRelayBeacon_Description>
+  <INH_CulturalRelayBeacon_Label>balise de relais culturel</INH_CulturalRelayBeacon_Label>
+  <INH_DelegatedAnimal>Animal</INH_DelegatedAnimal>
+  <INH_DelegatedCandidates>Personnages d’origine dans la caravane sélectionnée</INH_DelegatedCandidates>
+  <INH_DelegatedCaravan>Caravane du joueur</INH_DelegatedCaravan>
+  <INH_DelegatedChooseCaravan>Choisir une caravane d’origine</INH_DelegatedChooseCaravan>
+  <INH_DelegatedChooseSite>Choisir un site ou en enregistrer un nouveau</INH_DelegatedChooseSite>
+  <INH_DelegatedCustodyHelp>Enregistrez un site à l’emplacement actuel d’une caravane du joueur à l’arrêt. Stockez individuellement les colons ou les animaux d’origine, gardez une escorte humaine dans la caravane et ramenez les occupants stockés dans cette même caravane d’origine.</INH_DelegatedCustodyHelp>
+  <INH_DelegatedCustodyTitle>Stockage sur site délégué</INH_DelegatedCustodyTitle>
+  <INH_DelegatedDetails>{0} · objets transportés : {1}</INH_DelegatedDetails>
+  <INH_DelegatedDisabled>Activez le stockage délégué dans les paramètres du mod pour enregistrer un site ou stocker d’autres occupants. Les retours et les opérations inachevées restent disponibles.</INH_DelegatedDisabled>
+  <INH_DelegatedEnable>Activer l’enregistrement et le stockage des sites délégués</INH_DelegatedEnable>
+  <INH_DelegatedEnableHint>Enregistrez l’emplacement actuel d’une caravane du joueur à l’arrêt et stockez les colons ou animaux d’origine en laissant une escorte humaine. Les retours et les opérations inachevées restent disponibles lorsque cette option est désactivée. Le stockage reste figé ; l’entretien ne gère que le décompte de nourriture.</INH_DelegatedEnableHint>
+  <INH_DelegatedFrozenWarning>Stockage figé et décompte de nourriture uniquement. La faim, la santé, le vieillissement et la production ordinaires des colons et animaux stockés ne progressent pas ; leur vie quotidienne n’est pas simulée.</INH_DelegatedFrozenWarning>
+  <INH_DelegatedMissingCaravan>Introuvable</INH_DelegatedMissingCaravan>
+  <INH_DelegatedNewSite>Enregistrer un nouveau site</INH_DelegatedNewSite>
+  <INH_DelegatedNewSiteName>Nom du nouveau site</INH_DelegatedNewSiteName>
+  <INH_DelegatedNoCandidates>Choisissez un site localisé et une caravane pour examiner ses colons et ses animaux.</INH_DelegatedNoCandidates>
+  <INH_DelegatedNoCaravans>Aucune caravane du joueur n’est disponible. Arrêtez une caravane à l’emplacement voulu.</INH_DelegatedNoCaravans>
+  <INH_DelegatedNoPending>Aucune opération n’attend d’être terminée sur ce site.</INH_DelegatedNoPending>
+  <INH_DelegatedNoResidents>Aucun occupant n’est stocké sur le site sélectionné.</INH_DelegatedNoResidents>
+  <INH_DelegatedOpenMaintenance>Entretien alimentaire</INH_DelegatedOpenMaintenance>
+  <INH_DelegatedOpenSupplyPreview>Aperçu de la nourriture</INH_DelegatedOpenSupplyPreview>
+  <INH_DelegatedOriginalCaravan>Caravane d’origine : {0}</INH_DelegatedOriginalCaravan>
+  <INH_DelegatedPending>Opérations de stockage et de retour inachevées</INH_DelegatedPending>
+  <INH_DelegatedPendingRow>{0} · {1} · {2} · en attente</INH_DelegatedPendingRow>
+  <INH_DelegatedPerson>Colon</INH_DelegatedPerson>
+  <INH_DelegatedProblem_CaravanAway>La caravane d’origine doit être arrêtée à l’emplacement de ce site.</INH_DelegatedProblem_CaravanAway>
+  <INH_DelegatedProblem_CaravanMissing>La caravane d’origine est introuvable. Les personnages d’origine stockés ne peuvent pas être renvoyés dans une caravane de remplacement.</INH_DelegatedProblem_CaravanMissing>
+  <INH_DelegatedProblem_CaravanMoving>La caravane doit s’arrêter avant cette opération.</INH_DelegatedProblem_CaravanMoving>
+  <INH_DelegatedProblem_CityLocked>Une autre opération inachevée utilise ce site. Récupérez cette opération avant de déplacer les occupants.</INH_DelegatedProblem_CityLocked>
+  <INH_DelegatedProblem_Disabled>Les nouveaux enregistrements et stockages sont désactivés. Les retours et la récupération restent disponibles.</INH_DelegatedProblem_Disabled>
+  <INH_DelegatedProblem_Ineligible>Ce personnage d’origine n’est pas prêt. Vérifiez sa santé, sa mobilisation et le propriétaire de la caravane.</INH_DelegatedProblem_Ineligible>
+  <INH_DelegatedProblem_NoEscort>Gardez au moins une escorte humaine admissible dans la caravane d’origine.</INH_DelegatedProblem_NoEscort>
+  <INH_DelegatedProblem_Occupied>Cet emplacement contient déjà une carte, une colonie ou un site enregistré.</INH_DelegatedProblem_Occupied>
+  <INH_DelegatedProblem_PendingCustody>Réessayez d’abord l’opération de stockage ou de retour inachevée.</INH_DelegatedProblem_PendingCustody>
+  <INH_DelegatedProblem_PendingRations>Récupérez d’abord le prélèvement de nourriture inachevé depuis l’écran d’entretien.</INH_DelegatedProblem_PendingRations>
+  <INH_DelegatedProblem_Reserved>Le personnage d’origine est réservé pour un autre transport ou une autre opération.</INH_DelegatedProblem_Reserved>
+  <INH_DelegatedProblem_Unknown>Cette opération nécessite votre attention. Vérifiez la caravane d’origine et l’occupant.</INH_DelegatedProblem_Unknown>
+  <INH_DelegatedProblem_Unlocated>Cet ancien site n’a pas d’emplacement enregistré sur la carte du monde. Choisissez ou enregistrez un site localisé.</INH_DelegatedProblem_Unlocated>
+  <INH_DelegatedReadUnavailable>Impossible de lire le site ou la caravane d’origine. Vérifiez l’état du jeu et rouvrez cet écran.</INH_DelegatedReadUnavailable>
+  <INH_DelegatedRegisterHelp>Pour enregistrer un nouveau site, choisissez une caravane à l’arrêt et saisissez un nom. Les cartes, colonies et sites enregistrés existants ne peuvent pas être remplacés.</INH_DelegatedRegisterHelp>
+  <INH_DelegatedRegisterHere>Enregistrer cet emplacement</INH_DelegatedRegisterHere>
+  <INH_DelegatedRelease>Renvoyer à la caravane d’origine</INH_DelegatedRelease>
+  <INH_DelegatedResidents>Stockés sur ce site</INH_DelegatedResidents>
+  <INH_DelegatedRetry>Réessayer cette opération</INH_DelegatedRetry>
+  <INH_DelegatedSite>Site délégué</INH_DelegatedSite>
+  <INH_DelegatedStore>Stocker</INH_DelegatedStore>
+</LanguageData>

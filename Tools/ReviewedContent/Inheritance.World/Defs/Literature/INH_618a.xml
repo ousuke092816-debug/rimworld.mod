@@ -1,0 +1,110 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+  <RulePackDef MayRequire="Ludeon.RimWorld.Ideology">
+    <defName>INH_IdeoVoices_Starmound</defName>
+    <rulePack>
+      <rulesStrings>
+        <li>inhMemeDefName->INH_Meme_Starmound</li>
+        <li>inhRitualDefName->INH_Ritual_Starmound</li>
+        <li>inhMemeTitleKey->INH_IdeoVoices_Starmound_MemeTitle</li>
+        <li>inhMemeTextKey->INH_IdeoVoices_Starmound_MemeText</li>
+        <li>inhPreceptTitleKey->INH_IdeoVoices_Starmound_PreceptTitle</li>
+        <li>inhPreceptTextKey->INH_IdeoVoices_Starmound_PreceptText</li>
+        <li>inhRitualTitleKey->INH_IdeoVoices_Starmound_RitualTitle</li>
+        <li>inhRitualTextKey->INH_IdeoVoices_Starmound_RitualText</li>
+        <li>inhSpeechKey->INH_IdeoVoices_Starmound_Speech</li>
+        <li>inhResponseKey->INH_IdeoVoices_Starmound_Response</li>
+      </rulesStrings>
+    </rulePack>
+  </RulePackDef>
+
+  <RulePackDef MayRequire="Ludeon.RimWorld.Ideology">
+    <defName>INH_IdeoVoices_Irontree</defName>
+    <rulePack>
+      <rulesStrings>
+        <li>inhMemeDefName->INH_Meme_Irontree</li>
+        <li>inhRitualDefName->INH_Ritual_Irontree</li>
+        <li>inhMemeTitleKey->INH_IdeoVoices_Irontree_MemeTitle</li>
+        <li>inhMemeTextKey->INH_IdeoVoices_Irontree_MemeText</li>
+        <li>inhPreceptTitleKey->INH_IdeoVoices_Irontree_PreceptTitle</li>
+        <li>inhPreceptTextKey->INH_IdeoVoices_Irontree_PreceptText</li>
+        <li>inhRitualTitleKey->INH_IdeoVoices_Irontree_RitualTitle</li>
+        <li>inhRitualTextKey->INH_IdeoVoices_Irontree_RitualText</li>
+        <li>inhSpeechKey->INH_IdeoVoices_Irontree_Speech</li>
+        <li>inhResponseKey->INH_IdeoVoices_Irontree_Response</li>
+      </rulesStrings>
+    </rulePack>
+  </RulePackDef>
+
+  <RulePackDef MayRequire="Ludeon.RimWorld.Ideology">
+    <defName>INH_IdeoVoices_Forge</defName>
+    <rulePack>
+      <rulesStrings>
+        <li>inhMemeDefName->INH_Meme_Forge</li>
+        <li>inhRitualDefName->INH_Ritual_Forge</li>
+        <li>inhMemeTitleKey->INH_IdeoVoices_Forge_MemeTitle</li>
+        <li>inhMemeTextKey->INH_IdeoVoices_Forge_MemeText</li>
+        <li>inhPreceptTitleKey->INH_IdeoVoices_Forge_PreceptTitle</li>
+        <li>inhPreceptTextKey->INH_IdeoVoices_Forge_PreceptText</li>
+        <li>inhRitualTitleKey->INH_IdeoVoices_Forge_RitualTitle</li>
+        <li>inhRitualTextKey->INH_IdeoVoices_Forge_RitualText</li>
+        <li>inhSpeechKey->INH_IdeoVoices_Forge_Speech</li>
+        <li>inhResponseKey->INH_IdeoVoices_Forge_Response</li>
+      </rulesStrings>
+    </rulePack>
+  </RulePackDef>
+
+  <RulePackDef MayRequire="Ludeon.RimWorld.Ideology">
+    <defName>INH_IdeoVoices_Whitecrown</defName>
+    <rulePack>
+      <rulesStrings>
+        <li>inhMemeDefName->INH_Meme_Whitecrown</li>
+        <li>inhRitualDefName->INH_Ritual_Whitecrown</li>
+        <li>inhMemeTitleKey->INH_IdeoVoices_Whitecrown_MemeTitle</li>
+        <li>inhMemeTextKey->INH_IdeoVoices_Whitecrown_MemeText</li>
+        <li>inhPreceptTitleKey->INH_IdeoVoices_Whitecrown_PreceptTitle</li>
+        <li>inhPreceptTextKey->INH_IdeoVoices_Whitecrown_PreceptText</li>
+        <li>inhRitualTitleKey->INH_IdeoVoices_Whitecrown_RitualTitle</li>
+        <li>inhRitualTextKey->INH_IdeoVoices_Whitecrown_RitualText</li>
+        <li>inhSpeechKey->INH_IdeoVoices_Whitecrown_Speech</li>
+        <li>inhResponseKey->INH_IdeoVoices_Whitecrown_Response</li>
+      </rulesStrings>
+    </rulePack>
+  </RulePackDef>
+
+  <RulePackDef MayRequire="Ludeon.RimWorld.Ideology">
+    <defName>INH_IdeoVoices_Tidering</defName>
+    <rulePack>
+      <rulesStrings>
+        <li>inhMemeDefName->INH_Meme_Tidering</li>
+        <li>inhRitualDefName->INH_Ritual_Tidering</li>
+        <li>inhMemeTitleKey->INH_IdeoVoices_Tidering_MemeTitle</li>
+        <li>inhMemeTextKey->INH_IdeoVoices_Tidering_MemeText</li>
+        <li>inhPreceptTitleKey->INH_IdeoVoices_Tidering_PreceptTitle</li>
+        <li>inhPreceptTextKey->INH_IdeoVoices_Tidering_PreceptText</li>
+        <li>inhRitualTitleKey->INH_IdeoVoices_Tidering_RitualTitle</li>
+        <li>inhRitualTextKey->INH_IdeoVoices_Tidering_RitualText</li>
+        <li>inhSpeechKey->INH_IdeoVoices_Tidering_Speech</li>
+        <li>inhResponseKey->INH_IdeoVoices_Tidering_Response</li>
+      </rulesStrings>
+    </rulePack>
+  </RulePackDef>
+
+  <RulePackDef MayRequire="Ludeon.RimWorld.Ideology">
+    <defName>INH_IdeoVoices_Skymark</defName>
+    <rulePack>
+      <rulesStrings>
+        <li>inhMemeDefName->INH_Meme_Skymark</li>
+        <li>inhRitualDefName->INH_Ritual_Skymark</li>
+        <li>inhMemeTitleKey->INH_IdeoVoices_Skymark_MemeTitle</li>
+        <li>inhMemeTextKey->INH_IdeoVoices_Skymark_MemeText</li>
+        <li>inhPreceptTitleKey->INH_IdeoVoices_Skymark_PreceptTitle</li>
+        <li>inhPreceptTextKey->INH_IdeoVoices_Skymark_PreceptText</li>
+        <li>inhRitualTitleKey->INH_IdeoVoices_Skymark_RitualTitle</li>
+        <li>inhRitualTextKey->INH_IdeoVoices_Skymark_RitualText</li>
+        <li>inhSpeechKey->INH_IdeoVoices_Skymark_Speech</li>
+        <li>inhResponseKey->INH_IdeoVoices_Skymark_Response</li>
+      </rulesStrings>
+    </rulePack>
+  </RulePackDef>
+</Defs>

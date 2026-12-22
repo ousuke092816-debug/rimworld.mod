@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Patch>
+  <Operation Class="PatchOperationAdd">
+    <xpath>/Defs/WorldObjectDef[@ParentName="INH_WorldObjectBase" and starts-with(defName,"INH_City_") and not(worldObjectClass)]</xpath>
+    <value>
+      <worldObjectClass>Inheritance.World.RimWorld17RankedSettlement</worldObjectClass>
+    </value>
+  </Operation>
+  <Operation Class="PatchOperationAdd">
+    <xpath>/Defs/WorldObjectDef[@ParentName="INH_WorldObjectBase" and starts-with(defName,"INH_City_") and contains(defName,"_Tier4") and not(expandingIconDrawSize)]</xpath>
+    <value>
+      <expandingIconDrawSize>1.25</expandingIconDrawSize>
+    </value>
+  </Operation>
+</Patch>

@@ -1,0 +1,9 @@
+# Batch 124A contract
+
+This is an isolated, single-threaded accounting model; callers must serialize operations, advance the monotonic clock, persist state and verify evidence against the actual treatment or order. Evidence IDs are required but are not independently verified by this model. Deadlines are in caller-provided ticks and a hold expires when `AdvanceTo` reaches its deadline. Reconciliation requires every crisis condition to be cleared, cancels every remaining hold, audits zero held orders and reservations, and closes the model. The host must reconcile separately with real game inventory, treatments and locks.
+
+Food, medicine and fuel are indivisible nonnegative integer units. Rationing consumes only unreserved food during an active crisis: injured children first, then injured people and children equally, then others. Within a tier, ordinal ID order determines allocation; each request is filled up to availability. The model does not assert that everyone receives a survival minimum. All inputs, orders and decisions are bounded. Terminal orders retain their IDs to prevent duplicate settlement.
+
+The version 1 XML codec accepts only its canonical representation, prohibits DTDs and external resolution, reconstructs and validates all invariants, and checks a SHA-256 digest of the canonical state. The digest detects accidental corruption, not malicious modification with a recomputed digest. The codec does not emit game Defs and has no RimWorld or DLC dependency.
+
+Run `powershell -NoProfile -ExecutionPolicy Bypass -File Tests\Batch124A\Run.ps1`. The existing fixed-list `Build\Run-PureTests.ps1` does not include this model or test file, so both runners are necessary. Native integration, save compatibility, balance, exact-version build, and Tier 1 acceptance are outside this isolated model's validation.

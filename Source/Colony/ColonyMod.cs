@@ -33,6 +33,26 @@ namespace Inheritance.Colony
         public ColonyMod(ModContentPack content) : base(content)
         {
             settings=GetSettings<ColonySettings>();
+            RimWorld17CrossModBridgeHub.TributeStockFree = delegate(string id)
+            {
+                ColonyService service = Current;
+                return service != null && service.CanUseForTribute(id);
+            };
+            RimWorldAdapterContracts.RegisterCodecValidator(RimWorld17BlobCodec.DelegatedLife, delegate(string xml) { DelegatedLifeXmlCodec.Deserialize(xml, null); });
+            RimWorldAdapterContracts.RegisterCodecValidator(RimWorld17BlobCodec.DelegatedRescueHandover, delegate(string xml) { DelegatedRescueHandoverXmlCodec.ImportXml(xml); });
+            RimWorld17CrossModBridgeHub.ColonyDashboardWindowFactory = delegate { return new RimWorld17DelegatedDashboardWindow(RimWorld17LiveColonyBridge.BuildLiveProjection()); };
+            RimWorld17CrossModBridgeHub.DelegatedBaseProvider = delegate
+            {
+                ColonyService service = Current;
+                return service != null && service.HasLiveDelegatedBase();
+            };
+            RimWorld17ColonyAlertsBridge.OpenDashboard = RimWorld17CrossModBridgeHub.OpenDashboard;
+            RimWorld17ColonyAlertsBridge.AlertProvider = RimWorld17LiveColonyBridge.BuildLiveRoutingAlerts;
+            HomePayment.RegisterTransportLock(delegate(string id)
+            {
+                ColonyService service = Current;
+                return service == null || service.HoldsPaymentStock(id);
+            });
             CoreWorldComponent.RegisterModuleLifecycle(ColonyService.Actor,1,
                 delegate(CoreWorldComponent core, CoreLedger ledger, string payload) { currentCore = core; current = new ColonyService(core,ledger,payload); },
                 delegate(CoreWorldComponent core) { if (core != currentCore || current == null) throw new InvalidOperationException("Colony runtime is missing"); return current.SaveSnapshot(core); },
@@ -57,7 +77,10 @@ namespace Inheritance.Colony
             if (service != null && currentCore.IsReady)
             {
                 if (listing.ButtonText("INH_ColonyRegisterMaps".Translate().ToString()))
-                    foreach (var map in Find.Maps.Where(m => m.ParentFaction == RimWorld.Faction.OfPlayer)) service.RegisterDirectMap(map);
+                    if (Find.Maps != null)
+                        foreach (var map in Find.Maps.Where(ColonyService.IsRegisteredHome)) service.RegisterDirectMap(map);
+                if (DepartureRecovery.Pending(currentCore) && listing.ButtonText("INH_ColonyRecheck".Translate().ToString()))
+                    ColonyOverview.Run(delegate { DepartureRecovery.RetryAll(currentCore); });
                 if (listing.ButtonText("INH_ColonyOverview".Translate().ToString())) Find.WindowStack.Add(new ColonyOverview(service));
                 if (settings.physicalEnabled && listing.ButtonText("INH_ColonyNewPhysical".Translate().ToString())) Find.WindowStack.Add(new TransportOrderWindow(service));
                 if ((settings.custodyEnabled || service.HasLocalCustody) && listing.ButtonText("INH_ColonyCustody".Translate().ToString())) Find.WindowStack.Add(new CustodyWindow(service));
@@ -71,51 +94,62 @@ namespace Inheritance.Colony
     {
         private readonly ColonyService service;
         private Vector2 scroll;
-        public override Vector2 InitialSize { get { return new Vector2(860,620); } }
+        public override Vector2 InitialSize { get { return WindowUi.Size(860,620); } }
         public ColonyOverview(ColonyService service) { this.service = service; doCloseX = true; forcePause = true; }
+        private Vector2 viewportScroll;
+
         public override void DoWindowContents(Rect rect)
         {
-            Widgets.Label(new Rect(0,0,rect.width,32),"INH_ColonyOverview".Translate().ToString());
+            WindowUi.Draw(rect, ref viewportScroll, 790f, 300f, doCloseButton, DrawContents);
+        }
+
+        private void DrawContents(Rect rect)
+        {
+            WindowUi.Label(new Rect(0,0,rect.width,32),"INH_ColonyOverview".Translate().ToString());
             float actionX=0;
             if (ColonyMod.PhysicalEnabled)
             {
-                if (Widgets.ButtonText(new Rect(actionX,36,190,30),"INH_ColonyNewPhysical".Translate().ToString())) Find.WindowStack.Add(new TransportOrderWindow(service));
+                if (WindowUi.ButtonText(new Rect(actionX,36,190,30),"INH_ColonyNewPhysical".Translate().ToString())) Find.WindowStack.Add(new TransportOrderWindow(service));
                 actionX+=200;
             }
             bool showCustody=ColonyMod.CustodyEnabled || service.HasLocalCustody;
-            if (showCustody && Widgets.ButtonText(new Rect(actionX,36,190,30),"INH_ColonyCustody".Translate().ToString())) Find.WindowStack.Add(new CustodyWindow(service));
+            if (showCustody && WindowUi.ButtonText(new Rect(actionX,36,190,30),"INH_ColonyCustody".Translate().ToString())) Find.WindowStack.Add(new CustodyWindow(service));
             if (showCustody) actionX+=200;
             bool showMaintenance=ColonyMod.MaintenanceEnabled || service.HasDelegatedMaintenance;
-            if (showMaintenance && Widgets.ButtonText(new Rect(actionX,36,190,30),"INH_MaintenanceTitle".Translate().ToString())) Find.WindowStack.Add(new DelegatedMaintenanceWindow(service));
+            if (showMaintenance && WindowUi.ButtonText(new Rect(actionX,36,190,30),"INH_MaintenanceTitle".Translate().ToString())) Find.WindowStack.Add(new DelegatedMaintenanceWindow(service));
             if (showMaintenance) actionX+=200;
             bool showDelegated=ColonyMod.DelegatedEnabled || service.HasDelegatedCustody;
-            if (showDelegated && Widgets.ButtonText(new Rect(actionX,36,190,30),"INH_DelegatedCustodyTitle".Translate().ToString())) Find.WindowStack.Add(new DelegatedCustodyWindow(service));
+            if (showDelegated && WindowUi.ButtonText(new Rect(actionX,36,190,30),"INH_DelegatedCustodyTitle".Translate().ToString())) Find.WindowStack.Add(new DelegatedCustodyWindow(service));
             var bases = service.Bases.ToArray(); var jobs = service.Transports.ToArray(); var physical = service.PhysicalTransports.ToArray();
             float listTop=ColonyMod.PhysicalEnabled || showCustody || showMaintenance || showDelegated ? 76 : 40;
             Rect area = new Rect(0,listTop,rect.width,rect.height-listTop), content = new Rect(0,0,rect.width-24,Math.Max(rect.height-listTop,bases.Length*30+jobs.Length*30+physical.Length*152+60));
-            Widgets.BeginScrollView(area,ref scroll,content); float y = 0;
-            foreach (var b in bases)
+            WindowUi.BeginScrollView(area,ref scroll,content);
+            try
             {
-                string detail = b.Mode == BaseMode.Direct ? "  |  " + "INH_ColonyMapStock".Translate(b.Colonists,b.PhysicalSteel).ToString() : "";
-                Widgets.Label(new Rect(0,y,content.width,30),b.Name + "  |  " + (b.Mode == BaseMode.Direct ? "INH_ColonyDirect" : "INH_ColonyDelegated").Translate().ToString() + detail); y += 30;
+                float y = 0;
+                foreach (var b in bases)
+                {
+                    string detail = b.Mode == BaseMode.Direct ? "  |  " + "INH_ColonyMapStock".Translate(b.Colonists,b.PhysicalSteel).ToString() : "";
+                    WindowUi.Label(new Rect(0,y,content.width,30),b.Name + "  |  " + (b.Mode == BaseMode.Direct ? "INH_ColonyDirect" : "INH_ColonyDelegated").Translate().ToString() + detail); y += 30;
+                }
+                y += 15;
+                if (jobs.Length == 0 && physical.Length == 0) WindowUi.Label(new Rect(0,y,content.width,30),"INH_ColonyNoTransport".Translate().ToString());
+                foreach (var job in jobs)
+                {
+                    string from = bases.Single(b => b.Id == job.SourceId).Name, to = bases.Single(b => b.Id == job.DestinationId).Name;
+                    WindowUi.Label(new Rect(0,y,content.width,30),from + " → " + to + "  |  " + job.Amount + "  |  " + ("INH_Transport_" + job.Stage).Translate().ToString()); y += 30;
+                }
+                foreach (var job in physical)
+                {
+                    string from=bases.Single(b => b.Id == job.SourceId).Name, to=bases.Single(b => b.Id == job.DestinationId).Name;
+                    WindowUi.Label(new Rect(0,y,content.width,42),"INH_ColonyPhysicalRow".Translate(from,to,job.People,job.Cargo,("INH_Physical_" + job.Stage).Translate().ToString()).ToString()); y+=42;
+                    if (job.Animals > 0) { WindowUi.Label(new Rect(0,y,content.width,24),"INH_ColonyAnimalParty".Translate(job.Animals).ToString()); y+=24; }
+                    if (job.Lost > 0) { WindowUi.Label(new Rect(0,y,content.width,24),"INH_ColonyLossAccepted".Translate(job.Lost).ToString()); y+=24; }
+                    if (job.Problem != null) { WindowUi.Label(new Rect(0,y,content.width,30),"INH_ColonyPhysicalAttention".Translate().ToString()); y+=30; }
+                    DrawPhysicalActions(job,content.width,ref y);
+                }
             }
-            y += 15;
-            if (jobs.Length == 0 && physical.Length == 0) Widgets.Label(new Rect(0,y,content.width,30),"INH_ColonyNoTransport".Translate().ToString());
-            foreach (var job in jobs)
-            {
-                string from = bases.Single(b => b.Id == job.SourceId).Name, to = bases.Single(b => b.Id == job.DestinationId).Name;
-                Widgets.Label(new Rect(0,y,content.width,30),from + " → " + to + "  |  " + job.Amount + "  |  " + ("INH_Transport_" + job.Stage).Translate().ToString()); y += 30;
-            }
-            foreach (var job in physical)
-            {
-                string from=bases.Single(b => b.Id == job.SourceId).Name, to=bases.Single(b => b.Id == job.DestinationId).Name;
-                Widgets.Label(new Rect(0,y,content.width,42),"INH_ColonyPhysicalRow".Translate(from,to,job.People,job.Cargo,("INH_Physical_" + job.Stage).Translate().ToString()).ToString()); y+=42;
-                if (job.Animals > 0) { Widgets.Label(new Rect(0,y,content.width,24),"INH_ColonyAnimalParty".Translate(job.Animals).ToString()); y+=24; }
-                if (job.Lost > 0) { Widgets.Label(new Rect(0,y,content.width,24),"INH_ColonyLossAccepted".Translate(job.Lost).ToString()); y+=24; }
-                if (job.Problem != null) { Widgets.Label(new Rect(0,y,content.width,30),"INH_ColonyPhysicalAttention".Translate().ToString()); y+=30; }
-                DrawPhysicalActions(job,content.width,ref y);
-            }
-            Widgets.EndScrollView();
+            finally { Widgets.EndScrollView(); }
         }
         private void DrawPhysicalActions(PhysicalTransportSnapshot job,float width,ref float y)
         {
@@ -123,18 +157,18 @@ namespace Inheritance.Colony
             var controller=new TransportCommandController(service); float x=0;
             if (job.Stage == PhysicalStage.Reserved || job.Stage == PhysicalStage.NeedsAttention && job.CaravanId == null)
             {
-                if (Widgets.ButtonText(new Rect(x,y,140,28),"INH_ColonyDispatch".Translate().ToString())) Run(delegate { controller.Dispatch(job.Cause); }); x+=150;
-                if (Widgets.ButtonText(new Rect(x,y,140,28),"INH_ColonyCancel".Translate().ToString())) Run(delegate { controller.Cancel(job.Cause); });
+                if (WindowUi.ButtonText(new Rect(x,y,140,28),"INH_ColonyDispatch".Translate().ToString())) Run(delegate { controller.Dispatch(job.Cause); }); x+=150;
+                if (WindowUi.ButtonText(new Rect(x,y,140,28),"INH_ColonyCancel".Translate().ToString())) Run(delegate { controller.Cancel(job.Cause); });
             }
             else if (job.Stage == PhysicalStage.InTransit)
             {
-                if (Widgets.ButtonText(new Rect(x,y,140,28),"INH_ColonyResumeRoute".Translate().ToString())) Run(delegate { controller.Route(job.Cause); }); x+=150;
-                if (Widgets.ButtonText(new Rect(x,y,140,28),"INH_ColonyEnter".Translate().ToString())) Run(delegate { controller.Deliver(job.Cause); });
+                if (WindowUi.ButtonText(new Rect(x,y,140,28),"INH_ColonyResumeRoute".Translate().ToString())) Run(delegate { controller.Route(job.Cause); }); x+=150;
+                if (WindowUi.ButtonText(new Rect(x,y,140,28),"INH_ColonyEnter".Translate().ToString())) Run(delegate { controller.Deliver(job.Cause); });
             }
             else if (job.Stage == PhysicalStage.NeedsAttention && job.CaravanId != null)
             {
-                if (Widgets.ButtonText(new Rect(x,y,140,28),"INH_ColonyRecheck".Translate().ToString())) Run(delegate { controller.Recheck(job.Cause); }); x+=150;
-                if (Widgets.ButtonText(new Rect(x,y,180,28),"INH_ColonyInspectLoss".Translate().ToString())) Run(delegate { Find.WindowStack.Add(new PhysicalLossWindow(service,job.Cause)); });
+                if (WindowUi.ButtonText(new Rect(x,y,140,28),"INH_ColonyRecheck".Translate().ToString())) Run(delegate { controller.Recheck(job.Cause); }); x+=150;
+                if (WindowUi.ButtonText(new Rect(x,y,180,28),"INH_ColonyInspectLoss".Translate().ToString())) Run(delegate { Find.WindowStack.Add(new PhysicalLossWindow(service,job.Cause)); });
             }
             y+=32;
         }

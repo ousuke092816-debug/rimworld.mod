@@ -1,0 +1,203 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <INH_445a_forge_L1_Landmark>El pequeño horno comunal de Aldea del Hogar Minero refleja la vida de la región.</INH_445a_forge_L1_Landmark>
+  <INH_445a_forge_L1_Lore>La tradición local cuenta cómo los aldeanos se turnaban para cuidar el fuego del horno.</INH_445a_forge_L1_Lore>
+  <INH_445a_forge_L1_Specialty>Especialidad local: terrones de mineral.</INH_445a_forge_L1_Specialty>
+  <INH_445a_forge_L2_Landmark>El horno de Villa del Camino del Herrero refleja la vida de la región.</INH_445a_forge_L2_Landmark>
+  <INH_445a_forge_L2_Lore>La tradición local cuenta cómo los herreros reparaban las herramientas de los viajeros.</INH_445a_forge_L2_Lore>
+  <INH_445a_forge_L2_Specialty>Especialidad local: herramientas forjadas.</INH_445a_forge_L2_Specialty>
+  <INH_445a_forge_L3_Landmark>Las chimeneas de Ciudad Fundición reflejan la vida de la región.</INH_445a_forge_L3_Landmark>
+  <INH_445a_forge_L3_Lore>La tradición local cuenta cómo los talleres se repartieron los pedidos para atender una necesidad urgente.</INH_445a_forge_L3_Lore>
+  <INH_445a_forge_L3_Specialty>Especialidad local: componentes de acero.</INH_445a_forge_L3_Specialty>
+  <INH_445a_forge_L4_Landmark>Los hornos circulares de Anillo de los Mil Hornos reflejan la vida de la región.</INH_445a_forge_L4_Landmark>
+  <INH_445a_forge_L4_Lore>La tradición local cuenta cómo los herreros subastaban acero bajo el fuego de los hornos.</INH_445a_forge_L4_Lore>
+  <INH_445a_forge_L4_Specialty>Especialidad local: acero fino.</INH_445a_forge_L4_Specialty>
+  <INH_445a_irontree_L1_Landmark>Las terrazas de plantones de Aldea de la Raíz Seminal reflejan la vida de la región.</INH_445a_irontree_L1_Landmark>
+  <INH_445a_irontree_L1_Lore>La tradición local cuenta cómo los aldeanos compartieron plantones durante una estación seca.</INH_445a_irontree_L1_Lore>
+  <INH_445a_irontree_L1_Specialty>Especialidad local: plantones.</INH_445a_irontree_L1_Specialty>
+  <INH_445a_irontree_L2_Landmark>El patio de recolección de savia de Villa de la Savia refleja la vida de la región.</INH_445a_irontree_L2_Landmark>
+  <INH_445a_irontree_L2_Lore>La tradición local cuenta cómo los recolectores acordaron turnarse para dejar descansar a los árboles.</INH_445a_irontree_L2_Lore>
+  <INH_445a_irontree_L2_Specialty>Especialidad local: jarabe de savia.</INH_445a_irontree_L2_Specialty>
+  <INH_445a_irontree_L3_Landmark>El jardín del Anillo de Semillas de Ciudad del Anillo de Semillas refleja la vida de la región.</INH_445a_irontree_L3_Landmark>
+  <INH_445a_irontree_L3_Lore>La tradición local cuenta cómo los viajeros intercambiaban semillas de lugares lejanos.</INH_445a_irontree_L3_Lore>
+  <INH_445a_irontree_L3_Specialty>Especialidad local: semillas conservadas.</INH_445a_irontree_L3_Specialty>
+  <INH_445a_irontree_L4_Landmark>La terraza de té del dosel del Jardín de las Diez Mil Raíces refleja la vida de la región.</INH_445a_irontree_L4_Landmark>
+  <INH_445a_irontree_L4_Lore>La tradición local cuenta cómo los cuidadores recibían a sus invitados entre las ramas del gran árbol.</INH_445a_irontree_L4_Lore>
+  <INH_445a_irontree_L4_Specialty>Especialidad local: té de corteza.</INH_445a_irontree_L4_Specialty>
+  <INH_445a_skymark_L1_Landmark>La colina Miralejos de Aldea Miralejos refleja la vida de la región.</INH_445a_skymark_L1_Landmark>
+  <INH_445a_skymark_L1_Lore>La tradición local cuenta cómo un vigía anunciaba a los viajeros con un silbido.</INH_445a_skymark_L1_Lore>
+  <INH_445a_skymark_L1_Specialty>Especialidad local: silbatos de vigilancia.</INH_445a_skymark_L1_Specialty>
+  <INH_445a_skymark_L2_Landmark>La baliza de relevo de Villa del Relevo refleja la vida de la región.</INH_445a_skymark_L2_Landmark>
+  <INH_445a_skymark_L2_Lore>La tradición local cuenta cómo los guardianes mantenían la cadena de luces cada noche.</INH_445a_skymark_L2_Lore>
+  <INH_445a_skymark_L2_Specialty>Especialidad local: aceite para lámparas.</INH_445a_skymark_L2_Specialty>
+  <INH_445a_skymark_L3_Landmark>La plataforma de observación de Ciudad Observatorio refleja la vida de la región.</INH_445a_skymark_L3_Landmark>
+  <INH_445a_skymark_L3_Lore>La tradición local cuenta cómo los observadores registraban el cielo entre los claros de las nubes.</INH_445a_skymark_L3_Lore>
+  <INH_445a_skymark_L3_Specialty>Especialidad local: instrumentos de medición.</INH_445a_skymark_L3_Specialty>
+  <INH_445a_skymark_L4_Landmark>La terraza del telescopio de Terraza de las Linternas refleja la vida de la región.</INH_445a_skymark_L4_Landmark>
+  <INH_445a_skymark_L4_Lore>La tradición local cuenta cómo los observadores reunían aceite para estudiar el cielo nocturno.</INH_445a_skymark_L4_Lore>
+  <INH_445a_skymark_L4_Specialty>Especialidad local: piezas de precisión.</INH_445a_skymark_L4_Specialty>
+  <INH_445a_starmound_L1_Landmark>Las estelas cortavientos de Aldea de los Guardianes de Estelas reflejan la vida de la región.</INH_445a_starmound_L1_Landmark>
+  <INH_445a_starmound_L1_Lore>La tradición local cuenta cómo las estelas señalaban el camino durante una ventisca.</INH_445a_starmound_L1_Lore>
+  <INH_445a_starmound_L1_Specialty>Especialidad local: papel para calcos.</INH_445a_starmound_L1_Specialty>
+  <INH_445a_starmound_L2_Landmark>La galería de la bóveda de piedra de Villa de la Bóveda refleja la vida de la región.</INH_445a_starmound_L2_Landmark>
+  <INH_445a_starmound_L2_Lore>La tradición local cuenta cómo los registros se repartían entre bóvedas para protegerlos.</INH_445a_starmound_L2_Lore>
+  <INH_445a_starmound_L2_Specialty>Especialidad local: pigmentos minerales.</INH_445a_starmound_L2_Specialty>
+  <INH_445a_starmound_L3_Landmark>El taller de restauración de estelas de Ciudad Restauradora refleja la vida de la región.</INH_445a_starmound_L3_Landmark>
+  <INH_445a_starmound_L3_Lore>La tradición local cuenta cómo los artesanos comparaban fragmentos de inscripciones dañadas.</INH_445a_starmound_L3_Lore>
+  <INH_445a_starmound_L3_Specialty>Especialidad local: piedra para restauración.</INH_445a_starmound_L3_Specialty>
+  <INH_445a_starmound_L4_Landmark>El patio de las cartas estelares del Patio de la Primera Estela refleja la vida de la región.</INH_445a_starmound_L4_Landmark>
+  <INH_445a_starmound_L4_Lore>La tradición local cuenta cómo los escribas transmitían la lectura de las antiguas cartas estelares.</INH_445a_starmound_L4_Lore>
+  <INH_445a_starmound_L4_Specialty>Especialidad local: calcos de cartas estelares.</INH_445a_starmound_L4_Specialty>
+  <INH_445a_tidering_L1_Landmark>El pozo comunal de Aldea del Pozo refleja la vida de la región.</INH_445a_tidering_L1_Landmark>
+  <INH_445a_tidering_L1_Lore>La tradición local cuenta cómo se repartía por turnos el agua del pozo.</INH_445a_tidering_L1_Lore>
+  <INH_445a_tidering_L1_Specialty>Especialidad local: cubos de agua.</INH_445a_tidering_L1_Specialty>
+  <INH_445a_tidering_L2_Landmark>Los canales de distribución de Villa de las Aguas reflejan la vida de la región.</INH_445a_tidering_L2_Landmark>
+  <INH_445a_tidering_L2_Lore>La tradición local cuenta cómo los guardianes de los canales registraban el orden de reparto del agua.</INH_445a_tidering_L2_Lore>
+  <INH_445a_tidering_L2_Specialty>Especialidad local: tapones para canales.</INH_445a_tidering_L2_Specialty>
+  <INH_445a_tidering_L3_Landmark>Las balsas de purificación de Ciudad Purificadora reflejan la vida de la región.</INH_445a_tidering_L3_Landmark>
+  <INH_445a_tidering_L3_Lore>La tradición local cuenta cómo los habitantes sustituían los materiales filtrantes para proteger el suministro de agua.</INH_445a_tidering_L3_Lore>
+  <INH_445a_tidering_L3_Specialty>Especialidad local: arena filtrante.</INH_445a_tidering_L3_Specialty>
+  <INH_445a_tidering_L4_Landmark>Las compuertas y canales de Ciudad de las Aguas Divididas reflejan la vida de la región.</INH_445a_tidering_L4_Landmark>
+  <INH_445a_tidering_L4_Lore>La tradición local cuenta cómo las tripulaciones competían cuando subía la marea.</INH_445a_tidering_L4_Lore>
+  <INH_445a_tidering_L4_Specialty>Especialidad local: provisiones en conserva.</INH_445a_tidering_L4_Specialty>
+  <INH_445a_whitecrown_L1_Landmark>La plaza del Estandarte Cornudo de Aldea del Estandarte refleja la vida de la región.</INH_445a_whitecrown_L1_Landmark>
+  <INH_445a_whitecrown_L1_Lore>La tradición local cuenta cómo los aldeanos alzaban estandartes para guiar a los viajeros.</INH_445a_whitecrown_L1_Lore>
+  <INH_445a_whitecrown_L1_Specialty>Especialidad local: estandartes tejidos.</INH_445a_whitecrown_L1_Specialty>
+  <INH_445a_whitecrown_L2_Landmark>La puerta del camino de Villa del Camino refleja la vida de la región.</INH_445a_whitecrown_L2_Landmark>
+  <INH_445a_whitecrown_L2_Lore>La tradición local cuenta cómo los guardianes de la puerta dieron refugio a los viajeros durante una noche de tormenta.</INH_445a_whitecrown_L2_Lore>
+  <INH_445a_whitecrown_L2_Specialty>Especialidad local: equipo de viaje.</INH_445a_whitecrown_L2_Specialty>
+  <INH_445a_whitecrown_L3_Landmark>La torre de vigilancia de Ciudadela refleja la vida de la región.</INH_445a_whitecrown_L3_Landmark>
+  <INH_445a_whitecrown_L3_Lore>La tradición local cuenta cómo los albañiles se unieron para reparar las murallas.</INH_445a_whitecrown_L3_Lore>
+  <INH_445a_whitecrown_L3_Specialty>Especialidad local: herramientas de albañilería.</INH_445a_whitecrown_L3_Specialty>
+  <INH_445a_whitecrown_L4_Landmark>El atrio de la Capilla de Tiza de la Sede de Whitecrown refleja la vida de la región.</INH_445a_whitecrown_L4_Landmark>
+  <INH_445a_whitecrown_L4_Lore>La tradición local cuenta cómo los médicos viajeros atendían a los visitantes en el atrio.</INH_445a_whitecrown_L4_Lore>
+  <INH_445a_whitecrown_L4_Specialty>Especialidad local: manojos de hierbas.</INH_445a_whitecrown_L4_Specialty>
+  <INH_AgriculturalVillage_Description>Una aldea agrícola.</INH_AgriculturalVillage_Description>
+  <INH_AgriculturalVillage_Label>aldea agrícola</INH_AgriculturalVillage_Label>
+  <INH_AncientRelicSite_Description>Un yacimiento de reliquias antiguas.</INH_AncientRelicSite_Description>
+  <INH_AncientRelicSite_Label>yacimiento de reliquias antiguas</INH_AncientRelicSite_Label>
+  <INH_Art_Forge_Description>La obra honra las tradiciones de Forge.</INH_Art_Forge_Description>
+  <INH_Art_Forge_Image>una fragua incandescente y un yunque</INH_Art_Forge_Image>
+  <INH_Art_Forge_Label>arte conmemorativo de Forge</INH_Art_Forge_Label>
+  <INH_Art_Irontree_Description>La obra honra las tradiciones de Irontree.</INH_Art_Irontree_Description>
+  <INH_Art_Irontree_Image>un árbol de hierro con raíces profundas</INH_Art_Irontree_Image>
+  <INH_Art_Irontree_Label>arte conmemorativo de Irontree</INH_Art_Irontree_Label>
+  <INH_Art_Skymark_Description>La obra honra las tradiciones de Skymark.</INH_Art_Skymark_Description>
+  <INH_Art_Skymark_Image>una alta señal bajo el cielo abierto</INH_Art_Skymark_Image>
+  <INH_Art_Skymark_Label>arte conmemorativo de Skymark</INH_Art_Skymark_Label>
+  <INH_Art_Starmound_Description>La obra honra las tradiciones de Starmound.</INH_Art_Starmound_Description>
+  <INH_Art_Starmound_Image>un círculo de estrellas sobre un túmulo de piedras</INH_Art_Starmound_Image>
+  <INH_Art_Starmound_Label>arte conmemorativo de Starmound</INH_Art_Starmound_Label>
+  <INH_Art_Tidering_Description>La obra honra las tradiciones de Tidering.</INH_Art_Tidering_Description>
+  <INH_Art_Tidering_Image>anillos de agua alrededor de un puerto</INH_Art_Tidering_Image>
+  <INH_Art_Tidering_Label>arte conmemorativo de Tidering</INH_Art_Tidering_Label>
+  <INH_Art_Whitecrown_Description>La obra honra las tradiciones de Whitecrown.</INH_Art_Whitecrown_Description>
+  <INH_Art_Whitecrown_Image>una corona blanca sobre un refugio</INH_Art_Whitecrown_Image>
+  <INH_Art_Whitecrown_Label>arte conmemorativo de Whitecrown</INH_Art_Whitecrown_Label>
+  <INH_CityDistrictVisit_Description>Una visita a un distrito urbano.</INH_CityDistrictVisit_Description>
+  <INH_CityDistrictVisit_Label>visita a un distrito urbano</INH_CityDistrictVisit_Label>
+  <INH_City_Forge_Tier1_Description>Una ciudad de Forge (nivel 1).</INH_City_Forge_Tier1_Description>
+  <INH_City_Forge_Tier1_Label>ciudad de Forge (nivel 1)</INH_City_Forge_Tier1_Label>
+  <INH_City_Forge_Tier2_Description>Una ciudad de Forge (nivel 2).</INH_City_Forge_Tier2_Description>
+  <INH_City_Forge_Tier2_Label>ciudad de Forge (nivel 2)</INH_City_Forge_Tier2_Label>
+  <INH_City_Forge_Tier3_Description>Una ciudad de Forge (nivel 3).</INH_City_Forge_Tier3_Description>
+  <INH_City_Forge_Tier3_Label>ciudad de Forge (nivel 3)</INH_City_Forge_Tier3_Label>
+  <INH_City_Forge_Tier4_Description>Una ciudad de Forge (nivel 4).</INH_City_Forge_Tier4_Description>
+  <INH_City_Forge_Tier4_Label>ciudad de Forge (nivel 4)</INH_City_Forge_Tier4_Label>
+  <INH_City_Irontree_Tier1_Description>Una ciudad de Irontree (nivel 1).</INH_City_Irontree_Tier1_Description>
+  <INH_City_Irontree_Tier1_Label>ciudad de Irontree (nivel 1)</INH_City_Irontree_Tier1_Label>
+  <INH_City_Irontree_Tier2_Description>Una ciudad de Irontree (nivel 2).</INH_City_Irontree_Tier2_Description>
+  <INH_City_Irontree_Tier2_Label>ciudad de Irontree (nivel 2)</INH_City_Irontree_Tier2_Label>
+  <INH_City_Irontree_Tier3_Description>Una ciudad de Irontree (nivel 3).</INH_City_Irontree_Tier3_Description>
+  <INH_City_Irontree_Tier3_Label>ciudad de Irontree (nivel 3)</INH_City_Irontree_Tier3_Label>
+  <INH_City_Irontree_Tier4_Description>Una ciudad de Irontree (nivel 4).</INH_City_Irontree_Tier4_Description>
+  <INH_City_Irontree_Tier4_Label>ciudad de Irontree (nivel 4)</INH_City_Irontree_Tier4_Label>
+  <INH_City_Skymark_Tier1_Description>Una ciudad de Skymark (nivel 1).</INH_City_Skymark_Tier1_Description>
+  <INH_City_Skymark_Tier1_Label>ciudad de Skymark (nivel 1)</INH_City_Skymark_Tier1_Label>
+  <INH_City_Skymark_Tier2_Description>Una ciudad de Skymark (nivel 2).</INH_City_Skymark_Tier2_Description>
+  <INH_City_Skymark_Tier2_Label>ciudad de Skymark (nivel 2)</INH_City_Skymark_Tier2_Label>
+  <INH_City_Skymark_Tier3_Description>Una ciudad de Skymark (nivel 3).</INH_City_Skymark_Tier3_Description>
+  <INH_City_Skymark_Tier3_Label>ciudad de Skymark (nivel 3)</INH_City_Skymark_Tier3_Label>
+  <INH_City_Skymark_Tier4_Description>Una ciudad de Skymark (nivel 4).</INH_City_Skymark_Tier4_Description>
+  <INH_City_Skymark_Tier4_Label>ciudad de Skymark (nivel 4)</INH_City_Skymark_Tier4_Label>
+  <INH_City_Starmound_Tier1_Description>Una ciudad de Starmound (nivel 1).</INH_City_Starmound_Tier1_Description>
+  <INH_City_Starmound_Tier1_Label>ciudad de Starmound (nivel 1)</INH_City_Starmound_Tier1_Label>
+  <INH_City_Starmound_Tier2_Description>Una ciudad de Starmound (nivel 2).</INH_City_Starmound_Tier2_Description>
+  <INH_City_Starmound_Tier2_Label>ciudad de Starmound (nivel 2)</INH_City_Starmound_Tier2_Label>
+  <INH_City_Starmound_Tier3_Description>Una ciudad de Starmound (nivel 3).</INH_City_Starmound_Tier3_Description>
+  <INH_City_Starmound_Tier3_Label>ciudad de Starmound (nivel 3)</INH_City_Starmound_Tier3_Label>
+  <INH_City_Starmound_Tier4_Description>Una ciudad de Starmound (nivel 4).</INH_City_Starmound_Tier4_Description>
+  <INH_City_Starmound_Tier4_Label>ciudad de Starmound (nivel 4)</INH_City_Starmound_Tier4_Label>
+  <INH_City_Tidering_Tier1_Description>Una ciudad de Tidering (nivel 1).</INH_City_Tidering_Tier1_Description>
+  <INH_City_Tidering_Tier1_Label>ciudad de Tidering (nivel 1)</INH_City_Tidering_Tier1_Label>
+  <INH_City_Tidering_Tier2_Description>Una ciudad de Tidering (nivel 2).</INH_City_Tidering_Tier2_Description>
+  <INH_City_Tidering_Tier2_Label>ciudad de Tidering (nivel 2)</INH_City_Tidering_Tier2_Label>
+  <INH_City_Tidering_Tier3_Description>Una ciudad de Tidering (nivel 3).</INH_City_Tidering_Tier3_Description>
+  <INH_City_Tidering_Tier3_Label>ciudad de Tidering (nivel 3)</INH_City_Tidering_Tier3_Label>
+  <INH_City_Tidering_Tier4_Description>Una ciudad de Tidering (nivel 4).</INH_City_Tidering_Tier4_Description>
+  <INH_City_Tidering_Tier4_Label>ciudad de Tidering (nivel 4)</INH_City_Tidering_Tier4_Label>
+  <INH_City_Whitecrown_Tier1_Description>Una ciudad de Whitecrown (nivel 1).</INH_City_Whitecrown_Tier1_Description>
+  <INH_City_Whitecrown_Tier1_Label>ciudad de Whitecrown (nivel 1)</INH_City_Whitecrown_Tier1_Label>
+  <INH_City_Whitecrown_Tier2_Description>Una ciudad de Whitecrown (nivel 2).</INH_City_Whitecrown_Tier2_Description>
+  <INH_City_Whitecrown_Tier2_Label>ciudad de Whitecrown (nivel 2)</INH_City_Whitecrown_Tier2_Label>
+  <INH_City_Whitecrown_Tier3_Description>Una ciudad de Whitecrown (nivel 3).</INH_City_Whitecrown_Tier3_Description>
+  <INH_City_Whitecrown_Tier3_Label>ciudad de Whitecrown (nivel 3)</INH_City_Whitecrown_Tier3_Label>
+  <INH_City_Whitecrown_Tier4_Description>Una ciudad de Whitecrown (nivel 4).</INH_City_Whitecrown_Tier4_Description>
+  <INH_City_Whitecrown_Tier4_Label>ciudad de Whitecrown (nivel 4)</INH_City_Whitecrown_Tier4_Label>
+  <INH_ColonyCustodyChanged>La base o sus ocupantes han cambiado. Vuelve a elegir la base.</INH_ColonyCustodyChanged>
+  <INH_ColonyCustodyNoPending>No hay acciones pendientes de finalizar.</INH_ColonyCustodyNoPending>
+  <INH_ColonyCustodyPending>Acciones pendientes de finalizar en esta base</INH_ColonyCustodyPending>
+  <INH_ColonyCustodyPendingRow>{0} · {1} · pendiente de finalizar</INH_ColonyCustodyPendingRow>
+  <INH_ColonyCustodyRefused>No se pudo completar el almacenamiento. Comprueba la salud, el reclutamiento y las reservas de transporte del personaje. Mantén al menos un colono apto en cada mapa ocupado y una casilla libre para los retornos. Si hay una acción pendiente abajo, vuelve a intentarla.</INH_ColonyCustodyRefused>
+  <INH_ColonyCustodyRelease>Volver al mapa</INH_ColonyCustodyRelease>
+  <INH_ColonyCustodyRetry>Reintentar esta acción</INH_ColonyCustodyRetry>
+  <INH_ColonyPrototype>Prototipo de coordinación 0.4.9. Transporta colonos, animales y carga entre bases directas registradas. El almacenamiento local opcional guarda a cada colono o animal con su equipo e inventario y lo devuelve al mismo mapa.</INH_ColonyPrototype>
+  <INH_CulturalRelayBeacon_Description>Una baliza de relevo cultural.</INH_CulturalRelayBeacon_Description>
+  <INH_CulturalRelayBeacon_Label>baliza de relevo cultural</INH_CulturalRelayBeacon_Label>
+  <INH_DelegatedAnimal>Animal</INH_DelegatedAnimal>
+  <INH_DelegatedCandidates>Ocupantes originales de la caravana seleccionada</INH_DelegatedCandidates>
+  <INH_DelegatedCaravan>Caravana del jugador</INH_DelegatedCaravan>
+  <INH_DelegatedChooseCaravan>Elige una caravana original</INH_DelegatedChooseCaravan>
+  <INH_DelegatedChooseSite>Elige un emplazamiento o registra uno nuevo</INH_DelegatedChooseSite>
+  <INH_DelegatedCustodyHelp>Registra un emplazamiento en la ubicación actual de una caravana detenida del jugador. Almacena colonos o animales originales por separado, mantén una escolta humana en la caravana y devuelve los ocupantes almacenados a esa misma caravana original.</INH_DelegatedCustodyHelp>
+  <INH_DelegatedCustodyTitle>Almacenamiento en emplazamientos delegados</INH_DelegatedCustodyTitle>
+  <INH_DelegatedDetails>{0} · objetos transportados: {1}</INH_DelegatedDetails>
+  <INH_DelegatedDisabled>Activa el almacenamiento delegado en los ajustes del mod para registrar un emplazamiento o almacenar más ocupantes. Los retornos existentes y las operaciones inacabadas siguen disponibles.</INH_DelegatedDisabled>
+  <INH_DelegatedEnable>Activar el registro y almacenamiento en emplazamientos delegados</INH_DelegatedEnable>
+  <INH_DelegatedEnableHint>Registra la ubicación actual de una caravana detenida del jugador y almacena colonos o animales originales dejando una escolta humana. Los retornos existentes y las operaciones inacabadas siguen disponibles al desactivarlo. El almacenamiento permanece congelado; el mantenimiento solo contabiliza los alimentos.</INH_DelegatedEnableHint>
+  <INH_DelegatedFrozenWarning>Solo se ofrecen almacenamiento congelado y contabilidad de alimentos. El hambre, la salud, el envejecimiento y la producción normales de los colonos y animales almacenados no avanzan; no se simula la vida cotidiana.</INH_DelegatedFrozenWarning>
+  <INH_DelegatedMissingCaravan>No se encontró</INH_DelegatedMissingCaravan>
+  <INH_DelegatedNewSite>Registrar un nuevo emplazamiento</INH_DelegatedNewSite>
+  <INH_DelegatedNewSiteName>Nombre del nuevo emplazamiento</INH_DelegatedNewSiteName>
+  <INH_DelegatedNoCandidates>Elige un emplazamiento localizado y una caravana para examinar sus colonos y animales.</INH_DelegatedNoCandidates>
+  <INH_DelegatedNoCaravans>No hay ninguna caravana del jugador disponible. Detén una caravana en la ubicación deseada.</INH_DelegatedNoCaravans>
+  <INH_DelegatedNoPending>No hay operaciones pendientes de finalizar en este emplazamiento.</INH_DelegatedNoPending>
+  <INH_DelegatedNoResidents>No hay ocupantes almacenados en el emplazamiento seleccionado.</INH_DelegatedNoResidents>
+  <INH_DelegatedOpenMaintenance>Mantenimiento de alimentos</INH_DelegatedOpenMaintenance>
+  <INH_DelegatedOpenSupplyPreview>Vista previa de alimentos</INH_DelegatedOpenSupplyPreview>
+  <INH_DelegatedOriginalCaravan>Caravana original: {0}</INH_DelegatedOriginalCaravan>
+  <INH_DelegatedPending>Operaciones de almacenamiento y retorno inacabadas</INH_DelegatedPending>
+  <INH_DelegatedPendingRow>{0} · {1} · {2} · pendiente de finalizar</INH_DelegatedPendingRow>
+  <INH_DelegatedPerson>Colono</INH_DelegatedPerson>
+  <INH_DelegatedProblem_CaravanAway>La caravana original debe estar detenida en la ubicación de este emplazamiento.</INH_DelegatedProblem_CaravanAway>
+  <INH_DelegatedProblem_CaravanMissing>No se encuentra la caravana original. Los ocupantes originales almacenados no pueden volver a una caravana de reemplazo.</INH_DelegatedProblem_CaravanMissing>
+  <INH_DelegatedProblem_CaravanMoving>La caravana debe detenerse antes de esta operación.</INH_DelegatedProblem_CaravanMoving>
+  <INH_DelegatedProblem_CityLocked>Otra operación inacabada está usando este emplazamiento. Recupérala antes de mover ocupantes.</INH_DelegatedProblem_CityLocked>
+  <INH_DelegatedProblem_Disabled>El nuevo registro y almacenamiento están desactivados. Los retornos existentes y la recuperación siguen disponibles.</INH_DelegatedProblem_Disabled>
+  <INH_DelegatedProblem_Ineligible>Este ocupante original no está preparado. Comprueba su salud, su reclutamiento y quién es dueño de la caravana.</INH_DelegatedProblem_Ineligible>
+  <INH_DelegatedProblem_NoEscort>Mantén al menos una escolta humana apta en la caravana original.</INH_DelegatedProblem_NoEscort>
+  <INH_DelegatedProblem_Occupied>Esta ubicación ya contiene un mapa, asentamiento o emplazamiento registrado.</INH_DelegatedProblem_Occupied>
+  <INH_DelegatedProblem_PendingCustody>Primero reintenta la operación de almacenamiento o retorno pendiente.</INH_DelegatedProblem_PendingCustody>
+  <INH_DelegatedProblem_PendingRations>Primero recupera el cargo de alimentos pendiente desde la pantalla de mantenimiento.</INH_DelegatedProblem_PendingRations>
+  <INH_DelegatedProblem_Reserved>El ocupante original está reservado para otro transporte u operación.</INH_DelegatedProblem_Reserved>
+  <INH_DelegatedProblem_Unknown>Esta operación requiere atención. Comprueba la caravana original y el ocupante.</INH_DelegatedProblem_Unknown>
+  <INH_DelegatedProblem_Unlocated>Este emplazamiento antiguo no tiene una ubicación registrada en el mundo. Elige o registra un emplazamiento localizado.</INH_DelegatedProblem_Unlocated>
+  <INH_DelegatedReadUnavailable>No se pudo leer el emplazamiento o la caravana original. Comprueba el estado de la partida y vuelve a abrir esta pantalla.</INH_DelegatedReadUnavailable>
+  <INH_DelegatedRegisterHelp>Para registrar un nuevo emplazamiento, elige una caravana detenida e introduce un nombre. No se pueden reemplazar mapas, asentamientos ni emplazamientos registrados.</INH_DelegatedRegisterHelp>
+  <INH_DelegatedRegisterHere>Registrar esta ubicación</INH_DelegatedRegisterHere>
+  <INH_DelegatedRelease>Volver a la caravana original</INH_DelegatedRelease>
+  <INH_DelegatedResidents>Almacenados en este emplazamiento</INH_DelegatedResidents>
+  <INH_DelegatedRetry>Reintentar esta operación</INH_DelegatedRetry>
+  <INH_DelegatedSite>Emplazamiento delegado</INH_DelegatedSite>
+  <INH_DelegatedStore>Almacenar</INH_DelegatedStore>
+</LanguageData>

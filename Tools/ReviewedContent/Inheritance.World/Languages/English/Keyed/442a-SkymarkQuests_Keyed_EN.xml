@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <INH_Skymark442a_TowerMast_Title>The Broken Mast</INH_Skymark442a_TowerMast_Title>
+  <INH_Skymark442a_TowerMast_Description>Skymark asks for help repairing a damaged high-altitude observation mast.</INH_Skymark442a_TowerMast_Description>
+  <INH_Skymark442a_TowerLens_Title>A Lens Above the Clouds</INH_Skymark442a_TowerLens_Title>
+  <INH_Skymark442a_TowerLens_Description>A Skymark observation tower needs its displaced lens realigned.</INH_Skymark442a_TowerLens_Description>
+  <INH_Skymark442a_AirflowRidge_Title>Ridge Winds</INH_Skymark442a_AirflowRidge_Title>
+  <INH_Skymark442a_AirflowRidge_Description>Skymark seeks observations of unstable winds along a ridge.</INH_Skymark442a_AirflowRidge_Description>
+  <INH_Skymark442a_AirflowSeason_Title>Changing Currents</INH_Skymark442a_AirflowSeason_Title>
+  <INH_Skymark442a_AirflowSeason_Description>Skymark wants a seasonal record of changing air currents.</INH_Skymark442a_AirflowSeason_Description>
+  <INH_Skymark442a_OrbitalFragments_Title>Fragments in Orbit</INH_Skymark442a_OrbitalFragments_Title>
+  <INH_Skymark442a_OrbitalFragments_Description>Skymark has intercepted fragments of an orbital signal and seeks help decoding them.</INH_Skymark442a_OrbitalFragments_Description>
+  <INH_Skymark442a_OrbitalEcho_Title>The Returning Signal</INH_Skymark442a_OrbitalEcho_Title>
+  <INH_Skymark442a_OrbitalEcho_Description>A repeating orbital signal has reached Skymark; its pattern remains undeciphered.</INH_Skymark442a_OrbitalEcho_Description>
+</LanguageData>

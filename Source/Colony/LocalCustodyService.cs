@@ -37,7 +37,7 @@ namespace Inheritance.Colony
         public bool HasLocalCustody { get { return LocalResidents().Length > 0 || LocalTransfers().Any(t => t.Stage != PawnCustodyStage.Committed); } }
         public bool CustodyCommandsReady { get { return core.IsReady && ColonyMod.CustodyAllowed; } }
         public BaseSnapshot[] CustodyBases()
-        { return state.bases.Where(b => b.mode == BaseMode.Direct && Find.Maps.Any(m => m.uniqueID == b.mapId && m.IsPlayerHome)).Select(b => new BaseSnapshot(b)).ToArray(); }
+        { return state.bases.Where(delegate(BaseRecord b) { return b.mode == BaseMode.Direct && AvailableBase(b); }).Select(delegate(BaseRecord b) { return new BaseSnapshot(b); }).ToArray(); }
         private bool PendingCustody(string entity)
         { return LocalTransfers().Any(t => t.EntityId == entity && t.Stage != PawnCustodyStage.Committed); }
         private bool NativeCustodyReserved(Pawn pawn)

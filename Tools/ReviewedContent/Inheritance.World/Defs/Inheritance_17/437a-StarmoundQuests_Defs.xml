@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+  <!-- Director-controlled candidate. The existing worker supplies its own English letter. -->
+  <IncidentDef>
+    <defName>INH_Incident_StarmoundNightVigil437a</defName>
+    <label>Starmound night vigil</label>
+    <category>Misc</category>
+    <targetTags><li>Map_PlayerHome</li></targetTags>
+    <workerClass>Inheritance.World.RimWorld17Incident_StarmoundVigil</workerClass>
+    <baseChance>0</baseChance>
+  </IncidentDef>
+</Defs>

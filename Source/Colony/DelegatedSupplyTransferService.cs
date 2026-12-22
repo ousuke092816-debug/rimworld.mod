@@ -101,6 +101,7 @@ namespace Inheritance.Colony
         }
         private void AssertPhysicalSupplyFree(PhysicalTransportRecord transport)
         {
+            RequireRoute(transport.sourceId,transport.destinationId);
             core.AssertNoActiveSupplyTransfer(cityId:transport.sourceId);
             core.AssertNoActiveSupplyTransfer(cityId:transport.destinationId);
             foreach (string entity in transport.party.Concat(transport.animals)) core.AssertNoActiveSupplyTransfer(entityId:entity);
@@ -112,6 +113,7 @@ namespace Inheritance.Colony
         }
         private bool PhysicalSupplyBusy(PhysicalTransportRecord transport)
         {
+            if (!RouteAvailable(transport.sourceId,transport.destinationId)) return true;
             var journal=core.SupplyTransfers;
             return journal.HasActiveForCity(transport.sourceId) || journal.HasActiveForCity(transport.destinationId) ||
                 transport.party.Concat(transport.animals).Any(id => journal.HasActiveForEntity(id)) ||
@@ -119,6 +121,7 @@ namespace Inheritance.Colony
         }
         private bool PhysicalSupplyBusyDuringRestore(PhysicalTransportRecord transport)
         {
+            if (!RouteAvailable(transport.sourceId,transport.destinationId)) return true;
             // Bootstrap has a validated ledger but public ready-only journals are not available yet.
             // Observe responsibility without repairing a receipt, changing a stage or allocating an ID.
             return core.ReadRationSupplyTransfers(Actor).Any(t => t.Stage == RationSupplyTransferStage.Armed &&

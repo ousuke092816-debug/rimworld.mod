@@ -1,0 +1,34 @@
+<Patch>
+  <Operation Class="PatchOperationAdd" MayRequire="Ludeon.RimWorld.Royalty">
+    <xpath>/Defs/RoyalTitleDef[defName="INH_Title_starmound_1" or defName="INH_Title_irontree_1" or defName="INH_Title_forge_1" or defName="INH_Title_whitecrown_1" or defName="INH_Title_tidering_1" or defName="INH_Title_skymark_1"][not(modExtensions)]</xpath>
+    <value>
+      <modExtensions MayRequire="Ludeon.RimWorld.Royalty">
+        <li Class="Inheritance.World.CulturalHubHint"><key>INH_HubHint_Royalty</key></li>
+      </modExtensions>
+    </value>
+  </Operation>
+  <Operation Class="PatchOperationAdd" MayRequire="Ludeon.RimWorld.Ideology">
+    <xpath>/Defs/MemeDef[defName="INH_Meme_Starmound" or defName="INH_Meme_Irontree" or defName="INH_Meme_Forge" or defName="INH_Meme_Whitecrown" or defName="INH_Meme_Tidering" or defName="INH_Meme_Skymark"][not(modExtensions)]</xpath>
+    <value>
+      <modExtensions MayRequire="Ludeon.RimWorld.Ideology">
+        <li Class="Inheritance.World.CulturalHubHint"><key>INH_HubHint_Ideology</key></li>
+      </modExtensions>
+    </value>
+  </Operation>
+  <Operation Class="PatchOperationAdd" MayRequire="Ludeon.RimWorld.Biotech">
+    <xpath>/Defs/XenotypeDef[defName="INH_Xeno_Starmound" or defName="INH_Xeno_Irontree" or defName="INH_Xeno_Forge" or defName="INH_Xeno_Whitecrown" or defName="INH_Xeno_Tidering" or defName="INH_Xeno_Skymark"][not(modExtensions)]</xpath>
+    <value>
+      <modExtensions MayRequire="Ludeon.RimWorld.Biotech">
+        <li Class="Inheritance.World.CulturalHubHint"><key>INH_HubHint_Biotech</key></li>
+      </modExtensions>
+    </value>
+  </Operation>
+  <Operation Class="PatchOperationAdd" MayRequire="Ludeon.RimWorld.Odyssey">
+    <xpath>/Defs/WorldObjectDef[defName="INH_OrbitalRelay_starmound" or defName="INH_OrbitalRelay_irontree" or defName="INH_OrbitalRelay_forge" or defName="INH_OrbitalRelay_whitecrown" or defName="INH_OrbitalRelay_tidering" or defName="INH_OrbitalRelay_skymark"][not(modExtensions)]</xpath>
+    <value>
+      <modExtensions MayRequire="Ludeon.RimWorld.Odyssey">
+        <li Class="Inheritance.World.CulturalHubHint"><key>INH_HubHint_Odyssey</key></li>
+      </modExtensions>
+    </value>
+  </Operation>
+</Patch>

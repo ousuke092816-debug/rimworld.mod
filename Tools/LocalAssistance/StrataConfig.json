@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "engine": "strata",
+  "family": "qwen4-35b-a3b",
+  "modelVariant": "compact",
+  "preset": "inheritance-qwen4-compact",
+  "context": "32k",
+  "vision": "off",
+  "mtp": "on",
+  "host": "127.0.0.1",
+  "port": 8092,
+  "apiBase": "http://127.0.0.1:8092/v1",
+  "temperature": 0.1,
+  "thinking": false,
+  "defaultReferenceChars": {
+    "content": 6000,
+    "translate": 12000,
+    "xml": 12000,
+    "triage": 16000,
+    "handoff": 16000,
+    "draft": 24000
+  },
+  "defaultMaxOutputTokens": 1536,
+  "formalReviewAllowed": false,
+  "productDirectEditAllowed": false,
+  "gameLaunchAllowed": false,
+  "notes": "Tier 3 local assistance via Strata + Qwen4-35B-A3B Compact on RX 9070 XT. Outputs are unverified proposals; Tier 1/Tier 2 perform verification and integration."
+}

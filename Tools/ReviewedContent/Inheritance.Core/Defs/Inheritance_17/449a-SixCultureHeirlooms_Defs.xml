@@ -1,0 +1,399 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+  <ThingDef ParentName="ResourceBase">
+    <defName>INH_Heirloom_StarmoundStele</defName>
+    <label>Starmound stele shard</label>
+    <description>A carefully made stele shard kept by a Starmound family. Its history belongs to the people who carry it.</description>
+    <graphicData>
+      <texPath>Things/Item/Resource/Gold</texPath>
+      <graphicClass>Graphic_StackCount</graphicClass>
+    </graphicData>
+    <statBases>
+      <MarketValue>300</MarketValue>
+      <Mass>1</Mass>
+      <MaxHitPoints>100</MaxHitPoints>
+    </statBases>
+    <thingCategories>
+      <li>ResourcesRaw</li>
+    </thingCategories>
+    <stackLimit>1</stackLimit>
+    <tickerType>Rare</tickerType>
+    <comps>
+      <li Class="Inheritance.Core.CompProperties_GenerationalHeirloom" />
+    </comps>
+  </ThingDef>
+  <ThingDef ParentName="ResourceBase">
+    <defName>INH_Heirloom_StarmoundLamp</defName>
+    <label>Starmound vigil lamp</label>
+    <description>A carefully made vigil lamp kept by a Starmound family. Its history belongs to the people who carry it.</description>
+    <graphicData>
+      <texPath>Things/Item/Resource/Gold</texPath>
+      <graphicClass>Graphic_StackCount</graphicClass>
+    </graphicData>
+    <statBases>
+      <MarketValue>300</MarketValue>
+      <Mass>1</Mass>
+      <MaxHitPoints>100</MaxHitPoints>
+    </statBases>
+    <thingCategories>
+      <li>ResourcesRaw</li>
+    </thingCategories>
+    <stackLimit>1</stackLimit>
+    <tickerType>Rare</tickerType>
+    <comps>
+      <li Class="Inheritance.Core.CompProperties_GenerationalHeirloom" />
+    </comps>
+  </ThingDef>
+  <ThingDef ParentName="ResourceBase">
+    <defName>INH_Heirloom_StarmoundSeal</defName>
+    <label>Starmound council seal</label>
+    <description>A carefully made council seal kept by a Starmound family. Its history belongs to the people who carry it.</description>
+    <graphicData>
+      <texPath>Things/Item/Resource/Gold</texPath>
+      <graphicClass>Graphic_StackCount</graphicClass>
+    </graphicData>
+    <statBases>
+      <MarketValue>300</MarketValue>
+      <Mass>1</Mass>
+      <MaxHitPoints>100</MaxHitPoints>
+    </statBases>
+    <thingCategories>
+      <li>ResourcesRaw</li>
+    </thingCategories>
+    <stackLimit>1</stackLimit>
+    <tickerType>Rare</tickerType>
+    <comps>
+      <li Class="Inheritance.Core.CompProperties_GenerationalHeirloom" />
+    </comps>
+  </ThingDef>
+  <ThingDef ParentName="ResourceBase">
+    <defName>INH_Heirloom_IrontreeSeed</defName>
+    <label>Irontree seed vessel</label>
+    <description>A carefully made seed vessel kept by a Irontree family. Its history belongs to the people who carry it.</description>
+    <graphicData>
+      <texPath>Things/Item/Resource/Gold</texPath>
+      <graphicClass>Graphic_StackCount</graphicClass>
+    </graphicData>
+    <statBases>
+      <MarketValue>300</MarketValue>
+      <Mass>1</Mass>
+      <MaxHitPoints>100</MaxHitPoints>
+    </statBases>
+    <thingCategories>
+      <li>ResourcesRaw</li>
+    </thingCategories>
+    <stackLimit>1</stackLimit>
+    <tickerType>Rare</tickerType>
+    <comps>
+      <li Class="Inheritance.Core.CompProperties_GenerationalHeirloom" />
+    </comps>
+  </ThingDef>
+  <ThingDef ParentName="ResourceBase">
+    <defName>INH_Heirloom_IrontreeRoot</defName>
+    <label>Irontree root token</label>
+    <description>A carefully made root token kept by a Irontree family. Its history belongs to the people who carry it.</description>
+    <graphicData>
+      <texPath>Things/Item/Resource/Gold</texPath>
+      <graphicClass>Graphic_StackCount</graphicClass>
+    </graphicData>
+    <statBases>
+      <MarketValue>300</MarketValue>
+      <Mass>1</Mass>
+      <MaxHitPoints>100</MaxHitPoints>
+    </statBases>
+    <thingCategories>
+      <li>ResourcesRaw</li>
+    </thingCategories>
+    <stackLimit>1</stackLimit>
+    <tickerType>Rare</tickerType>
+    <comps>
+      <li Class="Inheritance.Core.CompProperties_GenerationalHeirloom" />
+    </comps>
+  </ThingDef>
+  <ThingDef ParentName="ResourceBase">
+    <defName>INH_Heirloom_IrontreeCup</defName>
+    <label>Irontree rootwood cup</label>
+    <description>A carefully made rootwood cup kept by a Irontree family. Its history belongs to the people who carry it.</description>
+    <graphicData>
+      <texPath>Things/Item/Resource/Gold</texPath>
+      <graphicClass>Graphic_StackCount</graphicClass>
+    </graphicData>
+    <statBases>
+      <MarketValue>300</MarketValue>
+      <Mass>1</Mass>
+      <MaxHitPoints>100</MaxHitPoints>
+    </statBases>
+    <thingCategories>
+      <li>ResourcesRaw</li>
+    </thingCategories>
+    <stackLimit>1</stackLimit>
+    <tickerType>Rare</tickerType>
+    <comps>
+      <li Class="Inheritance.Core.CompProperties_GenerationalHeirloom" />
+    </comps>
+  </ThingDef>
+  <ThingDef ParentName="ResourceBase">
+    <defName>INH_Heirloom_ForgeHammer</defName>
+    <label>Forge smith hammer</label>
+    <description>A carefully made smith hammer kept by a Forge family. Its history belongs to the people who carry it.</description>
+    <graphicData>
+      <texPath>Things/Item/Resource/Gold</texPath>
+      <graphicClass>Graphic_StackCount</graphicClass>
+    </graphicData>
+    <statBases>
+      <MarketValue>300</MarketValue>
+      <Mass>1</Mass>
+      <MaxHitPoints>100</MaxHitPoints>
+    </statBases>
+    <thingCategories>
+      <li>ResourcesRaw</li>
+    </thingCategories>
+    <stackLimit>1</stackLimit>
+    <tickerType>Rare</tickerType>
+    <comps>
+      <li Class="Inheritance.Core.CompProperties_GenerationalHeirloom" />
+    </comps>
+  </ThingDef>
+  <ThingDef ParentName="ResourceBase">
+    <defName>INH_Heirloom_ForgeTongs</defName>
+    <label>Forge hearth tongs</label>
+    <description>A carefully made hearth tongs kept by a Forge family. Its history belongs to the people who carry it.</description>
+    <graphicData>
+      <texPath>Things/Item/Resource/Gold</texPath>
+      <graphicClass>Graphic_StackCount</graphicClass>
+    </graphicData>
+    <statBases>
+      <MarketValue>300</MarketValue>
+      <Mass>1</Mass>
+      <MaxHitPoints>100</MaxHitPoints>
+    </statBases>
+    <thingCategories>
+      <li>ResourcesRaw</li>
+    </thingCategories>
+    <stackLimit>1</stackLimit>
+    <tickerType>Rare</tickerType>
+    <comps>
+      <li Class="Inheritance.Core.CompProperties_GenerationalHeirloom" />
+    </comps>
+  </ThingDef>
+  <ThingDef ParentName="ResourceBase">
+    <defName>INH_Heirloom_ForgeGauge</defName>
+    <label>Forge smith gauge</label>
+    <description>A carefully made smith gauge kept by a Forge family. Its history belongs to the people who carry it.</description>
+    <graphicData>
+      <texPath>Things/Item/Resource/Gold</texPath>
+      <graphicClass>Graphic_StackCount</graphicClass>
+    </graphicData>
+    <statBases>
+      <MarketValue>300</MarketValue>
+      <Mass>1</Mass>
+      <MaxHitPoints>100</MaxHitPoints>
+    </statBases>
+    <thingCategories>
+      <li>ResourcesRaw</li>
+    </thingCategories>
+    <stackLimit>1</stackLimit>
+    <tickerType>Rare</tickerType>
+    <comps>
+      <li Class="Inheritance.Core.CompProperties_GenerationalHeirloom" />
+    </comps>
+  </ThingDef>
+  <ThingDef ParentName="ResourceBase">
+    <defName>INH_Heirloom_WhitecrownBrooch</defName>
+    <label>Whitecrown crown brooch</label>
+    <description>A carefully made crown brooch kept by a Whitecrown family. Its history belongs to the people who carry it.</description>
+    <graphicData>
+      <texPath>Things/Item/Resource/Gold</texPath>
+      <graphicClass>Graphic_StackCount</graphicClass>
+    </graphicData>
+    <statBases>
+      <MarketValue>300</MarketValue>
+      <Mass>1</Mass>
+      <MaxHitPoints>100</MaxHitPoints>
+    </statBases>
+    <thingCategories>
+      <li>ResourcesRaw</li>
+    </thingCategories>
+    <stackLimit>1</stackLimit>
+    <tickerType>Rare</tickerType>
+    <comps>
+      <li Class="Inheritance.Core.CompProperties_GenerationalHeirloom" />
+    </comps>
+  </ThingDef>
+  <ThingDef ParentName="ResourceBase">
+    <defName>INH_Heirloom_WhitecrownSignet</defName>
+    <label>Whitecrown house signet</label>
+    <description>A carefully made house signet kept by a Whitecrown family. Its history belongs to the people who carry it.</description>
+    <graphicData>
+      <texPath>Things/Item/Resource/Gold</texPath>
+      <graphicClass>Graphic_StackCount</graphicClass>
+    </graphicData>
+    <statBases>
+      <MarketValue>300</MarketValue>
+      <Mass>1</Mass>
+      <MaxHitPoints>100</MaxHitPoints>
+    </statBases>
+    <thingCategories>
+      <li>ResourcesRaw</li>
+    </thingCategories>
+    <stackLimit>1</stackLimit>
+    <tickerType>Rare</tickerType>
+    <comps>
+      <li Class="Inheritance.Core.CompProperties_GenerationalHeirloom" />
+    </comps>
+  </ThingDef>
+  <ThingDef ParentName="ResourceBase">
+    <defName>INH_Heirloom_WhitecrownRibbon</defName>
+    <label>Whitecrown ceremonial ribbon</label>
+    <description>A carefully made ceremonial ribbon kept by a Whitecrown family. Its history belongs to the people who carry it.</description>
+    <graphicData>
+      <texPath>Things/Item/Resource/Gold</texPath>
+      <graphicClass>Graphic_StackCount</graphicClass>
+    </graphicData>
+    <statBases>
+      <MarketValue>300</MarketValue>
+      <Mass>1</Mass>
+      <MaxHitPoints>100</MaxHitPoints>
+    </statBases>
+    <thingCategories>
+      <li>ResourcesRaw</li>
+    </thingCategories>
+    <stackLimit>1</stackLimit>
+    <tickerType>Rare</tickerType>
+    <comps>
+      <li Class="Inheritance.Core.CompProperties_GenerationalHeirloom" />
+    </comps>
+  </ThingDef>
+  <ThingDef ParentName="ResourceBase">
+    <defName>INH_Heirloom_TideringKnot</defName>
+    <label>Tidering sailor knot</label>
+    <description>A carefully made sailor knot kept by a Tidering family. Its history belongs to the people who carry it.</description>
+    <graphicData>
+      <texPath>Things/Item/Resource/Gold</texPath>
+      <graphicClass>Graphic_StackCount</graphicClass>
+    </graphicData>
+    <statBases>
+      <MarketValue>300</MarketValue>
+      <Mass>1</Mass>
+      <MaxHitPoints>100</MaxHitPoints>
+    </statBases>
+    <thingCategories>
+      <li>ResourcesRaw</li>
+    </thingCategories>
+    <stackLimit>1</stackLimit>
+    <tickerType>Rare</tickerType>
+    <comps>
+      <li Class="Inheritance.Core.CompProperties_GenerationalHeirloom" />
+    </comps>
+  </ThingDef>
+  <ThingDef ParentName="ResourceBase">
+    <defName>INH_Heirloom_TideringShell</defName>
+    <label>Tidering shell keepsake</label>
+    <description>A carefully made shell keepsake kept by a Tidering family. Its history belongs to the people who carry it.</description>
+    <graphicData>
+      <texPath>Things/Item/Resource/Gold</texPath>
+      <graphicClass>Graphic_StackCount</graphicClass>
+    </graphicData>
+    <statBases>
+      <MarketValue>300</MarketValue>
+      <Mass>1</Mass>
+      <MaxHitPoints>100</MaxHitPoints>
+    </statBases>
+    <thingCategories>
+      <li>ResourcesRaw</li>
+    </thingCategories>
+    <stackLimit>1</stackLimit>
+    <tickerType>Rare</tickerType>
+    <comps>
+      <li Class="Inheritance.Core.CompProperties_GenerationalHeirloom" />
+    </comps>
+  </ThingDef>
+  <ThingDef ParentName="ResourceBase">
+    <defName>INH_Heirloom_TideringWeight</defName>
+    <label>Tidering tide weight</label>
+    <description>A carefully made tide weight kept by a Tidering family. Its history belongs to the people who carry it.</description>
+    <graphicData>
+      <texPath>Things/Item/Resource/Gold</texPath>
+      <graphicClass>Graphic_StackCount</graphicClass>
+    </graphicData>
+    <statBases>
+      <MarketValue>300</MarketValue>
+      <Mass>1</Mass>
+      <MaxHitPoints>100</MaxHitPoints>
+    </statBases>
+    <thingCategories>
+      <li>ResourcesRaw</li>
+    </thingCategories>
+    <stackLimit>1</stackLimit>
+    <tickerType>Rare</tickerType>
+    <comps>
+      <li Class="Inheritance.Core.CompProperties_GenerationalHeirloom" />
+    </comps>
+  </ThingDef>
+  <ThingDef ParentName="ResourceBase">
+    <defName>INH_Heirloom_SkymarkLens</defName>
+    <label>Skymark survey lens</label>
+    <description>A carefully made survey lens kept by a Skymark family. Its history belongs to the people who carry it.</description>
+    <graphicData>
+      <texPath>Things/Item/Resource/Gold</texPath>
+      <graphicClass>Graphic_StackCount</graphicClass>
+    </graphicData>
+    <statBases>
+      <MarketValue>300</MarketValue>
+      <Mass>1</Mass>
+      <MaxHitPoints>100</MaxHitPoints>
+    </statBases>
+    <thingCategories>
+      <li>ResourcesRaw</li>
+    </thingCategories>
+    <stackLimit>1</stackLimit>
+    <tickerType>Rare</tickerType>
+    <comps>
+      <li Class="Inheritance.Core.CompProperties_GenerationalHeirloom" />
+    </comps>
+  </ThingDef>
+  <ThingDef ParentName="ResourceBase">
+    <defName>INH_Heirloom_SkymarkCompass</defName>
+    <label>Skymark wayfinder</label>
+    <description>A carefully made wayfinder kept by a Skymark family. Its history belongs to the people who carry it.</description>
+    <graphicData>
+      <texPath>Things/Item/Resource/Gold</texPath>
+      <graphicClass>Graphic_StackCount</graphicClass>
+    </graphicData>
+    <statBases>
+      <MarketValue>300</MarketValue>
+      <Mass>1</Mass>
+      <MaxHitPoints>100</MaxHitPoints>
+    </statBases>
+    <thingCategories>
+      <li>ResourcesRaw</li>
+    </thingCategories>
+    <stackLimit>1</stackLimit>
+    <tickerType>Rare</tickerType>
+    <comps>
+      <li Class="Inheritance.Core.CompProperties_GenerationalHeirloom" />
+    </comps>
+  </ThingDef>
+  <ThingDef ParentName="ResourceBase">
+    <defName>INH_Heirloom_SkymarkMarker</defName>
+    <label>Skymark horizon marker</label>
+    <description>A carefully made horizon marker kept by a Skymark family. Its history belongs to the people who carry it.</description>
+    <graphicData>
+      <texPath>Things/Item/Resource/Gold</texPath>
+      <graphicClass>Graphic_StackCount</graphicClass>
+    </graphicData>
+    <statBases>
+      <MarketValue>300</MarketValue>
+      <Mass>1</Mass>
+      <MaxHitPoints>100</MaxHitPoints>
+    </statBases>
+    <thingCategories>
+      <li>ResourcesRaw</li>
+    </thingCategories>
+    <stackLimit>1</stackLimit>
+    <tickerType>Rare</tickerType>
+    <comps>
+      <li Class="Inheritance.Core.CompProperties_GenerationalHeirloom" />
+    </comps>
+  </ThingDef>
+</Defs>

@@ -1,0 +1,1997 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>継承圏（Inheritance Sphere）UI プレビュースタジオ — RimWorld 1.7</title>
+<style>
+  :root {
+    --bg-canvas: #0d1015;
+    --bg-window: #171c23;
+    --bg-panel: #1f2630;
+    --bg-card: #252e3a;
+    --bg-card-hover: #2c3746;
+    --bg-inset: #12161c;
+    --border-outer: #465363;
+    --border-inner: #313b47;
+    --text-main: #e8edf2;
+    --text-sub: #a6b4c4;
+    --text-muted: #768597;
+    --accent-gold: #e4b95b;
+    --accent-cyan: #67c7e2;
+    --accent-green: #69c983;
+    --accent-orange: #e6954f;
+    --accent-red: #e06161;
+    --accent-purple: #b18ce8;
+    --btn-bg: #2c3542;
+    --btn-hover: #394657;
+    --btn-active: #47586e;
+    --paper-bg: #ebe3cf;
+    --paper-ink: #241e18;
+    --paper-rule: #7e6e58;
+  }
+
+  * { box-sizing: border-box; }
+  html, body {
+    margin: 0; padding: 0; height: 100%;
+    background: radial-gradient(circle at 20% 10%, #19222d 0%, #0d1015 65%);
+    color: var(--text-main);
+    font-family: "Yu Gothic UI", "Meiryo", "Segoe UI", system-ui, sans-serif;
+    font-size: 13px;
+    line-height: 1.5;
+  }
+
+  /* Layout Shell */
+  .app-shell {
+    display: grid;
+    grid-template-columns: 290px 1fr;
+    grid-template-rows: 54px 1fr 38px;
+    height: 100vh;
+    overflow: hidden;
+  }
+
+  /* Top Header */
+  .topbar {
+    grid-column: 1 / -1;
+    background: linear-gradient(180deg, #1d242e 0%, #141920 100%);
+    border-bottom: 1px solid var(--border-outer);
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 0 16px;
+    gap: 12px;
+  }
+  .brand {
+    display: flex; align-items: center; gap: 10px;
+  }
+  .brand-emblem {
+    width: 30px; height: 30px;
+    border: 1px solid var(--accent-gold);
+    background: linear-gradient(135deg, #2b2416, #182230);
+    display: grid; place-items: center;
+    color: var(--accent-gold); font-weight: 700; font-size: 15px;
+    box-shadow: inset 0 0 8px rgba(228,185,91,0.25);
+  }
+  .brand-title { font-size: 15px; font-weight: 700; letter-spacing: 0.04em; }
+  .brand-sub { font-size: 11px; color: var(--text-sub); }
+  .topbar-right {
+    display: flex; align-items: center; gap: 10px;
+  }
+  .pill {
+    padding: 3px 9px; border-radius: 3px; font-size: 11px; font-weight: 600;
+    border: 1px solid var(--border-inner); background: var(--bg-panel);
+  }
+  .pill.ok { border-color: rgba(105,201,131,0.5); color: var(--accent-green); background: rgba(105,201,131,0.1); }
+  .pill.wip { border-color: rgba(228,185,91,0.55); color: var(--accent-gold); background: rgba(228,185,91,0.1); }
+  .pill.info { border-color: rgba(103,199,226,0.45); color: var(--accent-cyan); background: rgba(103,199,226,0.1); }
+
+  /* Sidebar Catalog */
+  .sidebar {
+    background: #13181f;
+    border-right: 1px solid var(--border-outer);
+    overflow-y: auto;
+    padding: 12px 10px;
+  }
+  .nav-group-title {
+    font-size: 11px; font-weight: 700; letter-spacing: 0.06em;
+    color: var(--text-muted); text-transform: uppercase;
+    margin: 14px 6px 6px;
+    display: flex; align-items: center; justify-content: space-between;
+  }
+  .nav-group-title:first-child { margin-top: 2px; }
+  .nav-item {
+    width: 100%; text-align: left;
+    background: transparent;
+    border: 1px solid transparent;
+    color: var(--text-main);
+    padding: 8px 10px;
+    margin-bottom: 4px;
+    border-radius: 3px;
+    cursor: pointer;
+    display: flex; flex-direction: column; gap: 2px;
+    transition: background 0.12s, border-color 0.12s;
+  }
+  .nav-item:hover { background: #1c242f; border-color: var(--border-inner); }
+  .nav-item.active {
+    background: #232f3e;
+    border-color: var(--accent-gold);
+    box-shadow: inset 3px 0 0 var(--accent-gold);
+  }
+  .nav-item-top {
+    display: flex; align-items: center; justify-content: space-between; gap: 6px;
+    font-weight: 600; font-size: 12.5px;
+  }
+  .nav-item-sub { font-size: 11px; color: var(--text-muted); }
+  .badge-mini {
+    font-size: 10px; padding: 1px 5px; border-radius: 2px; font-weight: 700; white-space: nowrap;
+  }
+  .badge-done { background: rgba(105,201,131,0.18); color: var(--accent-green); border: 1px solid rgba(105,201,131,0.4); }
+  .badge-next { background: rgba(228,185,91,0.18); color: var(--accent-gold); border: 1px solid rgba(228,185,91,0.45); }
+
+  /* Stage Area (Simulated RimWorld Screen) */
+  .stage {
+    position: relative;
+    overflow: auto;
+    padding: 18px 22px 26px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    background:
+      linear-gradient(rgba(14,18,24,0.88), rgba(14,18,24,0.92)),
+      repeating-linear-gradient(0deg, transparent, transparent 31px, rgba(255,255,255,0.02) 32px),
+      repeating-linear-gradient(90deg, transparent, transparent 31px, rgba(255,255,255,0.02) 32px);
+  }
+
+  .screen-meta {
+    width: 100%; max-width: 1120px;
+    margin-bottom: 10px;
+    display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 8px;
+    background: rgba(23,28,35,0.85);
+    border: 1px solid var(--border-inner);
+    padding: 8px 12px; border-radius: 3px;
+  }
+  .meta-left { display: flex; flex-wrap: wrap; align-items: center; gap: 8px; }
+  .meta-path { font-family: Consolas, monospace; font-size: 11.5px; color: var(--accent-cyan); }
+  .meta-size { font-family: Consolas, monospace; font-size: 11px; color: var(--text-muted); }
+
+  /* RimWorld Window Frame */
+  .rw-stage-row {
+    width: 100%; max-width: 1120px;
+    display: grid;
+    grid-template-columns: 1fr 220px;
+    gap: 14px;
+    align-items: start;
+  }
+  .rw-stage-row.no-alerts {
+    grid-template-columns: 1fr;
+  }
+
+  .rw-window {
+    background: var(--bg-window);
+    border: 2px solid var(--border-outer);
+    box-shadow: 0 14px 40px rgba(0,0,0,0.6), inset 0 1px 0 rgba(255,255,255,0.07);
+    border-radius: 2px;
+    overflow: hidden;
+    min-height: 610px;
+    display: flex;
+    flex-direction: column;
+  }
+  .rw-titlebar {
+    background: linear-gradient(180deg, #27303c 0%, #1d242d 100%);
+    border-bottom: 1px solid var(--border-outer);
+    padding: 9px 14px;
+    display: flex; align-items: center; justify-content: space-between; gap: 10px;
+  }
+  .rw-title {
+    font-size: 15px; font-weight: 700; color: #f2f6fa;
+    display: flex; align-items: center; gap: 8px;
+  }
+  .rw-close {
+    width: 24px; height: 24px; border: 1px solid var(--border-outer);
+    background: #2b3440; color: #cfd8e3; font-weight: 700; cursor: pointer;
+    display: grid; place-items: center;
+  }
+  .rw-close:hover { background: #6b2e33; border-color: var(--accent-red); color: #fff; }
+  .rw-body {
+    padding: 12px 14px;
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+  }
+
+  /* RimWorld Buttons & Controls */
+  .rw-btn {
+    background: linear-gradient(180deg, #323c4a 0%, #262e39 100%);
+    border: 1px solid #526174;
+    color: var(--text-main);
+    padding: 6px 11px;
+    font-size: 12px;
+    font-weight: 600;
+    cursor: pointer;
+    border-radius: 2px;
+    transition: background 0.1s, border-color 0.1s;
+    display: inline-flex; align-items: center; justify-content: center; gap: 5px;
+  }
+  .rw-btn:hover { background: linear-gradient(180deg, #3d4a5c 0%, #2f3947 100%); border-color: #778ca6; }
+  .rw-btn:active { background: #222a34; }
+  .rw-btn.primary { border-color: var(--accent-gold); color: #fce6b0; background: linear-gradient(180deg, #493c23 0%, #312817 100%); }
+  .rw-btn.primary:hover { background: linear-gradient(180deg, #5c4b2b 0%, #3d321c 100%); }
+  .rw-btn.good { border-color: var(--accent-green); color: #d5f6de; background: linear-gradient(180deg, #244030 0%, #1a2e22 100%); }
+  .rw-btn.danger { border-color: var(--accent-red); color: #ffd4d4; background: linear-gradient(180deg, #4a2428 0%, #33181b 100%); }
+  .rw-btn.cyan { border-color: var(--accent-cyan); color: #d4f3fc; background: linear-gradient(180deg, #1f3c49 0%, #172b34 100%); }
+  .rw-btn.active { border-color: var(--accent-gold); background: #3b4656; color: #fff; box-shadow: inset 0 -2px 0 var(--accent-gold); }
+  .rw-btn.sm { padding: 4px 8px; font-size: 11.5px; }
+  .rw-btn:disabled { opacity: 0.45; cursor: not-allowed; }
+
+  .rw-tabs {
+    display: flex; gap: 4px; border-bottom: 1px solid var(--border-outer); padding-bottom: 8px;
+  }
+  .rw-tabs .rw-btn { flex: 1; }
+
+  .rw-feedback {
+    background: rgba(103,199,226,0.12);
+    border: 1px solid rgba(103,199,226,0.45);
+    color: #d9f4fc;
+    padding: 6px 10px;
+    font-size: 12px;
+    border-radius: 2px;
+  }
+
+  .rw-grid-2 { display: grid; grid-template-columns: 320px 1fr; gap: 12px; flex: 1; min-height: 460px; }
+  .rw-grid-equal { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; }
+  .rw-grid-3 { display: grid; grid-template-columns: repeat(3, 1fr); gap: 8px; }
+  .rw-panel {
+    background: var(--bg-panel);
+    border: 1px solid var(--border-inner);
+    padding: 10px;
+    border-radius: 2px;
+    display: flex; flex-direction: column; gap: 8px;
+  }
+  .rw-scroll { max-height: 455px; overflow-y: auto; padding-right: 4px; display: flex; flex-direction: column; gap: 6px; }
+  .rw-card {
+    background: var(--bg-card);
+    border: 1px solid var(--border-inner);
+    padding: 8px 10px;
+    border-radius: 2px;
+    cursor: pointer;
+    transition: border-color 0.1s, background 0.1s;
+  }
+  .rw-card:hover { background: var(--bg-card-hover); border-color: #5b6c82; }
+  .rw-card.selected { border-color: var(--accent-gold); background: #2c3645; }
+  .rw-card.static { cursor: default; }
+  .rw-card.static:hover { background: var(--bg-card); border-color: var(--border-inner); }
+
+  .section-h {
+    font-size: 12px; font-weight: 700; color: var(--accent-gold);
+    border-bottom: 1px solid var(--border-inner);
+    padding-bottom: 4px; margin-bottom: 4px;
+    display: flex; align-items: center; justify-content: space-between;
+  }
+
+  .bar-track {
+    width: 100%; height: 10px; background: var(--bg-inset);
+    border: 1px solid var(--border-inner); border-radius: 2px; overflow: hidden;
+  }
+  .bar-fill { height: 100%; transition: width 0.25s; }
+  .bar-fill.green { background: linear-gradient(90deg, #3c9b5b, #69c983); }
+  .bar-fill.gold { background: linear-gradient(90deg, #b88a32, #e4b95b); }
+  .bar-fill.red { background: linear-gradient(90deg, #a63737, #e06161); }
+  .bar-fill.cyan { background: linear-gradient(90deg, #2d87a4, #67c7e2); }
+
+  .tag {
+    display: inline-block; padding: 1px 6px; font-size: 11px; font-weight: 600;
+    border-radius: 2px; border: 1px solid var(--border-inner); background: #1a212a;
+  }
+  .tag.green { color: var(--accent-green); border-color: rgba(105,201,131,0.45); background: rgba(105,201,131,0.1); }
+  .tag.orange { color: var(--accent-orange); border-color: rgba(230,149,79,0.5); background: rgba(230,149,79,0.12); }
+  .tag.red { color: var(--accent-red); border-color: rgba(224,97,97,0.5); background: rgba(224,97,97,0.14); }
+  .tag.cyan { color: var(--accent-cyan); border-color: rgba(103,199,226,0.5); background: rgba(103,199,226,0.12); }
+  .tag.gold { color: var(--accent-gold); border-color: rgba(228,185,91,0.5); background: rgba(228,185,91,0.12); }
+  .tag.purple { color: var(--accent-purple); border-color: rgba(177,140,232,0.5); background: rgba(177,140,232,0.12); }
+
+  /* Simulated RimWorld Right Alert Sidebar */
+  .rw-alerts-dock {
+    display: flex; flex-direction: column; gap: 6px;
+  }
+  .rw-alerts-title {
+    font-size: 11px; color: var(--text-muted); text-align: right; padding-right: 4px;
+  }
+  .rw-alert-item {
+    border: 1px solid rgba(255,255,255,0.22);
+    padding: 7px 10px;
+    font-size: 12px; font-weight: 700;
+    cursor: pointer; text-align: right;
+    border-radius: 2px;
+    transition: transform 0.1s, filter 0.1s;
+  }
+  .rw-alert-item:hover { transform: translateX(-3px); filter: brightness(1.12); }
+  .rw-alert-item.crit { background: linear-gradient(90deg, rgba(145,28,28,0.88), rgba(190,46,46,0.95)); color: #fff; border-color: #f08080; }
+  .rw-alert-item.warn { background: linear-gradient(90deg, rgba(128,84,22,0.86), rgba(168,112,30,0.94)); color: #fff4d8; border-color: #e4b95b; }
+  .rw-alert-item.info { background: linear-gradient(90deg, rgba(28,82,102,0.86), rgba(40,110,136,0.94)); color: #e2f7ff; border-color: #67c7e2; }
+  .rw-alert-sub { font-size: 10.5px; font-weight: 400; opacity: 0.9; margin-top: 2px; }
+
+  /* Matrix Table */
+  table.rw-table {
+    width: 100%; border-collapse: collapse; font-size: 12px;
+  }
+  table.rw-table th, table.rw-table td {
+    border: 1px solid var(--border-inner); padding: 6px 7px; text-align: center;
+  }
+  table.rw-table th { background: #192029; color: var(--accent-gold); font-weight: 700; }
+  table.rw-table td.left { text-align: left; }
+
+  /* Newspaper Styling (Sphere Gazette) */
+  .gazette-paper {
+    background: var(--paper-bg);
+    color: var(--paper-ink);
+    border: 2px solid #8c7b60;
+    padding: 16px 20px;
+    border-radius: 2px;
+    box-shadow: inset 0 0 28px rgba(92,70,40,0.22);
+    font-family: "Yu Mincho", "Hiragino Mincho ProN", Georgia, serif;
+  }
+  .gazette-mast {
+    text-align: center;
+    border-top: 3px double var(--paper-ink);
+    border-bottom: 3px double var(--paper-ink);
+    padding: 8px 0;
+    margin-bottom: 12px;
+  }
+  .gazette-mast h2 { margin: 0; font-size: 24px; letter-spacing: 0.2em; }
+  .gazette-cols { display: grid; grid-template-columns: 1.3fr 1fr; gap: 18px; }
+  .gazette-lead { border-right: 1px solid var(--paper-rule); padding-right: 16px; }
+  .gazette-box { border: 1px solid var(--paper-rule); padding: 8px 10px; background: rgba(255,255,255,0.35); margin-top: 10px; }
+
+  /* Bottom Simulated RimWorld MainTab Bar */
+  .bottombar {
+    grid-column: 1 / -1;
+    background: #11151b;
+    border-top: 1px solid var(--border-outer);
+    display: flex; align-items: center; justify-content: space-between;
+    padding: 0 12px;
+    gap: 8px;
+  }
+  .maintab-strip { display: flex; gap: 4px; align-items: center; }
+  .maintab-btn {
+    background: #232b36; border: 1px solid #495668; color: #dbe3ec;
+    padding: 4px 12px; font-size: 11.5px; font-weight: 700; cursor: pointer;
+  }
+  .maintab-btn.highlight { border-color: var(--accent-gold); color: var(--accent-gold); background: #2d291f; }
+  .maintab-btn:hover { background: #344050; }
+
+  input.rw-input, select.rw-select {
+    background: var(--bg-inset); color: var(--text-main);
+    border: 1px solid var(--border-outer); padding: 5px 8px; font-size: 12px; border-radius: 2px;
+  }
+
+  .cost-preview {
+    background: #171e27; border: 1px dashed var(--accent-gold); padding: 8px 10px; font-size: 12px;
+  }
+  .row-flex { display: flex; flex-wrap: wrap; align-items: center; gap: 6px; }
+  .between { display: flex; align-items: center; justify-content: space-between; gap: 8px; }
+  .muted { color: var(--text-muted); font-size: 11.5px; }
+
+  @media (max-width: 1100px) {
+    .app-shell { grid-template-columns: 230px 1fr; }
+    .rw-stage-row { grid-template-columns: 1fr; }
+    .rw-grid-2 { grid-template-columns: 1fr; }
+  }
+</style>
+</head>
+<body>
+<div class="app-shell">
+  <!-- TOP HEADER -->
+  <header class="topbar">
+    <div class="brand">
+      <div class="brand-emblem">継</div>
+      <div>
+        <div class="brand-title">継承圏（Inheritance Sphere）UI プレビュースタジオ</div>
+        <div class="brand-sub">RimWorld 1.7.5041 rev1065 実機UI構造 ＆ 統合済 全 29 画面確認用インタラクティブモック</div>
+      </div>
+    </div>
+    <div class="topbar-right">
+      <span class="pill ok">統合済 UI：全 29 画面（Steam 1.7.5041 実機統合済）</span>
+      <span class="pill info">Live08/09 セーブ＆再読込 E2E 合格済</span>
+      <button class="rw-btn sm cyan" id="btnToggleLang" onclick="toggleLang()">言語：日本語 (JA)</button>
+      <button class="rw-btn sm" id="btnToggleAlerts" onclick="toggleAlerts()">右アラート表示：ON</button>
+    </div>
+  </header>
+
+  <!-- LEFT SIDEBAR -->
+  <aside class="sidebar" id="sidebar"></aside>
+
+  <!-- CENTER STAGE -->
+  <main class="stage">
+    <div class="screen-meta" id="screenMeta"></div>
+    <div class="rw-stage-row" id="stageRow">
+      <section class="rw-window">
+        <div class="rw-titlebar">
+          <div class="rw-title" id="winTitle"></div>
+          <div class="row-flex">
+            <span class="muted" id="winSizeBadge"></span>
+            <button class="rw-close" title="ワールドハブに戻る" onclick="selectScreen('world_hub')">×</button>
+          </div>
+        </div>
+        <div class="rw-body" id="winBody"></div>
+      </section>
+
+      <!-- Simulated RimWorld Live Sidebar Alerts -->
+      <aside class="rw-alerts-dock" id="alertsDock">
+        <div class="rw-alerts-title">RimWorld 右端ライブ通知（クリックで開く）</div>
+        <div class="rw-alert-item crit" onclick="selectScreen('world_hub'); state.worldTab=2; render();">
+          都市包囲警報：1件（星墓・北冠砦）
+          <div class="rw-alert-sub">RimWorld17Alert_CityUnderSiege — 残り 4日</div>
+        </div>
+        <div class="rw-alert-item warn" onclick="selectScreen('treaties_orders')">
+          納品可能な文化依頼：2件
+          <div class="rw-alert-sub">RimWorld17Alert_ReadyCulturalQuest</div>
+        </div>
+        <div class="rw-alert-item info" onclick="selectScreen('treaties_orders')">
+          条約配当 受領可能（+420 銀）
+          <div class="rw-alert-sub">RimWorld17Alert_TreatyDividendReady</div>
+        </div>
+        <div class="rw-panel" style="margin-top:8px;">
+          <div class="section-h">プレビュー操作ガイド</div>
+          <div class="muted" style="font-size:11px; line-height:1.6;">
+            ・左の一覧から全 <strong>11画面</strong> を切替できます。<br>
+            ・ボタンやタブ、条約、遺伝子試作、裏切り3択、退避計画、委任危機3択は<strong>実際にクリックして挙動を確認</strong>できます。<br>
+            ・上部ボタンで <strong>日本語 / EN</strong> 切替も確認できます。
+          </div>
+        </div>
+      </aside>
+    </div>
+  </main>
+
+  <!-- BOTTOM RIMWORLD MAINTAB BAR -->
+  <footer class="bottombar">
+    <div class="maintab-strip">
+      <button class="maintab-btn" disabled>設計</button>
+      <button class="maintab-btn" disabled>仕事</button>
+      <button class="maintab-btn" disabled>研究</button>
+      <button class="maintab-btn" disabled>世界</button>
+      <button class="maintab-btn highlight" onclick="selectScreen('world_hub')">★ 継承圏（ワールド）</button>
+      <button class="maintab-btn highlight" onclick="selectScreen('delegated_hub')">★ 委任拠点</button>
+      <button class="maintab-btn" onclick="selectScreen('gene_browser')">300遺伝子</button>
+      <button class="maintab-btn" onclick="selectScreen('gazette')">継承圏報知</button>
+      <button class="maintab-btn" onclick="selectScreen('intrigue')">#7 裏切り調査</button>
+      <button class="maintab-btn" onclick="selectScreen('occupation')">#8 占領・退避</button>
+      <button class="maintab-btn" onclick="selectScreen('roster_crisis')">#9 委任名簿・危機</button>
+      <button class="maintab-btn" onclick="selectScreen('swarm_cmd')">#11 還元群司令部</button>
+      <button class="maintab-btn" onclick="selectScreen('legacy_archive')">#12 開拓世代記</button>
+      <button class="maintab-btn" onclick="selectScreen('district_hosp')">#13 都市交流</button>
+      <button class="maintab-btn" onclick="selectScreen('preset_balance')">#14 プリセット設定</button>
+      <button class="maintab-btn" onclick="selectScreen('caravan_plan')">#16 輸送計画</button>
+      <button class="maintab-btn" onclick="selectScreen('tech_board')">#17 傑作図鑑</button>
+      <button class="maintab-btn" onclick="selectScreen('world_atlas')">#18 24都市図鑑</button>
+      <button class="maintab-btn" onclick="selectScreen('lira_theater')">#19 リラ物語</button>
+    </div>
+    <div class="muted">ローカル完結プレビュー — C:\Inheritance\Tools\UiPreview\index.html</div>
+  </footer>
+</div>
+
+<script>
+const CULTURES = [
+  { key: 'starmound', ja: '星墓', en: 'Starmound', color: '#7ea8e8', capital: '星墓の静廊', cities: 4, stance: 'Allied', rel: 72, power: [68, 76], intel: 86 },
+  { key: 'irontree',  ja: '鉄樹', en: 'Irontree',  color: '#69c983', capital: '鉄樹の根環', cities: 4, stance: 'NonAggression', rel: 44, power: [74, 82], intel: 78 },
+  { key: 'forge',     ja: '炉',   en: 'Forge',     color: '#e6954f', capital: '炉心の鉄都', cities: 4, stance: 'Neutral', rel: 18, power: [80, 91], intel: 72 },
+  { key: 'whitecrown',ja: '白冠', en: 'Whitecrown',color: '#dfe7f2', capital: '白冠の聖堂', cities: 4, stance: 'Allied', rel: 64, power: [62, 71], intel: 88 },
+  { key: 'tidering',  ja: '潮環', en: 'Tidering',  color: '#67c7e2', capital: '潮環の港市', cities: 4, stance: 'Neutral', rel: 25, power: [66, 75], intel: 80 },
+  { key: 'skymark',   ja: '空標', en: 'Skymark',   color: '#c49bf2', capital: '空標の風塔', cities: 4, stance: 'Tense', rel: -14, power: [58, 74], intel: 61 }
+];
+
+const SCREENS = [
+  { id: 'world_hub', group: 'core_done', done: true, titleJa: '継承圏 ワールドダッシュボード', titleEn: 'Inheritance World Dashboard', sub: '3タブ統合ハブ＋各ウィンドウ起動口', file: 'Source/World/RimWorld17WorldDashboardWindow.cs', size: '920 × 680' },
+  { id: 'delegated_hub', group: 'core_done', done: true, titleJa: '委任拠点ダッシュボード', titleEn: 'Delegated Colony Dashboard', sub: '運用モード・食料補給・定期便受領', file: 'Source/Colony/RimWorld17DelegatedDashboardWindow.cs', size: '900 × 680' },
+  { id: 'treaties_orders', group: 'core_done', done: true, titleJa: '六国条約・評議会 ＆ 特注発注端末', titleEn: 'Six-Nation Treaties & Order Terminal', sub: '18条約枠・10日配当・36文化装備発注', file: 'Source/World/RimWorld17SixNationTreatyController.cs / CulturalOrderTerminalController.cs', size: '980 × 680' },
+
+  { id: 'gene_browser', group: 'gemini_done', done: true, titleJa: '300 遺伝子図鑑＆ゼノタイプ試作台', titleEn: '300-Gene Browser & Xenotype Bench', sub: '6文化×4領域・所持照合・排他衝突検査', file: 'Source/Core/RimWorld17GeneBrowserWindow.cs', size: '1120 × 700' },
+  { id: 'faction_situation', group: 'gemini_done', done: true, titleJa: '六国情勢＆6×6 外交マトリクス', titleEn: 'Faction Situation & 6x6 Matrix', sub: '6大柱の推定幅表示・完全開示切替・前線', file: 'Source/World/RimWorld17FactionSituationWindow.cs', size: '1100 × 700' },
+  { id: 'home_world', group: 'gemini_done', done: true, titleJa: '《この星の家》5段階評価＆憲章', titleEn: 'Home on This World Ceremony', sub: '5段階達成・共同体命名・6条項から3つ選択', file: 'Source/World/RimWorld17HomeOnThisWorldController.cs', size: '1020 × 680' },
+  { id: 'gazette', group: 'gemini_done', done: true, titleJa: '『継承圏報知』5日新聞＆アーカイブ', titleEn: 'Sphere Gazette (5-Day Newspaper)', sub: '2段組紙面・24号保存・市況＆リラ手記', file: 'Source/World/RimWorld17SphereGazetteController.cs', size: '1040 × 680' },
+  { id: 'city_tier', group: 'gemini_done', done: true, titleJa: 'プレイヤー都市格 L1〜L4 ＆ 4特化', titleEn: 'Player City Tier L1-L4 & Specialization', sub: '昇格/降格ヒステリシス・首都指定・4平和特化', file: 'Source/World/RimWorld17PlayerCityTierController.cs', size: '1020 × 680' },
+
+  { id: 'intrigue', group: 'gemini_next', done: true, titleJa: '#7 裏切り・秘密工作・調査依頼局', titleEn: '#7 Intrigue & Betrayal Bureau', sub: '5手口・兆候・冤罪訂正(+8) vs 事実3択', file: 'Source/World/RimWorld17IntrigueAndBetrayalController.cs', size: '1040 × 680' },
+  { id: 'occupation', group: 'gemini_next', done: true, titleJa: '#8 占領都市統治＆退避・奪還台帳', titleEn: '#8 Occupation & Evacuation Ledger', sub: '元文化分離・3統治方針・優先退避＆奪還', file: 'Source/World/RimWorld17OccupationAndEvacuationController.cs', size: '1060 × 680' },
+  { id: 'roster_crisis', group: 'gemini_next', done: true, titleJa: '#9 委任名簿＆3択戦略危機イベント', titleEn: '#9 Delegated Roster & 3-Choice Crisis', sub: '住民/動物派遣(適性◎)・防衛/救援/退避3択', file: 'Source/Colony/RimWorld17DelegatedRosterAndCrisisController.cs', size: '1040 × 680' },
+
+  { id: 'swarm_cmd', group: 'gemini_wave3', done: true, titleJa: '#11 還元群司令部＆六国共同防戦', titleEn: '#11 Swarm Command & Bio-Codex', sub: '4段階進行・共同防戦・7種＋大還元床生態図鑑', file: 'Source/World/RimWorld17SwarmCampaignCommandController.cs', size: '1060 × 680' },
+  { id: 'legacy_archive', group: 'gemini_wave3', done: true, titleJa: '#12 開拓世代記・継承アーカイブ', titleEn: '#12 Generational Legacy Archive', sub: '世代名簿・創設者・開拓年表・追悼碑プレート', file: 'Source/World/RimWorld17GenerationalLegacyArchiveController.cs', size: '1060 × 680' },
+  { id: 'district_hosp', group: 'gemini_wave3', done: true, titleJa: '#13 都市交流イベント・客員＆市況メモ', titleEn: '#13 District Encounter & Hospitality', sub: '6文化3択交流・10日客員招聘・6都市市況表', file: 'Source/World/RimWorld17DistrictEncounterAndHospitalityController.cs', size: '1060 × 680' },
+  { id: 'preset_balance', group: 'gemini_wave3', done: true, titleJa: '#14 世界プリセット＆4DLC／任意AI設定', titleEn: '#14 World Presets & 4-DLC Hub (Core)', sub: '3プリセット・倍率調整・DLC自動検出・任意AI(OFF)', file: 'Source/Core/RimWorld17CampaignPresetAndBalanceController.cs', size: '1020 × 680' },
+
+  { id: 'caravan_plan', group: 'gemini_wave4', done: true, titleJa: '#16 キャラバン編成＆多拠点輸送計画', titleEn: '#16 Caravan & Multi-Site Supply Planner', sub: '積載重量算出・定期補給8ルート・実発送テスト', file: 'Source/Colony/RimWorld17CaravanLogisticsPlannerController.cs', size: '1040 × 680' },
+  { id: 'tech_board', group: 'gemini_wave4', done: true, titleJa: '#17 協働技術交流＆60アイテム傑作図鑑', titleEn: '#17 Tech & 60-Item Masterwork Board', sub: '6協働技術・60品所持照合・文化別収集率バー', file: 'Source/World/RimWorld17TechAndMasterworkBoardController.cs', size: '1080 × 680' },
+  { id: 'world_atlas', group: 'gemini_wave4', done: true, titleJa: '#18 24都市アトラス＆勢力安全度統計', titleEn: '#18 24-City Atlas & Safety Stats', sub: '24都市比較検索・お気に入りメモ・6国安全棒グラフ', file: 'Source/World/RimWorld17WorldAtlasAndSafetyController.cs', size: '1080 × 680' },
+  { id: 'lira_theater', group: 'gemini_wave4', done: true, titleJa: '#19 《リラ》8大年代記＆季節祭シアター', titleEn: '#19 Lira Chronicle & Story Theater', sub: '8大年代記再読・4季節祭開催・6固有イベント鑑賞', file: 'Source/World/RimWorld17LiraStoryTheaterController.cs', size: '1040 × 680' },
+
+  { id: 'trade_ledger', group: 'wave9', done: true, titleJa: '#20 六文化・貿易収支＆関税トレンド台帳', titleEn: '#20 Trade Ledger & Tariff Trends', sub: '6国家関税割引(最大25%)・収支横棒・季節推奨ルート', file: 'Source/World/RimWorld17TradeLedgerAndTariffController.cs', size: '1060 × 680' },
+  { id: 'festival_planner', group: 'wave9', done: true, titleJa: '#21 六国合同・四季の文化祭カレンダー', titleEn: '#21 Cultural Festival Calendar', sub: '春夏秋冬×6文化24祭典・1クリック開催＆記念アルバム', file: 'Source/World/RimWorld17FestivalCalendarAndPlannerController.cs', size: '1060 × 680' },
+  { id: 'refugee_center', group: 'wave9', done: true, titleJa: '#22 難民受入・避難船団＆人道支援局', titleEn: '#22 Refugee & Asylum Center', sub: '避難船団3択対応（庇護/転送/帰還）・累計救済台帳', file: 'Source/World/RimWorld17RefugeeAndAsylumCenterController.cs', size: '1060 × 680' },
+  { id: 'apprenticeship', group: 'wave9', done: true, titleJa: '#23 異文化の師弟・技の継承アーカイブ', titleEn: '#23 Apprenticeship & Bonds Archive', sub: '入植者師弟ペア編成・稽古進捗・免許皆伝式典', file: 'Source/World/RimWorld17ApprenticeshipAndBondsController.cs', size: '1040 × 680' },
+  { id: 'nation_office', group: 'wave9', done: true, titleJa: '#24 非帝国 Royalty・六国家公的役職＆勅許', titleEn: '#24 Six-Nation Offices & Charters', sub: '6国×全18公的役職・個人名誉・10日勅許支援(0-DLC対応)', file: 'Source/World/RimWorld17SixNationOfficeAndHonorController.cs', size: '1060 × 680' },
+  { id: 'medical_triage', group: 'wave9', done: true, titleJa: '#25 委任拠点 医療トリアージ＆医薬品盤', titleEn: '#25 Delegated Medical Triage (Colony)', sub: '待機症例治療・保留予約解放(在庫凍結0)・緊急搬送', file: 'Source/Colony/RimWorld17DelegatedMedicalTriageController.cs', size: '1040 × 680' },
+  { id: 'facility_upgrade', group: 'wave9', done: true, titleJa: '#26 委任拠点 建築拡張・施設アップグレード', titleEn: '#26 Delegated Facility Upgrades (Colony)', sub: '5専門拠点Tier1〜3拡張・効率倍率(1.0x〜1.75x)', file: 'Source/Colony/RimWorld17DelegatedFacilityUpgradeController.cs', size: '1040 × 680' },
+  { id: 'architecture_guide', group: 'wave9', done: true, titleJa: '#27 六文化 24機能建築＆建築計画図鑑', titleEn: '#27 24-Architecture Blueprint Guide (Core)', sub: 'INH_Arch_*自動抽出・ウィッシュリスト資材過不足バー', file: 'Source/Core/RimWorld17ArchitectureBlueprintGuideController.cs', size: '1080 × 680' },
+  { id: 'orbital_relay', group: 'wave9', done: true, titleJa: '#28 Odyssey 軌道リレー＆古代遺跡調査', titleEn: '#28 Orbital Relay & Ancient Ruins', sub: 'Odyssey軌道走査／0-DLC地上測量・遺物アーカイブ', file: 'Source/World/RimWorld17OrbitalRelayAndRuinsController.cs', size: '1060 × 680' },
+  { id: 'sphere_achievements', group: 'wave9', done: true, titleJa: '#29 継承圏 総合実績＆記念バッジ館', titleEn: '#29 Sphere Achievements & Trophies (Core)', sub: '6カテゴリ全30実績リアルタイム自動評価・トロフィー棚', file: 'Source/Core/RimWorld17SphereAchievementsController.cs', size: '1060 × 680' }
+];
+
+const GENES_SAMPLE = [
+  { id: 'INH_Gene_Starmound_NightSight', culture: 'starmound', domain: '感覚', ja: '星夜視力', en: 'Starlit Vision', owned: true, met: -1, excl: 'INH_Excl_Sight', strength: '暗所での射撃・移動ペナルティ軽減', tradeoff: '強い日射下で作業効率 -5%' },
+  { id: 'INH_Gene_Starmound_ArchiveMind', culture: 'starmound', domain: '知性', ja: '星墓の記録記憶', en: 'Archive Memory', owned: true, met: -1, excl: '', strength: '研究速度 +18%・スキル減衰緩和', tradeoff: '睡眠必要量 +8%' },
+  { id: 'INH_Gene_Irontree_BarkSkin', culture: 'irontree', domain: '肉体', ja: '鉄樹皮質', en: 'Ironbark Dermis', owned: false, met: -2, excl: 'INH_Excl_Skin', strength: '斬撃・刺突防御 +22%', tradeoff: '火炎ダメージ脆弱 +15%' },
+  { id: 'INH_Gene_Forge_HeatTolerance', culture: 'forge', domain: '環境', ja: '炉心耐熱体質', en: 'Furnace Heat Tolerance', owned: true, met: -1, excl: 'INH_Excl_Temp', strength: '快適上限温度 +18℃・鍛造作業 +15%', tradeoff: '極寒耐性 -6℃' },
+  { id: 'INH_Gene_Whitecrown_CalmPulse', culture: 'whitecrown', domain: '精神', ja: '白冠の静謐脈', en: 'Serene Pulse', owned: true, met: +1, excl: '', strength: '精神崩壊閾値 -8%・医療成功率 +10%', tradeoff: '近接攻撃力 -10%' },
+  { id: 'INH_Gene_Tidering_Amphibious', culture: 'tidering', domain: '環境', ja: '潮環の湿潤適応', en: 'Tidal Adaptation', owned: false, met: -1, excl: '', strength: '浅水・雨天での移動ペナルティ無効', tradeoff: '乾燥砂漠で空腹上昇 +10%' },
+  { id: 'INH_Gene_Skymark_WindStride', culture: 'skymark', domain: '肉体', ja: '空標の疾風脚', en: 'Wind Stride', owned: true, met: -2, excl: 'INH_Excl_Speed', strength: '移動速度 +0.45 c/s・キャラバン行軍 +12%', tradeoff: '運搬上限 -10 kg' },
+  { id: 'INH_Gene_Common_MildAppetite', culture: 'starmound', domain: '代謝', ja: '節制代謝（補整）', en: 'Frugal Metabolism', owned: true, met: +2, excl: '', strength: '代謝効率 +2（強遺伝子の負担を相殺）', tradeoff: '回復速度 -8%' }
+];
+
+const state = {
+  lang: 'ja',
+  showAlerts: true,
+  screen: 'world_hub',
+  feedback: '',
+  // Screen 1: World Hub
+  worldTab: 2,
+  worldModeOnly: true,
+  // Screen 2: Delegated Hub
+  delTab: 0,
+  delSpecialtyIdx: 0,
+  delFoodSent: 20,
+  delPodsCollected: 3,
+  // Screen 3: Treaties & Orders
+  treatyTab: 0,
+  treaties: {
+    'starmound:trade': true, 'starmound:culture': true,
+    'whitecrown:trade': true, 'irontree:defense': true
+  },
+  silver: 1480,
+  ordersPlaced: 1,
+  // Screen 4: Gene Browser
+  geneCulture: 'all',
+  geneSearch: '',
+  benchGenes: ['INH_Gene_Starmound_NightSight', 'INH_Gene_Whitecrown_CalmPulse', 'INH_Gene_Common_MildAppetite'],
+  // Screen 5: Faction Situation
+  facTab: 0,
+  fullDisclosure: false,
+  selectedFaction: 'starmound',
+  // Screen 6: Home on This World
+  communityName: '星灯りの共栄都',
+  selectedCharters: ['mutual_aid', 'open_archive', 'peaceful_craft'],
+  ceremonyHeld: false,
+  // Screen 7: Gazette
+  gazetteIssue: 4,
+  // Screen 8: Player City Tier
+  citySpec: 'trade_hub',
+  isCapital: true,
+  // Screen 9: #7 Intrigue
+  selectedCaseId: 'case_1',
+  intrigueCases: [
+    {
+      id: 'case_1', nation: '空標', kind: '国境都市の寝返り工作',
+      clue: '空標の連絡艇が夜間に国境交易所へ無通告着陸し、地元有力者と密談したとの報告。',
+      status: 'Suspected', truthIsBetrayal: true,
+      note: '調査するまで「事実」か「誤情報」かは確定しません。'
+    },
+    {
+      id: 'case_2', nation: '潮環', kind: '輸出品の横流し疑惑',
+      clue: '潮環の商船が約定済みの医療資材を別航路へ転用したとの噂が港市に流通。',
+      status: 'Investigated', truthIsBetrayal: false,
+      note: '専門調査網の結果：嵐による寄港変更が誤伝された「誤情報（冤罪）」と判明。'
+    }
+  ],
+  intrigueStats: { investigated: 3, falseCleared: 1, exposed: 1 },
+  // Screen 10: #8 Occupation & Evacuation
+  occTab: 0,
+  selectedOccId: 'occ_1',
+  occupiedCities: [
+    { id: 'occ_1', name: '炉・灰鉄関', origCulture: '炉', controller: 'プレイヤー暫定保護', policy: 'JointAdmin', damage: 35, unrest: 28, netSilver: 112, reasons: ['復旧未完 (被害35%)', '旧守備隊の不安'] },
+    { id: 'occ_2', name: '空標・風見峠', origCulture: '空標', controller: 'プレイヤー暫定保護', policy: 'LocalAutonomy', damage: 15, unrest: 12, netSilver: 78, reasons: ['現地自治により安定'] }
+  ],
+  capturedCities: [
+    { id: 'cap_1', name: '旧・星灯り前哨', damage: 48, prisoners: 2, underRule: 4, escaped: 3, reclaimed: false }
+  ],
+  // Screen 11: #9 Delegated Roster & Crisis
+  rcTab: 0,
+  selectedOutpost: 'agri',
+  roster: [
+    { id: 'p1', name: 'レン', type: '入植者', skill: '農耕 13', assigned: 'agri', fit: '◎' },
+    { id: 'p2', name: 'サキ', type: '入植者', skill: '医療 11', assigned: 'home', fit: '○' },
+    { id: 'p3', name: 'ゴロウ', type: '入植者', skill: '採掘 14', assigned: 'mine', fit: '◎' },
+    { id: 'p4', name: 'ミナ', type: '入植者', skill: '工芸 12', assigned: 'home', fit: '○' },
+    { id: 'a1', name: 'マッファロー1号', type: '運搬動物', skill: '積載 73kg', assigned: 'agri', fit: '◎' }
+  ],
+  crises: [
+    { id: 'cr1', outpost: '辺境農園（農業）', kind: '冬季補給途絶', severity: '警戒', resolved: false, outcome: '' },
+    { id: 'cr2', outpost: '稜線鉱山（採掘）', kind: '還元群偵察隊接近', severity: '緊急', resolved: false, outcome: '' }
+  ],
+  // Screen 12: #11 Swarm Command
+  swTab: 0, swThreat: 360, swMembrane: 24, swObs: 45, swUnit: 'Glider',
+  // Screen 13: #12 Legacy Archive
+  legTab: 0, legMotto: 'この星に灯を継ぎ、次の世代へ手渡す',
+  legTimeline: [
+    { day: 1, cat: '開拓', title: '第一拠点の設立', body: '創設者3名が星灯りの丘へ降り立ち、最初の灯を掲げた。' },
+    { day: 12, cat: '外交', title: '碑原評議会との通商協定', body: '星墓・第一碑庭と初の二国間通商協定を締結。' }
+  ],
+  // Screen 14: #13 District Hospitality
+  dhTab: 0, dhCulture: 'starmound', dhGuests: ['星墓の記録官（残り7日・5日目に工業部品x3進呈）'],
+  // Screen 15: #14 Campaign Preset & Balance
+  prTab: 0, prPreset: 'StandardSphere', prSwarm: 1.0, prDip: 1.0, prDel: 1.0, prLocalAi: false,
+  // Screen 16..19: #16-#19
+  cpTab: 0, cpRoutes: [{ id: 'R1', dest: '辺境農園（農業）', cargo: '食料', qty: 30, days: 5, on: true, sent: 2 }],
+  tbTab: 0, tbCulture: 'all',
+  waTab: 0, waCulture: 'all', waFavs: ['starmound-4', 'whitecrown-4'],
+  ltTab: 0, ltChapter: 0
+};
+
+const T = (ja, en) => state.lang === 'ja' ? ja : en;
+
+function toggleLang() {
+  state.lang = state.lang === 'ja' ? 'en' : 'ja';
+  document.getElementById('btnToggleLang').textContent = state.lang === 'ja' ? '言語：日本語 (JA)' : 'Lang: English (EN)';
+  render();
+}
+
+function toggleAlerts() {
+  state.showAlerts = !state.showAlerts;
+  document.getElementById('btnToggleAlerts').textContent = '右アラート表示：' + (state.showAlerts ? 'ON' : 'OFF');
+  document.getElementById('alertsDock').style.display = state.showAlerts ? 'flex' : 'none';
+  document.getElementById('stageRow').classList.toggle('no-alerts', !state.showAlerts);
+}
+
+function selectScreen(id) {
+  state.screen = id;
+  state.feedback = '';
+  render();
+}
+
+function setFeedback(msg) {
+  state.feedback = msg;
+  render();
+}
+
+function renderSidebar() {
+  const groups = [
+    { key: 'core_done', label: '① 統合済・ハブ＆交易 (3)' },
+    { key: 'gemini_done', label: '② 統合済・5大専用UI (5)' },
+    { key: 'gemini_next', label: '③ 統合済・新規3大UI (#7〜#9) (3)' },
+    { key: 'gemini_wave3', label: '④ 統合済・4大UI (#11〜#14) (4)' },
+    { key: 'gemini_wave4', label: '⑤ 統合済・最新4大UI (#16〜#19) (4)' },
+    { key: 'wave9', label: '⑥ 統合済・拡張10大UI (#20〜#29) (10)' }
+  ];
+  let html = '';
+  for (const g of groups) {
+    html += `<div class="nav-group-title"><span>${g.label}</span></div>`;
+    for (const s of SCREENS.filter(x => x.group === g.key)) {
+      const badge = s.done
+        ? `<span class="badge-mini badge-done">統合済</span>`
+        : `<span class="badge-mini badge-next">制作中</span>`;
+      html += `
+        <button class="nav-item ${state.screen === s.id ? 'active' : ''}" onclick="selectScreen('${s.id}')">
+          <div class="nav-item-top"><span>${T(s.titleJa, s.titleEn)}</span>${badge}</div>
+          <div class="nav-item-sub">${s.sub}</div>
+        </button>`;
+    }
+  }
+  document.getElementById('sidebar').innerHTML = html;
+}
+
+function renderMeta(scr) {
+  const statusPill = scr.done
+    ? `<span class="pill ok">Steam 1.7.5041 統合・ビルド検証済</span>`
+    : `<span class="pill wip">次回統合プレビュー</span>`;
+  document.getElementById('screenMeta').innerHTML = `
+    <div class="meta-left">
+      ${statusPill}
+      <span class="meta-path">${scr.file}</span>
+    </div>
+    <span class="meta-size">RimWorld Window: ${scr.size}</span>
+  `;
+  document.getElementById('winTitle').innerHTML = `
+    <span>${T(scr.titleJa, scr.titleEn)}</span>
+    ${scr.done ? '' : '<span class="tag gold">次回統合プレビュー</span>'}
+  `;
+  document.getElementById('winSizeBadge').textContent = scr.size;
+}
+
+function render() {
+  renderSidebar();
+  const scr = SCREENS.find(s => s.id === state.screen) || SCREENS[0];
+  renderMeta(scr);
+  const body = document.getElementById('winBody');
+  let html = '';
+  if (state.feedback) {
+    html += `<div class="rw-feedback">▸ ${state.feedback}</div>`;
+  }
+  switch (scr.id) {
+    case 'world_hub': html += viewWorldHub(); break;
+    case 'delegated_hub': html += viewDelegatedHub(); break;
+    case 'treaties_orders': html += viewTreatiesOrders(); break;
+    case 'gene_browser': html += viewGeneBrowser(); break;
+    case 'faction_situation': html += viewFactionSituation(); break;
+    case 'home_world': html += viewHomeWorld(); break;
+    case 'gazette': html += viewGazette(); break;
+    case 'city_tier': html += viewCityTier(); break;
+    case 'intrigue': html += viewIntrigue(); break;
+    case 'occupation': html += viewOccupation(); break;
+    case 'roster_crisis': html += viewRosterCrisis(); break;
+    case 'swarm_cmd': html += viewSwarmCmd(); break;
+    case 'legacy_archive': html += viewLegacyArchive(); break;
+    case 'district_hosp': html += viewDistrictHosp(); break;
+    case 'preset_balance': html += viewPresetBalance(); break;
+    case 'caravan_plan': html += viewCaravanPlan(); break;
+    case 'tech_board': html += viewTechBoard(); break;
+    case 'world_atlas': html += viewWorldAtlas(); break;
+    case 'lira_theater': html += viewLiraTheater(); break;
+    case 'trade_ledger': html += viewTradeLedger(); break;
+    case 'festival_planner': html += viewFestivalPlanner(); break;
+    case 'refugee_center': html += viewRefugeeCenter(); break;
+    case 'apprenticeship': html += viewApprenticeship(); break;
+    case 'nation_office': html += viewNationOffice(); break;
+    case 'medical_triage': html += viewMedicalTriage(); break;
+    case 'facility_upgrade': html += viewFacilityUpgrade(); break;
+    case 'architecture_guide': html += viewArchitectureGuide(); break;
+    case 'orbital_relay': html += viewOrbitalRelay(); break;
+    case 'sphere_achievements': html += viewSphereAchievements(); break;
+  }
+  body.innerHTML = html;
+}
+
+/* ==================== 1. WORLD HUB ==================== */
+function viewWorldHub() {
+  const tabs = [
+    T('六国家・外交', 'Nations'),
+    T('惑星24都市', 'Cities (24)'),
+    T('運用・還元群・各専用UI', 'Operations & Swarm')
+  ];
+  let h = `<div class="rw-tabs">
+    ${tabs.map((t,i) => `<button class="rw-btn ${state.worldTab===i?'active':''}" onclick="state.worldTab=${i};render()">${state.worldTab===i?'['+t+']':t}</button>`).join('')}
+  </div>`;
+
+  if (state.worldTab === 0) {
+    h += `<div class="between">
+      <div>${T('経過日数：24日｜惑星都市：24/24', 'Campaign day: 24 | Planet cities: 24/24')}</div>
+      <div class="row-flex">
+        <button class="rw-btn primary sm" onclick="selectScreen('treaties_orders')">${T('六国家条約・合同評議会', 'Treaties & Grand Council')}</button>
+        <button class="rw-btn cyan sm" onclick="state.treatyTab=1;selectScreen('treaties_orders')">${T('六文化・特注発注端末', 'Cultural Order Terminal')}</button>
+      </div>
+    </div>
+    <div class="rw-scroll">
+      ${CULTURES.map(c => `
+        <div class="rw-card static">
+          <div class="between">
+            <strong style="color:${c.color}">—— ${T(c.ja, c.en)} ——</strong>
+            <span class="tag ${c.rel>=50?'green':c.rel<0?'red':'cyan'}">${c.stance} ｜ ${T('関係値','Rel')}: ${c.rel}</span>
+          </div>
+          <div class="muted">${T('首都','Capital')}: ${c.capital} ｜ ${T('活動都市','Active cities')}: ${c.cities}</div>
+          <div class="row-flex" style="margin-top:6px;">
+            <button class="rw-btn sm" onclick="setFeedback('${c.ja}へ親善使節を派遣しました（関係値 +10）')">${T('親善使節を派遣 (+10)', 'Send Goodwill Envoy (+10)')}</button>
+            <button class="rw-btn sm" onclick="setFeedback('${c.ja}の文化商隊が2日後に到着予定です。')">${T('文化商隊を招致', 'Summon Trade Caravan')}</button>
+            <button class="rw-btn sm" onclick="setFeedback('${c.ja}へ同盟援軍を要請しました。')">${T('同盟援軍を要請 (50+)', 'Call Allied Aid (50+)')}</button>
+          </div>
+        </div>`).join('')}
+    </div>`;
+  } else if (state.worldTab === 1) {
+    h += `<div class="rw-panel"><div class="between">
+      <span>${T('開放中の都市地区：なし（各都市の「地区マップへ入場」で実マップ生成）', 'Open District: None')}</span>
+      <button class="rw-btn sm" onclick="setFeedback('24都市すべての惑星タイル位置を再同期しました（24/24）。')">${T('惑星24都市を再同期', 'Resync 24 Cities')}</button>
+    </div></div>
+    <div class="rw-scroll">
+      ${CULTURES.map((c, idx) => `
+        <div class="rw-card static">
+          <div class="between">
+            <strong>${c.capital}（${c.key}_city_01）</strong>
+            <span class="tag gold">Tier ${4 - (idx%2)} ｜ ${T('首都','Capital')}</span>
+          </div>
+          <div class="muted">${T('支配国家','Owner')}: ${c.ja} ｜ ${T('地区訪問','District visit')}: 可</div>
+          <div class="row-flex" style="margin-top:6px;">
+            <button class="rw-btn sm" onclick="setFeedback('惑星マップを ${c.capital} へフォーカスしました。')">${T('地図で表示','Focus Map')}</button>
+            <button class="rw-btn sm primary" onclick="setFeedback('${c.capital} の都市地区マップを生成・入場しました。')">${T('地区マップへ入場','Enter District Map')}</button>
+            <button class="rw-btn sm" onclick="setFeedback('${c.capital} へ外交使節を派遣しました。')">${T('外交使節を派遣','Envoy Visit')}</button>
+            <button class="rw-btn sm" onclick="setFeedback('${c.capital} で通商協定交渉を開始しました。')">${T('通商協定交渉','Trade Charter')}</button>
+            <button class="rw-btn sm" onclick="setFeedback('${c.capital} で文化祭を開催しました。')">${T('文化祭を開催','Festival')}</button>
+          </div>
+        </div>`).join('')}
+    </div>`;
+  } else {
+    h += `<div class="rw-panel">
+      <div class="section-h">${T('継承圏 専用画面ランチャー（クリックで各UIプレビューへ移動）', 'Dedicated UI Launchers (Click to Open Preview)')}</div>
+      <div class="row-flex">
+        <button class="rw-btn sm" onclick="setFeedback('24都市を惑星へ同期しました。')">${T('惑星24都市を再同期','Resync 24 Planet Cities')}</button>
+        <button class="rw-btn sm cyan" onclick="state.worldModeOnly=!state.worldModeOnly;setFeedback('世界モードを切り替えました')">${state.worldModeOnly?T('世界モード：継承圏中心（ON）','World Mode: Inheritance Focus (ON)'):T('世界モード：バニラ併用（OFF）','World Mode: Vanilla Mixed (OFF)')}</button>
+        <button class="rw-btn sm" onclick="setFeedback('10大外交イベント（3択レター）を発行しました。')">${T('10大外交イベント（3択）','Diplomacy Event (3-Choice)')}</button>
+      </div>
+      <div class="row-flex">
+        <button class="rw-btn sm" onclick="setFeedback('文化依頼ボード（12件）は実装済みです。')">${T('文化依頼ボード（12件）','Cultural Quests (12)')}</button>
+        <button class="rw-btn sm" onclick="setFeedback('リラの年代記を開きました。')">${T('リラの年代記','Lira\'s Chronicle')}</button>
+        <button class="rw-btn sm" onclick="setFeedback('《リラ》固有イベントを発火しました。')">${T('《リラ》固有イベント発生','Trigger Lira Event')}</button>
+        <button class="rw-btn sm danger" onclick="setFeedback('都市防衛・救援作戦ウィンドウ：星墓・北冠砦が包囲中！')">${T('都市防衛・救援作戦（警報1件）','City Defense (1 ALERT)')}</button>
+      </div>
+      <div class="row-flex">
+        <button class="rw-btn sm primary" onclick="selectScreen('treaties_orders')">${T('六国家条約＆合同評議会（4/18）','Six-Nation Treaties (4/18)')}</button>
+        <button class="rw-btn sm primary" onclick="state.treatyTab=1;selectScreen('treaties_orders')">${T('六文化・特注装備発注端末（36品）','Cultural Order Terminal (36)')}</button>
+        <button class="rw-btn sm good" onclick="selectScreen('gene_browser')">${T('300遺伝子ブラウザ','300-Gene Browser')}</button>
+      </div>
+      <div class="row-flex">
+        <button class="rw-btn sm good" onclick="selectScreen('faction_situation')">${T('六国家情勢＆6x6外交','Faction Situation & 6x6')}</button>
+        <button class="rw-btn sm good" onclick="selectScreen('home_world')">${T('《この星の家》儀式','Home on This World')}</button>
+        <button class="rw-btn sm good" onclick="selectScreen('gazette')">${T('継承圏報知（新聞）','Sphere Gazette')}</button>
+        <button class="rw-btn sm good" onclick="selectScreen('city_tier')">${T('自都市L1〜L4＆専門化','Player City L1-L4')}</button>
+      </div>
+      <div class="row-flex" style="margin-top:4px; padding-top:6px; border-top:1px dashed var(--border-inner);">
+        <span class="tag green">新規統合済（実機検証OK）：</span>
+        <button class="rw-btn sm good" onclick="selectScreen('intrigue')">#7 秘密工作・裏切り調査局</button>
+        <button class="rw-btn sm good" onclick="selectScreen('occupation')">#8 占領統治＆退避・奪還台帳</button>
+        <button class="rw-btn sm good" onclick="selectScreen('swarm_cmd')">#11 還元群司令部</button>
+        <button class="rw-btn sm good" onclick="selectScreen('legacy_archive')">#12 開拓世代記</button>
+        <button class="rw-btn sm good" onclick="selectScreen('district_hosp')">#13 都市交流・客員</button>
+        <button class="rw-btn sm cyan" onclick="selectScreen('preset_balance')">#14 世界プリセット＆DLC</button>
+        <button class="rw-btn sm good" onclick="selectScreen('tech_board')">#17 技術＆60品傑作図鑑</button>
+        <button class="rw-btn sm good" onclick="selectScreen('world_atlas')">#18 24都市アトラス</button>
+        <button class="rw-btn sm good" onclick="selectScreen('lira_theater')">#19 リラ物語シアター</button>
+      </div>
+    </div>
+    <div class="rw-panel">
+      <div class="section-h">${T('還元群ステータス＆有効DLC', 'Reduction Swarm Status & Active DLC')}</div>
+      <div><strong>${T('還元群の段階：','Swarm phase: ')}</strong>第2段階：辺境偵察期 ｜ <span class="tag orange">${T('警戒度：警戒','Warning: Alert')}</span> ｜ 脅威値：42</div>
+      <div class="muted">${T('備えのおすすめ：星墓・鉄樹との相互防衛条約を結び、辺境都市の防衛物資を確保してください。','Recommended prep: Sign mutual defense pacts and stockpile relief supplies.')}</div>
+      <div class="row-flex" style="margin-top:4px;">
+        <span class="tag green">Royalty</span><span class="tag green">Ideology</span><span class="tag green">Biotech</span><span class="tag green">Odyssey</span>
+      </div>
+    </div>`;
+  }
+  return h;
+}
+
+/* ==================== 2. DELEGATED HUB ==================== */
+function viewDelegatedHub() {
+  const specs = ['農業（穀物・保存食）', '採掘（スチール・プラスチール）', '鍛造（コンポーネント）', '交易（シルバー配当）', '医薬（薬草・工業医薬品）'];
+  const tabs = [T('運用モード・警告','Operations & Alerts'), T('救援条件チェック','Rescue Checklist'), T('証跡・安全確認','Witness Safety')];
+  return `
+    <div class="rw-tabs">
+      ${tabs.map((t,i)=>`<button class="rw-btn ${state.delTab===i?'active':''}" onclick="state.delTab=${i};render()">${state.delTab===i?'['+t+']':t}</button>`).join('')}
+    </div>
+    <div class="rw-panel">
+      <div class="row-flex">
+        <button class="rw-btn sm" onclick="setFeedback('直接プレイ中のホームマップを登録しました。')">直接マップ登録</button>
+        <button class="rw-btn sm" onclick="setFeedback('新しい委任拠点「北峰鉱区」を設立しました。')">委任拠点を新設</button>
+        <button class="rw-btn sm primary" onclick="state.delSpecialtyIdx=(state.delSpecialtyIdx+1)%5;setFeedback('専門を切り替えました：'+['農業','採掘','鍛造','交易','医薬'][state.delSpecialtyIdx])">委任拠点の専門を切替</button>
+        <button class="rw-btn sm cyan" onclick="state.delFoodSent+=10;setFeedback('本拠地の実食料 -10 を委任拠点へ空輸しました。')">ホーム食料を補給発送 (-10)</button>
+        <button class="rw-btn sm good" onclick="state.delPodsCollected++;setFeedback('委任拠点からの定期産出ポッドを受領しました！')">定期産出便を受領（ポッド）</button>
+        <button class="rw-btn sm" style="border-color:var(--accent-gold);" onclick="selectScreen('roster_crisis')">★ #9 名簿＆危機3択へ</button>
+      </div>
+      <div class="muted">現在の第1委任拠点専門：<strong>${specs[state.delSpecialtyIdx]}</strong> ｜ 累計補給食料：${state.delFoodSent} ｜ 受領済ポッド：${state.delPodsCollected}回</div>
+    </div>
+    <div class="rw-panel" style="flex:1;">
+      ${state.delTab===0 ? `
+        <div class="section-h">拠点ステータス一覧</div>
+        <div class="rw-card static">
+          <div class="between"><strong>本拠地：星灯りの共栄都</strong><span class="tag green">直接操作マップ</span></div>
+          <div class="muted">実物の供給元：本拠地倉庫（食料 18.4日分 / シルバー ${state.silver}）</div>
+        </div>
+        <div class="rw-card static">
+          <div class="between"><strong>第1委任拠点：辺境農園</strong><span class="tag cyan">委任運用中（${specs[state.delSpecialtyIdx].split('（')[0]}）</span></div>
+          <div class="muted">住民 2名・マッファロー 1頭 ｜ 備蓄食料 11.2日分 ｜ 次回産出ポッドまで 2.4日</div>
+        </div>` : state.delTab===1 ? `
+        <div class="section-h">救援キャラバン出動条件チェックリスト</div>
+        <div class="rw-card static"><span class="tag green">合格</span> 医薬品 4個以上の実在庫を本拠地に確保</div>
+        <div class="rw-card static"><span class="tag green">合格</span> 帰還用の携帯保存食 12食以上</div>
+        <div class="rw-card static"><span class="tag orange">要確認</span> 運搬動物の積載余裕（現在 82% 使用）</div>` : `
+        <div class="section-h">セーブ整合・証跡退役（Witness Retirement）安全監視</div>
+        <div class="rw-card static">有効証跡：4 ｜ 確定待ち：0 ｜ 廃棄確認済：12 ｜ 未解決：0 → <span class="tag green">新規バッチ準備可能</span></div>`}
+    </div>`;
+}
+
+/* ==================== 3. TREATIES & ORDERS ==================== */
+function viewTreatiesOrders() {
+  const kinds = [
+    { id: 'trade', label: '通商協定（配当＆良品）', req: 20 },
+    { id: 'culture', label: '文化交流協定', req: 35 },
+    { id: 'defense', label: '相互防衛条約', req: 55 }
+  ];
+  const signedCount = Object.values(state.treaties).filter(Boolean).length;
+  const items = [
+    { culture: '星墓', name: '星墓の静寂外套', cat: '防具', price: 240, qual: '良品（条約特典）' },
+    { culture: '鉄樹', name: '鉄樹の長柄槍', cat: '武器', price: 310, qual: '標準' },
+    { culture: '炉',   name: '炉心の精密作業服', cat: '防具', price: 275, qual: '標準' },
+    { culture: '白冠', name: '白冠の聖癒薬箱', cat: '特産品', price: 190, qual: '良品（条約特典）' },
+    { culture: '潮環', name: '潮環の水圧噴射銃', cat: '武器', price: 420, qual: '標準' },
+    { culture: '空標', name: '空標の風翼クローク', cat: '防具', price: 295, qual: '標準' }
+  ];
+  return `
+    <div class="rw-tabs">
+      <button class="rw-btn ${state.treatyTab===0?'active':''}" onclick="state.treatyTab=0;render()">六国家条約（${signedCount}/18）＆合同評議会</button>
+      <button class="rw-btn ${state.treatyTab===1?'active':''}" onclick="state.treatyTab=1;render()">六文化・特注発注端末（全36品｜所持銀 ${state.silver}）</button>
+    </div>
+    ${state.treatyTab===0 ? `
+      <div class="between rw-panel">
+        <div><strong>10日ごと通商配当：</strong>受領可能 <span class="tag gold">+420 シルバー（500分割ドロップ安全）</span></div>
+        <div class="row-flex">
+          <button class="rw-btn primary sm" onclick="state.silver+=420;setFeedback('通商配当 +420 シルバーを本拠地へドロップポッド投下しました！')">配当を受領 (+420 銀)</button>
+          <button class="rw-btn cyan sm" onclick="setFeedback('六国合同評議会を招集：『大陸交易振興布告』を採択しました（15日間有効）！')">六国評議会を招集</button>
+        </div>
+      </div>
+      <div class="rw-scroll">
+        <table class="rw-table">
+          <thead><tr><th>国家</th><th>友好度</th>${kinds.map(k=>`<th>${k.label}</th>`).join('')}</tr></thead>
+          <tbody>
+            ${CULTURES.map(c=>`
+              <tr>
+                <td class="left"><strong style="color:${c.color}">${c.ja}</strong></td>
+                <td>${c.rel}</td>
+                ${kinds.map(k=>{
+                  const key = c.key+':'+k.id;
+                  const on = !!state.treaties[key];
+                  return `<td><button class="rw-btn sm ${on?'good':''}" onclick="state.treaties['${key}']=!state.treaties['${key}'];setFeedback('${c.ja}の${k.label}を'+(state.treaties['${key}']?'締結':'解除')+'しました')">${on?'締結済 ✓':'締結する'}</button></td>`;
+                }).join('')}
+              </tr>`).join('')}
+          </tbody>
+        </table>
+      </div>` : `
+      <div class="between rw-panel">
+        <div><strong>本拠地シルバー残高：</strong><span class="tag gold">${state.silver} 銀</span> ｜ 裁定無限増殖防止済（1.25×基準・最大25%割引）</div>
+        <div class="muted">累計発注：${state.ordersPlaced}回</div>
+      </div>
+      <div class="rw-scroll">
+        ${items.map(it=>`
+          <div class="rw-card static between">
+            <div>
+              <strong>[${it.culture}] ${it.name}</strong> <span class="tag">${it.cat}</span> <span class="tag cyan">${it.qual}</span>
+              <div class="muted">本拠地の実シルバーを消費してドロップポッドで即時配送</div>
+            </div>
+            <button class="rw-btn sm primary" ${state.silver<it.price?'disabled':''} onclick="state.silver-=${it.price};state.ordersPlaced++;setFeedback('${it.name} を発注し、ドロップポッドで配送しました（-${it.price} 銀）')">発注（${it.price} 銀）</button>
+          </div>`).join('')}
+      </div>`}`;
+}
+
+/* ==================== 4. 300-GENE BROWSER ==================== */
+function viewGeneBrowser() {
+  const filtered = GENES_SAMPLE.filter(g =>
+    (state.geneCulture === 'all' || g.culture === state.geneCulture) &&
+    (!state.geneSearch || (g.ja + g.en + g.domain).toLowerCase().includes(state.geneSearch.toLowerCase()))
+  );
+  const selectedObjs = GENES_SAMPLE.filter(g => state.benchGenes.includes(g.id));
+  const totalMet = selectedObjs.reduce((s,g) => s + g.met, 0);
+  const exclCounts = {};
+  selectedObjs.forEach(g => { if (g.excl) exclCounts[g.excl] = (exclCounts[g.excl]||0)+1; });
+  const collisions = Object.keys(exclCounts).filter(k => exclCounts[k] > 1);
+
+  return `
+    <div class="row-flex">
+      <button class="rw-btn sm ${state.geneCulture==='all'?'active':''}" onclick="state.geneCulture='all';render()">全文化 (300)</button>
+      ${CULTURES.map(c=>`<button class="rw-btn sm ${state.geneCulture===c.key?'active':''}" onclick="state.geneCulture='${c.key}';render()">${c.ja}</button>`).join('')}
+      <input class="rw-input" placeholder="遺伝子名・領域で検索..." value="${state.geneSearch}" oninput="state.geneSearch=this.value;render()" style="margin-left:auto; width:200px;" />
+    </div>
+    <div class="rw-grid-2">
+      <div class="rw-panel">
+        <div class="section-h"><span>遺伝子カタログ（実機は300件仮想スクロール）</span><span class="tag cyan">Biotech 照合済</span></div>
+        <div class="rw-scroll">
+          ${filtered.map(g => {
+            const inBench = state.benchGenes.includes(g.id);
+            return `
+              <div class="rw-card ${inBench?'selected':''}" onclick="toggleBenchGene('${g.id}')">
+                <div class="between">
+                  <strong>${T(g.ja, g.en)}</strong>
+                  <div class="row-flex">
+                    <span class="tag ${g.owned?'green':'orange'}">${g.owned?'所持済':'未所持'}</span>
+                    <span class="tag ${g.met>=0?'green':'orange'}">代謝 ${g.met>=0?'+'+g.met:g.met}</span>
+                  </div>
+                </div>
+                <div style="color:var(--accent-green); font-size:11.5px;">＋ 強み：${g.strength}</div>
+                <div style="color:var(--accent-orange); font-size:11.5px;">－ 代償：${g.tradeoff}</div>
+              </div>`;
+          }).join('')}
+        </div>
+      </div>
+      <div class="rw-panel">
+        <div class="section-h"><span>ゼノタイプ試作台（16種プリセット対応）</span><span class="tag ${totalMet>=-2?'green':'red'}">合計代謝：${totalMet>=0?'+'+totalMet:totalMet}</span></div>
+        <div class="row-flex">
+          <button class="rw-btn sm" onclick="state.benchGenes=['INH_Gene_Starmound_NightSight','INH_Gene_Starmound_ArchiveMind','INH_Gene_Common_MildAppetite'];setFeedback('プリセット『星墓の記録守』を読み込みました')">プリセット：星墓の記録守</button>
+          <button class="rw-btn sm" onclick="state.benchGenes=['INH_Gene_Forge_HeatTolerance','INH_Gene_Irontree_BarkSkin','INH_Gene_Common_MildAppetite'];setFeedback('プリセット『鉄炉の工匠』を読み込みました')">プリセット：鉄炉の工匠</button>
+          <button class="rw-btn sm" onclick="state.benchGenes=[];render()">クリア</button>
+        </div>
+        ${collisions.length > 0 ? `<div class="rw-feedback" style="border-color:var(--accent-red); color:#ffd6d6;">⚠ 排他タグ衝突を検出：${collisions.join(', ')}</div>` : `<div class="tag green">✓ 排他タグ衝突なし・前提遺伝子チェックOK</div>`}
+        <div class="rw-scroll" style="max-height:290px;">
+          ${selectedObjs.length === 0 ? '<div class="muted">左の遺伝子をクリックすると試作台に追加されます。</div>' :
+            selectedObjs.map(g=>`
+              <div class="rw-card between" onclick="toggleBenchGene('${g.id}')">
+                <span><strong>${g.ja}</strong> <span class="muted">(${g.domain})</span></span>
+                <span class="tag">代謝 ${g.met>=0?'+'+g.met:g.met} ｜ ×外す</span>
+              </div>`).join('')}
+        </div>
+        <div class="muted">※ 実機ではコロニー内のジーンパック・遺伝子バンク・入植者所持遺伝子を自動スキャンし、Biotech 非導入時は安全案内を表示します。</div>
+      </div>
+    </div>`;
+}
+function toggleBenchGene(id) {
+  const i = state.benchGenes.indexOf(id);
+  if (i >= 0) state.benchGenes.splice(i, 1); else state.benchGenes.push(id);
+  render();
+}
+
+/* ==================== 5. FACTION SITUATION & 6x6 ==================== */
+function viewFactionSituation() {
+  const sel = CULTURES.find(c => c.key === state.selectedFaction) || CULTURES[0];
+  const pillars = [
+    { name: '人口規模', val: 72, range: '66〜78' },
+    { name: '都市発展', val: 81, range: '76〜85' },
+    { name: '経済・交易', val: 76, range: '70〜82' },
+    { name: '軍事・防衛', val: 64, range: '55〜72' },
+    { name: '技術・学術', val: 88, range: '82〜92' },
+    { name: '国内安定度', val: 79, range: '74〜84' }
+  ];
+  const matrixRel = (a, b) => a===b ? '—' : ((a+b)%5===0 ? '敵対' : (a+b)%3===0 ? '同盟' : (a+b)%2===0 ? '友好' : '中立');
+
+  return `
+    <div class="between">
+      <div class="rw-tabs" style="border:none; padding:0; flex:1;">
+        <button class="rw-btn ${state.facTab===0?'active':''}" onclick="state.facTab=0;render()">六国国力比較（6大柱）</button>
+        <button class="rw-btn ${state.facTab===1?'active':''}" onclick="state.facTab=1;render()">6×6 外交マトリクス</button>
+        <button class="rw-btn ${state.facTab===2?'active':''}" onclick="state.facTab=2;render()">戦線・前線状況</button>
+      </div>
+      <button class="rw-btn sm ${state.fullDisclosure?'primary':''}" onclick="state.fullDisclosure=!state.fullDisclosure;render()">${state.fullDisclosure?'完全開示モード：ON':'推定レンジ表示（諜報精度反映）'}</button>
+    </div>
+    ${state.facTab===0 ? `
+      <div class="rw-grid-2">
+        <div class="rw-panel">
+          <div class="section-h">六国家一覧</div>
+          ${CULTURES.map(c=>`
+            <div class="rw-card ${c.key===sel.key?'selected':''}" onclick="state.selectedFaction='${c.key}';render()">
+              <div class="between"><strong style="color:${c.color}">${c.ja}</strong><span class="tag">諜報精度 ${c.intel}%</span></div>
+              <div class="muted">総合推定：${state.fullDisclosure ? Math.round((c.power[0]+c.power[1])/2) + ' (確定値)' : c.power[0] + '〜' + c.power[1]}</div>
+            </div>`).join('')}
+        </div>
+        <div class="rw-panel">
+          <div class="section-h"><span style="color:${sel.color}">${sel.ja} — 6大柱プロファイル</span><span class="tag cyan">首都：${sel.capital}</span></div>
+          ${pillars.map(p=>`
+            <div>
+              <div class="between"><span>${p.name}</span><strong>${state.fullDisclosure ? p.val + ' / 100' : '推定 ' + p.range}</strong></div>
+              <div class="bar-track"><div class="bar-fill cyan" style="width:${p.val}%"></div></div>
+            </div>`).join('')}
+          <div class="muted" style="margin-top:8px;">※ 諜報精度が低い国家は幅広の推定レンジで表示され、使節派遣や友好向上で精度が上がります。</div>
+        </div>
+      </div>` : state.facTab===1 ? `
+      <div class="rw-panel">
+        <div class="section-h">六国家 6×6 外交関係マトリクス（War ではなく Hostile / Truce 準拠）</div>
+        <table class="rw-table">
+          <thead><tr><th>国家 ＼ 相手</th>${CULTURES.map(c=>`<th style="color:${c.color}">${c.ja}</th>`).join('')}</tr></thead>
+          <tbody>
+            ${CULTURES.map((a,i)=>`<tr><th style="color:${a.color}">${a.ja}</th>${CULTURES.map((b,j)=>{
+              const r = matrixRel(i,j);
+              const cls = r==='同盟'?'green':r==='敵対'?'red':r==='友好'?'cyan':'';
+              return `<td>${r==='—'?'—':`<span class="tag ${cls}">${r}</span>`}</td>`;
+            }).join('')}</tr>`).join('')}
+          </tbody>
+        </table>
+      </div>` : `
+      <div class="rw-panel">
+        <div class="section-h">現在の前線・緊張地帯</div>
+        <div class="rw-card static"><span class="tag red">包囲戦</span> 星墓・北冠砦 ← 還元群先遣隊（防衛ゲージ 68%）</div>
+        <div class="rw-card static"><span class="tag orange">国境緊張</span> 炉 ⇔ 空標 国境鉱脈（停戦監視中）</div>
+      </div>`}`;
+}
+
+/* ==================== 6. HOME ON THIS WORLD ==================== */
+function viewHomeWorld() {
+  const stages = ['第1段階：定着', '第2段階：共助', '第3段階：文化結節', '第4段階：継承の誓い', '第5段階：《この星の家》'];
+  const charters = [
+    { id: 'mutual_aid', title: '相互扶助条項', desc: '飢饉・包囲時に六国市民の避難を無条件で受け入れる。' },
+    { id: 'open_archive', title: '開かれた記録条項', desc: '星墓と白冠の記録を次世代へ無償公開する。' },
+    { id: 'peaceful_craft', title: '平和工芸条項', desc: '兵器よりも生活・医療・建築技術を優先する。' },
+    { id: 'green_roots', title: '鉄樹共生条項', desc: '土地と森林を枯渇させない循環農林を守る。' },
+    { id: 'sea_bridge', title: '潮環航路条項', desc: '全文化の商船に開かれた自由港を維持する。' },
+    { id: 'sky_watch', title: '空標見張り条項', desc: '還元群の兆候を全大陸へ即時共有する。' }
+  ];
+  return `
+    <div class="rw-panel">
+      <div class="section-h">設計書 第5章《この星の家》到達ロードマップ（現在：第4段階 / 5）</div>
+      <div class="row-flex">
+        ${stages.map((s,i)=>`<span class="tag ${i<4?'green':state.ceremonyHeld?'gold':''}">${i<4?'✓ ':''}${s}</span>`).join(' → ')}
+      </div>
+    </div>
+    <div class="rw-grid-equal">
+      <div class="rw-panel">
+        <div class="section-h">共同体の命名 ＆ 憲章条項（6条項から3つ選択：${state.selectedCharters.length}/3）</div>
+        <div class="row-flex">
+          <label>共同体名：</label>
+          <input class="rw-input" value="${state.communityName}" oninput="state.communityName=this.value" style="flex:1;" />
+        </div>
+        <div class="rw-scroll" style="max-height:310px;">
+          ${charters.map(ch => {
+            const on = state.selectedCharters.includes(ch.id);
+            return `
+              <div class="rw-card ${on?'selected':''}" onclick="toggleCharter('${ch.id}')">
+                <div class="between"><strong>${on?'☑':'☐'} ${ch.title}</strong>${on?'<span class="tag gold">採択</span>':''}</div>
+                <div class="muted">${ch.desc}</div>
+              </div>`;
+          }).join('')}
+        </div>
+      </div>
+      <div class="rw-panel">
+        <div class="section-h">記念碑プレビュー ＆ 式典挙行</div>
+        <div class="rw-card static" style="border-color:var(--accent-gold); background:#1d2129; padding:14px;">
+          <div style="text-align:center; color:var(--accent-gold); font-weight:700; font-size:15px;">✦ 記念碑：『${state.communityName}』 ✦</div>
+          <div class="muted" style="text-align:center; margin:6px 0 10px;">「宇宙へ帰るためではなく、この星で暮らし続けるための誓い」</div>
+          ${state.selectedCharters.map(id=>{
+            const c = charters.find(x=>x.id===id);
+            return c ? `<div style="margin:4px 0;">・<strong>${c.title}</strong>：${c.desc}</div>` : '';
+          }).join('')}
+        </div>
+        <button class="rw-btn primary" ${state.selectedCharters.length!==3?'disabled':''} onclick="state.ceremonyHeld=true;setFeedback('《この星の家》記念式典を挙行し、記念レターと記念碑を永続記録しました！')">
+          ${state.ceremonyHeld ? '✓ 式典挙行済（記念碑を再閲覧）' : '《この星の家》式典を挙行する（3条項選択で解放）'}
+        </button>
+      </div>
+    </div>`;
+}
+function toggleCharter(id) {
+  const i = state.selectedCharters.indexOf(id);
+  if (i >= 0) state.selectedCharters.splice(i, 1);
+  else if (state.selectedCharters.length < 3) state.selectedCharters.push(id);
+  render();
+}
+
+/* ==================== 7. SPHERE GAZETTE ==================== */
+function viewGazette() {
+  const issues = [
+    { no: 4, day: 20, headline: '星墓・白冠が通商協定を拡大、北冠砦の防備強化へ', sub: '六国評議会が辺境救援物資の優先輸送を可決', lira: '「誰かが守った灯は、遠くの街の夜も少しだけ明るくするのです。」' },
+    { no: 3, day: 15, headline: '炉の鉄都で新型発電炉が稼働、コンポーネント市況安定', sub: '潮環の定期商船が今期初の医療資材を陸揚げ', lira: '「鉄の音が響く日は、まだこの星に明日がある証拠ですね。」' },
+    { no: 2, day: 10, headline: '空標の観測塔が辺境で還元群の微弱反応を捕捉', sub: '鉄樹の林冠守備隊が警戒態勢へ移行', lira: '「慌てる必要はありません。けれど、備えの縄は今のうちに結び直しておきましょう。」' }
+  ];
+  const cur = issues.find(x => x.no === state.gazetteIssue) || issues[0];
+  return `
+    <div class="between">
+      <div class="row-flex">
+        <span>バックナンバー（最大24号保存）：</span>
+        ${issues.map(is=>`<button class="rw-btn sm ${state.gazetteIssue===is.no?'active':''}" onclick="state.gazetteIssue=${is.no};render()">第${is.no}号（${is.day}日目）</button>`).join('')}
+      </div>
+      <button class="rw-btn sm primary" onclick="setFeedback('最新の5日記事を編纂し、第5号を発行しました！')">最新号を発行</button>
+    </div>
+    <div class="gazette-paper">
+      <div class="gazette-mast">
+        <h2>継 承 圏 報 知</h2>
+        <div style="font-size:11.5px;">第 ${cur.no} 号 ｜ 継承暦 ${cur.day} 日目発行 ｜ 六国公認・中立報道紙</div>
+      </div>
+      <div class="gazette-cols">
+        <div class="gazette-lead">
+          <h3 style="margin:0 0 6px; font-size:18px; line-height:1.35;">${cur.headline}</h3>
+          <div style="font-size:12.5px; font-weight:700; margin-bottom:8px; color:#4f3e2b;">${cur.sub}</div>
+          <p style="margin:0 0 8px; font-size:12.5px;">継承圏全域の24都市を結ぶ定期連絡網の報告によれば、今期は通商と防衛の両面で六国家間の連携が進んだ。特にプレイヤー拠点との実物交易が軌道に乗り、特注装備の流通量が前期比で大きく伸びている。</p>
+          <p style="margin:0; font-size:12.5px;">一方で辺境では還元群の散発的な兆候も観測されており、評議会は各都市へ備蓄と避難経路の確認を呼びかけている。</p>
+        </div>
+        <div>
+          <div style="font-weight:700; border-bottom:1px solid #7e6e58; padding-bottom:3px; margin-bottom:6px;">六国短信 ＆ 市況</div>
+          <div style="font-size:12px; line-height:1.65;">
+            ・<strong>星墓</strong>：記録庫の一般閲覧日を開催。<br>
+            ・<strong>鉄樹</strong>：春季の鉄樹材出荷が順調。<br>
+            ・<strong>白冠</strong>：移動診療団が辺境へ出発。<br>
+            ・<strong>市況</strong>：スチール 安定 ／ 医薬品 やや高値
+          </div>
+          <div class="gazette-box">
+            <div style="font-weight:700; font-size:11.5px;">《リラ・継ぎ手》の余白手記</div>
+            <div style="font-size:12px; font-style:italic; margin-top:4px;">${cur.lira}</div>
+          </div>
+        </div>
+      </div>
+    </div>`;
+}
+
+/* ==================== 8. PLAYER CITY TIER ==================== */
+function viewCityTier() {
+  const specs = [
+    { id: 'trade_hub', name: '交易ハブ', bonus: '来訪商隊の頻度UP・通商発注の割引枠拡大' },
+    { id: 'academy', name: '学術・研究都市', bonus: '協働技術交流の進行ボーナス・研究速度向上' },
+    { id: 'sanctuary', name: '医療・避難聖域', bonus: '避難民受け入れ時の友好ボーナス・医療回復向上' },
+    { id: 'artisan', name: '文化工芸工房', bonus: '6文化装備の品質向上・文化祭の評価上昇' }
+  ];
+  return `
+    <div class="rw-panel">
+      <div class="between">
+        <div>
+          <strong style="font-size:15px;">星灯りの共栄都 — 現在ランク：<span class="tag gold">L3 地域中核都市</span></strong>
+          <span class="tag ${state.isCapital?'green':''}" style="margin-left:6px;">${state.isCapital?'★ プレイヤー首都指定中':'通常都市'}</span>
+        </div>
+        <button class="rw-btn sm primary" onclick="state.isCapital=!state.isCapital;setFeedback(state.isCapital?'この拠点をプレイヤー首都に指定しました。':'首都指定を解除しました。')">首都指定を切替</button>
+      </div>
+      <div class="muted">ヒステリシス保護：L3 維持下限は人口 7名（昇格条件 9名より緩やか）のため、一時的な増減で乱高下しません。</div>
+    </div>
+    <div class="rw-grid-equal">
+      <div class="rw-panel">
+        <div class="section-h">L4 大継承都市 への昇格チェックリスト</div>
+        <div><div class="between"><span>入植者数（現在 11 / 必要 14）</span><span>79%</span></div><div class="bar-track"><div class="bar-fill gold" style="width:79%"></div></div></div>
+        <div><div class="between"><span>都市資産価値（現在 210,000 / 必要 250,000）</span><span>84%</span></div><div class="bar-track"><div class="bar-fill cyan" style="width:84%"></div></div></div>
+        <div><div class="between"><span>友好国家数（現在 3 / 必要 3）</span><span class="tag green">達成</span></div><div class="bar-track"><div class="bar-fill green" style="width:100%"></div></div></div>
+        <div><div class="between"><span>病院・迎賓・防衛設備（達成 3/3）</span><span class="tag green">達成</span></div><div class="bar-track"><div class="bar-fill green" style="width:100%"></div></div></div>
+      </div>
+      <div class="rw-panel">
+        <div class="section-h">平和的 4 大特化（いずれか1つ選択）</div>
+        ${specs.map(sp=>`
+          <div class="rw-card ${state.citySpec===sp.id?'selected':''}" onclick="state.citySpec='${sp.id}';setFeedback('都市特化を「${sp.name}」へ切り替えました。')">
+            <div class="between"><strong>${sp.name}</strong>${state.citySpec===sp.id?'<span class="tag gold">選択中</span>':''}</div>
+            <div class="muted">${sp.bonus}</div>
+          </div>`).join('')}
+      </div>
+    </div>`;
+}
+
+/* ==================== 9. #7 INTRIGUE & BETRAYAL ==================== */
+function viewIntrigue() {
+  const sel = state.intrigueCases.find(c => c.id === state.selectedCaseId) || state.intrigueCases[0];
+  return `
+    <div class="between rw-panel">
+      <div><strong>秘密工作・裏切り調査局</strong> ｜ 調査数: ${state.intrigueStats.investigated} ｜ 冤罪訂正: ${state.intrigueStats.falseCleared} ｜ 裏切り摘発: ${state.intrigueStats.exposed}</div>
+      <button class="rw-btn sm primary" onclick="addSampleIntrigue()">新たな国境兆候を偵察する</button>
+    </div>
+    <div class="rw-grid-2">
+      <div class="rw-panel">
+        <div class="section-h">進行中の疑惑ケース（最大3件）</div>
+        <div class="rw-scroll">
+          ${state.intrigueCases.map(c => {
+            const badge = c.status==='Suspected' ? `<span class="tag gold">疑惑中</span>`
+              : c.status==='Resolved' ? `<span class="tag">解決済</span>`
+              : c.truthIsBetrayal ? `<span class="tag red">調査済：事実</span>` : `<span class="tag cyan">調査済：誤情報</span>`;
+            return `
+              <div class="rw-card ${sel && sel.id===c.id?'selected':''}" onclick="state.selectedCaseId='${c.id}';render()">
+                <div class="between"><strong>${c.nation}：${c.kind}</strong>${badge}</div>
+                <div class="muted">${c.clue.slice(0,44)}…</div>
+              </div>`;
+          }).join('')}
+        </div>
+      </div>
+      <div class="rw-panel">
+        ${sel ? `
+          <div class="section-h"><span>詳細調査カード：${sel.nation} — ${sel.kind}</span><span class="tag">${sel.status}</span></div>
+          <div class="rw-card static">
+            <div><strong>観測された兆候：</strong>${sel.clue}</div>
+            <div class="muted" style="margin-top:6px;">${sel.note}</div>
+          </div>
+          ${sel.status === 'Suspected' ? `
+            <div class="cost-preview">
+              <strong>調査前の注意：</strong>疑惑だけでは戦争になりません。調査して「事実」か「誤情報（約35%）」かを確認してください。
+            </div>
+            <div class="row-flex">
+              <button class="rw-btn sm" onclick="investigateCase('${sel.id}', false)">使節調査（無料・相手友好 -2）</button>
+              <button class="rw-btn sm cyan" onclick="investigateCase('${sel.id}', true)">専門調査網（80 銀消費・摩擦なし）</button>
+            </div>` : sel.status === 'Investigated' && !sel.truthIsBetrayal ? `
+            <div class="cost-preview" style="border-color:var(--accent-cyan);">
+              <strong>調査結果：誤情報（冤罪）と判明！</strong><br>
+              誤報を正式に訂正・謝罪すると、相手国との信頼が回復します（対象国友好 <strong>+8</strong>）。
+            </div>
+            <button class="rw-btn good" onclick="resolveCase('${sel.id}', '誤報を訂正して謝罪（対象国友好 +8）', false)">誤報を訂正して謝罪・関係改善 (+8)</button>` : sel.status === 'Investigated' && sel.truthIsBetrayal ? `
+            <div class="cost-preview" style="border-color:var(--accent-red);">
+              <strong>調査結果：裏切り事実が確定！ 3択から対処を選択（選択前の代償プレビュー）</strong>
+            </div>
+            <div class="rw-card" onclick="resolveCase('${sel.id}', '案A：正式抗議と再交渉（対象国-8 / 第三国+3 / 賠償スチール45）', true)">
+              <strong>案A：正式抗議と再交渉</strong> <span class="tag gold">穏健</span>
+              <div class="muted">予想影響：対象国 -8 ／ 第三国信頼 +3 ／ 賠償スチール 45 ドロップ</div>
+            </div>
+            <div class="rw-card" onclick="resolveCase('${sel.id}', '案B：公開糾弾と厳格制裁（対象国-18 / 全第三国+6 / 賠償銀180）', true)">
+              <strong>案B：公開糾弾と厳格制裁</strong> <span class="tag red">強硬</span>
+              <div class="muted">予想影響：対象国 -18 ／ 全第三国友好 +6 ／ 賠償シルバー 180 ドロップ</div>
+            </div>
+            <div class="rw-card" onclick="resolveCase('${sel.id}', '案C：水面下で黙認し裏補償を得る（対象国+4 / 銀240 / 信用ログ記録）', true)">
+              <strong>案C：水面下で黙認し裏補償を得る</strong> <span class="tag purple">実利</span>
+              <div class="muted">予想影響：対象国 +4 ／ 賠償シルバー 240 ドロップ ／ 自国信用ログに記録</div>
+            </div>` : `<div class="tag green">✓ この案件は解決・履歴記録済みです。</div>`}
+        ` : ''}
+      </div>
+    </div>`;
+}
+function investigateCase(id, paid) {
+  const c = state.intrigueCases.find(x => x.id === id);
+  if (!c) return;
+  c.status = 'Investigated';
+  state.intrigueStats.investigated++;
+  c.note = c.truthIsBetrayal
+    ? '調査完了：秘密工作の確証（暗号電文）を入手。裏切りが事実と確定しました。'
+    : '調査完了：通信誤認による「誤情報（冤罪）」と判明しました。';
+  setFeedback((paid ? '専門調査網（80銀）' : '使節調査（友好-2）') + 'が完了しました！');
+}
+function resolveCase(id, msg, exposed) {
+  const c = state.intrigueCases.find(x => x.id === id);
+  if (!c) return;
+  c.status = 'Resolved';
+  if (exposed) state.intrigueStats.exposed++; else state.intrigueStats.falseCleared++;
+  setFeedback('決議実行：' + msg);
+}
+function addSampleIntrigue() {
+  if (state.intrigueCases.length >= 3) { setFeedback('同時進行できる疑惑は最大3件です。'); return; }
+  const id = 'case_' + (state.intrigueCases.length + 1);
+  state.intrigueCases.push({
+    id, nation: '炉', kind: '通行権の軍事悪用疑惑',
+    clue: '炉の補給車列が通商協定ルートから逸脱し、未届の武装護衛を伴っていた目撃情報。',
+    status: 'Suspected', truthIsBetrayal: Math.random() > 0.35,
+    note: '調査するまで真偽は非公開です。'
+  });
+  state.selectedCaseId = id;
+  setFeedback('新たな国境兆候を受信しました。');
+}
+
+/* ==================== 10. #8 OCCUPATION & EVACUATION ==================== */
+function viewOccupation() {
+  const sel = state.occupiedCities.find(x => x.id === state.selectedOccId) || state.occupiedCities[0];
+  const policies = [
+    { id: 'LocalAutonomy', label: '現地自治', desc: '文化尊重・反乱低・純税収 80銀/7日' },
+    { id: 'JointAdmin', label: '共同行政', desc: '復興+15%・均衡型・純税収 130銀/7日' },
+    { id: 'DirectRule', label: '直接統治', desc: '高生産 190銀/7日・守備負担＆抵抗増' }
+  ];
+  return `
+    <div class="rw-tabs">
+      <button class="rw-btn ${state.occTab===0?'active':''}" onclick="state.occTab=0;render()">占領都市の統治管理（元文化保持）</button>
+      <button class="rw-btn ${state.occTab===1?'active':''}" onclick="state.occTab=1;render()">自拠点の優先退避計画 ＆ 失陥都市奪還台帳</button>
+    </div>
+    ${state.occTab===0 ? `
+      <div class="rw-grid-2">
+        <div class="rw-panel">
+          <div class="section-h">管理下の占領・保護都市</div>
+          ${state.occupiedCities.map(o=>`
+            <div class="rw-card ${sel.id===o.id?'selected':''}" onclick="state.selectedOccId='${o.id}';render()">
+              <div class="between"><strong>${o.name}</strong><span class="tag cyan">元文化：${o.origCulture}</span></div>
+              <div class="muted">管理：${o.controller} ｜ 被害 ${o.damage}% ｜ 反乱 ${o.unrest}%</div>
+            </div>`).join('')}
+        </div>
+        <div class="rw-panel">
+          <div class="section-h"><span>${sel.name}（元文化：${sel.origCulture} は消去せず保持）</span><span class="tag gold">純税収 ${sel.netSilver}銀/7日</span></div>
+          <div><div class="between"><span>被害度（稼働率に反映）</span><span>${sel.damage}%</span></div><div class="bar-track"><div class="bar-fill red" style="width:${sel.damage}%"></div></div></div>
+          <div><div class="between"><span>反乱リスク（理由：${sel.reasons.join('・')}）</span><span>${sel.unrest}%</span></div><div class="bar-track"><div class="bar-fill gold" style="width:${sel.unrest}%"></div></div></div>
+          <div class="rw-grid-3" style="margin-top:4px;">
+            ${policies.map(p=>`
+              <div class="rw-card ${sel.policy===p.id?'selected':''}" onclick="setOccPolicy('${sel.id}','${p.id}')">
+                <strong>${p.label}</strong>
+                <div class="muted" style="font-size:11px;">${p.desc}</div>
+              </div>`).join('')}
+          </div>
+          <div class="row-flex" style="margin-top:6px;">
+            <button class="rw-btn sm primary" onclick="state.silver+=${sel.netSilver};setFeedback('${sel.name} の純税収（守備・復興費差引後）+${sel.netSilver} 銀を受領しました（二重徴税防止済）。')">純税収を受領 (+${sel.netSilver}銀)</button>
+            <button class="rw-btn sm cyan" onclick="repairOcc('${sel.id}')">復興資材支援（スチール30 → 被害-20%・反乱-15%）</button>
+            <button class="rw-btn sm good" onclick="setFeedback('${sel.name} を旧国「${sel.origCulture}」へ平和返還しました（友好 +25）！')">旧国へ外交返還 (+25)</button>
+          </div>
+        </div>
+      </div>` : `
+      <div class="rw-grid-equal">
+        <div class="rw-panel">
+          <div class="section-h">本拠地・優先退避シミュレーター（子供・負傷者を最優先）</div>
+          <div class="rw-card static">
+            <div><strong>最優先退避対象：</strong>子供 1名・負傷者 1名 → <span class="tag green">全員収容可</span></div>
+            <div class="muted">一般入植者 9名・運搬動物 4頭（総積載可能：292 kg）</div>
+          </div>
+          <div><div class="between"><span>重要物資積載（食料・薬・銀・部品：214 / 292 kg）</span><span class="tag green">73% 安全</span></div><div class="bar-track"><div class="bar-fill green" style="width:73%"></div></div></div>
+          <div class="muted">※ 最後の街を失っても持ち出した人員・動物・積荷のみで新天地野営地から再起可能（未搬出在庫の無償復元はしません）。</div>
+          <button class="rw-btn sm primary" onclick="setFeedback('優先退避計画を最新の実在庫・入植者数で再計算しました（安全圏）。')">退避重量を再計算</button>
+        </div>
+        <div class="rw-panel">
+          <div class="section-h">失陥したプレイヤー都市の保存台帳 ＆ 奪還作戦</div>
+          ${state.capturedCities.map(c=>`
+            <div class="rw-card static">
+              <div class="between"><strong>${c.name}</strong><span class="tag ${c.reclaimed?'green':'red'}">${c.reclaimed?'奪還済（住民救出完了）':'失陥中・台帳保持'}</span></div>
+              <div class="muted">記録被害度：${c.damage}%（建物・修復状態を引き継ぎ保存）</div>
+              <div class="row-flex" style="margin:6px 0;">
+                <span class="tag red">捕虜 ${c.prisoners}名</span>
+                <span class="tag orange">占領下住民 ${c.underRule}名</span>
+                <span class="tag cyan">逃亡中 ${c.escaped}名</span>
+              </div>
+              <div class="row-flex">
+                <button class="rw-btn sm danger" ${c.reclaimed?'disabled':''} onclick="reclaimCity('${c.id}','軍事奪還作戦')">軍事奪還作戦を開始</button>
+                <button class="rw-btn sm good" ${c.reclaimed?'disabled':''} onclick="reclaimCity('${c.id}','外交返還交渉')">外交返還交渉</button>
+              </div>
+            </div>`).join('')}
+        </div>
+      </div>`}`;
+}
+function setOccPolicy(id, policy) {
+  const o = state.occupiedCities.find(x => x.id === id);
+  if (!o) return;
+  o.policy = policy;
+  o.netSilver = policy === 'LocalAutonomy' ? 78 : policy === 'JointAdmin' ? 112 : 165;
+  o.unrest = policy === 'LocalAutonomy' ? 12 : policy === 'JointAdmin' ? 28 : 54;
+  setFeedback(o.name + ' の統治方針を切り替えました。');
+}
+function repairOcc(id) {
+  const o = state.occupiedCities.find(x => x.id === id);
+  if (!o) return;
+  o.damage = Math.max(0, o.damage - 20);
+  o.unrest = Math.max(0, o.unrest - 15);
+  setFeedback(o.name + ' へ復興資材を送り、被害と反乱リスクを軽減しました。');
+}
+function reclaimCity(id, how) {
+  const c = state.capturedCities.find(x => x.id === id);
+  if (!c) return;
+  c.reclaimed = true;
+  setFeedback(c.name + ' を「' + how + '」で奪還し、残留住民全員を救出しました！');
+}
+
+/* ==================== 11. #9 DELEGATED ROSTER & CRISIS ==================== */
+function viewRosterCrisis() {
+  const outposts = [
+    { id: 'agri', name: '辺境農園（農業）' },
+    { id: 'mine', name: '稜線鉱山（採掘）' },
+    { id: 'forge', name: '渓谷工房（鍛造）' },
+    { id: 'trade', name: '街道宿場（交易）' },
+    { id: 'med', name: '白嶺療養所（医薬）' }
+  ];
+  const activeAlertCount = state.crises.filter(c => !c.resolved).length;
+  return `
+    <div class="rw-tabs">
+      <button class="rw-btn ${state.rcTab===0?'active':''}" onclick="state.rcTab=0;render()">委任名簿・人員＆動物異動（二重登録防止）</button>
+      <button class="rw-btn ${state.rcTab===1?'active':''}" onclick="state.rcTab=1;render()">委任拠点 危機対応（3択） ${activeAlertCount>0?'(警報 '+activeAlertCount+' 件)':''}</button>
+    </div>
+    ${state.rcTab===0 ? `
+      <div class="rw-grid-2">
+        <div class="rw-panel">
+          <div class="section-h">委任拠点（5専門）</div>
+          ${outposts.map(op=>{
+            const cnt = state.roster.filter(r => r.assigned === op.id).length;
+            return `<div class="rw-card ${state.selectedOutpost===op.id?'selected':''}" onclick="state.selectedOutpost='${op.id}';render()">
+              <div class="between"><strong>${op.name}</strong><span class="tag cyan">配属 ${cnt}</span></div>
+            </div>`;
+          }).join('')}
+        </div>
+        <div class="rw-panel">
+          <div class="section-h">本拠地 ⇔ 選択拠点 ワンクリック異動（ThingID 二重計上防止済）</div>
+          <div class="rw-scroll">
+            ${state.roster.map(r => {
+              const here = r.assigned === state.selectedOutpost;
+              const locLabel = r.assigned === 'home' ? '本拠地' : (outposts.find(o=>o.id===r.assigned)?.name || r.assigned);
+              return `
+                <div class="rw-card static between">
+                  <div>
+                    <strong>${r.name}</strong> <span class="tag">${r.type}</span> <span class="tag green">適性${r.fit}</span>
+                    <div class="muted">${r.skill} ｜ 現在配属：<strong>${locLabel}</strong></div>
+                  </div>
+                  ${here
+                    ? `<button class="rw-btn sm" onclick="assignRoster('${r.id}','home')">本拠地へ帰還</button>`
+                    : `<button class="rw-btn sm primary" onclick="assignRoster('${r.id}','${state.selectedOutpost}')">この拠点へ派遣</button>`}
+                </div>`;
+            }).join('')}
+          </div>
+        </div>
+      </div>` : `
+      <div class="rw-panel">
+        <div class="section-h"><span>通知なし消失禁止：必ず3択の戦略判断を提示</span><span class="tag red">未解決 ${activeAlertCount} 件</span></div>
+        <div class="rw-scroll">
+          ${state.crises.map(cr => `
+            <div class="rw-card static" style="${!cr.resolved?'border-color:var(--accent-orange);':''}">
+              <div class="between">
+                <strong>${cr.outpost} — ${cr.kind}</strong>
+                <span class="tag ${cr.resolved?'green':'red'}">${cr.resolved?'解決済':cr.severity}</span>
+              </div>
+              ${cr.resolved
+                ? `<div class="muted" style="margin-top:4px;">結果：${cr.outcome}</div>`
+                : `<div class="row-flex" style="margin-top:8px;">
+                    <button class="rw-btn sm" onclick="resolveCrisis('${cr.id}','案A：現地防衛（配属人員が奮戦し防衛成功・ボーナス物資獲得）')">案A：現地防衛（コスト0・人数依存）</button>
+                    <button class="rw-btn sm cyan" onclick="resolveCrisis('${cr.id}','案B：本拠地から緊急空輸救援（資材消費・100%確実に拠点防衛＆信頼回復）')">案B：緊急空輸救援（資材消費・100%成功）</button>
+                    <button class="rw-btn sm good" onclick="resolveCrisis('${cr.id}','案C：安全退避（人員・動物全員無傷で本拠地へ帰還、施設のみ一時休止）')">案C：安全退避・一時引揚げ（全員無傷）</button>
+                  </div>`}
+            </div>`).join('')}
+        </div>
+      </div>`}`;
+}
+function assignRoster(id, target) {
+  const r = state.roster.find(x => x.id === id);
+  if (!r) return;
+  r.assigned = target;
+  setFeedback(r.name + ' の配属を切り替えました（二重登録防止チェック済）。');
+}
+function resolveCrisis(id, outcome) {
+  const c = state.crises.find(x => x.id === id);
+  if (!c) return;
+  c.resolved = true;
+  c.outcome = outcome;
+  setFeedback('危機対応完了：' + outcome);
+}
+
+/* ==================== 12. #11 SWARM COMMAND ==================== */
+function viewSwarmCmd() {
+  const stage = state.swThreat < 250 ? '第1段階：微弱兆候期' : state.swThreat < 500 ? '第2段階：辺境局地発生期' : state.swThreat < 750 ? '第3段階：地域侵蝕危機' : '第4段階：大還元床活性化';
+  const units = [
+    { id: 'Glider', ja: '滑走体（Glider）', role: '高速偵察', weak: '散弾・迎撃砲台が有効（調査25%で解放）', req: 25 },
+    { id: 'Ingestor', ja: '摂取体（Ingestor）', role: '資材分解', weak: '施設接近前に遠距離狙撃で優先排除', req: 25 },
+    { id: 'MembraneShield', ja: '膜盾体（MembraneShield）', role: '前衛防壁', weak: '側面射撃または範囲衝撃で盾裏を崩す', req: 50 },
+    { id: 'PressureSpitter', ja: '圧噴体（PressureSpitter）', role: '中距離砲撃', weak: '遮蔽物を保ちつつ高速ユニットで接敵', req: 50 },
+    { id: 'HardenedShell', ja: '硬化殻体（HardenedShell）', role: '重装甲突破', weak: '貫通火器・炉の重火器が効果的', req: 75 },
+    { id: 'Carrier', ja: '担送体（Carrier）', role: '体液補給支援', weak: '先に撃破すると周囲ユニットの持久力が急減', req: 75 },
+    { id: 'NodeCommander', ja: '節指揮体（NodeCommander）', role: '戦術指揮中枢', weak: '共鳴結晶破壊で群れの連携が一時瓦解', req: 100 },
+    { id: 'GreatReductionBed', ja: '大還元床（3x3 構造体）', role: '母体・白化膜発生源', weak: '周囲の吸気弁から順に制圧し白化膜拡大を停止', req: 100 }
+  ];
+  const sel = units.find(u => u.id === state.swUnit) || units[0];
+  return `
+    <div class="rw-panel">
+      <div class="between"><strong>現在フェーズ：<span class="tag orange">${stage}</span></strong><span class="tag cyan">生態調査進捗：${state.swObs}%</span></div>
+      <div class="rw-grid-equal">
+        <div><div class="between"><span>脅威値（${state.swThreat} / 1000）</span></div><div class="bar-track"><div class="bar-fill red" style="width:${Math.min(100,state.swThreat/10)}%"></div></div></div>
+        <div><div class="between"><span>辺境・白化膜拡大率（${state.swMembrane}%）</span></div><div class="bar-track"><div class="bar-fill gold" style="width:${state.swMembrane}%"></div></div></div>
+      </div>
+    </div>
+    <div class="rw-tabs">
+      <button class="rw-btn ${state.swTab===0?'active':''}" onclick="state.swTab=0;render()">司令部・六国共同防戦</button>
+      <button class="rw-btn ${state.swTab===1?'active':''}" onclick="state.swTab=1;render()">7種＋大還元床 生態図鑑</button>
+      <button class="rw-btn ${state.swTab===2?'active':''}" onclick="state.swTab=2;render()">対策研究進捗</button>
+    </div>
+    ${state.swTab===0 ? `
+      <div class="rw-grid-equal">
+        <div class="rw-card" onclick="state.swObs=Math.min(100,state.swObs+15);setFeedback('広域センサー掃討完了！生態調査進捗 +15%（現在 '+state.swObs+'%）')">
+          <strong>1. 広域センサー掃討（無料・5日周期）</strong><div class="muted">生態調査 +15%・図鑑の弱点情報を段階解放</div>
+        </div>
+        <div class="rw-card" onclick="state.swThreat=Math.max(0,state.swThreat-65);state.swMembrane=Math.max(0,state.swMembrane-8);setFeedback('防衛物資を共同拠出（スチール40消費）：脅威 -65 / 白化膜 -8% / 友好 +6')">
+          <strong>2. 防衛物資の共同拠出（スチール 40）</strong><div class="muted">脅威値 -65・白化膜 -8%・選択国家友好 +6</div>
+        </div>
+        <div class="rw-card" onclick="state.swThreat=Math.max(0,state.swThreat-160);state.swMembrane=Math.max(0,state.swMembrane-15);setFeedback('六国共同防戦作戦を発動！脅威 -160 / 白化膜 -15% / 全六国友好 +4＆戦果ポッド投下')">
+          <strong>3. 六国共同防戦作戦（シルバー 150）</strong><div class="muted">相互防衛条約国が多いほど効果倍増・戦果物資ドロップ</div>
+        </div>
+        <div class="rw-card" onclick="state.swThreat=Math.min(1000,state.swThreat+120);state.swMembrane=Math.min(100,state.swMembrane+10);setFeedback('辺境状況シミュレート：脅威値 +120 / 白化膜 +10%')">
+          <strong>4. 辺境状況シミュレート（テスト用）</strong><div class="muted">脅威値 +120 で段階遷移を即時確認</div>
+        </div>
+      </div>` : state.swTab===1 ? `
+      <div class="rw-grid-2">
+        <div class="rw-panel rw-scroll">${units.map(u=>`<div class="rw-card ${sel.id===u.id?'selected':''}" onclick="state.swUnit='${u.id}';render()"><strong>${u.ja}</strong><div class="muted">${u.role}</div></div>`).join('')}</div>
+        <div class="rw-panel">
+          <div class="section-h">${sel.ja}</div>
+          <div><strong>分類：</strong>${sel.role}（静謐な鉱物・生体回収生態系）</div>
+          <div class="cost-preview" style="margin-top:8px;"><strong>弱点・対策戦術：</strong>${state.swObs >= sel.req ? sel.weak : '🔒 生態調査進捗 ' + sel.req + '% で解放（現在 ' + state.swObs + '%）'}</div>
+        </div>
+      </div>` : `
+      <div class="rw-panel">
+        <div class="section-h">対策研究（DefDatabase 実照合）</div>
+        <div class="rw-card static"><span class="tag green">完了済</span> センサー掃討（INH_Swarm_SensorSweeps）</div>
+        <div class="rw-card static"><span class="tag gold">研究中</span> 白化膜の中和処理（INH_Swarm_MembraneNeutralization）</div>
+      </div>`}`;
+}
+
+/* ==================== 13. #12 LEGACY ARCHIVE ==================== */
+function viewLegacyArchive() {
+  return `
+    <div class="rw-panel between">
+      <div><strong>標語：</strong>「${state.legMotto}」 ｜ 世代数：第 2 世代 ｜ 創設者：3 名</div>
+      <button class="rw-btn sm primary" onclick="setFeedback('現在マップの全入植者を世代台帳へ同期しました（創設者・合流者・次世代を自動分類）。')">現在マップの住民を台帳同期</button>
+    </div>
+    <div class="rw-tabs">
+      <button class="rw-btn ${state.legTab===0?'active':''}" onclick="state.legTab=0;render()">世代名簿＆創設者</button>
+      <button class="rw-btn ${state.legTab===1?'active':''}" onclick="state.legTab=1;render()">開拓世代年表（${state.legTimeline.length}件）</button>
+      <button class="rw-btn ${state.legTab===2?'active':''}" onclick="state.legTab=2;render()">追悼碑＆継承の誓い</button>
+    </div>
+    ${state.legTab===0 ? `
+      <div class="rw-panel rw-scroll">
+        <div class="rw-card static between"><div><strong>レン（第1世代・創設者）</strong> <span class="tag gold">星墓</span><div class="muted">年齢 29歳 ｜ 功績：第一碑庭との最初の通商協定を締結</div></div><span class="tag green">現役</span></div>
+        <div class="rw-card static between"><div><strong>サキ（第1世代・創設者）</strong> <span class="tag cyan">白冠</span><div class="muted">年齢 26歳 ｜ 功績：最初の冬の疫病から全員を守り抜いた</div></div><span class="tag green">現役</span></div>
+        <div class="rw-card static between"><div><strong>ユイ（次世代・星の子）</strong> <span class="tag purple">鉄樹</span><div class="muted">年齢 8歳 ｜ この星で生まれ育った新世代の希望</div></div><span class="tag cyan">次世代</span></div>
+      </div>` : state.legTab===1 ? `
+      <div class="rw-panel">
+        <div class="rw-scroll" style="max-height:310px;">
+          ${state.legTimeline.map(e=>`<div class="rw-card static"><span class="tag gold">第${e.day}日</span> <span class="tag">${e.cat}</span> <strong>${e.title}</strong><div class="muted">${e.body}</div></div>`).join('')}
+        </div>
+        <button class="rw-btn sm primary" onclick="state.legTimeline.unshift({day:24,cat:'建築',title:'大工房の落成',body:'六文化の技術を結集した工房が完成した。'});setFeedback('新しい節目を年表へ刻みました！')">＋ 新しい節目を年表へ刻む</button>
+      </div>` : `
+      <div class="rw-panel" style="border-color:var(--accent-gold); padding:18px; text-align:center;">
+        <div style="color:var(--accent-gold); font-size:16px; font-weight:700;">✦ 開拓世代記 記念碑プレート ✦</div>
+        <div style="margin:8px 0;">「${state.legMotto}」</div>
+        <div class="muted">創設者：レン ／ サキ ／ ゴロウ ｜ 次世代：ユイ</div>
+        <button class="rw-btn sm primary" style="margin-top:12px;" onclick="setFeedback('追悼・継承式典を挙行し、記念レターを発行しました！')">継承式典を挙行する</button>
+      </div>`}`;
+}
+
+/* ==================== 14. #13 DISTRICT HOSPITALITY ==================== */
+function viewDistrictHosp() {
+  const evMap = {
+    starmound: { title: '第一碑庭・星図拓本の照合会', body: '碑原評議会の記録官から、古碑の欠損箇所の照合を手伝ってほしいと声をかけられた。' },
+    irontree: { title: '万根の庭・林冠茶会', body: '根海共同体の薬草師たちが新芽の茶を振る舞い、森の循環農法を語り合っている。' },
+    forge: { title: '千炉環・夜間鍛造市', body: '炉路氏族連盟の職人たちが火床を囲み、試作鋼の品評会を開いている。' },
+    whitecrown: { title: '白冠の座・移動診療奉仕', body: '白冠諸侯盟約の医療団が辺境からの旅人を無償で診察している。' },
+    tidering: { title: '分水の都・潮見競漕', body: '潮衡水務連邦の水路で季節の競漕祭が開かれ、商船が旗を掲げている。' },
+    skymark: { title: '灯群台・夜空観測会', body: '遠標観測同盟の観測塔で、辺境の気流と星図を読み解く集いが開かれている。' }
+  };
+  const ev = evMap[state.dhCulture] || evMap.starmound;
+  return `
+    <div class="rw-tabs">
+      <button class="rw-btn ${state.dhTab===0?'active':''}" onclick="state.dhTab=0;render()">都市交流イベント（3択）</button>
+      <button class="rw-btn ${state.dhTab===1?'active':''}" onclick="state.dhTab=1;render()">短期客員協力者の招聘（${state.dhGuests.length}/2）</button>
+      <button class="rw-btn ${state.dhTab===2?'active':''}" onclick="state.dhTab=2;render()">六文化・名物＆市況メモ帳</button>
+    </div>
+    ${state.dhTab===0 ? `
+      <div class="row-flex">${CULTURES.map(c=>`<button class="rw-btn sm ${state.dhCulture===c.key?'active':''}" onclick="state.dhCulture='${c.key}';render()">${c.ja}</button>`).join('')}</div>
+      <div class="rw-panel">
+        <div class="section-h">${ev.title}</div>
+        <div>${ev.body}</div>
+        <div class="rw-card" onclick="setFeedback('文化交流へ深く参加（銀40消費）：友好 +6＆記念物資ドロップ！')"><strong>案1：深く参加する（銀 40）</strong><div class="muted">予想効果：友好 +6 ／ 記念物資（工業コンポーネント等）ドロップ</div></div>
+        <div class="rw-card" onclick="setFeedback('噂と市況を聞き取りました（無料）：市況メモ更新＆友好 +2')"><strong>案2：技術・噂を聞き取る（無料）</strong><div class="muted">予想効果：市況メモ最新化 ／ 友好 +2</div></div>
+        <div class="rw-card" onclick="setFeedback('旅日記へ静かに記録しました。')"><strong>案3：静かに見送り旅日記へ残す（無料）</strong><div class="muted">予想効果：旅日記へ記録</div></div>
+      </div>` : state.dhTab===1 ? `
+      <div class="rw-panel">
+        <div class="section-h">滞在中の客員（最大2名・10日間）</div>
+        ${state.dhGuests.map(g=>`<div class="rw-card static"><span class="tag green">滞在中</span> ${g}</div>`).join('')}
+        <div class="row-flex" style="margin-top:6px;">
+          ${CULTURES.map(c=>`<button class="rw-btn sm primary" onclick="if(state.dhGuests.length<2){state.dhGuests.push('${c.ja}の専門客員（残り10日・5日目に支援物資ポッド）');setFeedback('${c.ja}の短期客員を招聘しました（120 銀）');}else{setFeedback('同時招聘は最大2名までです');}">${c.ja}の客員を招聘（120銀）</button>`).join('')}
+        </div>
+      </div>` : `
+      <div class="rw-panel">
+        <div class="section-h">六文化・主要都市 名物＆市況トレンド</div>
+        <table class="rw-table">
+          <thead><tr><th>文化／首都</th><th>食料</th><th>スチール</th><th>医薬品</th><th>工芸品</th></tr></thead>
+          <tbody>
+            <tr><td class="left">星墓（第一碑庭）</td><td><span class="tag orange">需要高</span></td><td>安定</td><td>安定</td><td><span class="tag green">豊富</span></td></tr>
+            <tr><td class="left">鉄樹（万根の庭）</td><td><span class="tag green">豊富</span></td><td><span class="tag orange">需要高</span></td><td><span class="tag green">豊富</span></td><td>安定</td></tr>
+            <tr><td class="left">炉（千炉環）</td><td><span class="tag orange">需要高</span></td><td><span class="tag green">豊富</span></td><td>安定</td><td><span class="tag green">豊富</span></td></tr>
+            <tr><td class="left">白冠（白冠の座）</td><td>安定</td><td>安定</td><td><span class="tag green">豊富</span></td><td><span class="tag orange">需要高</span></td></tr>
+            <tr><td class="left">潮環（分水の都）</td><td><span class="tag green">豊富</span></td><td>安定</td><td><span class="tag orange">需要高</span></td><td>安定</td></tr>
+            <tr><td class="left">空標（灯群台）</td><td><span class="tag orange">需要高</span></td><td><span class="tag orange">需要高</span></td><td>安定</td><td><span class="tag green">豊富</span></td></tr>
+          </tbody>
+        </table>
+      </div>`}`;
+}
+
+/* ==================== 15. #14 PRESET & BALANCE (CORE) ==================== */
+function viewPresetBalance() {
+  const presets = [
+    { id: 'PeacefulSettlement', name: '長期定住・穏やか', sw: 0.65, dip: 1.2, del: 0.7, desc: '還元群 0.65× ／ 外交 +20% ／ 委任危機 0.7×' },
+    { id: 'StandardSphere', name: '継承圏 標準（推奨）', sw: 1.0, dip: 1.0, del: 1.0, desc: '設計書準拠の標準バランス（すべて 1.0×）' },
+    { id: 'FrontierHard', name: '辺境開拓・厳格', sw: 1.35, dip: 0.85, del: 1.25, desc: '還元群 1.35× ／ 外交厳格 ／ 委任危機 1.25×' }
+  ];
+  return `
+    <div class="rw-tabs">
+      <button class="rw-btn ${state.prTab===0?'active':''}" onclick="state.prTab=0;render()">プリセット＆バランス調整</button>
+      <button class="rw-btn ${state.prTab===1?'active':''}" onclick="state.prTab=1;render()">4 DLC 自動連携診断</button>
+      <button class="rw-btn ${state.prTab===2?'active':''}" onclick="state.prTab=2;render()">任意ローカル AI 拡張（既定 OFF）</button>
+    </div>
+    ${state.prTab===0 ? `
+      <div class="rw-grid-3">
+        ${presets.map(p=>`
+          <div class="rw-card ${state.prPreset===p.id?'selected':''}" onclick="state.prPreset='${p.id}';state.prSwarm=${p.sw};state.prDip=${p.dip};state.prDel=${p.del};setFeedback('プリセット「${p.name}」を適用しました')">
+            <strong>${p.name}</strong> ${state.prPreset===p.id?'<span class="tag gold">適用中</span>':''}
+            <div class="muted" style="margin-top:4px;">${p.desc}</div>
+          </div>`).join('')}
+      </div>
+      <div class="rw-panel">
+        <div class="section-h">詳細倍率ステータス（Core 独立・INH_PresetCfg_ 永続化）</div>
+        <div>還元群ペース倍率：<strong>${state.prSwarm.toFixed(2)}×</strong> ｜ 外交友好倍率：<strong>${state.prDip.toFixed(2)}×</strong> ｜ 委任危機頻度：<strong>${state.prDel.toFixed(2)}×</strong></div>
+        <div class="muted">世界構成方針：継承圏中心モード ON ／ バニラ人間勢力抑制 ON ／ 虫・メカ置換 OFF</div>
+      </div>` : state.prTab===1 ? `
+      <div class="rw-panel">
+        <div class="section-h">公式 4 DLC 自動検出（0-DLC 安全保証）</div>
+        <div class="rw-card static between"><strong>Royalty（爵位・勅許連携）</strong><span class="tag green">検出済・連携 ON</span></div>
+        <div class="rw-card static between"><strong>Ideology（6文化思想・祭典連携）</strong><span class="tag green">検出済・連携 ON</span></div>
+        <div class="rw-card static between"><strong>Biotech（300遺伝子・16異種族連携）</strong><span class="tag green">検出済・連携 ON</span></div>
+        <div class="rw-card static between"><strong>Odyssey（軌道リレー・古代遺跡連携）</strong><span class="tag green">検出済・連携 ON</span></div>
+      </div>` : `
+      <div class="rw-panel">
+        <div class="section-h">任意ローカル AI テキスト演出フック（オフライン完結が基本・既定 OFF）</div>
+        <div class="between">
+          <span>任意ローカル AI 連携：<strong>${state.prLocalAi?'ON（未起動時は自動フォールバック）':'OFF（推奨・完全オフライン動作）'}</strong></span>
+          <button class="rw-btn sm ${state.prLocalAi?'primary':''}" onclick="state.prLocalAi=!state.prLocalAi;render()">ON / OFF 切替</button>
+        </div>
+        <div class="muted">エンドポイント既定値：http://127.0.0.1:8092/v1/chat/completions（必須ではありません）</div>
+      </div>`}`;
+}
+
+/* ==================== 16. #16 CARAVAN PLANNER ==================== */
+function viewCaravanPlan() {
+  return `
+    <div class="rw-tabs">
+      <button class="rw-btn ${state.cpTab===0?'active':''}" onclick="state.cpTab=0;render()">本拠地積載＆安全編成シミュレーター</button>
+      <button class="rw-btn ${state.cpTab===1?'active':''}" onclick="state.cpTab=1;render()">定期補給ルート計画表（${state.cpRoutes.length}/8 ルート）</button>
+    </div>
+    ${state.cpTab===0 ? `
+      <div class="rw-panel">
+        <div class="section-h">本拠地の実在編成＆積載可能量（INH_CaravanPlan_ 永続化）</div>
+        <div class="rw-grid-3">
+          <div class="rw-card static"><strong>入植者</strong><div style="font-size:18px;color:var(--accent-cyan);">11 名</div><div class="muted">推奨護衛：2 名以上</div></div>
+          <div class="rw-card static"><strong>運搬動物</strong><div style="font-size:18px;color:var(--accent-green);">4 頭</div><div class="muted">総積載可能：342 kg</div></div>
+          <div class="rw-card static"><strong>実在庫（食料/銀/鋼）</strong><div style="font-size:14px;color:var(--accent-gold);">食料 184 / 銀 ${state.silver} / 鋼 620</div></div>
+        </div>
+        <div class="bar-track" style="margin-top:8px;"><div class="bar-fill green" style="width:64%"></div></div>
+        <div class="muted">安全積載率：64%（余裕あり・Colony 独立アセンブリ準拠）</div>
+      </div>` : `
+      <div class="rw-panel">
+        <div class="between">
+          <div class="section-h" style="border:none;margin:0;">定期補給ルート（二重発送防止済）</div>
+          <button class="rw-btn sm primary" onclick="if(state.cpRoutes.length<8){state.cpRoutes.push({id:'R'+(state.cpRoutes.length+1),dest:'稜線鉱山（採掘）',cargo:'医薬品',qty:6,days:7,on:true,sent:0});setFeedback('新しい定期補給ルートを追加しました！');}">＋ 新規ルート追加</button>
+        </div>
+        ${state.cpRoutes.map((r,idx)=>`
+          <div class="rw-card static between">
+            <div><strong>${r.id}：本拠地 → ${r.dest}</strong> <span class="tag cyan">${r.cargo} ×${r.qty} / ${r.days}日毎</span> <span class="tag ${r.on?'green':''}">${r.on?'稼働中':'停止中'}</span><div class="muted">累計発送回数：${r.sent}回</div></div>
+            <button class="rw-btn sm good" onclick="state.cpRoutes[${idx}].sent++;setFeedback('${r.dest}へ ${r.cargo}×${r.qty} の実発送テストを完了しました！')">今すぐ実発送テスト</button>
+          </div>`).join('')}
+      </div>`}`;
+}
+
+/* ==================== 17. #17 TECH & MASTERWORK BOARD ==================== */
+function viewTechBoard() {
+  const exTechs = [
+    { name: '沿岸斥候装備（潮環×空標）', done: true },
+    { name: '射撃陣地補強（炉×白冠）', done: true },
+    { name: '重鍛造要塞扉（炉×鉄樹）', done: false },
+    { name: '観測哨戒塔（空標×星墓）', done: false },
+    { name: '浄化培養槽（鉄樹×潮環）', done: false },
+    { name: '応急修復防壁（星墓×白冠）', done: false }
+  ];
+  return `
+    <div class="rw-tabs">
+      <button class="rw-btn ${state.tbTab===0?'active':''}" onclick="state.tbTab=0;render()">6 大協働技術交流ボード</button>
+      <button class="rw-btn ${state.tbTab===1?'active':''}" onclick="state.tbTab=1;render()">6 文化 60 アイテム図鑑＆所持照合</button>
+      <button class="rw-btn ${state.tbTab===2?'active':''}" onclick="state.tbTab=2;render()">文化別 傑作収集率</button>
+    </div>
+    ${state.tbTab===0 ? `
+      <div class="rw-panel rw-scroll">
+        ${exTechs.map(t=>`
+          <div class="rw-card static between">
+            <div><strong>${t.name}</strong></div>
+            ${t.done ? '<span class="tag green">研究完了 ✓</span>' : `<button class="rw-btn sm primary" onclick="setFeedback('${t.name} の協働技術協定を締結しました！')">協定締結＆研究解禁</button>`}
+          </div>`).join('')}
+      </div>` : state.tbTab===1 ? `
+      <div class="rw-panel">
+        <div class="row-flex">${['all',...CULTURES.map(c=>c.key)].map(k=>`<button class="rw-btn sm ${state.tbCulture===k?'active':''}" onclick="state.tbCulture='${k}';render()">${k==='all'?'全60品':CULTURES.find(x=>x.key===k).ja}</button>`).join('')}</div>
+        <div class="rw-card static between"><strong>星墓の反響銃（INH_Wep_StarmoundEchoGun）</strong><span class="tag green">本拠地 所持済</span></div>
+        <div class="rw-card static between"><strong>鉄樹の吹き矢筒（INH_Wep_IrontreeBlowgun）</strong><span class="tag orange">未所持</span></div>
+        <div class="rw-card static between"><strong>炉心の発電炉（INH_Arch_ForgeGenerator）</strong><span class="tag green">建築済</span></div>
+      </div>` : `
+      <div class="rw-panel">
+        ${CULTURES.map((c,i)=>`<div><div class="between"><strong style="color:${c.color}">${c.ja}（${4+i}/10 品収集）</strong><span>${(4+i)*10}%</span></div><div class="bar-track"><div class="bar-fill cyan" style="width:${(4+i)*10}%"></div></div></div>`).join('')}
+      </div>`}`;
+}
+
+/* ==================== 18. #18 WORLD ATLAS & SAFETY ==================== */
+function viewWorldAtlas() {
+  const cities = CULTURES.map(c => ({ id: c.key+'-4', culture: c.key, name: c.ja + '・' + c.capital, tier: 4, safe: c.key==='starmound'?'包囲警報':'安全' }));
+  return `
+    <div class="rw-tabs">
+      <button class="rw-btn ${state.waTab===0?'active':''}" onclick="state.waTab=0;render()">24 都市 比較検索＆ワンクリック移動</button>
+      <button class="rw-btn ${state.waTab===1?'active':''}" onclick="state.waTab=1;render()">六国家勢力圏＆安全度サマリ盤</button>
+    </div>
+    ${state.waTab===0 ? `
+      <div class="rw-panel rw-scroll">
+        ${cities.map(ct=>{
+          const fav = state.waFavs.includes(ct.id);
+          return `<div class="rw-card static between">
+            <div><strong>${fav?'★ ':''}${ct.name}</strong> <span class="tag gold">Tier ${ct.tier} 首都</span> <span class="tag ${ct.safe==='安全'?'green':'red'}">${ct.safe}</span></div>
+            <div class="row-flex">
+              <button class="rw-btn sm" onclick="setFeedback('${ct.name} を惑星マップ中央へフォーカスしました')">地図フォーカス</button>
+              <button class="rw-btn sm primary" onclick="setFeedback('${ct.name} の都市地区マップへ入場しました')">地区マップ入場</button>
+              <button class="rw-btn sm" onclick="toggleAtlasFav('${ct.id}')">${fav?'★解除':'☆登録'}</button>
+            </div>
+          </div>`;
+        }).join('')}
+      </div>` : `
+      <div class="rw-panel">
+        <div class="section-h">六国家 勢力圏・安全度・友好サマリ</div>
+        ${CULTURES.map(c=>`<div><div class="between"><strong style="color:${c.color}">${c.ja}（4都市 / 友好 ${c.rel}）</strong><span class="tag green">安全圏</span></div><div class="bar-track"><div class="bar-fill green" style="width:${Math.max(15,Math.min(100,c.rel+25))}%"></div></div></div>`).join('')}
+      </div>`}`;
+}
+function toggleAtlasFav(id) {
+  const i = state.waFavs.indexOf(id);
+  if (i >= 0) state.waFavs.splice(i, 1); else state.waFavs.push(id);
+  render();
+}
+
+/* ==================== 19. #19 LIRA STORY THEATER ==================== */
+function viewLiraTheater() {
+  const chapters = [
+    { title: '第1章：初めての星灯り', unlocked: true, body: 'この星へ降り立った初日、小さな焚き火の周りで語られた誓いが、すべての継承の始まりとなった。' },
+    { title: '第2章：隣人との握手', unlocked: true, body: '碑原評議会との最初の通商が実を結び、街の倉庫に異国の塩と織物が並んだ日。' },
+    { title: '第3章：白化膜の兆候', unlocked: false, body: '辺境で還元群の初兆候を観測すると解放されます。' }
+  ];
+  const ch = chapters[state.ltChapter] || chapters[0];
+  return `
+    <div class="rw-tabs">
+      <button class="rw-btn ${state.ltTab===0?'active':''}" onclick="state.ltTab=0;render()">8 大年代記リーダー</button>
+      <button class="rw-btn ${state.ltTab===1?'active':''}" onclick="state.ltTab=1;render()">4 季節祭アーカイブ</button>
+      <button class="rw-btn ${state.ltTab===2?'active':''}" onclick="state.ltTab=2;render()">《リラ》6 大固有イベント鑑賞室</button>
+    </div>
+    ${state.ltTab===0 ? `
+      <div class="rw-grid-2">
+        <div class="rw-panel">${chapters.map((c,i)=>`<div class="rw-card ${state.ltChapter===i?'selected':''}" onclick="state.ltChapter=${i};render()"><strong>${c.title}</strong><div><span class="tag ${c.unlocked?'green':''}">${c.unlocked?'解放済':'未解放'}</span></div></div>`).join('')}</div>
+        <div class="rw-panel">
+          <div class="section-h">${ch.title}</div>
+          <p style="line-height:1.8;">${ch.body}</p>
+          <button class="rw-btn sm primary" onclick="setFeedback('年代記レターを再発行しました！')">朗読レターを再発行</button>
+        </div>
+      </div>` : state.ltTab===1 ? `
+      <div class="rw-panel">
+        <div class="section-h">四季の祭典（春・夏・秋・冬）</div>
+        <div class="rw-card static between"><strong>春：星蒔きと芽吹きの祭</strong><button class="rw-btn sm good" onclick="setFeedback('季節祭レターを発行しました！')">季節祭を開催</button></div>
+        <div class="rw-card static between"><strong>秋：収穫と記録の感謝祭</strong><span class="tag green">開催済</span></div>
+      </div>` : `
+      <div class="rw-panel">
+        <div class="section-h">ストーリーテラー《リラ・継ぎ手》6 大固有イベント</div>
+        <div class="rw-card static"><strong>古碑調査の協力要請（INH_Lira_ArchiveSurvey）</strong><div class="muted">歴史を紡ぐ小さな転機をもたらす固有物語イベント</div></div>
+        <div class="rw-card static"><strong>六文化合同・旅人の夜市</strong><div class="muted">異文化交流と穏やかな記憶を刻む夜間イベント</div></div>
+      </div>`}`;
+}
+
+/* ==================== 20-29. WAVE 9 EXTENDED 10 UI SCREENS ==================== */
+state.w9Tab = 0;
+state.w9TradeCount = 6;
+state.w9FestTotal = 3;
+state.w9RefugeeSheltered = 18;
+state.w9ApprenticeProg = 75;
+state.w9HonorRank = 1;
+state.w9HonorPts = 25;
+state.w9MedTreated = 4;
+state.w9FacTiers = [2, 1, 2, 1, 1];
+state.w9ArchWish = ['INH_Arch_Starmound_ArchiveWall', 'INH_Arch_Forge_Crucible'];
+state.w9OrbitalProg = [65, 35, 100, 0, 35, 70];
+state.w9AchieveDone = 14;
+
+function viewTradeLedger() {
+  return `
+    <div class="rw-tabs">
+      <button class="rw-btn ${state.w9Tab===0?'active':''}" onclick="state.w9Tab=0;render()">六国家 収支サマリ＆関税割引</button>
+      <button class="rw-btn ${state.w9Tab===1?'active':''}" onclick="state.w9Tab=1;render()">季節別・推奨交易ルート＆履歴</button>
+    </div>
+    ${state.w9Tab===0 ? `
+      <div class="rw-panel">
+        <div class="between"><strong>本拠地シルバー残高：${state.silver} ｜ 累計取引回数：${state.w9TradeCount}</strong><button class="rw-btn sm primary" onclick="state.w9TradeCount++;state.silver+=120;setFeedback('テスト取引を記帳しました（裁定増殖防止チェック済）')">テスト記帳 (+120銀)</button></div>
+        ${CULTURES.map((c,i)=>{
+          const disc = Math.min(25, Math.max(0, Math.floor(c.rel / 4)));
+          return `<div class="rw-card static between"><div><strong style="color:${c.color}">${c.ja}（${c.en}）</strong> <span class="tag green">関税割引 ${disc}%</span></div><span class="muted">友好 ${c.rel} ｜ 累計 ${(i+2)*420} 銀</span></div>`;
+        }).join('')}
+      </div>` : `
+      <div class="rw-panel">
+        <div class="section-h">季節別 推奨交易ルート（直近履歴）</div>
+        <div class="rw-card static"><strong>春：星墓 → 潮環</strong><div class="muted">星図書簡と沿岸塩の交換（期待利益 +18%）</div></div>
+        <div class="rw-card static"><strong>秋：鉄樹 → 炉</strong><div class="muted">硬質木材と鍛造工具の循環交易（期待利益 +22%）</div></div>
+      </div>`}`;
+}
+
+function viewFestivalPlanner() {
+  return `
+    <div class="rw-tabs">
+      <button class="rw-btn ${state.w9Tab===0?'active':''}" onclick="state.w9Tab=0;render()">四季の祭典カレンダー（24祭典）</button>
+      <button class="rw-btn ${state.w9Tab===1?'active':''}" onclick="state.w9Tab=1;render()">開催履歴＆記念アルバム（累計 ${state.w9FestTotal} 回）</button>
+    </div>
+    ${state.w9Tab===0 ? `
+      <div class="rw-panel">
+        ${['春','夏','秋','冬'].map((s,si)=>`
+          <div class="rw-card static between">
+            <div><strong>${s}・${CULTURES[si].ja}合同祭典</strong><div class="muted">必要シルバー 100 ｜ 主催 ${CULTURES[si].ja} +6 ／ 招待 ${CULTURES[(si+1)%6].ja} +3</div></div>
+            <button class="rw-btn sm good" onclick="state.w9FestTotal++;state.silver=Math.max(0,state.silver-100);setFeedback('${s}・${CULTURES[si].ja}文化祭を開催しました（記念レター＆友好反映）')">文化祭を開催</button>
+          </div>`).join('')}
+      </div>` : `
+      <div class="rw-panel">
+        <div class="section-h">記念アルバム（累計 ${state.w9FestTotal} 回開催）</div>
+        <div class="rw-card static"><strong>最多友好獲得祭典：春・星墓祭典（友好 +9）</strong><div class="muted">六国の旅人が灯籠を掲げた記念すべき一夜。</div></div>
+      </div>`}`;
+}
+
+function viewRefugeeCenter() {
+  return `
+    <div class="rw-tabs">
+      <button class="rw-btn ${state.w9Tab===0?'active':''}" onclick="state.w9Tab=0;render()">到着中の避難船団＆3択対応</button>
+      <button class="rw-btn ${state.w9Tab===1?'active':''}" onclick="state.w9Tab=1;render()">人道支援統計（累計救済 ${state.w9RefugeeSheltered} 名）</button>
+    </div>
+    ${state.w9Tab===0 ? `
+      <div class="rw-panel">
+        <div class="rw-card static">
+          <div class="between"><strong>潮環・外港避難船団（一般 4 / 子供 2 / 負傷 1）</strong><span class="tag orange">Arriving</span></div>
+          <div class="row-flex" style="margin-top:8px;">
+            <button class="rw-btn sm good" onclick="state.w9RefugeeSheltered+=7;setFeedback('一時庇護＆食料15支援を実行しました（潮環友好 +10）')">① 一時庇護 (食料15 / 友好+10)</button>
+            <button class="rw-btn sm cyan" onclick="state.w9RefugeeSheltered+=7;setFeedback('安全友好都市へ転送誘導しました（無料 / 友好 +4）')">② 友好都市へ転送 (無料 / 友好+4)</button>
+            <button class="rw-btn sm primary" onclick="state.w9RefugeeSheltered+=7;setFeedback('故郷帰還を見送りました（友好+8＆感謝物資ドロップ）')">③ 故郷帰還を見送る (友好+8)</button>
+          </div>
+        </div>
+      </div>` : `
+      <div class="rw-panel"><div class="section-h">累計救済台帳</div><div class="rw-card static">累計救済人数：<strong>${state.w9RefugeeSheltered} 名</strong> ｜ 人口保存則：厳格維持</div></div>`}`;
+}
+
+function viewApprenticeship() {
+  return `
+    <div class="rw-tabs">
+      <button class="rw-btn ${state.w9Tab===0?'active':''}" onclick="state.w9Tab=0;render()">師弟ペア編成＆稽古進捗</button>
+      <button class="rw-btn ${state.w9Tab===1?'active':''}" onclick="state.w9Tab=1;render()">修了した継承系譜＆名匠録</button>
+    </div>
+    ${state.w9Tab===0 ? `
+      <div class="rw-panel">
+        <div class="rw-card static">
+          <div class="between"><strong>師匠：カナ（工芸 Lv14） ➔ 弟子：レン（工芸 Lv6）</strong><span class="tag cyan">進捗 ${state.w9ApprenticeProg}%</span></div>
+          <div class="bar-track" style="margin:8px 0;"><div class="bar-fill green" style="width:${state.w9ApprenticeProg}%"></div></div>
+          <div class="row-flex">
+            <button class="rw-btn sm primary" onclick="state.w9ApprenticeProg=Math.min(100,state.w9ApprenticeProg+25);setFeedback('稽古を進めました（現在 '+state.w9ApprenticeProg+'%）')">稽古を進める (+25%)</button>
+            ${state.w9ApprenticeProg>=100 ? `<button class="rw-btn sm good" onclick="state.w9ApprenticeProg=0;setFeedback('免許皆伝式典を執り行いました！弟子に経験値付与＆記念レター発行')">免許皆伝式典を開催</button>` : ''}
+          </div>
+        </div>
+      </div>` : `
+      <div class="rw-panel"><div class="section-h">名匠系譜アーカイブ</div><div class="rw-card static"><strong>星墓・古碑修復流派</strong><div class="muted">初代師匠カナから次世代へ技が継承されました。</div></div></div>`}`;
+}
+
+function viewNationOffice() {
+  const rankNames = ['無位','実務官 (Rank 1)','地域代官 (Rank 2)','評議会代表 (Rank 3)'];
+  return `
+    <div class="rw-tabs">
+      <button class="rw-btn ${state.w9Tab===0?'active':''}" onclick="state.w9Tab=0;render()">六国家 公的役職（全18階級）</button>
+      <button class="rw-btn ${state.w9Tab===1?'active':''}" onclick="state.w9Tab=1;render()">文化別 勅許支援（10日CD）</button>
+    </div>
+    ${state.w9Tab===0 ? `
+      <div class="rw-panel">
+        <div class="between"><strong>星墓公的役職：${rankNames[state.w9HonorRank]} ｜ 個人名誉：${state.w9HonorPts}</strong>
+          <div class="row-flex">
+            <button class="rw-btn sm" onclick="state.w9HonorPts+=5;setFeedback('公的功績を報告しました（名誉 +5）')">功績報告 (+5)</button>
+            <button class="rw-btn sm primary" onclick="if(state.w9HonorRank<3&&state.w9HonorPts>=10){state.w9HonorRank++;state.w9HonorPts-=10;setFeedback('昇任が承認されました！');}else{setFeedback('最高位または名誉不足です');}">昇任申請 (-10)</button>
+          </div>
+        </div>
+        <div class="muted" style="margin-top:8px;">非帝国 Royalty 設計：0-DLC Base 環境でも全 18 公的役職と勅許支援が完全動作します。</div>
+      </div>` : `
+      <div class="rw-panel">
+        <div class="rw-card static between"><strong>星墓・工芸資材勅許便（500分割安全ドロップ）</strong><button class="rw-btn sm good" onclick="setFeedback('勅許支援ポッドを要請しました（クールダウン 10日）')">勅許支援を要請</button></div>
+      </div>`}`;
+}
+
+function viewMedicalTriage() {
+  return `
+    <div class="rw-tabs">
+      <button class="rw-btn ${state.w9Tab===0?'active':''}" onclick="state.w9Tab=0;render()">トリアージ待機＆保留解放</button>
+      <button class="rw-btn ${state.w9Tab===1?'active':''}" onclick="state.w9Tab=1;render()">医薬品備蓄＆治療実績（${state.w9MedTreated} 件）</button>
+    </div>
+    ${state.w9Tab===0 ? `
+      <div class="rw-panel">
+        <div class="rw-card static between">
+          <div><strong>辺境農園：ミナ（季節疫病）</strong> <span class="tag orange">HeldUnresolved</span><div class="muted">予約医薬品：薬草 2（在庫凍結防止の明示解放対応）</div></div>
+          <div class="row-flex">
+            <button class="rw-btn sm good" onclick="state.w9MedTreated++;setFeedback('本拠地医薬品で治療完了しました（累計 '+state.w9MedTreated+' 件）')">治療実行</button>
+            <button class="rw-btn sm" onclick="setFeedback('保留症例の医薬品予約を安全解放しました（在庫凍結 0）')">予約解放</button>
+          </div>
+        </div>
+      </div>` : `
+      <div class="rw-panel"><div class="rw-card static">薬草在庫：<strong>42</strong> ｜ 工業薬在庫：<strong>18</strong> ｜ 累計治癒：<strong>${state.w9MedTreated} 件</strong></div></div>`}`;
+}
+
+function viewFacilityUpgrade() {
+  const sites = ['農業拠点','採掘拠点','鍛造拠点','交易拠点','医薬拠点'];
+  const eff = [1.0, 1.35, 1.75];
+  return `
+    <div class="rw-panel">
+      <div class="section-h">5専門委任拠点 段階拡張（Tier 1 → Tier 3）</div>
+      ${sites.map((nm,i)=>{
+        const t = state.w9FacTiers[i];
+        return `<div class="rw-card static between">
+          <div><strong>${nm}</strong> <span class="tag cyan">Tier ${t}</span> <span class="tag green">産出効率 ${eff[t-1].toFixed(2)}×</span></div>
+          ${t<3 ? `<button class="rw-btn sm primary" onclick="state.w9FacTiers[${i}]++;setFeedback('${nm} を Tier '+state.w9FacTiers[${i}]+' へ拡張しました！')">Tier ${t+1} へ拡張</button>` : `<span class="tag gold">MAX Tier 3</span>`}
+        </div>`;
+      }).join('')}
+    </div>`;
+}
+
+function viewArchitectureGuide() {
+  const archs = [
+    { def: 'INH_Arch_Starmound_ArchiveWall', ja: '星墓・記録壁', steel: 45, comp: 1 },
+    { def: 'INH_Arch_Forge_Crucible', ja: '炉・伝承坩堝', steel: 90, comp: 2 },
+    { def: 'INH_Arch_Tidering_Lantern', ja: '潮環・潮見灯籠', steel: 30, comp: 1 }
+  ];
+  return `
+    <div class="rw-panel">
+      <div class="section-h">六文化 24 機能建築カタログ（Core 独立・ウィッシュリスト ${state.w9ArchWish.length} 件）</div>
+      ${archs.map(a=>{
+        const w = state.w9ArchWish.includes(a.def);
+        return `<div class="rw-card static between">
+          <div><strong>${a.ja}</strong> <span class="muted">${a.def}</span><div class="muted">必要資材：スチール ${a.steel} / コンポーネント ${a.comp}</div></div>
+          <button class="rw-btn sm ${w?'good':'primary'}" onclick="if(state.w9ArchWish.includes('${a.def}')){state.w9ArchWish=state.w9ArchWish.filter(x=>x!=='${a.def}');}else{state.w9ArchWish.push('${a.def}');}setFeedback('建築計画を更新しました')">${w?'★ 計画中':'☆ 建築計画に追加'}</button>
+        </div>`;
+      }).join('')}
+    </div>`;
+}
+
+function viewOrbitalRelay() {
+  return `
+    <div class="rw-panel">
+      <div class="between"><strong>Odyssey 軌道リレー走査／0-DLC 地上測量フォールバック対応</strong><span class="tag cyan">安全動作</span></div>
+      ${CULTURES.map((c,i)=>`
+        <div class="rw-card static between">
+          <div style="flex:1;margin-right:12px;"><strong style="color:${c.color}">${c.ja}圏・古代継承遺跡</strong> <span class="tag">${state.w9OrbitalProg[i]}%</span>
+            <div class="bar-track" style="margin-top:4px;"><div class="bar-fill cyan" style="width:${state.w9OrbitalProg[i]}%"></div></div>
+          </div>
+          <button class="rw-btn sm primary" onclick="state.w9OrbitalProg[${i}]=Math.min(100,state.w9OrbitalProg[${i}]+35);setFeedback('${c.ja}遺跡の調査を進展させました（'+state.w9OrbitalProg[${i}]+'%）')">調査進展 (+35%)</button>
+        </div>`).join('')}
+    </div>`;
+}
+
+function viewSphereAchievements() {
+  const pct = Math.round((state.w9AchieveDone / 30) * 100);
+  return `
+    <div class="rw-panel">
+      <div class="between"><strong>継承圏 総合実績達成率：${state.w9AchieveDone} / 30（${pct}%）</strong><button class="rw-btn sm good" onclick="state.w9AchieveDone=Math.min(30,state.w9AchieveDone+1);setFeedback('リアルタイム実績評価を実行しました（'+state.w9AchieveDone+'/30 達成）')">最新状態を再評価</button></div>
+      <div class="bar-track" style="margin:8px 0 14px;"><div class="bar-fill green" style="width:${pct}%"></div></div>
+      ${['開拓 (3/5)','建築 (2/5)','文化収集 (3/5)','外交 (2/5)','長期生存 (2/5)','世代継承 (2/5)'].map(cat=>`<div class="rw-card static between"><strong>${cat}</strong><span class="tag gold">トロフィー展示可</span></div>`).join('')}
+    </div>`;
+}
+
+render();
+</script>
+</body>
+</html>

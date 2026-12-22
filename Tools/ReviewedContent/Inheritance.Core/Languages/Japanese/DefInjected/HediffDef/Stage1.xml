@@ -1,0 +1,7 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <INH_Hediff_SwarmBossCorePhase.label>還元群の中枢</INH_Hediff_SwarmBossCorePhase.label>
+  <INH_Hediff_SwarmBossCorePhase.description>体力が減ると中枢は次の段階に移り、失った部位を時間をかけて再生する。</INH_Hediff_SwarmBossCorePhase.description>
+  <INH_Hediff_CulturalAssimilation.label>文化順応</INH_Hediff_CulturalAssimilation.label>
+  <INH_Hediff_CulturalAssimilation.description>ここで暮らすうちに新しい文化になじみ、郷愁が薄れていく。</INH_Hediff_CulturalAssimilation.description>
+</LanguageData>

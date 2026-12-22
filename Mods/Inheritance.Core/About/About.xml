@@ -1,9 +1,25 @@
-<?xml version="1.0" encoding="utf-8"?>
+﻿<?xml version="1.0" encoding="utf-8"?>
 <ModMetaData>
   <name>継承圏 — Core</name>
   <author>Inheritance Project</author>
   <packageId>inheritance.core</packageId>
-  <supportedVersions><li>1.6</li></supportedVersions>
-  <description>継承圏の共通基盤。恒久ID、抽象台帳、元住民と持ち物の保管、実物食料控除の証明、保存移行と復旧を提供します。六国家の試作には別途Worldを導入してください。種族、武器、遺伝子、戦争AIは制作予定です。</description>
-  <modVersion>0.4.16</modVersion>
+  <supportedVersions>
+    <li>1.7</li>
+  </supportedVersions>
+  <loadAfter>
+    <li>Ludeon.RimWorld</li>
+    <li>Ludeon.RimWorld.Royalty</li>
+    <li>Ludeon.RimWorld.Ideology</li>
+    <li>Ludeon.RimWorld.Biotech</li>
+    <li>Ludeon.RimWorld.Odyssey</li>
+    <li>erdelf.HumanoidAlienRaces</li>
+    <li>CETeam.CombatExtended</li>
+    <li>UnlimitedHugs.HugsLib</li>
+    <li>brrainz.harmony</li>
+    <li>Jaxe.RimHUD</li>
+    <li>Dubwise.DubsBadHygiene</li>
+    <li>OskarPotocki.VanillaFactionsExpanded.Core</li>
+  </loadAfter>
+  <description>継承圏（Inheritance Sphere）の共通基盤です。星墓、鉄樹、炉、白冠、潮環、空標の6文化と8シナリオを収録し、住民の記録や物資の台帳、セーブの復旧を支えます。 必須DLCなし。Royalty / Ideology / Biotech / Odyssey に対応。</description>
+  <modVersion>0.4.18</modVersion>
 </ModMetaData>

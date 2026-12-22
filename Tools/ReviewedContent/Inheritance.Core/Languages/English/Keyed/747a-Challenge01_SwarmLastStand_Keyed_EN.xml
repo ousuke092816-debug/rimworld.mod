@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <INH_Challenge01_Title>Reduction Swarm: Last Stand</INH_Challenge01_Title>
+  <INH_Challenge01_Subtitle>Frontier Preparations</INH_Challenge01_Subtitle>
+  <INH_Challenge01_Summary>Build a stronghold with limited supplies and prepare for the Reduction Swarm.</INH_Challenge01_Summary>
+  <INH_Challenge01_Introduction>Four defenders arrive at the edge of the Inheritance Sphere.</INH_Challenge01_Introduction>
+  <INH_Challenge01_Objective>Build a defense and prepare for attacks.</INH_Challenge01_Objective>
+  <INH_Challenge01_Warning>Materials and medicine are limited.</INH_Challenge01_Warning>
+  <INH_Challenge01_Prepare>Secure food and cover.</INH_Challenge01_Prepare>
+  <INH_Challenge01_Defend>Protect the wounded and hold the line.</INH_Challenge01_Defend>
+  <INH_Challenge01_Recovery>After battle, prioritize treatment and repairs.</INH_Challenge01_Recovery>
+  <INH_Challenge01_Enemy>Reduction Swarm</INH_Challenge01_Enemy>
+  <INH_Challenge01_Location>Frontier</INH_Challenge01_Location>
+  <INH_Challenge01_Supplies>Starting supplies</INH_Challenge01_Supplies>
+  <INH_Challenge01_Food>Ration the packaged meals.</INH_Challenge01_Food>
+  <INH_Challenge01_Steel>Use steel for defenses.</INH_Challenge01_Steel>
+  <INH_Challenge01_Components>Save components for repairs.</INH_Challenge01_Components>
+  <INH_Challenge01_Medicine>Use medicine when needed.</INH_Challenge01_Medicine>
+  <INH_Challenge01_Roster>Four colonists start the scenario.</INH_Challenge01_Roster>
+  <INH_Challenge01_Timing>There is no fixed attack schedule.</INH_Challenge01_Timing>
+  <INH_Challenge01_Difficulty>Face a severe shortage of supplies.</INH_Challenge01_Difficulty>
+  <INH_Challenge01_Closing>Keep preparing to defend Home on This World.</INH_Challenge01_Closing>
+</LanguageData>

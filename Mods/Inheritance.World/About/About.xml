@@ -1,1 +1,32 @@
-<ModMetaData><name>継承圏 — World</name><author>Inheritance Project</author><packageId>inheritance.world</packageId><supportedVersions><li>1.6</li></supportedVersions><modVersion>0.4.16</modVersion><modDependencies><li><packageId>inheritance.core</packageId><displayName>継承圏 — Core 0.4.13</displayName></li></modDependencies><loadAfter><li>inheritance.core</li></loadAfter><description>六国家・勢力圏・四段階都市・首都・管理国変更・抽象収入の制作版。MOD設定で新規世界への生成を有効化してください。現在は簡略都市と状況図を追加し、バニラ派閥の全面置換・地区訪問・戦争AIはまだ行いません。</description></ModMetaData>
+<ModMetaData>
+  <name>継承圏 — World</name>
+  <author>Inheritance Project</author>
+  <packageId>inheritance.world</packageId>
+  <supportedVersions>
+    <li>1.7</li>
+  </supportedVersions>
+  <modVersion>0.4.18</modVersion>
+  <modDependencies>
+    <li>
+      <packageId>inheritance.core</packageId>
+      <displayName>継承圏 — Core</displayName>
+      <downloadUrl>https://github.com/ousuke092816-debug/rimworld.mod</downloadUrl>
+    </li>
+  </modDependencies>
+  <loadAfter>
+    <li>Ludeon.RimWorld</li>
+    <li>Ludeon.RimWorld.Royalty</li>
+    <li>Ludeon.RimWorld.Ideology</li>
+    <li>Ludeon.RimWorld.Biotech</li>
+    <li>Ludeon.RimWorld.Odyssey</li>
+    <li>erdelf.HumanoidAlienRaces</li>
+    <li>CETeam.CombatExtended</li>
+    <li>UnlimitedHugs.HugsLib</li>
+    <li>brrainz.harmony</li>
+    <li>Jaxe.RimHUD</li>
+    <li>Dubwise.DubsBadHygiene</li>
+    <li>OskarPotocki.VanillaFactionsExpanded.Core</li>
+    <li>inheritance.core</li>
+  </loadAfter>
+  <description>六国家と24都市を舞台に、外交や都市地区の訪問、還元群との戦いを描きます。リラ・継ぎ手と共に、世代を越えて「この星の家」を築きましょう。継承圏 — Core が必要です。 必須DLCなし。Royalty / Ideology / Biotech / Odyssey に対応。</description>
+</ModMetaData>

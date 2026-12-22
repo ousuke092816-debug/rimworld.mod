@@ -1,0 +1,103 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <INH_WorldTitle>Сфера наследия — мир</INH_WorldTitle>
+  <INH_WorldNewWorld>Добавлять абстрактные города шести держав в новые миры</INH_WorldNewWorld>
+  <INH_WorldOverview>Обзор шести держав</INH_WorldOverview>
+  <INH_WorldPeace>Мир</INH_WorldPeace>
+  <INH_WorldCapital>Столица</INH_WorldCapital>
+  <INH_WorldTemporary>Временная столица</INH_WorldTemporary>
+  <INH_WorldLocation>Координаты на карте мира: {0}</INH_WorldLocation>
+  <INH_Culture_starmound>Культура Starmound</INH_Culture_starmound>
+  <INH_Culture_irontree>Культура Irontree</INH_Culture_irontree>
+  <INH_Culture_forge>Культура Forge</INH_Culture_forge>
+  <INH_Culture_whitecrown>Культура Whitecrown</INH_Culture_whitecrown>
+  <INH_Culture_tidering>Культура Tidering</INH_Culture_tidering>
+  <INH_Culture_skymark>Культура Skymark</INH_Culture_skymark>
+  <INH_CoreTitle>Сфера наследия — основа</INH_CoreTitle>
+  <INH_Modules>Загруженные модули Inheritance Sphere: {0}</INH_Modules>
+  <INH_Diagnostics>Включить подробный журнал диагностики</INH_Diagnostics>
+  <INH_SaveScope>Идентификатор мира: {0}</INH_SaveScope>
+  <INH_NoWorld>Идентификатор сохранения будет присвоен в начале новой игры.</INH_NoWorld>
+  <INH_ColonyTitle>Сфера наследия — колония</INH_ColonyTitle>
+  <INH_ColonyRegisterMaps>Зарегистрировать текущие карты игрока у координатора</INH_ColonyRegisterMaps>
+  <INH_ColonyOverview>Базы и перевозки</INH_ColonyOverview>
+  <INH_ColonyDirect>Прямое управление</INH_ColonyDirect>
+  <INH_ColonyDelegated>Делегированное управление</INH_ColonyDelegated>
+  <INH_ColonyNoTransport>Зарегистрированных перевозок нет.</INH_ColonyNoTransport>
+  <INH_ColonyMapStock>На карте: поселенцев — {0}, стали — {1} ед.</INH_ColonyMapStock>
+  <INH_Transport_Planning>Планирование</INH_Transport_Planning>
+  <INH_Transport_Reserved>Зарезервировано</INH_Transport_Reserved>
+  <INH_Transport_Departing>Отправление</INH_Transport_Departing>
+  <INH_Transport_InTransit>В пути</INH_Transport_InTransit>
+  <INH_Transport_Arriving>Прибытие</INH_Transport_Arriving>
+  <INH_Transport_Arrived>Прибыло</INH_Transport_Arrived>
+  <INH_Transport_Cancelling>Отмена</INH_Transport_Cancelling>
+  <INH_Transport_Cancelled>Отменено</INH_Transport_Cancelled>
+  <INH_ColonyPhysicalRow>{0} → {1}  |  Физическая перевозка: персонажей — {2}, заказанных предметов — {3}  |  {4}</INH_ColonyPhysicalRow>
+  <INH_ColonyPhysicalAttention>Состав группы или груз изменился. Перевозка приостановлена; проверьте исходные предметы.</INH_ColonyPhysicalAttention>
+  <INH_Physical_Reserved>Зарезервировано</INH_Physical_Reserved>
+  <INH_Physical_Departing>Проверка перед отправлением</INH_Physical_Departing>
+  <INH_Physical_InTransit>В пути</INH_Physical_InTransit>
+  <INH_Physical_Arriving>Проверка по прибытии</INH_Physical_Arriving>
+  <INH_Physical_Arrived>Прибыло</INH_Physical_Arrived>
+  <INH_Physical_Cancelled>Отменено</INH_Physical_Cancelled>
+  <INH_Physical_NeedsAttention>Требуется внимание</INH_Physical_NeedsAttention>
+  <INH_ColonyEnablePhysical>Включить прототип физических перевозок</INH_ColonyEnablePhysical>
+  <INH_ColonyEnablePhysicalHint>Перевозит персонажей и грузы между зарегистрированными базами под прямым управлением. Физические перевозки на базы с делегированным управлением пока недоступны.</INH_ColonyEnablePhysicalHint>
+  <INH_ColonyNewPhysical>Запланировать перевозку</INH_ColonyNewPhysical>
+  <INH_ColonyDispatch>Отправить</INH_ColonyDispatch>
+  <INH_ColonyCancel>Отменить резервирование</INH_ColonyCancel>
+  <INH_ColonyResumeRoute>Продолжить путь</INH_ColonyResumeRoute>
+  <INH_ColonyEnter>Войти в пункт назначения</INH_ColonyEnter>
+  <INH_ColonyCommandRefused>Не удалось выполнить действие. Проверьте состояние перевозки, местоположение группы и оставшийся груз. Уже отправленный караван может продолжить путь из списка перевозок.</INH_ColonyCommandRefused>
+  <INH_ColonyOrderHelp>Резервирование не перемещает предметы сразу. Начните отправление из списка перевозок, чтобы сформировать караван из выбранных персонажей и грузов.</INH_ColonyOrderHelp>
+  <INH_ColonySource>Пункт отправления</INH_ColonySource>
+  <INH_ColonyDestination>Пункт назначения</INH_ColonyDestination>
+  <INH_ColonyChooseBase>Выбрать базу</INH_ColonyChooseBase>
+  <INH_ColonyNeedTwoBases>Зарегистрируйте у координатора как минимум две базы под прямым управлением игрока.</INH_ColonyNeedTwoBases>
+  <INH_ColonyChooseSource>Выберите пункт отправления, чтобы указать персонажей и груз.</INH_ColonyChooseSource>
+  <INH_ColonyParty>Дорожная группа</INH_ColonyParty>
+  <INH_ColonyCargo>Груз и количество</INH_ColonyCargo>
+  <INH_ColonyNoParty>Нет персонажей, готовых к отправлению. Проверьте призыв в бой, ранения и другие резервирования.</INH_ColonyNoParty>
+  <INH_ColonyNoCargo>Нет доступного груза. Проверьте запрещённые предметы и другие резервирования.</INH_ColonyNoCargo>
+  <INH_ColonyAvailable>Доступно: {0}</INH_ColonyAvailable>
+  <INH_ColonyJourneySupply>Припасы в дорогу</INH_ColonyJourneySupply>
+  <INH_ColonySupplyHint>Припасы в дорогу могут расходоваться. Если товаров для доставки не хватит, перевозка будет приостановлена.</INH_ColonySupplyHint>
+  <INH_ColonyOrderSummary>Выбрано: персонажей — {0}, предметов — {1}</INH_ColonyOrderSummary>
+  <INH_ColonyReserve>Зарезервировать перевозку</INH_ColonyReserve>
+  <INH_ColonySearchCargo>Поиск по грузу</INH_ColonySearchCargo>
+  <INH_ColonyLossItem>{0}: запланировано {1}, осталось {2}</INH_ColonyLossItem>
+  <INH_ColonyLossHelp>Проверьте запланированное количество и оставшиеся исходные товары. Приняв потери, вы продолжите перевозку с оставшимся грузом без замены утраченного. Если груз изменится, проверьте его снова. Прерванный путь можно продолжить из списка перевозок.</INH_ColonyLossHelp>
+  <INH_ColonyAcceptLoss>Принять потери и продолжить</INH_ColonyAcceptLoss>
+  <INH_ColonyInspectLoss>Проверить потери при доставке</INH_ColonyInspectLoss>
+  <INH_ColonyRecheck>Проверить снова</INH_ColonyRecheck>
+  <INH_ColonyLossAccepted>Подтверждённые потери при доставке: {0} предметов</INH_ColonyLossAccepted>
+  <INH_ColonyLossTotal>Новые потери при доставке, ожидающие подтверждения: {0} предметов</INH_ColonyLossTotal>
+  <INH_ColonyKeepHeld>Оставить перевозку приостановленной</INH_ColonyKeepHeld>
+  <INH_ColonyAnimals>Животные (их должен сопровождать поселенец)</INH_ColonyAnimals>
+  <INH_ColonyAnimalParty>Сопровождающих животных: {0}</INH_ColonyAnimalParty>
+  <INH_ColonyAnimalOrderSummary>Выбрано: поселенцев — {0}, животных — {1}, предметов — {2}</INH_ColonyAnimalOrderSummary>
+  <INH_ColonyMass>Масса со снаряжением и переносимыми предметами: {0} / {1} кг</INH_ColonyMass>
+  <INH_ColonyOverweight>Уменьшите груз или добавьте носильщиков</INH_ColonyOverweight>
+  <INH_ColonySelectionChanged>Выбранные персонажи или груз изменились. Проверьте выбор.</INH_ColonySelectionChanged>
+  <INH_ColonyFoodDays>Припасов в пункте отправления хватит примерно на {0} дн.</INH_ColonyFoodDays>
+  <INH_ColonyFoodUnknown>Выберите группу, чтобы оценить запас припасов.</INH_ColonyFoodUnknown>
+  <INH_ColonyFoodUnbounded>Припасы в пункте отправления: в ближайшее время не закончатся</INH_ColonyFoodUnbounded>
+  <INH_ColonyFoodHint>Местность и порча продуктов могут повлиять на эту оценку. Еда для доставки тоже может расходоваться; назначьте припасы в дорогу, чтобы их расход не приостанавливал перевозку.</INH_ColonyFoodHint>
+  <INH_ColonyEnableCustody>Включить прототип содержания в криостазе</INH_ColonyEnableCustody>
+  <INH_ColonyCustody>Локальное содержание в криостазе</INH_ColonyCustody>
+  <INH_ColonyCustodyFrozenWarning>Во время содержания обычное питание, биологическое старение и производство прекращаются. Хронологический возраст продолжает увеличиваться вместе с мировым временем.</INH_ColonyCustodyFrozenWarning>
+  <INH_ColonyCustodyHelp>Поместите поселенца или животное в криостаз вместе со снаряжением, одеждой и переносимыми предметами, а затем верните на свободную клетку той же загруженной карты. На каждой обитаемой карте должен оставаться хотя бы один подходящий поселенец.</INH_ColonyCustodyHelp>
+  <INH_ColonyCustodyUnavailable>Включите содержание в криостазе в настройках мода и загрузите игру.</INH_ColonyCustodyUnavailable>
+  <INH_ColonyCustodyStoreDisabled>Включите содержание в криостазе в настройках мода, чтобы помещать в него новых субъектов. Уже содержащихся можно вернуть на эту карту, а незавершённые операции — повторить.</INH_ColonyCustodyStoreDisabled>
+  <INH_ColonyCustodyNoBases>Сначала зарегистрируйте у координатора загруженную базу игрока.</INH_ColonyCustodyNoBases>
+  <INH_ColonyCustodyBase>База содержания</INH_ColonyCustodyBase>
+  <INH_ColonyCustodyCandidates>Доступные субъекты на этой карте</INH_ColonyCustodyCandidates>
+  <INH_ColonyCustodyStored>Субъекты в криостазе на этой базе</INH_ColonyCustodyStored>
+  <INH_ColonyCustodyNoCandidates>Нет доступных поселенцев или животных. Проверьте призыв в бой, состояние здоровья и резервирования перевозок.</INH_ColonyCustodyNoCandidates>
+  <INH_ColonyCustodyNoStored>На этой базе нет поселенцев или животных в криостазе.</INH_ColonyCustodyNoStored>
+  <INH_ColonyCustodyPerson>Поселенец</INH_ColonyCustodyPerson>
+  <INH_ColonyCustodyAnimal>Животное</INH_ColonyCustodyAnimal>
+  <INH_ColonyCustodyDetails>{0} · Переносимые предметы: {1}</INH_ColonyCustodyDetails>
+  <INH_ColonyCustodyStore>Поместить в криостаз</INH_ColonyCustodyStore>
+</LanguageData>

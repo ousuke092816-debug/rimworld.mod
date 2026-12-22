@@ -103,10 +103,10 @@ namespace Inheritance.Core
         private static void City(CoreLedger ledger,string cityId)
         { var city=ledger.GetEntity(cityId); if (city.Kind != "city" || city.Status != EntityStatus.Active) throw new InvalidOperationException("Storage requires an active city"); }
         private static Map MapFor(int id)
-        { var map=Find.Maps.SingleOrDefault(m => m.uniqueID == id); if (map == null || !map.IsPlayerHome) throw new InvalidOperationException("Custody transfer requires an available player map"); return map; }
+        { var map=Find.Maps.SingleOrDefault(m => m != null && m.uniqueID == id); if (map == null || !map.IsPlayerHome) throw new InvalidOperationException("Custody transfer requires an available player map"); return map; }
         private static void Eligible(Pawn p)
         {
-            if (p.Faction != Faction.OfPlayer || p.Downed || p.Drafted || p.InMentalState ||
+            if (p == null || p.def == null || p.RaceProps == null || p.Faction != Faction.OfPlayer || p.Downed || p.Drafted || p.InMentalState ||
                 !(p.IsColonist && !p.DevelopmentalStage.Baby() || p.RaceProps.Animal)) throw new InvalidOperationException("Individual cannot enter storage now");
         }
         private static bool OnMap(Pawn pawn,Map map)
@@ -134,7 +134,7 @@ namespace Inheritance.Core
         }
         private static bool HumanEscort(Pawn pawn)
         {
-            return !pawn.Destroyed && !pawn.Dead && pawn.Faction == Faction.OfPlayer && pawn.IsColonist &&
+            return pawn != null && pawn.def != null && pawn.RaceProps != null && !pawn.Destroyed && !pawn.Dead && pawn.Faction == Faction.OfPlayer && pawn.IsColonist &&
                 pawn.RaceProps.Humanlike && !pawn.DevelopmentalStage.Baby() && !pawn.Downed && !pawn.Drafted && !pawn.InMentalState;
         }
         private static void CheckEscort(Caravan caravan,Pawn stored)

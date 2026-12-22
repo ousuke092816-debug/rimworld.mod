@@ -1,0 +1,203 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <INH_445a_forge_L1_Landmark>Общая печь деревни Горняцкого очага отражает жизнь края.</INH_445a_forge_L1_Landmark>
+  <INH_445a_forge_L1_Lore>Местное предание рассказывает, как жители по очереди поддерживали огонь в печи.</INH_445a_forge_L1_Lore>
+  <INH_445a_forge_L1_Specialty>Местная продукция: куски руды.</INH_445a_forge_L1_Specialty>
+  <INH_445a_forge_L2_Landmark>Печь посёлка Кузнечной дороги отражает жизнь края.</INH_445a_forge_L2_Landmark>
+  <INH_445a_forge_L2_Lore>Местное предание рассказывает, как кузнецы чинили инструменты путников.</INH_445a_forge_L2_Lore>
+  <INH_445a_forge_L2_Specialty>Местная продукция: кованые инструменты.</INH_445a_forge_L2_Specialty>
+  <INH_445a_forge_L3_Landmark>Дымовые трубы города Плавильщиков отражают жизнь края.</INH_445a_forge_L3_Landmark>
+  <INH_445a_forge_L3_Lore>Местное предание рассказывает, как мастерские разделили заказы, чтобы справиться с неотложной нуждой.</INH_445a_forge_L3_Lore>
+  <INH_445a_forge_L3_Specialty>Местная продукция: стальные компоненты.</INH_445a_forge_L3_Specialty>
+  <INH_445a_forge_L4_Landmark>Круговые печи Кольца тысячи печей отражают жизнь края.</INH_445a_forge_L4_Landmark>
+  <INH_445a_forge_L4_Lore>Местное предание рассказывает, как кузнецы продавали сталь с торга у огня печей.</INH_445a_forge_L4_Lore>
+  <INH_445a_forge_L4_Specialty>Местная продукция: высококачественная сталь.</INH_445a_forge_L4_Specialty>
+  <INH_445a_irontree_L1_Landmark>Террасы саженцев деревни Первого корня отражают жизнь края.</INH_445a_irontree_L1_Landmark>
+  <INH_445a_irontree_L1_Lore>Местное предание рассказывает, как жители делились саженцами в засушливый сезон.</INH_445a_irontree_L1_Lore>
+  <INH_445a_irontree_L1_Specialty>Местная продукция: саженцы.</INH_445a_irontree_L1_Specialty>
+  <INH_445a_irontree_L2_Landmark>Двор сбора сока в посёлке Сока отражает жизнь края.</INH_445a_irontree_L2_Landmark>
+  <INH_445a_irontree_L2_Lore>Местное предание рассказывает, как сборщики договорились работать по очереди, давая деревьям отдых.</INH_445a_irontree_L2_Lore>
+  <INH_445a_irontree_L2_Specialty>Местная продукция: сироп из древесного сока.</INH_445a_irontree_L2_Specialty>
+  <INH_445a_irontree_L3_Landmark>Сад Кольца семян в городе Кольца семян отражает жизнь края.</INH_445a_irontree_L3_Landmark>
+  <INH_445a_irontree_L3_Lore>Местное предание рассказывает, как путники обменивались семенами из дальних краёв.</INH_445a_irontree_L3_Lore>
+  <INH_445a_irontree_L3_Specialty>Местная продукция: сохранённые семена.</INH_445a_irontree_L3_Specialty>
+  <INH_445a_irontree_L4_Landmark>Чайная терраса в кронах Сада десяти тысяч корней отражает жизнь края.</INH_445a_irontree_L4_Landmark>
+  <INH_445a_irontree_L4_Lore>Местное предание рассказывает, как смотрители встречали гостей среди ветвей великого дерева.</INH_445a_irontree_L4_Lore>
+  <INH_445a_irontree_L4_Specialty>Местная продукция: чай из коры.</INH_445a_irontree_L4_Specialty>
+  <INH_445a_skymark_L1_Landmark>Дозорный холм деревни Дальнего обзора отражает жизнь края.</INH_445a_skymark_L1_Landmark>
+  <INH_445a_skymark_L1_Lore>Местное предание рассказывает, как дозорный свистом возвещал о приближении путников.</INH_445a_skymark_L1_Lore>
+  <INH_445a_skymark_L1_Specialty>Местная продукция: дозорные свистки.</INH_445a_skymark_L1_Specialty>
+  <INH_445a_skymark_L2_Landmark>Сигнальный маяк посёлка Эстафеты отражает жизнь края.</INH_445a_skymark_L2_Landmark>
+  <INH_445a_skymark_L2_Lore>Местное предание рассказывает, как хранители каждую ночь поддерживали цепь огней.</INH_445a_skymark_L2_Lore>
+  <INH_445a_skymark_L2_Specialty>Местная продукция: ламповое масло.</INH_445a_skymark_L2_Specialty>
+  <INH_445a_skymark_L3_Landmark>Наблюдательная площадка города Обсерватории отражает жизнь края.</INH_445a_skymark_L3_Landmark>
+  <INH_445a_skymark_L3_Lore>Местное предание рассказывает, как наблюдатели записывали вид неба в просветах облаков.</INH_445a_skymark_L3_Lore>
+  <INH_445a_skymark_L3_Specialty>Местная продукция: измерительные приборы.</INH_445a_skymark_L3_Specialty>
+  <INH_445a_skymark_L4_Landmark>Телескопная площадка Террасы фонарей отражает жизнь края.</INH_445a_skymark_L4_Landmark>
+  <INH_445a_skymark_L4_Lore>Местное предание рассказывает, как наблюдатели собирали масло, чтобы изучать ночное небо.</INH_445a_skymark_L4_Lore>
+  <INH_445a_skymark_L4_Specialty>Местная продукция: точные детали.</INH_445a_skymark_L4_Specialty>
+  <INH_445a_starmound_L1_Landmark>Защищающие от ветра стелы деревни Хранителей стел отражают жизнь края.</INH_445a_starmound_L1_Landmark>
+  <INH_445a_starmound_L1_Lore>Местное предание рассказывает, как стелы указывали путь во время метели.</INH_445a_starmound_L1_Lore>
+  <INH_445a_starmound_L1_Specialty>Местная продукция: бумага для эстампажей.</INH_445a_starmound_L1_Specialty>
+  <INH_445a_starmound_L2_Landmark>Галерея каменного хранилища посёлка Хранилища отражает жизнь края.</INH_445a_starmound_L2_Landmark>
+  <INH_445a_starmound_L2_Lore>Местное предание рассказывает, как записи распределяли по хранилищам ради сохранности.</INH_445a_starmound_L2_Lore>
+  <INH_445a_starmound_L2_Specialty>Местная продукция: минеральные пигменты.</INH_445a_starmound_L2_Specialty>
+  <INH_445a_starmound_L3_Landmark>Мастерская восстановления стел города Реставраторов отражает жизнь края.</INH_445a_starmound_L3_Landmark>
+  <INH_445a_starmound_L3_Lore>Местное предание рассказывает, как мастера сопоставляли обломки повреждённых надписей.</INH_445a_starmound_L3_Lore>
+  <INH_445a_starmound_L3_Specialty>Местная продукция: камень для реставрации.</INH_445a_starmound_L3_Specialty>
+  <INH_445a_starmound_L4_Landmark>Двор звёздных карт во Дворе первой стелы отражает жизнь края.</INH_445a_starmound_L4_Landmark>
+  <INH_445a_starmound_L4_Lore>Местное предание рассказывает, как писцы передавали умение читать древние звёздные карты.</INH_445a_starmound_L4_Lore>
+  <INH_445a_starmound_L4_Specialty>Местная продукция: эстампажи звёздных карт.</INH_445a_starmound_L4_Specialty>
+  <INH_445a_tidering_L1_Landmark>Общий колодец деревни Колодца отражает жизнь края.</INH_445a_tidering_L1_Landmark>
+  <INH_445a_tidering_L1_Lore>Местное предание рассказывает, как воду из колодца распределяли по очереди.</INH_445a_tidering_L1_Lore>
+  <INH_445a_tidering_L1_Specialty>Местная продукция: вёдра для воды.</INH_445a_tidering_L1_Specialty>
+  <INH_445a_tidering_L2_Landmark>Распределительные каналы посёлка Вод отражают жизнь края.</INH_445a_tidering_L2_Landmark>
+  <INH_445a_tidering_L2_Lore>Местное предание рассказывает, как смотрители каналов записывали очерёдность распределения воды.</INH_445a_tidering_L2_Lore>
+  <INH_445a_tidering_L2_Specialty>Местная продукция: пробки для каналов.</INH_445a_tidering_L2_Specialty>
+  <INH_445a_tidering_L3_Landmark>Очистные пруды города Очистки отражают жизнь края.</INH_445a_tidering_L3_Landmark>
+  <INH_445a_tidering_L3_Lore>Местное предание рассказывает, как жители заменяли фильтрующие материалы, оберегая запасы воды.</INH_445a_tidering_L3_Lore>
+  <INH_445a_tidering_L3_Specialty>Местная продукция: фильтрующий песок.</INH_445a_tidering_L3_Specialty>
+  <INH_445a_tidering_L4_Landmark>Шлюзы и каналы города Разделённых вод отражают жизнь края.</INH_445a_tidering_L4_Landmark>
+  <INH_445a_tidering_L4_Lore>Местное предание рассказывает, как команды состязались во время прилива.</INH_445a_tidering_L4_Lore>
+  <INH_445a_tidering_L4_Specialty>Местная продукция: консервированные припасы.</INH_445a_tidering_L4_Specialty>
+  <INH_445a_whitecrown_L1_Landmark>Площадь Рогатого знамени в деревне Знамени отражает жизнь края.</INH_445a_whitecrown_L1_Landmark>
+  <INH_445a_whitecrown_L1_Lore>Местное предание рассказывает, как жители поднимали знамёна, указывая путь путникам.</INH_445a_whitecrown_L1_Lore>
+  <INH_445a_whitecrown_L1_Specialty>Местная продукция: тканые знамёна.</INH_445a_whitecrown_L1_Specialty>
+  <INH_445a_whitecrown_L2_Landmark>Дорожные ворота посёлка Дороги отражают жизнь края.</INH_445a_whitecrown_L2_Landmark>
+  <INH_445a_whitecrown_L2_Lore>Местное предание рассказывает, как стражи ворот приютили путников в грозовую ночь.</INH_445a_whitecrown_L2_Lore>
+  <INH_445a_whitecrown_L2_Specialty>Местная продукция: дорожное снаряжение.</INH_445a_whitecrown_L2_Specialty>
+  <INH_445a_whitecrown_L3_Landmark>Сторожевая башня Цитадели отражает жизнь края.</INH_445a_whitecrown_L3_Landmark>
+  <INH_445a_whitecrown_L3_Lore>Местное предание рассказывает, как каменщики сообща чинили стены.</INH_445a_whitecrown_L3_Lore>
+  <INH_445a_whitecrown_L3_Specialty>Местная продукция: инструменты каменщика.</INH_445a_whitecrown_L3_Specialty>
+  <INH_445a_whitecrown_L4_Landmark>Атрий Меловой часовни в резиденции Whitecrown отражает жизнь края.</INH_445a_whitecrown_L4_Landmark>
+  <INH_445a_whitecrown_L4_Lore>Местное предание рассказывает, как странствующие врачи помогали посетителям в атрии.</INH_445a_whitecrown_L4_Lore>
+  <INH_445a_whitecrown_L4_Specialty>Местная продукция: связки трав.</INH_445a_whitecrown_L4_Specialty>
+  <INH_AgriculturalVillage_Description>Земледельческая деревня.</INH_AgriculturalVillage_Description>
+  <INH_AgriculturalVillage_Label>земледельческая деревня</INH_AgriculturalVillage_Label>
+  <INH_AncientRelicSite_Description>Место древних реликвий.</INH_AncientRelicSite_Description>
+  <INH_AncientRelicSite_Label>место древних реликвий</INH_AncientRelicSite_Label>
+  <INH_Art_Forge_Description>Произведение чтит традиции Forge.</INH_Art_Forge_Description>
+  <INH_Art_Forge_Image>раскалённый горн и наковальня</INH_Art_Forge_Image>
+  <INH_Art_Forge_Label>памятное искусство Forge</INH_Art_Forge_Label>
+  <INH_Art_Irontree_Description>Произведение чтит традиции Irontree.</INH_Art_Irontree_Description>
+  <INH_Art_Irontree_Image>железное дерево с глубокими корнями</INH_Art_Irontree_Image>
+  <INH_Art_Irontree_Label>памятное искусство Irontree</INH_Art_Irontree_Label>
+  <INH_Art_Skymark_Description>Произведение чтит традиции Skymark.</INH_Art_Skymark_Description>
+  <INH_Art_Skymark_Image>высокий знак под открытым небом</INH_Art_Skymark_Image>
+  <INH_Art_Skymark_Label>памятное искусство Skymark</INH_Art_Skymark_Label>
+  <INH_Art_Starmound_Description>Произведение чтит традиции Starmound.</INH_Art_Starmound_Description>
+  <INH_Art_Starmound_Image>кольцо звёзд над каменным курганом</INH_Art_Starmound_Image>
+  <INH_Art_Starmound_Label>памятное искусство Starmound</INH_Art_Starmound_Label>
+  <INH_Art_Tidering_Description>Произведение чтит традиции Tidering.</INH_Art_Tidering_Description>
+  <INH_Art_Tidering_Image>кольца воды вокруг гавани</INH_Art_Tidering_Image>
+  <INH_Art_Tidering_Label>памятное искусство Tidering</INH_Art_Tidering_Label>
+  <INH_Art_Whitecrown_Description>Произведение чтит традиции Whitecrown.</INH_Art_Whitecrown_Description>
+  <INH_Art_Whitecrown_Image>белая корона над убежищем</INH_Art_Whitecrown_Image>
+  <INH_Art_Whitecrown_Label>памятное искусство Whitecrown</INH_Art_Whitecrown_Label>
+  <INH_CityDistrictVisit_Description>Посещение городского района.</INH_CityDistrictVisit_Description>
+  <INH_CityDistrictVisit_Label>посещение городского района</INH_CityDistrictVisit_Label>
+  <INH_City_Forge_Tier1_Description>Город культуры Forge (уровень 1).</INH_City_Forge_Tier1_Description>
+  <INH_City_Forge_Tier1_Label>город культуры Forge (уровень 1)</INH_City_Forge_Tier1_Label>
+  <INH_City_Forge_Tier2_Description>Город культуры Forge (уровень 2).</INH_City_Forge_Tier2_Description>
+  <INH_City_Forge_Tier2_Label>город культуры Forge (уровень 2)</INH_City_Forge_Tier2_Label>
+  <INH_City_Forge_Tier3_Description>Город культуры Forge (уровень 3).</INH_City_Forge_Tier3_Description>
+  <INH_City_Forge_Tier3_Label>город культуры Forge (уровень 3)</INH_City_Forge_Tier3_Label>
+  <INH_City_Forge_Tier4_Description>Город культуры Forge (уровень 4).</INH_City_Forge_Tier4_Description>
+  <INH_City_Forge_Tier4_Label>город культуры Forge (уровень 4)</INH_City_Forge_Tier4_Label>
+  <INH_City_Irontree_Tier1_Description>Город культуры Irontree (уровень 1).</INH_City_Irontree_Tier1_Description>
+  <INH_City_Irontree_Tier1_Label>город культуры Irontree (уровень 1)</INH_City_Irontree_Tier1_Label>
+  <INH_City_Irontree_Tier2_Description>Город культуры Irontree (уровень 2).</INH_City_Irontree_Tier2_Description>
+  <INH_City_Irontree_Tier2_Label>город культуры Irontree (уровень 2)</INH_City_Irontree_Tier2_Label>
+  <INH_City_Irontree_Tier3_Description>Город культуры Irontree (уровень 3).</INH_City_Irontree_Tier3_Description>
+  <INH_City_Irontree_Tier3_Label>город культуры Irontree (уровень 3)</INH_City_Irontree_Tier3_Label>
+  <INH_City_Irontree_Tier4_Description>Город культуры Irontree (уровень 4).</INH_City_Irontree_Tier4_Description>
+  <INH_City_Irontree_Tier4_Label>город культуры Irontree (уровень 4)</INH_City_Irontree_Tier4_Label>
+  <INH_City_Skymark_Tier1_Description>Город культуры Skymark (уровень 1).</INH_City_Skymark_Tier1_Description>
+  <INH_City_Skymark_Tier1_Label>город культуры Skymark (уровень 1)</INH_City_Skymark_Tier1_Label>
+  <INH_City_Skymark_Tier2_Description>Город культуры Skymark (уровень 2).</INH_City_Skymark_Tier2_Description>
+  <INH_City_Skymark_Tier2_Label>город культуры Skymark (уровень 2)</INH_City_Skymark_Tier2_Label>
+  <INH_City_Skymark_Tier3_Description>Город культуры Skymark (уровень 3).</INH_City_Skymark_Tier3_Description>
+  <INH_City_Skymark_Tier3_Label>город культуры Skymark (уровень 3)</INH_City_Skymark_Tier3_Label>
+  <INH_City_Skymark_Tier4_Description>Город культуры Skymark (уровень 4).</INH_City_Skymark_Tier4_Description>
+  <INH_City_Skymark_Tier4_Label>город культуры Skymark (уровень 4)</INH_City_Skymark_Tier4_Label>
+  <INH_City_Starmound_Tier1_Description>Город культуры Starmound (уровень 1).</INH_City_Starmound_Tier1_Description>
+  <INH_City_Starmound_Tier1_Label>город культуры Starmound (уровень 1)</INH_City_Starmound_Tier1_Label>
+  <INH_City_Starmound_Tier2_Description>Город культуры Starmound (уровень 2).</INH_City_Starmound_Tier2_Description>
+  <INH_City_Starmound_Tier2_Label>город культуры Starmound (уровень 2)</INH_City_Starmound_Tier2_Label>
+  <INH_City_Starmound_Tier3_Description>Город культуры Starmound (уровень 3).</INH_City_Starmound_Tier3_Description>
+  <INH_City_Starmound_Tier3_Label>город культуры Starmound (уровень 3)</INH_City_Starmound_Tier3_Label>
+  <INH_City_Starmound_Tier4_Description>Город культуры Starmound (уровень 4).</INH_City_Starmound_Tier4_Description>
+  <INH_City_Starmound_Tier4_Label>город культуры Starmound (уровень 4)</INH_City_Starmound_Tier4_Label>
+  <INH_City_Tidering_Tier1_Description>Город культуры Tidering (уровень 1).</INH_City_Tidering_Tier1_Description>
+  <INH_City_Tidering_Tier1_Label>город культуры Tidering (уровень 1)</INH_City_Tidering_Tier1_Label>
+  <INH_City_Tidering_Tier2_Description>Город культуры Tidering (уровень 2).</INH_City_Tidering_Tier2_Description>
+  <INH_City_Tidering_Tier2_Label>город культуры Tidering (уровень 2)</INH_City_Tidering_Tier2_Label>
+  <INH_City_Tidering_Tier3_Description>Город культуры Tidering (уровень 3).</INH_City_Tidering_Tier3_Description>
+  <INH_City_Tidering_Tier3_Label>город культуры Tidering (уровень 3)</INH_City_Tidering_Tier3_Label>
+  <INH_City_Tidering_Tier4_Description>Город культуры Tidering (уровень 4).</INH_City_Tidering_Tier4_Description>
+  <INH_City_Tidering_Tier4_Label>город культуры Tidering (уровень 4)</INH_City_Tidering_Tier4_Label>
+  <INH_City_Whitecrown_Tier1_Description>Город культуры Whitecrown (уровень 1).</INH_City_Whitecrown_Tier1_Description>
+  <INH_City_Whitecrown_Tier1_Label>город культуры Whitecrown (уровень 1)</INH_City_Whitecrown_Tier1_Label>
+  <INH_City_Whitecrown_Tier2_Description>Город культуры Whitecrown (уровень 2).</INH_City_Whitecrown_Tier2_Description>
+  <INH_City_Whitecrown_Tier2_Label>город культуры Whitecrown (уровень 2)</INH_City_Whitecrown_Tier2_Label>
+  <INH_City_Whitecrown_Tier3_Description>Город культуры Whitecrown (уровень 3).</INH_City_Whitecrown_Tier3_Description>
+  <INH_City_Whitecrown_Tier3_Label>город культуры Whitecrown (уровень 3)</INH_City_Whitecrown_Tier3_Label>
+  <INH_City_Whitecrown_Tier4_Description>Город культуры Whitecrown (уровень 4).</INH_City_Whitecrown_Tier4_Description>
+  <INH_City_Whitecrown_Tier4_Label>город культуры Whitecrown (уровень 4)</INH_City_Whitecrown_Tier4_Label>
+  <INH_ColonyCustodyChanged>База или её обитатели изменились. Выберите базу заново.</INH_ColonyCustodyChanged>
+  <INH_ColonyCustodyNoPending>Нет действий, ожидающих завершения.</INH_ColonyCustodyNoPending>
+  <INH_ColonyCustodyPending>Действия на этой базе, ожидающие завершения</INH_ColonyCustodyPending>
+  <INH_ColonyCustodyPendingRow>{0} · {1} · ожидает завершения</INH_ColonyCustodyPendingRow>
+  <INH_ColonyCustodyRefused>Не удалось завершить размещение. Проверьте здоровье, мобилизацию и резервирование перевозок персонажа. Оставьте хотя бы одного пригодного колониста на каждой занятой карте и свободную клетку для возвращения. Если ниже есть незавершённое действие, повторите его.</INH_ColonyCustodyRefused>
+  <INH_ColonyCustodyRelease>Вернуться на карту</INH_ColonyCustodyRelease>
+  <INH_ColonyCustodyRetry>Повторить это действие</INH_ColonyCustodyRetry>
+  <INH_ColonyPrototype>Прототип координации 0.4.9. Перевозит колонистов, животных и грузы между зарегистрированными базами под прямым управлением. Необязательное местное размещение сохраняет каждого колониста или животное вместе со снаряжением и инвентарём и возвращает на ту же карту.</INH_ColonyPrototype>
+  <INH_CulturalRelayBeacon_Description>Маяк культурной связи.</INH_CulturalRelayBeacon_Description>
+  <INH_CulturalRelayBeacon_Label>маяк культурной связи</INH_CulturalRelayBeacon_Label>
+  <INH_DelegatedAnimal>Животное</INH_DelegatedAnimal>
+  <INH_DelegatedCandidates>Изначальные участники выбранного каравана</INH_DelegatedCandidates>
+  <INH_DelegatedCaravan>Караван игрока</INH_DelegatedCaravan>
+  <INH_DelegatedChooseCaravan>Выберите исходный караван</INH_DelegatedChooseCaravan>
+  <INH_DelegatedChooseSite>Выберите пункт или зарегистрируйте новый</INH_DelegatedChooseSite>
+  <INH_DelegatedCustodyHelp>Зарегистрируйте пункт в текущем месте остановившегося каравана игрока. Размещайте исходных колонистов или животных по отдельности, оставляйте в караване сопровождение из людей и возвращайте размещённых обитателей в тот же исходный караван.</INH_DelegatedCustodyHelp>
+  <INH_DelegatedCustodyTitle>Размещение в делегированных пунктах</INH_DelegatedCustodyTitle>
+  <INH_DelegatedDetails>{0} · переносимые предметы: {1}</INH_DelegatedDetails>
+  <INH_DelegatedDisabled>Включите делегированное размещение в настройках мода, чтобы зарегистрировать пункт или разместить новых обитателей. Возвращение уже размещённых и незавершённые операции остаются доступными.</INH_DelegatedDisabled>
+  <INH_DelegatedEnable>Включить регистрацию и размещение в делегированных пунктах</INH_DelegatedEnable>
+  <INH_DelegatedEnableHint>Регистрирует текущее местоположение остановившегося каравана игрока и размещает исходных колонистов или животных, оставляя сопровождение из людей. После отключения возвращение уже размещённых и незавершённые операции остаются доступными. Размещение остаётся замороженным; содержание учитывает только пищу.</INH_DelegatedEnableHint>
+  <INH_DelegatedFrozenWarning>Доступны только замороженное размещение и учёт пищи. Голод, здоровье, старение и производство размещённых колонистов и животных не меняются; повседневная жизнь не моделируется.</INH_DelegatedFrozenWarning>
+  <INH_DelegatedMissingCaravan>Не найден</INH_DelegatedMissingCaravan>
+  <INH_DelegatedNewSite>Зарегистрировать новый пункт</INH_DelegatedNewSite>
+  <INH_DelegatedNewSiteName>Название нового пункта</INH_DelegatedNewSiteName>
+  <INH_DelegatedNoCandidates>Выберите пункт с местоположением и караван, чтобы посмотреть его колонистов и животных.</INH_DelegatedNoCandidates>
+  <INH_DelegatedNoCaravans>Нет доступного каравана игрока. Остановите караван в нужном месте.</INH_DelegatedNoCaravans>
+  <INH_DelegatedNoPending>В этом пункте нет операций, ожидающих завершения.</INH_DelegatedNoPending>
+  <INH_DelegatedNoResidents>В выбранном пункте нет размещённых обитателей.</INH_DelegatedNoResidents>
+  <INH_DelegatedOpenMaintenance>Обеспечение пищей</INH_DelegatedOpenMaintenance>
+  <INH_DelegatedOpenSupplyPreview>Предварительный просмотр запасов пищи</INH_DelegatedOpenSupplyPreview>
+  <INH_DelegatedOriginalCaravan>Исходный караван: {0}</INH_DelegatedOriginalCaravan>
+  <INH_DelegatedPending>Незавершённые операции размещения и возвращения</INH_DelegatedPending>
+  <INH_DelegatedPendingRow>{0} · {1} · {2} · ожидает завершения</INH_DelegatedPendingRow>
+  <INH_DelegatedPerson>Колонист</INH_DelegatedPerson>
+  <INH_DelegatedProblem_CaravanAway>Исходный караван должен остановиться в месте этого пункта.</INH_DelegatedProblem_CaravanAway>
+  <INH_DelegatedProblem_CaravanMissing>Исходный караван не найден. Размещённые исходные участники не могут вернуться в другой караван.</INH_DelegatedProblem_CaravanMissing>
+  <INH_DelegatedProblem_CaravanMoving>Перед этой операцией караван должен остановиться.</INH_DelegatedProblem_CaravanMoving>
+  <INH_DelegatedProblem_CityLocked>Этот пункт занят другой незавершённой операцией. Восстановите её перед перемещением обитателей.</INH_DelegatedProblem_CityLocked>
+  <INH_DelegatedProblem_Disabled>Новая регистрация и размещение отключены. Возвращение уже размещённых и восстановление остаются доступными.</INH_DelegatedProblem_Disabled>
+  <INH_DelegatedProblem_Ineligible>Этот исходный участник не готов. Проверьте его здоровье, мобилизацию и владельца каравана.</INH_DelegatedProblem_Ineligible>
+  <INH_DelegatedProblem_NoEscort>Оставьте в исходном караване хотя бы одного пригодного человека для сопровождения.</INH_DelegatedProblem_NoEscort>
+  <INH_DelegatedProblem_Occupied>В этом месте уже есть карта, поселение или зарегистрированный пункт.</INH_DelegatedProblem_Occupied>
+  <INH_DelegatedProblem_PendingCustody>Сначала повторите незавершённую операцию размещения или возвращения.</INH_DelegatedProblem_PendingCustody>
+  <INH_DelegatedProblem_PendingRations>Сначала восстановите незавершённое списание пищи на экране содержания.</INH_DelegatedProblem_PendingRations>
+  <INH_DelegatedProblem_Reserved>Исходный участник зарезервирован для другой перевозки или операции.</INH_DelegatedProblem_Reserved>
+  <INH_DelegatedProblem_Unknown>Эта операция требует внимания. Проверьте исходный караван и обитателя.</INH_DelegatedProblem_Unknown>
+  <INH_DelegatedProblem_Unlocated>У этого старого пункта нет зарегистрированного местоположения в мире. Выберите или зарегистрируйте пункт с местоположением.</INH_DelegatedProblem_Unlocated>
+  <INH_DelegatedReadUnavailable>Не удалось прочитать данные пункта или исходного каравана. Проверьте состояние игры и откройте этот экран заново.</INH_DelegatedReadUnavailable>
+  <INH_DelegatedRegisterHelp>Чтобы зарегистрировать новый пункт, выберите остановившийся караван и введите название. Нельзя заменять карты, поселения или зарегистрированные пункты.</INH_DelegatedRegisterHelp>
+  <INH_DelegatedRegisterHere>Зарегистрировать это место</INH_DelegatedRegisterHere>
+  <INH_DelegatedRelease>Вернуть в исходный караван</INH_DelegatedRelease>
+  <INH_DelegatedResidents>Размещены в этом пункте</INH_DelegatedResidents>
+  <INH_DelegatedRetry>Повторить эту операцию</INH_DelegatedRetry>
+  <INH_DelegatedSite>Делегированный пункт</INH_DelegatedSite>
+  <INH_DelegatedStore>Разместить</INH_DelegatedStore>
+</LanguageData>

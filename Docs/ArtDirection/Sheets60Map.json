@@ -1,0 +1,122 @@
+[
+    {
+        "Sheet":  "S01",
+        "Title":  "M1 星墓の継承者 — 建築 4種",
+        "TopLeft":  "M1-A01",
+        "TopRight":  "M1-A02",
+        "BottomLeft":  "M1-A03",
+        "BottomRight":  "M1-A04"
+    },
+    {
+        "Sheet":  "S02",
+        "Title":  "M1 星墓の継承者 — 武器2種＋衣服2種",
+        "TopLeft":  "M1-W01",
+        "TopRight":  "M1-W02",
+        "BottomLeft":  "M1-C01",
+        "BottomRight":  "M1-C02"
+    },
+    {
+        "Sheet":  "S03",
+        "Title":  "M2 鉄樹の民 — 建築 4種",
+        "TopLeft":  "M2-A01",
+        "TopRight":  "M2-A02",
+        "BottomLeft":  "M2-A03",
+        "BottomRight":  "M2-A04"
+    },
+    {
+        "Sheet":  "S04",
+        "Title":  "M2 鉄樹の民 — 武器2種＋衣服2種",
+        "TopLeft":  "M2-W01",
+        "TopRight":  "M2-W02",
+        "BottomLeft":  "M2-C01",
+        "BottomRight":  "M2-C02"
+    },
+    {
+        "Sheet":  "S05",
+        "Title":  "M3 炉の民 — 建築 4種",
+        "TopLeft":  "M3-A01",
+        "TopRight":  "M3-A02",
+        "BottomLeft":  "M3-A03",
+        "BottomRight":  "M3-A04"
+    },
+    {
+        "Sheet":  "S06",
+        "Title":  "M3 炉の民 — 武器2種＋衣服2種",
+        "TopLeft":  "M3-W01",
+        "TopRight":  "M3-W02",
+        "BottomLeft":  "M3-C01",
+        "BottomRight":  "M3-C02"
+    },
+    {
+        "Sheet":  "S07",
+        "Title":  "M4 白冠の民 — 建築 4種",
+        "TopLeft":  "M4-A01",
+        "TopRight":  "M4-A02",
+        "BottomLeft":  "M4-A03",
+        "BottomRight":  "M4-A04"
+    },
+    {
+        "Sheet":  "S08",
+        "Title":  "M4 白冠の民 — 武器2種＋衣服2種",
+        "TopLeft":  "M4-W01",
+        "TopRight":  "M4-W02",
+        "BottomLeft":  "M4-C01",
+        "BottomRight":  "M4-C02"
+    },
+    {
+        "Sheet":  "S09",
+        "Title":  "M5 潮環の民 — 建築 4種",
+        "TopLeft":  "M5-A01",
+        "TopRight":  "M5-A02",
+        "BottomLeft":  "M5-A03",
+        "BottomRight":  "M5-A04"
+    },
+    {
+        "Sheet":  "S10",
+        "Title":  "M5 潮環の民 — 武器2種＋衣服2種",
+        "TopLeft":  "M5-W01",
+        "TopRight":  "M5-W02",
+        "BottomLeft":  "M5-C01",
+        "BottomRight":  "M5-C02"
+    },
+    {
+        "Sheet":  "S11",
+        "Title":  "M6 空標の民 — 建築 4種",
+        "TopLeft":  "M6-A01",
+        "TopRight":  "M6-A02",
+        "BottomLeft":  "M6-A03",
+        "BottomRight":  "M6-A04"
+    },
+    {
+        "Sheet":  "S12",
+        "Title":  "M6 空標の民 — 武器2種＋衣服2種",
+        "TopLeft":  "M6-W01",
+        "TopRight":  "M6-W02",
+        "BottomLeft":  "M6-C01",
+        "BottomRight":  "M6-C02"
+    },
+    {
+        "Sheet":  "S13",
+        "Title":  "交易品 4種（M1 星墓＋M2 鉄樹）",
+        "TopLeft":  "M1-G01",
+        "TopRight":  "M1-G02",
+        "BottomLeft":  "M2-G01",
+        "BottomRight":  "M2-G02"
+    },
+    {
+        "Sheet":  "S14",
+        "Title":  "交易品 4種（M3 炉＋M4 白冠）",
+        "TopLeft":  "M3-G01",
+        "TopRight":  "M3-G02",
+        "BottomLeft":  "M4-G01",
+        "BottomRight":  "M4-G02"
+    },
+    {
+        "Sheet":  "S15",
+        "Title":  "交易品 4種（M5 潮環＋M6 空標）",
+        "TopLeft":  "M5-G01",
+        "TopRight":  "M5-G02",
+        "BottomLeft":  "M6-G01",
+        "BottomRight":  "M6-G02"
+    }
+]

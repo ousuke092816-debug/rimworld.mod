@@ -1,0 +1,11 @@
+# Batch 89A contract
+
+This is a standalone planning model. The twelve names, descriptions and rewards are provisional because the task supplies categories rather than a preexisting quest list or reward schedule. There is one quest for each existing culture, three involving all six nations, and three addressing Reduction Swarm purification. Rewards are accounting units (100, 200 and 300 respectively), not spawned items or currency.
+
+Each caller-selected instance ID is unique, and each offer has an explicit exclusive deadline. Accept, fail and complete happen before that deadline; an offered or accepted instance may expire at or after it. Time is monotonic across successful transitions. Completion records a globally unique cause key and increments the model reward once; retrying the same key for the same completed instance is a no-op, while reuse by another instance is rejected. Repeating a completion with another key is rejected. This protects the model's ledger only: external payout execution must supply its own atomic, durable idempotency mechanism.
+
+The XML exports have 12 disabled draft definitions, each with a placeholder empty vanilla sequence and `rootSelectionWeight` zero, plus 24 matching English and Japanese Keyed entries. Keyed entries are available to a future integration and are not directly connected to the placeholder nodes. The nodes do not implement quest generation, objectives, expiration or rewards. The 4–8 day export range describes offer expiry; the standalone model's caller-supplied deadline also governs accepted instances. No native loading or gameplay verification is claimed.
+
+State XML is a canonical event log with a SHA-256 digest. Decoding prohibits DTDs, enforces a size/event limit and strict canonical structure, and replays transitions before accepting the digest. SHA-256 detects accidental or unrecomputed edits; it is not a signature or proof against a party who can recompute it. The codec is not registered in the game's save system.
+
+Run `powershell -NoProfile -ExecutionPolicy Bypass -File Tests\Batch89A\Run.ps1`. This standalone harness is necessary because the existing pure-suite script has a fixed input list and changing unrelated existing files is outside this batch.

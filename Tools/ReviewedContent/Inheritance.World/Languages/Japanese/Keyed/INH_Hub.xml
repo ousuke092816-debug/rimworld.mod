@@ -1,0 +1,186 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <INH_Hub_Home>ホーム</INH_Hub_Home>
+  <INH_Hub_Overview>概要</INH_Hub_Overview>
+  <INH_Hub_Alerts>警報</INH_Hub_Alerts>
+  <INH_Hub_Shortcuts>よく使う機能</INH_Hub_Shortcuts>
+  <INH_Hub_Nations>6国と外交</INH_Hub_Nations>
+  <INH_Hub_Powers>情勢と関係</INH_Hub_Powers>
+  <INH_Hub_Exchange>対価外交</INH_Hub_Exchange>
+  <INH_Hub_Treaties>外交と条約</INH_Hub_Treaties>
+  <INH_Hub_Borders>国境</INH_Hub_Borders>
+  <INH_Hub_Allegiance>所属と官位</INH_Hub_Allegiance>
+  <INH_Hub_Colony>自都市と委任</INH_Hub_Colony>
+  <INH_Hub_Growth>自都市の成長</INH_Hub_Growth>
+  <INH_Hub_Sites>委任拠点と輸送</INH_Hub_Sites>
+  <INH_Hub_Transport>輸送</INH_Hub_Transport>
+  <INH_Hub_Food>腐敗予測</INH_Hub_Food>
+  <INH_Hub_Culture>文化と記録</INH_Hub_Culture>
+  <INH_Hub_Festivals>祭事と遺物</INH_Hub_Festivals>
+  <INH_Hub_Relics>遺物</INH_Hub_Relics>
+  <INH_Hub_Genetics>遺伝子と建築</INH_Hub_Genetics>
+  <INH_Hub_Building>建築</INH_Hub_Building>
+  <INH_Hub_Craft>技術・工芸</INH_Hub_Craft>
+  <INH_Hub_Defense>還元群と防衛</INH_Hub_Defense>
+  <INH_Hub_Threat>還元群と防衛</INH_Hub_Threat>
+  <INH_Hub_Relief>包囲救援</INH_Hub_Relief>
+  <INH_Hub_Retake>退避・奪還</INH_Hub_Retake>
+  <INH_Hub_Records>年代記・図鑑・目標</INH_Hub_Records>
+  <INH_Hub_News>圏報と年代記</INH_Hub_News>
+  <INH_Hub_Lira>リラの語り</INH_Hub_Lira>
+  <INH_Hub_Library>文学図鑑</INH_Hub_Library>
+  <INH_Hub_Goals>勝利ルート</INH_Hub_Goals>
+  <INH_Hub_Legacy>継承</INH_Hub_Legacy>
+  <INH_Hub_Guide>遊び方を読む</INH_Hub_Guide>
+  <INH_Hub_FourDlcHub>拡張要素を確認する</INH_Hub_FourDlcHub>
+  <INH_Hub_CampaignPresetAndBalance>世界の設定を調べる</INH_Hub_CampaignPresetAndBalance>
+  <INH_Hub_FactionSituation>6国の関係を見る</INH_Hub_FactionSituation>
+  <INH_Hub_Intrigue>工作と裏切りを調べる</INH_Hub_Intrigue>
+  <INH_Hub_CulturalQuestBoard>文化の依頼を探す</INH_Hub_CulturalQuestBoard>
+  <INH_Hub_TradeLedgerAndTariff>貿易収支と関税を見る</INH_Hub_TradeLedgerAndTariff>
+  <INH_Hub_CulturalOrderTerminal>特産品を注文する</INH_Hub_CulturalOrderTerminal>
+  <INH_Hub_SixNationTreaty>条約と評議会を開く</INH_Hub_SixNationTreaty>
+  <INH_Hub_SixNationOfficeAndHonor>官位と勅許を見る</INH_Hub_SixNationOfficeAndHonor>
+  <INH_Hub_WorldAtlasAndSafety>都市の安全度を見る</INH_Hub_WorldAtlasAndSafety>
+  <INH_Hub_DistrictEncounterAndHospitality>市況と客人を確認する</INH_Hub_DistrictEncounterAndHospitality>
+  <INH_Hub_PlayerCityTier>昇格条件と特典を見る</INH_Hub_PlayerCityTier>
+  <INH_Hub_ProsperityOverview>繁栄の内訳を見る</INH_Hub_ProsperityOverview>
+  <INH_Hub_ColonyOverview>拠点を管理する</INH_Hub_ColonyOverview>
+  <INH_Hub_DelegatedMaintenance>維持費と補給を確認する</INH_Hub_DelegatedMaintenance>
+  <INH_Hub_DelegatedCustody>住民を確認する</INH_Hub_DelegatedCustody>
+  <INH_Hub_DelegatedRosterAndCrisis>異動と危機に対応する</INH_Hub_DelegatedRosterAndCrisis>
+  <INH_Hub_DelegatedMedicalTriage>医療と薬を管理する</INH_Hub_DelegatedMedicalTriage>
+  <INH_Hub_DelegatedFacilityUpgrade>施設を改良する</INH_Hub_DelegatedFacilityUpgrade>
+  <INH_Hub_CaravanLogisticsPlanner>キャラバンを編成する</INH_Hub_CaravanLogisticsPlanner>
+  <INH_Hub_FestivalCalendarAndPlanner>祭事の予定を立てる</INH_Hub_FestivalCalendarAndPlanner>
+  <INH_Hub_GeneBrowser>遺伝子とゼノタイプを調べる</INH_Hub_GeneBrowser>
+  <INH_Hub_ArchitectureBlueprintGuide>建築ガイドを開く</INH_Hub_ArchitectureBlueprintGuide>
+  <INH_Hub_TechExchange>共同研究を選ぶ</INH_Hub_TechExchange>
+  <INH_Hub_TechAndMasterworkBoard>技術と傑作を調べる</INH_Hub_TechAndMasterworkBoard>
+  <INH_Hub_OrbitalRelayAndRuins>軌道中継と遺跡調査</INH_Hub_OrbitalRelayAndRuins>
+  <INH_Hub_SwarmCampaignCommand>共同防戦を計画する</INH_Hub_SwarmCampaignCommand>
+  <INH_Hub_CityDefense>救援を送る</INH_Hub_CityDefense>
+  <INH_Hub_OccupationAndEvacuation>退避と奪還を指揮する</INH_Hub_OccupationAndEvacuation>
+  <INH_Hub_RefugeeAndAsylumCenter>難民を迎える</INH_Hub_RefugeeAndAsylumCenter>
+  <INH_Hub_SphereGazette>バックナンバーを読む</INH_Hub_SphereGazette>
+  <INH_Hub_Chronicle>年代記を読む</INH_Hub_Chronicle>
+  <INH_Hub_LiraStoryTheater>リラの物語を聞く</INH_Hub_LiraStoryTheater>
+  <INH_Hub_Codex>読み物を探す</INH_Hub_Codex>
+  <INH_Hub_HomeOnThisWorld>《この星の家》の儀式を開く</INH_Hub_HomeOnThisWorld>
+  <INH_Hub_SphereAchievements>実績を見る</INH_Hub_SphereAchievements>
+  <INH_Hub_GenerationalLegacyArchive>世代の記録を開く</INH_Hub_GenerationalLegacyArchive>
+  <INH_Hub_ApprenticeshipAndBonds>師弟の絆を見る</INH_Hub_ApprenticeshipAndBonds>
+  <INH_Hub_Title>継承圏</INH_Hub_Title>
+  <INH_Hub_Tooltip>所属や都市の成長、6国との関係、還元群の警報を確認します。</INH_Hub_Tooltip>
+  <INH_Hub_NoData>まだ記録がありません。</INH_Hub_NoData>
+  <INH_Hub_Disabled>今は利用できません。</INH_Hub_Disabled>
+  <INH_Hub_Inactive>継承圏の開始を待っています。</INH_Hub_Inactive>
+  <INH_Hub_Fault>復元できませんでした。元のセーブを保管してください。</INH_Hub_Fault>
+  <INH_Hub_Day>{0}日目</INH_Hub_Day>
+  <INH_Hub_Identity>所属</INH_Hub_Identity>
+  <INH_Hub_Free>無所属</INH_Hub_Free>
+  <INH_Hub_Patron>{0}の庇護下</INH_Hub_Patron>
+  <INH_Hub_Joined>{0}に加盟</INH_Hub_Joined>
+  <INH_Hub_Founded>独立国</INH_Hub_Founded>
+  <INH_Hub_Advance>独立建国</INH_Hub_Advance>
+  <INH_Hub_Political>加盟と独立を相談する</INH_Hub_Political>
+  <INH_Hub_City>自都市の位</INH_Hub_City>
+  <INH_Hub_CurrentRank>{0}の位　{1}</INH_Hub_CurrentRank>
+  <INH_Hub_NextRank>次の位　{0}</INH_Hub_NextRank>
+  <INH_Hub_Requirements>入植者{0}人、ベッド{1}床、食料の栄養価{2}、生産・研究設備{3}基、文化建築{4}棟、シルバー{5}</INH_Hub_Requirements>
+  <INH_Hub_Top>最高位に達しました。</INH_Hub_Top>
+  <INH_Hub_Settle>本拠地を築きましょう。</INH_Hub_Settle>
+  <INH_Hub_Today>いまの目標</INH_Hub_Today>
+  <INH_Hub_AimNation>近隣の国の情勢を調べる</INH_Hub_AimNation>
+  <INH_Hub_AimRelief>包囲された都市を救援する</INH_Hub_AimRelief>
+  <INH_Hub_AimFood>物資の不足を調べる</INH_Hub_AimFood>
+  <INH_Hub_AimDiplomacy>外交書簡に返事をする</INH_Hub_AimDiplomacy>
+  <INH_Hub_AimGrowth>次の昇格条件を確認する</INH_Hub_AimGrowth>
+  <INH_Hub_AimLegacy>次の世代に記録を残す</INH_Hub_AimLegacy>
+  <INH_Hub_Latest>最新の継承圏報</INH_Hub_Latest>
+  <INH_Hub_Issue>第{0}号　{1}</INH_Hub_Issue>
+  <INH_Hub_Urgent>緊急警報</INH_Hub_Urgent>
+  <INH_Hub_Calm>緊急の知らせはありません。</INH_Hub_Calm>
+  <INH_Hub_Sieges>包囲中の都市　{0}か所</INH_Hub_Sieges>
+  <INH_Hub_Occupied>占領中の都市　{0}か所</INH_Hub_Occupied>
+  <INH_Hub_OutpostAlerts>委任拠点の警報　{0}件</INH_Hub_OutpostAlerts>
+  <INH_Hub_Letters>返事を待つ外交書簡　{0}通</INH_Hub_Letters>
+  <INH_Hub_Reply>外交書簡を読む</INH_Hub_Reply>
+  <INH_Hub_Relation>国家間の平均関係値　{0}　支配都市　{1}</INH_Hub_Relation>
+  <INH_Hub_Capital>首都　{0}</INH_Hub_Capital>
+  <INH_Hub_Charters>締結した条約　{0}／18</INH_Hub_Charters>
+  <INH_Hub_Territory>領土の表示を切り替える</INH_Hub_Territory>
+  <INH_Hub_Focus>地図で見る</INH_Hub_Focus>
+  <INH_Hub_Send>贈り物を選ぶ</INH_Hub_Send>
+  <INH_Hub_Season>6国の祭事　全24件</INH_Hub_Season>
+  <INH_Hub_Collection>継承遺物　{0}点</INH_Hub_Collection>
+  <INH_Hub_Genes>遺伝子{0}種とゼノタイプ{1}種</INH_Hub_Genes>
+  <INH_Hub_GenOff>遺伝子の機能が無効です。</INH_Hub_GenOff>
+  <INH_Hub_Danger>脅威度　{0}／{1}</INH_Hub_Danger>
+  <INH_Hub_Ritual>《この星の家》　{0}／{1}</INH_Hub_Ritual>
+  <INH_Hub_AidPlan>還元群への備えを整える</INH_Hub_AidPlan>
+  <INH_Hub_RouteCount>輸送経路　{0}本</INH_Hub_RouteCount>
+  <INH_Hub_Forecast>今後{0}日間の見通し</INH_Hub_Forecast>
+  <INH_Hub_Stock>食料は{0}日分。腐敗で失う栄養価は約{1}です。</INH_Hub_Stock>
+  <INH_Hub_NewBase>委任拠点を新設する</INH_Hub_NewBase>
+  <INH_Hub_Specialty>専門分野を変える</INH_Hub_Specialty>
+  <INH_Hub_Supply>食料を10個送る</INH_Hub_Supply>
+  <INH_Hub_Collect>届いた物資を受け取る</INH_Hub_Collect>
+  <INH_Hub_FirstBase>最初の委任拠点</INH_Hub_FirstBase>
+  <INH_Hub_NoColony>委任拠点の情報を取得できません。</INH_Hub_NoColony>
+  <INH_Hub_Dev>開発用</INH_Hub_Dev>
+  <INH_Hub_Sync>都市を再同期する</INH_Hub_Sync>
+  <INH_Hub_Activate>旧セーブで開始する</INH_Hub_Activate>
+  <INH_Hub_Route>開始文化　{0}</INH_Hub_Route>
+  <INH_Hub_Trigger>リラの出来事を起こす</INH_Hub_Trigger>
+  <INH_Hub_Tomorrow>1日進める</INH_Hub_Tomorrow>
+  <INH_Hub_Register>本拠地を再登録する</INH_Hub_Register>
+  <INH_Hub_Safety>保管記録の点検</INH_Hub_Safety>
+  <INH_Hub_Pending>確定待ち　{0}件　未解決　{1}件</INH_Hub_Pending>
+  <INH_Hub_Return>地区から帰還する</INH_Hub_Return>
+  <INH_Hub_CloseCity>地区の様子を見る</INH_Hub_CloseCity>
+  <INH_Hub_Check>救援条件</INH_Hub_Check>
+  <INH_Hub_Done>完了</INH_Hub_Done>
+  <INH_Hub_Review>要確認</INH_Hub_Review>
+  <INH_Hub_NoIssue>継承圏報はまだ発行されていません。</INH_Hub_NoIssue>
+  <INH_Hub_GoalText>{0}　{1}</INH_Hub_GoalText>
+  <INH_Hub_Open>自治への道を選べます。</INH_Hub_Open>
+  <INH_Hub_Negotiating>自治権を交渉中です。</INH_Hub_Negotiating>
+  <INH_Hub_War>独立戦争が続いています。</INH_Hub_War>
+  <INH_Hub_Purchased>自治権を取得しました。</INH_Hub_Purchased>
+  <INH_Hub_Defended>独立戦争に勝利しました。</INH_Hub_Defended>
+  <INH_Hub_Relations>自都市との関係値　{0}</INH_Hub_Relations>
+  <INH_Hub_Spring>春</INH_Hub_Spring>
+  <INH_Hub_Summer>夏</INH_Hub_Summer>
+  <INH_Hub_Autumn>秋</INH_Hub_Autumn>
+  <INH_Hub_Winter>冬</INH_Hub_Winter>
+  <INH_Hub_FestivalRow>{0}の祭事　{1}回</INH_Hub_FestivalRow>
+  <INH_Hub_Local>現在の領土　{0}</INH_Hub_Local>
+  <INH_Hub_AimStart>まずは本拠地を整える</INH_Hub_AimStart>
+  <INH_Hub_Rank1>開拓団</INH_Hub_Rank1>
+  <INH_Hub_Rank2>集落</INH_Hub_Rank2>
+  <INH_Hub_Rank3>町</INH_Hub_Rank3>
+  <INH_Hub_Rank4>都市</INH_Hub_Rank4>
+  <INH_Hub_Planning>計画中</INH_Hub_Planning>
+  <INH_Hub_Reserved>確保済み</INH_Hub_Reserved>
+  <INH_Hub_Departing>出発準備中</INH_Hub_Departing>
+  <INH_Hub_InTransit>輸送中</INH_Hub_InTransit>
+  <INH_Hub_Arriving>到着間近</INH_Hub_Arriving>
+  <INH_Hub_Cancelling>取消中</INH_Hub_Cancelling>
+  <INH_Hub_Armed>補給準備済み</INH_Hub_Armed>
+  <INH_Hub_Previous>前の読み物</INH_Hub_Previous>
+  <INH_Hub_Next>次の読み物</INH_Hub_Next>
+  <INH_Hub_Volume>読み物　{0}／{1}</INH_Hub_Volume>
+  <INH_Hub_Delivered>食料を届けました。</INH_Hub_Delivered>
+  <INH_Hub_Established>委任拠点を新設しました。</INH_Hub_Established>
+  <INH_Hub_Outpost>委任拠点</INH_Hub_Outpost>
+  <INH_Hub_SafetyCount>有効な記録　{0}件　廃棄確認済み　{1}件</INH_Hub_SafetyCount>
+  <INH_Hub_Remaining>現存する未解決の記録　{0}件</INH_Hub_Remaining>
+  <INH_Hub_Permit>新しい処理を開始できます。</INH_Hub_Permit>
+  <INH_Hub_Block>新しい処理を開始できません。</INH_Hub_Block>
+  <INH_Hub_Rank5>継承都市</INH_Hub_Rank5>
+  <INH_Hub_Invite>商隊を招く</INH_Hub_Invite>
+  <INH_Hub_Aid>援軍を要請する</INH_Hub_Aid>
+  <INH_Hub_AtLimit>現在の昇格条件をすべて満たしました。</INH_Hub_AtLimit>
+  <INH_Hub_DefenseGoals>還元群と勝利</INH_Hub_DefenseGoals>
+</LanguageData>

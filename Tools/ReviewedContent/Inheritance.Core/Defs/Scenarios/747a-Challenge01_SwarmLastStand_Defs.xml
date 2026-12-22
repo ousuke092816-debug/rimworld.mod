@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+  <ScenarioDef ParentName="ScenarioBase">
+    <defName>INH_Scenario_Challenge01_SwarmLastStand</defName>
+    <label>Reduction Swarm: Last Stand</label>
+    <description>Establish a frontier stronghold and prepare to face the Reduction Swarm with limited supplies.</description>
+    <scenario>
+      <name>Reduction Swarm: Last Stand</name>
+      <summary>Four defenders begin with limited supplies. Build a stronghold and prepare for the Reduction Swarm.</summary>
+      <description>At the edge of the Inheritance Sphere, four defenders must build a stronghold and prepare for the Reduction Swarm. No fixed attack schedule is provided by this scenario.</description>
+      <playerFaction><def>PlayerFaction</def><factionDef>PlayerColony</factionDef></playerFaction>
+      <parts>
+        <li Class="ScenPart_ConfigPage_ConfigureStartingPawns"><def>ConfigPage_ConfigureStartingPawns</def><pawnCount>4</pawnCount><pawnChoiceCount>8</pawnChoiceCount></li>
+        <li Class="ScenPart_PlayerPawnsArriveMethod"><def>PlayerPawnsArriveMethod</def><method>Standing</method></li>
+        <li Class="ScenPart_StartingThing_Defined"><def>StartingThing_Defined</def><thingDef>MealSurvivalPack</thingDef><count>24</count></li>
+        <li Class="ScenPart_StartingThing_Defined"><def>StartingThing_Defined</def><thingDef>Steel</thingDef><count>250</count></li>
+        <li Class="ScenPart_StartingThing_Defined"><def>StartingThing_Defined</def><thingDef>ComponentIndustrial</thingDef><count>12</count></li>
+        <li Class="ScenPart_StartingThing_Defined"><def>StartingThing_Defined</def><thingDef>MedicineIndustrial</thingDef><count>10</count></li>
+      </parts>
+    </scenario>
+  </ScenarioDef>
+</Defs>

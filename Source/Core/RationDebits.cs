@@ -97,6 +97,16 @@ namespace Inheritance.Core
         private ThingOwner<Thing> spent;
         private List<RationDebitRecord> debits=new List<RationDebitRecord>();
         private int debitCount,spentCount;
+        internal bool HoldsStack(string id)
+        {
+            foreach (RationDebitRecord record in debits)
+            {
+                if (record.stage == RationDebitStage.Committed) continue;
+                foreach (RationDebitLine line in record.lines)
+                    if (line.source == id || line.spent == id) return true;
+            }
+            return false;
+        }
         public RationDebits(CoreWorldComponent owner)
         { this.owner=owner; spent=new ThingOwner<Thing>(this); }
         internal ThingOwner Container { get { return spent; } }

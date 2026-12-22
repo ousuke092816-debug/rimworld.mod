@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <INH_750a_Orbital_Title>Skymark Orbital Ruin Hunters</INH_750a_Orbital_Title>
+  <INH_750a_Orbital_Summary>Lead a Skymark expedition to investigate an ancient orbital relay and the ruins of six cultures.</INH_750a_Orbital_Summary>
+  <INH_750a_Orbital_Start>Land with limited supplies and establish an expedition base.</INH_750a_Orbital_Start>
+  <INH_750a_Orbital_Relay>Investigate traces of an ancient orbital relay and bring the records home.</INH_750a_Orbital_Relay>
+  <INH_750a_Orbital_Starmound>Scan and document a Starmound ruin.</INH_750a_Orbital_Starmound>
+  <INH_750a_Orbital_Irontree>Scan and document an Irontree ruin.</INH_750a_Orbital_Irontree>
+  <INH_750a_Orbital_Forge>Scan and document a Forge ruin.</INH_750a_Orbital_Forge>
+  <INH_750a_Orbital_Whitecrown>Scan and document a Whitecrown ruin.</INH_750a_Orbital_Whitecrown>
+  <INH_750a_Orbital_Tidering>Scan and document a Tidering ruin.</INH_750a_Orbital_Tidering>
+  <INH_750a_Orbital_Skymark>Scan and document a Skymark ruin.</INH_750a_Orbital_Skymark>
+  <INH_750a_Orbital_Supplies>Secure food and medicine for travel and investigation.</INH_750a_Orbital_Supplies>
+  <INH_750a_Orbital_Safety>Protect the investigators and avoid reckless expeditions.</INH_750a_Orbital_Safety>
+  <INH_750a_Orbital_Record>Record the locations and findings of each investigation.</INH_750a_Orbital_Record>
+  <INH_750a_Orbital_Odyssey>Investigate the route to orbit.</INH_750a_Orbital_Odyssey>
+  <INH_750a_Orbital_Fallback>This scenario requires Odyssey.</INH_750a_Orbital_Fallback>
+  <INH_750a_Orbital_Threat>Prepare for the Reduction Swarm and secure a route home.</INH_750a_Orbital_Threat>
+  <INH_750a_Orbital_Inheritance>Use the collected records for the future of the Inheritance Sphere.</INH_750a_Orbital_Inheritance>
+  <INH_750a_Orbital_Lira>Remember Lira, the Inheritor, and carry lost knowledge forward.</INH_750a_Orbital_Lira>
+  <INH_750a_Orbital_Home>Return to Home on This World and share the findings.</INH_750a_Orbital_Home>
+  <INH_750a_Orbital_Goal>Aim to collect records of all six cultures and bring the expedition home.</INH_750a_Orbital_Goal>
+</LanguageData>

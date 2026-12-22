@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+  <ScenarioDef ParentName="ScenarioBase">
+    <defName>INH_W17_749a_SixNationMerchant</defName>
+    <label>Six Nations Merchant Peace Trade</label>
+    <description>Build peace and trade with six nations. These goals are self-imposed and are not checked automatically.</description>
+    <scenario>
+      <name>Six Nations Merchant Peace Trade</name>
+      <summary>Three merchants seek Home on This World through diplomacy and trade.</summary>
+      <description>Build peace and trade with six nations. These goals are self-imposed and are not checked automatically.</description>
+      <parts>
+        <li Class="ScenPart_ConfigPage_ConfigureStartingPawns"><def>ConfigPage_ConfigureStartingPawns</def><pawnCount>3</pawnCount><pawnChoiceCount>8</pawnChoiceCount></li>
+        <li Class="ScenPart_PlayerPawnsArriveMethod"><def>PlayerPawnsArriveMethod</def><method>DropPods</method><visible>false</visible></li>
+        <li Class="ScenPart_StartingThing_Defined"><def>StartingThing_Defined</def><thingDef>Silver</thingDef><count>1200</count></li>
+        <li Class="ScenPart_StartingThing_Defined"><def>StartingThing_Defined</def><thingDef>MealSurvivalPack</thingDef><count>50</count></li>
+        <li Class="ScenPart_StartingThing_Defined"><def>StartingThing_Defined</def><thingDef>MedicineIndustrial</thingDef><count>30</count></li>
+        <li Class="ScenPart_StartingThing_Defined"><def>StartingThing_Defined</def><thingDef>ComponentIndustrial</thingDef><count>20</count></li>
+      </parts>
+    </scenario>
+  </ScenarioDef>
+</Defs>

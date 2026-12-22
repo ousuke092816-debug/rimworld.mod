@@ -1,0 +1,51 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <INH_GazetteEdition_Starmound_Diplomacy>[Starmound] With a vow to those who came before, in {0}, {1} and {2} opened talks. Their commitments will bear watching.</INH_GazetteEdition_Starmound_Diplomacy>
+  <INH_GazetteEdition_Starmound_War>[Starmound] With a vow to those who came before, in {0}, {1} reported fighting at {2}. Residents remain a concern.</INH_GazetteEdition_Starmound_War>
+  <INH_GazetteEdition_Starmound_Economy>[Starmound] With a vow to those who came before, in {0}, goods from {1} reached the market at {2}. Trade supports daily life.</INH_GazetteEdition_Starmound_Economy>
+  <INH_GazetteEdition_Starmound_Festival>[Starmound] With a vow to those who came before, in {0}, {1} held a festival at {2}, bringing people together.</INH_GazetteEdition_Starmound_Festival>
+  <INH_GazetteEdition_Starmound_Artisan>[Starmound] With a vow to those who came before, in {0}, a new work by {1} was unveiled at {2}, drawing attention to craft and ingenuity.</INH_GazetteEdition_Starmound_Artisan>
+  <INH_GazetteEdition_Starmound_Recovery>[Starmound] With a vow to those who came before, in {0}, {1} aided recovery at {2}. Rebuilding still needs time and cooperation.</INH_GazetteEdition_Starmound_Recovery>
+  <INH_GazetteEdition_Starmound_SeasonalHarvest>[Starmound] With a vow to those who came before, {0} extra: {1} shared the harvest at {2}. Preparations to protect stores continue.</INH_GazetteEdition_Starmound_SeasonalHarvest>
+  <INH_GazetteEdition_Starmound_SeasonalRoad>[Starmound] With a vow to those who came before, {0} extra: {1} is improving the road to {2}, hoping to keep travellers connected next season.</INH_GazetteEdition_Starmound_SeasonalRoad>
+  <INH_GazetteEdition_Irontree_Diplomacy>[Irontree] Mindful of deeply rooted communities, in {0}, {1} and {2} opened talks. Their commitments will bear watching.</INH_GazetteEdition_Irontree_Diplomacy>
+  <INH_GazetteEdition_Irontree_War>[Irontree] Mindful of deeply rooted communities, in {0}, {1} reported fighting at {2}. Residents remain a concern.</INH_GazetteEdition_Irontree_War>
+  <INH_GazetteEdition_Irontree_Economy>[Irontree] Mindful of deeply rooted communities, in {0}, goods from {1} reached the market at {2}. Trade supports daily life.</INH_GazetteEdition_Irontree_Economy>
+  <INH_GazetteEdition_Irontree_Festival>[Irontree] Mindful of deeply rooted communities, in {0}, {1} held a festival at {2}, bringing people together.</INH_GazetteEdition_Irontree_Festival>
+  <INH_GazetteEdition_Irontree_Artisan>[Irontree] Mindful of deeply rooted communities, in {0}, a new work by {1} was unveiled at {2}, drawing attention to craft and ingenuity.</INH_GazetteEdition_Irontree_Artisan>
+  <INH_GazetteEdition_Irontree_Recovery>[Irontree] Mindful of deeply rooted communities, in {0}, {1} aided recovery at {2}. Rebuilding still needs time and cooperation.</INH_GazetteEdition_Irontree_Recovery>
+  <INH_GazetteEdition_Irontree_SeasonalHarvest>[Irontree] Mindful of deeply rooted communities, {0} extra: {1} shared the harvest at {2}. Preparations to protect stores continue.</INH_GazetteEdition_Irontree_SeasonalHarvest>
+  <INH_GazetteEdition_Irontree_SeasonalRoad>[Irontree] Mindful of deeply rooted communities, {0} extra: {1} is improving the road to {2}, hoping to keep travellers connected next season.</INH_GazetteEdition_Irontree_SeasonalRoad>
+  <INH_GazetteEdition_Forge_Diplomacy>[Forge] From the workshop floor, we report: In {0}, {1} and {2} opened talks. Their commitments will bear watching.</INH_GazetteEdition_Forge_Diplomacy>
+  <INH_GazetteEdition_Forge_War>[Forge] From the workshop floor, we report: In {0}, {1} reported fighting at {2}. Residents remain a concern.</INH_GazetteEdition_Forge_War>
+  <INH_GazetteEdition_Forge_Economy>[Forge] From the workshop floor, we report: In {0}, goods from {1} reached the market at {2}. Trade supports daily life.</INH_GazetteEdition_Forge_Economy>
+  <INH_GazetteEdition_Forge_Festival>[Forge] From the workshop floor, we report: In {0}, {1} held a festival at {2}, bringing people together.</INH_GazetteEdition_Forge_Festival>
+  <INH_GazetteEdition_Forge_Artisan>[Forge] From the workshop floor, we report: In {0}, a new work by {1} was unveiled at {2}, drawing attention to craft and ingenuity.</INH_GazetteEdition_Forge_Artisan>
+  <INH_GazetteEdition_Forge_Recovery>[Forge] From the workshop floor, we report: In {0}, {1} aided recovery at {2}. Rebuilding still needs time and cooperation.</INH_GazetteEdition_Forge_Recovery>
+  <INH_GazetteEdition_Forge_SeasonalHarvest>[Forge] From the workshop floor, we report: {0} extra: {1} shared the harvest at {2}. Preparations to protect stores continue.</INH_GazetteEdition_Forge_SeasonalHarvest>
+  <INH_GazetteEdition_Forge_SeasonalRoad>[Forge] From the workshop floor, we report: {0} extra: {1} is improving the road to {2}, hoping to keep travellers connected next season.</INH_GazetteEdition_Forge_SeasonalRoad>
+  <INH_GazetteEdition_Whitecrown_Diplomacy>[Whitecrown] In the name of public duty, we report: In {0}, {1} and {2} opened talks. Their commitments will bear watching.</INH_GazetteEdition_Whitecrown_Diplomacy>
+  <INH_GazetteEdition_Whitecrown_War>[Whitecrown] In the name of public duty, we report: In {0}, {1} reported fighting at {2}. Residents remain a concern.</INH_GazetteEdition_Whitecrown_War>
+  <INH_GazetteEdition_Whitecrown_Economy>[Whitecrown] In the name of public duty, we report: In {0}, goods from {1} reached the market at {2}. Trade supports daily life.</INH_GazetteEdition_Whitecrown_Economy>
+  <INH_GazetteEdition_Whitecrown_Festival>[Whitecrown] In the name of public duty, we report: In {0}, {1} held a festival at {2}, bringing people together.</INH_GazetteEdition_Whitecrown_Festival>
+  <INH_GazetteEdition_Whitecrown_Artisan>[Whitecrown] In the name of public duty, we report: In {0}, a new work by {1} was unveiled at {2}, drawing attention to craft and ingenuity.</INH_GazetteEdition_Whitecrown_Artisan>
+  <INH_GazetteEdition_Whitecrown_Recovery>[Whitecrown] In the name of public duty, we report: In {0}, {1} aided recovery at {2}. Rebuilding still needs time and cooperation.</INH_GazetteEdition_Whitecrown_Recovery>
+  <INH_GazetteEdition_Whitecrown_SeasonalHarvest>[Whitecrown] In the name of public duty, we report: {0} extra: {1} shared the harvest at {2}. Preparations to protect stores continue.</INH_GazetteEdition_Whitecrown_SeasonalHarvest>
+  <INH_GazetteEdition_Whitecrown_SeasonalRoad>[Whitecrown] In the name of public duty, we report: {0} extra: {1} is improving the road to {2}, hoping to keep travellers connected next season.</INH_GazetteEdition_Whitecrown_SeasonalRoad>
+  <INH_GazetteEdition_Tidering_Diplomacy>[Tidering] From the voices travelling between shores: In {0}, {1} and {2} opened talks. Their commitments will bear watching.</INH_GazetteEdition_Tidering_Diplomacy>
+  <INH_GazetteEdition_Tidering_War>[Tidering] From the voices travelling between shores: In {0}, {1} reported fighting at {2}. Residents remain a concern.</INH_GazetteEdition_Tidering_War>
+  <INH_GazetteEdition_Tidering_Economy>[Tidering] From the voices travelling between shores: In {0}, goods from {1} reached the market at {2}. Trade supports daily life.</INH_GazetteEdition_Tidering_Economy>
+  <INH_GazetteEdition_Tidering_Festival>[Tidering] From the voices travelling between shores: In {0}, {1} held a festival at {2}, bringing people together.</INH_GazetteEdition_Tidering_Festival>
+  <INH_GazetteEdition_Tidering_Artisan>[Tidering] From the voices travelling between shores: In {0}, a new work by {1} was unveiled at {2}, drawing attention to craft and ingenuity.</INH_GazetteEdition_Tidering_Artisan>
+  <INH_GazetteEdition_Tidering_Recovery>[Tidering] From the voices travelling between shores: In {0}, {1} aided recovery at {2}. Rebuilding still needs time and cooperation.</INH_GazetteEdition_Tidering_Recovery>
+  <INH_GazetteEdition_Tidering_SeasonalHarvest>[Tidering] From the voices travelling between shores: {0} extra: {1} shared the harvest at {2}. Preparations to protect stores continue.</INH_GazetteEdition_Tidering_SeasonalHarvest>
+  <INH_GazetteEdition_Tidering_SeasonalRoad>[Tidering] From the voices travelling between shores: {0} extra: {1} is improving the road to {2}, hoping to keep travellers connected next season.</INH_GazetteEdition_Tidering_SeasonalRoad>
+  <INH_GazetteEdition_Skymark_Diplomacy>[Skymark] A dispatch from beyond the horizon: In {0}, {1} and {2} opened talks. Their commitments will bear watching.</INH_GazetteEdition_Skymark_Diplomacy>
+  <INH_GazetteEdition_Skymark_War>[Skymark] A dispatch from beyond the horizon: In {0}, {1} reported fighting at {2}. Residents remain a concern.</INH_GazetteEdition_Skymark_War>
+  <INH_GazetteEdition_Skymark_Economy>[Skymark] A dispatch from beyond the horizon: In {0}, goods from {1} reached the market at {2}. Trade supports daily life.</INH_GazetteEdition_Skymark_Economy>
+  <INH_GazetteEdition_Skymark_Festival>[Skymark] A dispatch from beyond the horizon: In {0}, {1} held a festival at {2}, bringing people together.</INH_GazetteEdition_Skymark_Festival>
+  <INH_GazetteEdition_Skymark_Artisan>[Skymark] A dispatch from beyond the horizon: In {0}, a new work by {1} was unveiled at {2}, drawing attention to craft and ingenuity.</INH_GazetteEdition_Skymark_Artisan>
+  <INH_GazetteEdition_Skymark_Recovery>[Skymark] A dispatch from beyond the horizon: In {0}, {1} aided recovery at {2}. Rebuilding still needs time and cooperation.</INH_GazetteEdition_Skymark_Recovery>
+  <INH_GazetteEdition_Skymark_SeasonalHarvest>[Skymark] A dispatch from beyond the horizon: {0} extra: {1} shared the harvest at {2}. Preparations to protect stores continue.</INH_GazetteEdition_Skymark_SeasonalHarvest>
+  <INH_GazetteEdition_Skymark_SeasonalRoad>[Skymark] A dispatch from beyond the horizon: {0} extra: {1} is improving the road to {2}, hoping to keep travellers connected next season.</INH_GazetteEdition_Skymark_SeasonalRoad>
+</LanguageData>

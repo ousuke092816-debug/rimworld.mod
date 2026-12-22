@@ -1,0 +1,57 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+  <RulePackDef>
+    <defName>INH_WhitecrownStory_CouncilMediation</defName>
+    <rulePack>
+      <rulesStrings>
+        <li>questName-&gt;Council Mediation</li>
+        <li>questDescription-&gt;Whitecrown asks you to host talks between Starmound and Irontree. Give both delegations a safe place to meet and help them find common ground.</li>
+      </rulesStrings>
+    </rulePack>
+  </RulePackDef>
+  <RulePackDef>
+    <defName>INH_WhitecrownStory_RefugeeShelter</defName>
+    <rulePack>
+      <rulesStrings>
+        <li>questName-&gt;Shelter for Refugees</li>
+        <li>questDescription-&gt;A Whitecrown envoy asks you to shelter families displaced by conflict. Offer them safety while the council seeks a lasting home.</li>
+      </rulesStrings>
+    </rulePack>
+  </RulePackDef>
+  <RulePackDef>
+    <defName>INH_WhitecrownStory_CharterEscort</defName>
+    <rulePack>
+      <rulesStrings>
+        <li>questName-&gt;The Charter Escort</li>
+        <li>questDescription-&gt;Whitecrown asks you to escort a charter and its keeper to a distant settlement. The document promises mutual aid; both it and its keeper must arrive safely.</li>
+      </rulesStrings>
+    </rulePack>
+  </RulePackDef>
+  <RulePackDef>
+    <defName>INH_WhitecrownStory_DisputedStores</defName>
+    <rulePack>
+      <rulesStrings>
+        <li>questName-&gt;The Disputed Stores</li>
+        <li>questDescription-&gt;Two communities claim the same winter stores. Whitecrown asks you to hear both accounts and help negotiate a fair division before the cold deepens.</li>
+      </rulesStrings>
+    </rulePack>
+  </RulePackDef>
+  <RulePackDef>
+    <defName>INH_WhitecrownStory_WitnessRoad</defName>
+    <rulePack>
+      <rulesStrings>
+        <li>questName-&gt;A Witness on the Road</li>
+        <li>questDescription-&gt;A witness to a broken agreement fears retaliation. Whitecrown asks you to provide safe passage so the witness can speak before the council.</li>
+      </rulesStrings>
+    </rulePack>
+  </RulePackDef>
+  <RulePackDef>
+    <defName>INH_WhitecrownStory_RenewedOath</defName>
+    <rulePack>
+      <rulesStrings>
+        <li>questName-&gt;The Renewed Oath</li>
+        <li>questDescription-&gt;After a season of hardship, Whitecrown invites neighboring communities to renew their promise of mutual aid. Help prepare a gathering where every voice can be heard.</li>
+      </rulesStrings>
+    </rulePack>
+  </RulePackDef>
+</Defs>

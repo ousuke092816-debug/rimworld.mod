@@ -27,12 +27,12 @@ namespace Inheritance.Colony
     {
         public static bool Eligible(Pawn pawn,Map origin)
         {
-            return pawn != null && pawn.Spawned && pawn.Map == origin && pawn.Faction == Faction.OfPlayer && !pawn.Dead && !pawn.Downed && !pawn.Drafted && !pawn.InMentalState && pawn.inventory != null &&
+            return pawn != null && pawn.def != null && pawn.RaceProps != null && pawn.Spawned && pawn.Map == origin && pawn.Faction == Faction.OfPlayer && !pawn.Dead && !pawn.Downed && !pawn.Drafted && !pawn.InMentalState && pawn.inventory != null &&
                 (pawn.RaceProps.Animal || pawn.RaceProps.Humanlike && pawn.IsColonist && CaravanUtility.IsOwner(pawn,Faction.OfPlayer) && !pawn.DevelopmentalStage.Baby());
         }
         public static TransportMass Measure(Pawn[] party,CargoSelection[] selections)
         {
-            if (party == null || selections == null || party.Any(p => p == null || p.inventory == null) || selections.Any(s => s == null || s.Source == null || s.Count < 0)) return new TransportMass(float.NaN,0);
+            if (party == null || selections == null || party.Any(p => p == null || p.def == null || p.RaceProps == null || p.inventory == null) || selections.Any(s => s == null || s.Source == null || s.Source.def == null || s.Count < 0)) return new TransportMass(float.NaN,0);
             // Use precisely the same aggregate calculation as Caravan.MassUsage/MassCapacity.
             float usage=CollectionsMassCalculator.MassUsage(party.ToList(),IgnorePawnsInventoryMode.DontIgnore,false,false);
             foreach (var s in selections) usage+=s.Source.GetStatValue(StatDefOf.Mass)*s.Count;
@@ -47,7 +47,8 @@ namespace Inheritance.Colony
         public static void ValidateDeparture(CoreWorldComponent core, Map origin, Pawn[] party, CargoSelection[] selections)
         {
             Gate(core);
-            if (origin == null || !Find.Maps.Contains(origin) || origin.ParentFaction != Faction.OfPlayer || party == null || party.Length == 0 || selections == null)
+            if (!ColonyService.IsRegisteredHome(origin) || DepartureRecovery.Blocks(core,origin.uniqueID,null) ||
+                party == null || party.Length == 0 || selections == null)
                 throw new InvalidOperationException("A player map and a transport party are required");
             if (party.Any(p => !Eligible(p,origin)) || !party.Any(p => p.RaceProps.Humanlike && CaravanUtility.IsOwner(p,Faction.OfPlayer)) || party.Distinct().Count() != party.Length)
                 throw new InvalidOperationException("Transport party changed or cannot depart");
@@ -62,17 +63,21 @@ namespace Inheritance.Colony
         public static Caravan Depart(CoreWorldComponent core, Map origin, Pawn[] party, CargoSelection[] selections)
         { Thing[] moved; return Depart(core,origin,party,selections,out moved); }
         public static Caravan Depart(CoreWorldComponent core, Map origin, Pawn[] party, CargoSelection[] selections, out Thing[] moved)
+        { return Depart(core,origin,party,selections,null,out moved); }
+        internal static Caravan Depart(CoreWorldComponent core, Map origin, Pawn[] party, CargoSelection[] selections,
+            BaseRecord destination, out Thing[] moved)
         {
             moved = null;
             ValidateDeparture(core,origin,party,selections);
-            var positions = party.Select(p => p.Position).ToArray();
-            var cargo = new List<Thing>(); var cargoCells = selections.Select(s => s.Source.Position).ToArray();
+            var cargo = new List<Thing>();
+            var recovery = new DepartureRecovery(core,origin,party,selections,destination);
             Caravan caravan = null;
             try
             {
                 foreach (var selection in selections)
                 {
-                    Thing part = selection.Source.SplitOff(selection.Count); cargo.Add(part);
+                    Thing part = recovery.Split(cargo.Count,selection.Count);
+                    cargo.Add(part);
                     if (part.Spawned) part.DeSpawn();
                     // Disable merging so the split cargo keeps its own native ID through save/reload.
                     var carrier=party.Where(MassUtility.CanEverCarryAnything).OrderByDescending(p => MassUtility.FreeSpace(p)).FirstOrDefault();
@@ -82,28 +87,22 @@ namespace Inheritance.Colony
                 caravan = CaravanMaker.MakeCaravan(party,Faction.OfPlayer,origin.Tile,true);
                 if (caravan == null || party.Any(p => !caravan.PawnsListForReading.Contains(p)) || cargo.Any(t => !party.Any(p => p.inventory.innerContainer.Contains(t))) || caravan.MassUsage > caravan.MassCapacity)
                     throw new InvalidOperationException("Native caravan did not retain the original party and cargo");
-                moved = cargo.ToArray(); return caravan;
+                moved = cargo.ToArray();
+                recovery.Succeeded(caravan);
+                return caravan;
             }
             catch
             {
-                // Keep original objects. A failed rollback is reported, never replaced with newly generated pawns/items.
-                if (caravan != null && !caravan.Destroyed)
-                    CaravanEnterMapUtility.Enter(caravan,origin,CaravanEnterMode.Edge,CaravanDropInventoryMode.DoNotDrop,false,null);
-                for (int i = 0; i < party.Length; i++) if (!party[i].Spawned) GenSpawn.Spawn(party[i],positions[i],origin);
-                for (int i = 0; i < cargo.Count; i++)
-                {
-                    Thing t = cargo[i]; if (t.Destroyed || t.Spawned) continue;
-                    if (t.holdingOwner != null) t.holdingOwner.Remove(t);
-                    if (!GenPlace.TryPlaceThing(t,cargoCells[i],origin,ThingPlaceMode.Near)) throw new InvalidOperationException("Failed transfer needs reconciliation: original cargo could not be restored");
-                }
+                recovery.Failed(caravan);
                 throw;
             }
         }
         public static void EnterDestination(CoreWorldComponent core, Caravan caravan, Map destination)
         {
             Gate(core);
-            if (caravan == null || caravan.Destroyed || !Find.WorldObjects.Caravans.Contains(caravan) || destination == null || !Find.Maps.Contains(destination) ||
-                destination.ParentFaction != Faction.OfPlayer || caravan.Tile != destination.Tile)
+            if (caravan == null || caravan.Destroyed || !Find.WorldObjects.Caravans.Contains(caravan) ||
+                !ColonyService.IsRegisteredHome(destination) || DepartureRecovery.Blocks(core,destination.uniqueID,null) ||
+                caravan.Tile != destination.Tile)
                 throw new InvalidOperationException("Caravan has not reached a valid player destination");
             var original = caravan.PawnsListForReading.ToArray();
             foreach (var pawn in original) {

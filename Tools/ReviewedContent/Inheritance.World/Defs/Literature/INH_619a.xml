@@ -1,0 +1,183 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+  <RulePackDef MayRequire="Ludeon.RimWorld.Royalty">
+    <defName>INH_619a_Office_Starmound_1</defName>
+    <rulePack>
+      <rulesStrings>
+        <li>inh619a_appointment-&gt;INH_619a_Office_Starmound_1_Appointment</li>
+        <li>inh619a_promotion-&gt;INH_619a_Office_Starmound_1_Promotion</li>
+        <li>inh619a_charter-&gt;INH_619a_Office_Starmound_1_Charter</li>
+      </rulesStrings>
+    </rulePack>
+  </RulePackDef>
+  <RulePackDef MayRequire="Ludeon.RimWorld.Royalty">
+    <defName>INH_619a_Office_Starmound_2</defName>
+    <rulePack>
+      <rulesStrings>
+        <li>inh619a_appointment-&gt;INH_619a_Office_Starmound_2_Appointment</li>
+        <li>inh619a_promotion-&gt;INH_619a_Office_Starmound_2_Promotion</li>
+        <li>inh619a_charter-&gt;INH_619a_Office_Starmound_2_Charter</li>
+      </rulesStrings>
+    </rulePack>
+  </RulePackDef>
+  <RulePackDef MayRequire="Ludeon.RimWorld.Royalty">
+    <defName>INH_619a_Office_Starmound_3</defName>
+    <rulePack>
+      <rulesStrings>
+        <li>inh619a_appointment-&gt;INH_619a_Office_Starmound_3_Appointment</li>
+        <li>inh619a_promotion-&gt;INH_619a_Office_Starmound_3_Promotion</li>
+        <li>inh619a_charter-&gt;INH_619a_Office_Starmound_3_Charter</li>
+      </rulesStrings>
+    </rulePack>
+  </RulePackDef>
+  <RulePackDef MayRequire="Ludeon.RimWorld.Royalty">
+    <defName>INH_619a_Office_Irontree_1</defName>
+    <rulePack>
+      <rulesStrings>
+        <li>inh619a_appointment-&gt;INH_619a_Office_Irontree_1_Appointment</li>
+        <li>inh619a_promotion-&gt;INH_619a_Office_Irontree_1_Promotion</li>
+        <li>inh619a_charter-&gt;INH_619a_Office_Irontree_1_Charter</li>
+      </rulesStrings>
+    </rulePack>
+  </RulePackDef>
+  <RulePackDef MayRequire="Ludeon.RimWorld.Royalty">
+    <defName>INH_619a_Office_Irontree_2</defName>
+    <rulePack>
+      <rulesStrings>
+        <li>inh619a_appointment-&gt;INH_619a_Office_Irontree_2_Appointment</li>
+        <li>inh619a_promotion-&gt;INH_619a_Office_Irontree_2_Promotion</li>
+        <li>inh619a_charter-&gt;INH_619a_Office_Irontree_2_Charter</li>
+      </rulesStrings>
+    </rulePack>
+  </RulePackDef>
+  <RulePackDef MayRequire="Ludeon.RimWorld.Royalty">
+    <defName>INH_619a_Office_Irontree_3</defName>
+    <rulePack>
+      <rulesStrings>
+        <li>inh619a_appointment-&gt;INH_619a_Office_Irontree_3_Appointment</li>
+        <li>inh619a_promotion-&gt;INH_619a_Office_Irontree_3_Promotion</li>
+        <li>inh619a_charter-&gt;INH_619a_Office_Irontree_3_Charter</li>
+      </rulesStrings>
+    </rulePack>
+  </RulePackDef>
+  <RulePackDef MayRequire="Ludeon.RimWorld.Royalty">
+    <defName>INH_619a_Office_Forge_1</defName>
+    <rulePack>
+      <rulesStrings>
+        <li>inh619a_appointment-&gt;INH_619a_Office_Forge_1_Appointment</li>
+        <li>inh619a_promotion-&gt;INH_619a_Office_Forge_1_Promotion</li>
+        <li>inh619a_charter-&gt;INH_619a_Office_Forge_1_Charter</li>
+      </rulesStrings>
+    </rulePack>
+  </RulePackDef>
+  <RulePackDef MayRequire="Ludeon.RimWorld.Royalty">
+    <defName>INH_619a_Office_Forge_2</defName>
+    <rulePack>
+      <rulesStrings>
+        <li>inh619a_appointment-&gt;INH_619a_Office_Forge_2_Appointment</li>
+        <li>inh619a_promotion-&gt;INH_619a_Office_Forge_2_Promotion</li>
+        <li>inh619a_charter-&gt;INH_619a_Office_Forge_2_Charter</li>
+      </rulesStrings>
+    </rulePack>
+  </RulePackDef>
+  <RulePackDef MayRequire="Ludeon.RimWorld.Royalty">
+    <defName>INH_619a_Office_Forge_3</defName>
+    <rulePack>
+      <rulesStrings>
+        <li>inh619a_appointment-&gt;INH_619a_Office_Forge_3_Appointment</li>
+        <li>inh619a_promotion-&gt;INH_619a_Office_Forge_3_Promotion</li>
+        <li>inh619a_charter-&gt;INH_619a_Office_Forge_3_Charter</li>
+      </rulesStrings>
+    </rulePack>
+  </RulePackDef>
+  <RulePackDef MayRequire="Ludeon.RimWorld.Royalty">
+    <defName>INH_619a_Office_Whitecrown_1</defName>
+    <rulePack>
+      <rulesStrings>
+        <li>inh619a_appointment-&gt;INH_619a_Office_Whitecrown_1_Appointment</li>
+        <li>inh619a_promotion-&gt;INH_619a_Office_Whitecrown_1_Promotion</li>
+        <li>inh619a_charter-&gt;INH_619a_Office_Whitecrown_1_Charter</li>
+      </rulesStrings>
+    </rulePack>
+  </RulePackDef>
+  <RulePackDef MayRequire="Ludeon.RimWorld.Royalty">
+    <defName>INH_619a_Office_Whitecrown_2</defName>
+    <rulePack>
+      <rulesStrings>
+        <li>inh619a_appointment-&gt;INH_619a_Office_Whitecrown_2_Appointment</li>
+        <li>inh619a_promotion-&gt;INH_619a_Office_Whitecrown_2_Promotion</li>
+        <li>inh619a_charter-&gt;INH_619a_Office_Whitecrown_2_Charter</li>
+      </rulesStrings>
+    </rulePack>
+  </RulePackDef>
+  <RulePackDef MayRequire="Ludeon.RimWorld.Royalty">
+    <defName>INH_619a_Office_Whitecrown_3</defName>
+    <rulePack>
+      <rulesStrings>
+        <li>inh619a_appointment-&gt;INH_619a_Office_Whitecrown_3_Appointment</li>
+        <li>inh619a_promotion-&gt;INH_619a_Office_Whitecrown_3_Promotion</li>
+        <li>inh619a_charter-&gt;INH_619a_Office_Whitecrown_3_Charter</li>
+      </rulesStrings>
+    </rulePack>
+  </RulePackDef>
+  <RulePackDef MayRequire="Ludeon.RimWorld.Royalty">
+    <defName>INH_619a_Office_Tidering_1</defName>
+    <rulePack>
+      <rulesStrings>
+        <li>inh619a_appointment-&gt;INH_619a_Office_Tidering_1_Appointment</li>
+        <li>inh619a_promotion-&gt;INH_619a_Office_Tidering_1_Promotion</li>
+        <li>inh619a_charter-&gt;INH_619a_Office_Tidering_1_Charter</li>
+      </rulesStrings>
+    </rulePack>
+  </RulePackDef>
+  <RulePackDef MayRequire="Ludeon.RimWorld.Royalty">
+    <defName>INH_619a_Office_Tidering_2</defName>
+    <rulePack>
+      <rulesStrings>
+        <li>inh619a_appointment-&gt;INH_619a_Office_Tidering_2_Appointment</li>
+        <li>inh619a_promotion-&gt;INH_619a_Office_Tidering_2_Promotion</li>
+        <li>inh619a_charter-&gt;INH_619a_Office_Tidering_2_Charter</li>
+      </rulesStrings>
+    </rulePack>
+  </RulePackDef>
+  <RulePackDef MayRequire="Ludeon.RimWorld.Royalty">
+    <defName>INH_619a_Office_Tidering_3</defName>
+    <rulePack>
+      <rulesStrings>
+        <li>inh619a_appointment-&gt;INH_619a_Office_Tidering_3_Appointment</li>
+        <li>inh619a_promotion-&gt;INH_619a_Office_Tidering_3_Promotion</li>
+        <li>inh619a_charter-&gt;INH_619a_Office_Tidering_3_Charter</li>
+      </rulesStrings>
+    </rulePack>
+  </RulePackDef>
+  <RulePackDef MayRequire="Ludeon.RimWorld.Royalty">
+    <defName>INH_619a_Office_Skymark_1</defName>
+    <rulePack>
+      <rulesStrings>
+        <li>inh619a_appointment-&gt;INH_619a_Office_Skymark_1_Appointment</li>
+        <li>inh619a_promotion-&gt;INH_619a_Office_Skymark_1_Promotion</li>
+        <li>inh619a_charter-&gt;INH_619a_Office_Skymark_1_Charter</li>
+      </rulesStrings>
+    </rulePack>
+  </RulePackDef>
+  <RulePackDef MayRequire="Ludeon.RimWorld.Royalty">
+    <defName>INH_619a_Office_Skymark_2</defName>
+    <rulePack>
+      <rulesStrings>
+        <li>inh619a_appointment-&gt;INH_619a_Office_Skymark_2_Appointment</li>
+        <li>inh619a_promotion-&gt;INH_619a_Office_Skymark_2_Promotion</li>
+        <li>inh619a_charter-&gt;INH_619a_Office_Skymark_2_Charter</li>
+      </rulesStrings>
+    </rulePack>
+  </RulePackDef>
+  <RulePackDef MayRequire="Ludeon.RimWorld.Royalty">
+    <defName>INH_619a_Office_Skymark_3</defName>
+    <rulePack>
+      <rulesStrings>
+        <li>inh619a_appointment-&gt;INH_619a_Office_Skymark_3_Appointment</li>
+        <li>inh619a_promotion-&gt;INH_619a_Office_Skymark_3_Promotion</li>
+        <li>inh619a_charter-&gt;INH_619a_Office_Skymark_3_Charter</li>
+      </rulesStrings>
+    </rulePack>
+  </RulePackDef>
+</Defs>

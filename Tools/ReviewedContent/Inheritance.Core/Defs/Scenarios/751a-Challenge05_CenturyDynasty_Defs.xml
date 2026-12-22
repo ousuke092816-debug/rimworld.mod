@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+  <ScenarioDef ParentName="ScenarioBase">
+    <defName>INH_W17_751a_CenturyDynasty</defName>
+    <label>Century Dynasty</label>
+    <description>Build a home across a century in the Inheritance Sphere. Choose mentors and successors, preserve an heirloom, and remember the departed. Track generations and goals yourself.</description>
+    <scenario>
+      <name>Century Dynasty</name>
+      <summary>Three founders, a century of stories, and a legacy carried forward.</summary>
+      <description>Build a home across a century in the Inheritance Sphere. Choose mentors and successors, preserve an heirloom, and remember the departed. Track generations and goals yourself.</description>
+      <parts>
+        <li Class="ScenPart_ConfigPage_ConfigureStartingPawns"><def>ConfigPage_ConfigureStartingPawns</def><pawnCount>3</pawnCount><pawnChoiceCount>8</pawnChoiceCount></li>
+        <li Class="ScenPart_PlayerPawnsArriveMethod"><def>PlayerPawnsArriveMethod</def><visible>false</visible><method>DropPods</method></li>
+        <li Class="ScenPart_StartingThing_Defined"><def>StartingThing_Defined</def><thingDef>MealSurvivalPack</thingDef><count>30</count></li>
+        <li Class="ScenPart_StartingThing_Defined"><def>StartingThing_Defined</def><thingDef>MedicineIndustrial</thingDef><count>20</count></li>
+        <li Class="ScenPart_GameStartDialog"><def>GameStartDialog</def><textKey>INH_W17_751a_CenturyDynasty_03</textKey><closeSound>GameStartSting</closeSound></li>
+      </parts>
+    </scenario>
+  </ScenarioDef>
+</Defs>

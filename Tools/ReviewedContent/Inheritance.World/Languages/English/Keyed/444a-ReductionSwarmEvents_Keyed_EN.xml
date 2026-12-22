@@ -1,0 +1,63 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <INH_ReductionCampaign_Assault_ApproachTitle>Reduction Swarm: Assault — Approach</INH_ReductionCampaign_Assault_ApproachTitle>
+  <INH_ReductionCampaign_Assault_ApproachText>Hostile contacts are approaching the defensive line.</INH_ReductionCampaign_Assault_ApproachText>
+  <INH_ReductionCampaign_Assault_BreachTitle>Reduction Swarm: Assault — Breach</INH_ReductionCampaign_Assault_BreachTitle>
+  <INH_ReductionCampaign_Assault_BreachText>Part of the defensive line has been breached.</INH_ReductionCampaign_Assault_BreachText>
+  <INH_ReductionCampaign_Assault_FlankTitle>Reduction Swarm: Assault — Flank</INH_ReductionCampaign_Assault_FlankTitle>
+  <INH_ReductionCampaign_Assault_FlankText>Enemies are approaching from the flank.</INH_ReductionCampaign_Assault_FlankText>
+  <INH_ReductionCampaign_Assault_ReserveTitle>Reduction Swarm: Assault — Reserve</INH_ReductionCampaign_Assault_ReserveTitle>
+  <INH_ReductionCampaign_Assault_ReserveText>Enemy reserves have appeared at the front.</INH_ReductionCampaign_Assault_ReserveText>
+  <INH_ReductionCampaign_Assault_CounterattackTitle>Reduction Swarm: Assault — Counterattack</INH_ReductionCampaign_Assault_CounterattackTitle>
+  <INH_ReductionCampaign_Assault_CounterattackText>The defenders are looking for an opportunity to counterattack.</INH_ReductionCampaign_Assault_CounterattackText>
+  <INH_ReductionCampaign_Assault_RepelledTitle>Reduction Swarm: Assault — Repelled</INH_ReductionCampaign_Assault_RepelledTitle>
+  <INH_ReductionCampaign_Assault_RepelledText>The attack has been repelled. Remain alert.</INH_ReductionCampaign_Assault_RepelledText>
+  <INH_ReductionCampaign_Siege_EncirclementTitle>Reduction Swarm: Siege — Encirclement</INH_ReductionCampaign_Siege_EncirclementTitle>
+  <INH_ReductionCampaign_Siege_EncirclementText>An encirclement is forming around the city.</INH_ReductionCampaign_Siege_EncirclementText>
+  <INH_ReductionCampaign_Siege_SupplyTitle>Reduction Swarm: Siege — Supply</INH_ReductionCampaign_Siege_SupplyTitle>
+  <INH_ReductionCampaign_Siege_SupplyText>The siege threatens the supply route.</INH_ReductionCampaign_Siege_SupplyText>
+  <INH_ReductionCampaign_Siege_ArtilleryTitle>Reduction Swarm: Siege — Artillery</INH_ReductionCampaign_Siege_ArtilleryTitle>
+  <INH_ReductionCampaign_Siege_ArtilleryText>Prepare for enemy bombardment.</INH_ReductionCampaign_Siege_ArtilleryText>
+  <INH_ReductionCampaign_Siege_OuterLineTitle>Reduction Swarm: Siege — OuterLine</INH_ReductionCampaign_Siege_OuterLineTitle>
+  <INH_ReductionCampaign_Siege_OuterLineText>Defenders on the perimeter have requested aid.</INH_ReductionCampaign_Siege_OuterLineText>
+  <INH_ReductionCampaign_Siege_ReliefTitle>Reduction Swarm: Siege — Relief</INH_ReductionCampaign_Siege_ReliefTitle>
+  <INH_ReductionCampaign_Siege_ReliefText>There is an opportunity to relieve the besieged defenders.</INH_ReductionCampaign_Siege_ReliefText>
+  <INH_ReductionCampaign_Siege_LiftedTitle>Reduction Swarm: Siege — Lifted</INH_ReductionCampaign_Siege_LiftedTitle>
+  <INH_ReductionCampaign_Siege_LiftedText>The encirclement has collapsed. Check the surrounding area.</INH_ReductionCampaign_Siege_LiftedText>
+  <INH_ReductionCampaign_Pods_DetectedTitle>Reduction Swarm: Drop pods — Detected</INH_ReductionCampaign_Pods_DetectedTitle>
+  <INH_ReductionCampaign_Pods_DetectedText>Drop pods have been detected overhead.</INH_ReductionCampaign_Pods_DetectedText>
+  <INH_ReductionCampaign_Pods_InboundTitle>Reduction Swarm: Drop pods — Inbound</INH_ReductionCampaign_Pods_InboundTitle>
+  <INH_ReductionCampaign_Pods_InboundText>Drop pods are heading toward the defended area.</INH_ReductionCampaign_Pods_InboundText>
+  <INH_ReductionCampaign_Pods_CenterTitle>Reduction Swarm: Drop pods — Center</INH_ReductionCampaign_Pods_CenterTitle>
+  <INH_ReductionCampaign_Pods_CenterText>A drop into the city has been reported.</INH_ReductionCampaign_Pods_CenterText>
+  <INH_ReductionCampaign_Pods_RearTitle>Reduction Swarm: Drop pods — Rear</INH_ReductionCampaign_Pods_RearTitle>
+  <INH_ReductionCampaign_Pods_RearText>Signs of a drop have been seen behind the line.</INH_ReductionCampaign_Pods_RearText>
+  <INH_ReductionCampaign_Pods_ScatteredTitle>Reduction Swarm: Drop pods — Scattered</INH_ReductionCampaign_Pods_ScatteredTitle>
+  <INH_ReductionCampaign_Pods_ScatteredText>Enemy landing sites are spread across the area.</INH_ReductionCampaign_Pods_ScatteredText>
+  <INH_ReductionCampaign_Pods_ContainedTitle>Reduction Swarm: Drop pods — Contained</INH_ReductionCampaign_Pods_ContainedTitle>
+  <INH_ReductionCampaign_Pods_ContainedText>The landed enemies have been contained.</INH_ReductionCampaign_Pods_ContainedText>
+  <INH_ReductionCampaign_Defense_WarningTitle>Reduction Swarm: City defense — Warning</INH_ReductionCampaign_Defense_WarningTitle>
+  <INH_ReductionCampaign_Defense_WarningText>The city defenders are on alert.</INH_ReductionCampaign_Defense_WarningText>
+  <INH_ReductionCampaign_Defense_CiviliansTitle>Reduction Swarm: City defense — Civilians</INH_ReductionCampaign_Defense_CiviliansTitle>
+  <INH_ReductionCampaign_Defense_CiviliansText>Secure evacuation routes for civilians.</INH_ReductionCampaign_Defense_CiviliansText>
+  <INH_ReductionCampaign_Defense_GateTitle>Reduction Swarm: City defense — Gate</INH_ReductionCampaign_Defense_GateTitle>
+  <INH_ReductionCampaign_Defense_GateText>Fighting has begun at the city entrance.</INH_ReductionCampaign_Defense_GateText>
+  <INH_ReductionCampaign_Defense_RequestTitle>Reduction Swarm: City defense — Request</INH_ReductionCampaign_Defense_RequestTitle>
+  <INH_ReductionCampaign_Defense_RequestText>The defenders request reinforcements and supplies.</INH_ReductionCampaign_Defense_RequestText>
+  <INH_ReductionCampaign_Defense_HoldingTitle>Reduction Swarm: City defense — Holding</INH_ReductionCampaign_Defense_HoldingTitle>
+  <INH_ReductionCampaign_Defense_HoldingText>The defenders are holding their ground.</INH_ReductionCampaign_Defense_HoldingText>
+  <INH_ReductionCampaign_Defense_AftermathTitle>Reduction Swarm: City defense — Aftermath</INH_ReductionCampaign_Defense_AftermathTitle>
+  <INH_ReductionCampaign_Defense_AftermathText>The fighting has subsided. Check the wounded and the defenses.</INH_ReductionCampaign_Defense_AftermathText>
+  <INH_ReductionCampaign_Liberation_VictoryTitle>Reduction Swarm: Liberation — Victory</INH_ReductionCampaign_Liberation_VictoryTitle>
+  <INH_ReductionCampaign_Liberation_VictoryText>The city has been liberated, and its people are beginning to return.</INH_ReductionCampaign_Liberation_VictoryText>
+  <INH_ReductionCampaign_Liberation_GatheringTitle>Reduction Swarm: Liberation — Gathering</INH_ReductionCampaign_Liberation_GatheringTitle>
+  <INH_ReductionCampaign_Liberation_GatheringText>Residents gather in the square to celebrate their liberation.</INH_ReductionCampaign_Liberation_GatheringText>
+  <INH_ReductionCampaign_Liberation_RemembranceTitle>Reduction Swarm: Liberation — Remembrance</INH_ReductionCampaign_Liberation_RemembranceTitle>
+  <INH_ReductionCampaign_Liberation_RemembranceText>During the celebration, people remember those lost in the fighting.</INH_ReductionCampaign_Liberation_RemembranceText>
+  <INH_ReductionCampaign_Liberation_ReunionTitle>Reduction Swarm: Liberation — Reunion</INH_ReductionCampaign_Liberation_ReunionTitle>
+  <INH_ReductionCampaign_Liberation_ReunionText>Families separated by the fighting are being reunited.</INH_ReductionCampaign_Liberation_ReunionText>
+  <INH_ReductionCampaign_Liberation_RebuildTitle>Reduction Swarm: Liberation — Rebuild</INH_ReductionCampaign_Liberation_RebuildTitle>
+  <INH_ReductionCampaign_Liberation_RebuildText>After the celebration, residents begin rebuilding the city.</INH_ReductionCampaign_Liberation_RebuildText>
+  <INH_ReductionCampaign_Liberation_HopeTitle>Reduction Swarm: Liberation — Hope</INH_ReductionCampaign_Liberation_HopeTitle>
+  <INH_ReductionCampaign_Liberation_HopeText>News of the liberation has brought hope to the surrounding settlements.</INH_ReductionCampaign_Liberation_HopeText>
+</LanguageData>

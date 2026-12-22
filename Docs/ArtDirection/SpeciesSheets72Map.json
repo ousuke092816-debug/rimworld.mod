@@ -1,0 +1,25 @@
+[
+  { "Sheet": "M1-SP1", "Culture": "starmound", "Title": "M1 星墓 — 頭（正面＆右向き 4種）", "TopLeft": "M1-MHS", "TopRight": "M1-MHE", "BottomLeft": "M1-FHS", "BottomRight": "M1-FHE", "Kinds": ["Head","Head","Head","Head"] },
+  { "Sheet": "M1-SP2", "Culture": "starmound", "Title": "M1 星墓 — 胴（正面＆右向き 4種）", "TopLeft": "M1-MBS", "TopRight": "M1-MBE", "BottomLeft": "M1-FBS", "BottomRight": "M1-FBE", "Kinds": ["Body","Body","Body","Body"] },
+  { "Sheet": "M1-SP3", "Culture": "starmound", "Title": "M1 星墓 — 背面まとめ（頭2＋胴2）", "TopLeft": "M1-MHN", "TopRight": "M1-FHN", "BottomLeft": "M1-MBN", "BottomRight": "M1-FBN", "Kinds": ["Head","Head","Body","Body"] },
+
+  { "Sheet": "M2-SP1", "Culture": "irontree", "Title": "M2 鉄樹 — 頭（正面＆右向き 4種）", "TopLeft": "M2-MHS", "TopRight": "M2-MHE", "BottomLeft": "M2-FHS", "BottomRight": "M2-FHE", "Kinds": ["Head","Head","Head","Head"] },
+  { "Sheet": "M2-SP2", "Culture": "irontree", "Title": "M2 鉄樹 — 胴（正面＆右向き 4種）", "TopLeft": "M2-MBS", "TopRight": "M2-MBE", "BottomLeft": "M2-FBS", "BottomRight": "M2-FBE", "Kinds": ["Body","Body","Body","Body"] },
+  { "Sheet": "M2-SP3", "Culture": "irontree", "Title": "M2 鉄樹 — 背面まとめ（頭2＋胴2）", "TopLeft": "M2-MHN", "TopRight": "M2-FHN", "BottomLeft": "M2-MBN", "BottomRight": "M2-FBN", "Kinds": ["Head","Head","Body","Body"] },
+
+  { "Sheet": "M3-SP1", "Culture": "forge", "Title": "M3 炉 — 頭（正面＆右向き 4種）", "TopLeft": "M3-MHS", "TopRight": "M3-MHE", "BottomLeft": "M3-FHS", "BottomRight": "M3-FHE", "Kinds": ["Head","Head","Head","Head"] },
+  { "Sheet": "M3-SP2", "Culture": "forge", "Title": "M3 炉 — 胴（正面＆右向き 4種）", "TopLeft": "M3-MBS", "TopRight": "M3-MBE", "BottomLeft": "M3-FBS", "BottomRight": "M3-FBE", "Kinds": ["Body","Body","Body","Body"] },
+  { "Sheet": "M3-SP3", "Culture": "forge", "Title": "M3 炉 — 背面まとめ（頭2＋胴2）", "TopLeft": "M3-MHN", "TopRight": "M3-FHN", "BottomLeft": "M3-MBN", "BottomRight": "M3-FBN", "Kinds": ["Head","Head","Body","Body"] },
+
+  { "Sheet": "M4-SP1", "Culture": "whitecrown", "Title": "M4 白冠 — 頭（正面＆右向き 4種）", "TopLeft": "M4-MHS", "TopRight": "M4-MHE", "BottomLeft": "M4-FHS", "BottomRight": "M4-FHE", "Kinds": ["Head","Head","Head","Head"] },
+  { "Sheet": "M4-SP2", "Culture": "whitecrown", "Title": "M4 白冠 — 胴（正面＆右向き 4種）", "TopLeft": "M4-MBS", "TopRight": "M4-MBE", "BottomLeft": "M4-FBS", "BottomRight": "M4-FBE", "Kinds": ["Body","Body","Body","Body"] },
+  { "Sheet": "M4-SP3", "Culture": "whitecrown", "Title": "M4 白冠 — 背面まとめ（頭2＋胴2）", "TopLeft": "M4-MHN", "TopRight": "M4-FHN", "BottomLeft": "M4-MBN", "BottomRight": "M4-FBN", "Kinds": ["Head","Head","Body","Body"] },
+
+  { "Sheet": "M5-SP1", "Culture": "tidering", "Title": "M5 潮環 — 頭（正面＆右向き 4種）", "TopLeft": "M5-MHS", "TopRight": "M5-MHE", "BottomLeft": "M5-FHS", "BottomRight": "M5-FHE", "Kinds": ["Head","Head","Head","Head"] },
+  { "Sheet": "M5-SP2", "Culture": "tidering", "Title": "M5 潮環 — 胴（正面＆右向き 4種）", "TopLeft": "M5-MBS", "TopRight": "M5-MBE", "BottomLeft": "M5-FBS", "BottomRight": "M5-FBE", "Kinds": ["Body","Body","Body","Body"] },
+  { "Sheet": "M5-SP3", "Culture": "tidering", "Title": "M5 潮環 — 背面まとめ（頭2＋胴2）", "TopLeft": "M5-MHN", "TopRight": "M5-FHN", "BottomLeft": "M5-MBN", "BottomRight": "M5-FBN", "Kinds": ["Head","Head","Body","Body"] },
+
+  { "Sheet": "M6-SP1", "Culture": "skymark", "Title": "M6 空標 — 頭（正面＆右向き 4種）", "TopLeft": "M6-MHS", "TopRight": "M6-MHE", "BottomLeft": "M6-FHS", "BottomRight": "M6-FHE", "Kinds": ["Head","Head","Head","Head"] },
+  { "Sheet": "M6-SP2", "Culture": "skymark", "Title": "M6 空標 — 胴（正面＆右向き 4種）", "TopLeft": "M6-MBS", "TopRight": "M6-MBE", "BottomLeft": "M6-FBS", "BottomRight": "M6-FBE", "Kinds": ["Body","Body","Body","Body"] },
+  { "Sheet": "M6-SP3", "Culture": "skymark", "Title": "M6 空標 — 背面まとめ（頭2＋胴2）", "TopLeft": "M6-MHN", "TopRight": "M6-FHN", "BottomLeft": "M6-MBN", "BottomRight": "M6-FBN", "Kinds": ["Head","Head","Body","Body"] }
+]

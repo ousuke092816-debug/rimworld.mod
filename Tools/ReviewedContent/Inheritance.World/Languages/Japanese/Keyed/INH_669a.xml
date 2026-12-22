@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <INH_W15_Outpost_Agriculture_01>春、苗床の温度を保ち、種の発芽を確認した。</INH_W15_Outpost_Agriculture_01>
+  <INH_W15_Outpost_Agriculture_02>春、遅霜が苗に迫る。覆いを掛ける、苗を屋内へ移す、畑を見守る。</INH_W15_Outpost_Agriculture_02>
+  <INH_W15_Outpost_Agriculture_03>夏、交代で水を運び、畑の乾きを防いだ。</INH_W15_Outpost_Agriculture_03>
+  <INH_W15_Outpost_Agriculture_04>夏、水路の流れが細い。水路を修理する、給水を制限する、雨を待つ。</INH_W15_Outpost_Agriculture_04>
+  <INH_W15_Outpost_Agriculture_05>秋、収穫を乾かして倉庫へ運び、冬の備えを整えた。</INH_W15_Outpost_Agriculture_05>
+  <INH_W15_Outpost_Agriculture_06>秋、穀物に湿り気が残る。乾燥を続ける、先に消費する、倉庫に収める。</INH_W15_Outpost_Agriculture_06>
+  <INH_W15_Outpost_Agriculture_07>冬、温室の補修が終わり、葉物の収穫が続いている。</INH_W15_Outpost_Agriculture_07>
+  <INH_W15_Outpost_Agriculture_08>冬、温室の燃料が減っている。燃料を運ぶ、栽培を縮める、暖房を止める。</INH_W15_Outpost_Agriculture_08>
+  <INH_W15_Outpost_Mining_01>春、排水路を開き、坑道の作業を再開した。</INH_W15_Outpost_Mining_01>
+  <INH_W15_Outpost_Mining_02>春、雪解け水が坑口に集まる。排水路を掘る、作業を中断する、土のうを積む。</INH_W15_Outpost_Mining_02>
+  <INH_W15_Outpost_Mining_03>夏、鉱脈を慎重に掘り進め、鉱石を安全に運び出した。</INH_W15_Outpost_Mining_03>
+  <INH_W15_Outpost_Mining_04>夏、坑道の支柱がきしむ。支柱を補強する、別の場所を掘る、作業を止める。</INH_W15_Outpost_Mining_04>
+  <INH_W15_Outpost_Mining_05>秋、道具を点検し、冬に備えて鉱石を運び出した。</INH_W15_Outpost_Mining_05>
+  <INH_W15_Outpost_Mining_06>秋、運搬路の地面が崩れかけている。道を補修する、荷を減らす、別の道を探す。</INH_W15_Outpost_Mining_06>
+  <INH_W15_Outpost_Mining_07>冬、坑口の雪を除き、備蓄した鉱石を仕分けた。</INH_W15_Outpost_Mining_07>
+  <INH_W15_Outpost_Mining_08>冬、坑内の空気がよどんでいる。換気を直す、坑外へ退く、作業時間を短くする。</INH_W15_Outpost_Mining_08>
+  <INH_W15_Outpost_Smithing_01>春、炉を点検し、修理用の金具を作り終えた。</INH_W15_Outpost_Smithing_01>
+  <INH_W15_Outpost_Smithing_02>春、炉の壁にひびが見つかった。壁を直す、火を弱める、作業を止める。</INH_W15_Outpost_Smithing_02>
+  <INH_W15_Outpost_Smithing_03>夏、刃物を研ぎ直し、農具を現場へ返した。</INH_W15_Outpost_Smithing_03>
+  <INH_W15_Outpost_Smithing_04>夏、工房に熱がこもる。換気を増やす、交代を早める、火を落とす。</INH_W15_Outpost_Smithing_04>
+  <INH_W15_Outpost_Smithing_05>秋、予備の部品がそろい、冬の修理に備えた。</INH_W15_Outpost_Smithing_05>
+  <INH_W15_Outpost_Smithing_06>秋、金属の在庫が足りない。交易を頼む、古い道具を使う、製作を延期する。</INH_W15_Outpost_Smithing_06>
+  <INH_W15_Outpost_Smithing_07>冬、暖を取りながら壊れた留め具を直した。</INH_W15_Outpost_Smithing_07>
+  <INH_W15_Outpost_Smithing_08>冬、燃料置き場に雪が吹き込む。屋根を直す、燃料を移す、消費を抑える。</INH_W15_Outpost_Smithing_08>
+  <INH_W15_Outpost_Trade_01>春、隊商と物資を交換し、帳簿を照合した。</INH_W15_Outpost_Trade_01>
+  <INH_W15_Outpost_Trade_02>春、道がぬかるみ荷車が遅れている。人手を送る、荷を軽くする、到着を待つ。</INH_W15_Outpost_Trade_02>
+  <INH_W15_Outpost_Trade_03>夏、余剰品を交換し、必要な布を確保した。</INH_W15_Outpost_Trade_03>
+  <INH_W15_Outpost_Trade_04>夏、品物の一部が雨に濡れた。乾かす、値を下げる、取引を延期する。</INH_W15_Outpost_Trade_04>
+  <INH_W15_Outpost_Trade_05>秋、冬を前に食料と燃料の取引をまとめた。</INH_W15_Outpost_Trade_05>
+  <INH_W15_Outpost_Trade_06>秋、取引相手が約束の時刻に現れない。使いを出す、別の相手を探す、もう少し待つ。</INH_W15_Outpost_Trade_06>
+  <INH_W15_Outpost_Trade_07>冬、備蓄を分け合う取引が成立し、双方が帰路についた。</INH_W15_Outpost_Trade_07>
+  <INH_W15_Outpost_Trade_08>冬、吹雪が帰路を塞ぎそうだ。出発を早める、避難所を探す、天候の回復を待つ。</INH_W15_Outpost_Trade_08>
+  <INH_W15_Outpost_Medicine_01>春、薬草を選別し、診療所の棚を整えた。</INH_W15_Outpost_Medicine_01>
+  <INH_W15_Outpost_Medicine_02>春、薬草の保管箱に湿り気がある。箱を替える、薬草を乾かす、使用を控える。</INH_W15_Outpost_Medicine_02>
+  <INH_W15_Outpost_Medicine_03>夏、傷の手当てを終え、包帯の在庫を補充した。</INH_W15_Outpost_Medicine_03>
+  <INH_W15_Outpost_Medicine_04>夏、患者の熱が上がり始めた。休ませる、水を運ぶ、医師を呼ぶ。</INH_W15_Outpost_Medicine_04>
+  <INH_W15_Outpost_Medicine_05>秋、冬用の薬を点検し、古いものから使うよう並べた。</INH_W15_Outpost_Medicine_05>
+  <INH_W15_Outpost_Medicine_06>秋、包帯の残りが少ない。布を集める、交易を頼む、使用を節約する。</INH_W15_Outpost_Medicine_06>
+  <INH_W15_Outpost_Medicine_07>冬、診療所を暖め、患者が休める寝床を確保した。</INH_W15_Outpost_Medicine_07>
+  <INH_W15_Outpost_Medicine_08>冬、寒さで薬の保管場所が冷えすぎている。室内へ移す、暖房を増やす、温度を見守る。</INH_W15_Outpost_Medicine_08>
+</LanguageData>

@@ -1,0 +1,36 @@
+[h1]Inheritance Sphere[/h1]
+A major RimWorld 1.7 total-overhaul expansion about building a Home on This World across generations. Live, trade, negotiate, and carve your own path across a living globe ruled by six nations (Starmound, Irontree, Forge, Whitecrown, Tidering, Skymark) and threatened by the Reduction Swarm.
+
+[h2]Key Features[/h2]
+[list]
+[*][b]Seed-Generated Balanced Territories & Road Networks[/b] — Six contiguous, climate-matched national territories with automated highways and border roads generated directly from your world seed. Scales dynamically with planet coverage (30% = 180, 50% = 300, 100% = 600 settlements across Capital, Major, Regional, and Frontier tiers) with a 1-click territory overlay ON/OFF toggle.
+[*][b]Full World Overhaul[/b] — Replaces vanilla tribes, pirates, empire, and legacy threats with the Six Nations and the Reduction Swarm (8 units and a 4-phase core encounter).
+[*][b]True Roleplay Freedom[/b] — Start Day 1 as a rank-0 unaffiliated pioneer. Choose Patronage or Independence when naming your colony, then rise through office, buy autonomy, fight an independence war to found the 7th nation, or unite the sphere for Home on This World.
+[*][b]Reciprocal Diplomacy & Physical Caravan Visits[/b] — Meaningful diplomacy backed by real gifts, favors, and trade-offs, paired with real overland caravan travel to visit and trade across all four city tiers.
+[*][b]Streamlined 5-Category / 11-Screen UI[/b] — Unbounded real colony metrics, progressive goals, delegated outposts, 24 seasonal festivals, 18 heirlooms, 308 genes & 16 xenotypes, and 14 playable scenarios (8 main + 6 challenge).
+[/list]
+
+[h2]Installation[/h2]
+Subscribe on Steam Workshop and wait for the download. In the mod list enable the base game and your DLCs, then Inheritance.Core, Inheritance.World and Inheritance.Colony in that order; restart the game.
+
+[h2]DLC support[/h2]
+[list]
+[*][b]Royalty[/b] — Supported and optional. Related content is available when owned and enabled.
+[*][b]Ideology[/b] — Supported and optional. Related content is available when owned and enabled.
+[*][b]Biotech[/b] — Supported and optional. Related content is available when owned and enabled.
+[*][b]Odyssey[/b] — Supported and optional. Related content is available when owned and enabled.
+[/list]
+Other DLCs are outside the supported scope.
+
+[h2]FAQ[/h2]
+[b]Is DLC required?[/b]
+No. The base game is enough.
+
+[b]Can I add or remove it in an existing save?[/b]
+Compatibility is not guaranteed. Back up your save before changing mods; a new game is recommended.
+
+[b]Does it work with other mods?[/b]
+It depends on the combination. Please report problems with your mod list and logs.
+
+[b]Which in-game languages are available?[/b]
+Japanese and English. Translations of this page do not imply an in-game translation.

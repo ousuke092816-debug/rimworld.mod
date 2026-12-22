@@ -1,0 +1,43 @@
+const fs = require('fs');
+const path = require('path');
+const vm = require('vm');
+const assert = require('assert');
+const html = fs.readFileSync(path.join(__dirname, 'index.html'), 'utf8');
+const script = html.match(/<script>([\s\S]*?)<\/script>/i);
+assert(script, 'inline script missing');
+const ids = [...html.matchAll(/\bid="([^"]+)"/g)].map(m => m[1]);
+assert.strictEqual(new Set(ids).size, ids.length, 'duplicate IDs');
+const elements = Object.create(null);
+for (const id of ids) elements[id] = { textContent: '', innerHTML: '', listeners: {}, addEventListener(type, fn) { this.listeners[type] = fn; } };
+const document = { documentElement: { lang: '' }, getElementById(id) { assert(elements[id], 'missing element: ' + id); return elements[id]; } };
+let printCalls = 0;
+const context = vm.createContext({ document, window: { print() { printCalls++; } } });
+vm.runInContext(script[1], context, { filename: 'index.html' });
+function count(id, tag) { return (elements[id].innerHTML.match(new RegExp('<' + tag + '(?:\\s|>)', 'g')) || []).length; }
+function check(lang) {
+  assert.strictEqual(document.documentElement.lang, lang);
+  for (const [id, tag, expected] of [['culture','tr',6],['xeno','tr',16],['swarm','tr',8],['cities','tr',24],['features','li',29]]) assert.strictEqual(count(id, tag), expected, id);
+  assert.strictEqual((elements.cities.innerHTML.match(/class="cap"/g) || []).length, 6);
+  for (const id of ['hCulture','hXeno','hSwarm','hCities','hUi','xnote','snote','cnote','unote','footer']) assert(elements[id].textContent.trim(), id + ' empty');
+}
+check('ja');
+assert.strictEqual(elements.lang.textContent, 'English');
+assert(elements.culture.innerHTML.includes('星墓'));
+const initial = elements.cities.innerHTML;
+assert.strictEqual(typeof elements.lang.listeners.click, 'function');
+elements.lang.listeners.click();
+check('en');
+assert.strictEqual(elements.lang.textContent, '日本語');
+assert(elements.culture.innerHTML.includes('Starmound'));
+assert(elements.features.innerHTML.includes('Home on This World'));
+assert.notStrictEqual(elements.cities.innerHTML, initial);
+elements.lang.listeners.click();
+check('ja');
+assert.strictEqual(elements.cities.innerHTML, initial);
+context.escapeInput = String.fromCharCode(60, 38, 62, 34, 39); assert.strictEqual(vm.runInContext('e(escapeInput)', context), '&lt;&amp;&gt;&quot;&#39;');
+assert(/@page\s*\{\s*size\s*:\s*A3\s+landscape/i.test(html), 'A3 landscape missing');
+assert(/@media\s+print\s*\{[\s\S]*?\.toolbar\s*\{\s*display\s*:\s*none/i.test(html), 'print toolbar rule missing');
+assert(/onclick="window\.print\(\)"/.test(html), 'print button missing');
+vm.runInContext('window.print()', context);
+assert.strictEqual(printCalls, 1);
+console.log('PASS: pseudo DOM initial render, language round trip, row counts, escaping and print hooks');

@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <INH_W15_Road_Starmound_Trader>星墓の行商人が古い埋葬布を広げ、保存食と引き換えに針と糸を求めている。</INH_W15_Road_Starmound_Trader>
+  <INH_W15_Road_Starmound_Ruins>風に削られた塚の脇で、星墓の旅人が石板の欠片を見つけた。刻まれた名はまだ読める。</INH_W15_Road_Starmound_Ruins>
+  <INH_W15_Road_Starmound_Stranded>星墓の弔い手が荷獣を失い、遺品の包みを抱えて道端に座っている。</INH_W15_Road_Starmound_Stranded>
+  <INH_W15_Road_Starmound_Checkpoint>星墓の見張りが通行人に名を尋ね、石の帳面に旅の行き先を刻んでいる。</INH_W15_Road_Starmound_Checkpoint>
+  <INH_W15_Road_Starmound_Performers>星墓の旅芸人が小石を並べ、死者の名を忘れないための歌を静かに歌う。</INH_W15_Road_Starmound_Performers>
+  <INH_W15_Road_Starmound_SwarmScout>星墓の道標の下に、還元群の偵察機が残した細い溝が続いている。</INH_W15_Road_Starmound_SwarmScout>
+  <INH_W15_Road_Irontree_Trader>鉄樹の行商人が丈夫な木釘を売り、代わりに刃を研ぐ石を探している。</INH_W15_Road_Irontree_Trader>
+  <INH_W15_Road_Irontree_Ruins>鉄樹の古い工房跡で、根に包まれた工具箱が土からのぞいている。</INH_W15_Road_Irontree_Ruins>
+  <INH_W15_Road_Irontree_Stranded>鉄樹の職人が折れた車軸のそばで、修理に使える枝を探している。</INH_W15_Road_Irontree_Stranded>
+  <INH_W15_Road_Irontree_Checkpoint>鉄樹の関所では、見張りが荷車の重さを量り、橋を安全に渡れるか確かめている。</INH_W15_Road_Irontree_Checkpoint>
+  <INH_W15_Road_Irontree_Performers>鉄樹の旅芸人が木片を打ち鳴らし、森を育てた人々の仕事を踊りにする。</INH_W15_Road_Irontree_Performers>
+  <INH_W15_Road_Irontree_SwarmScout>削り取られた樹皮の先で、還元群の偵察機が林の縁を調べている。</INH_W15_Road_Irontree_SwarmScout>
+  <INH_W15_Road_Forge_Trader>炉の行商人が補修用の金具を並べ、燃料と交換したいと声をかける。</INH_W15_Road_Forge_Trader>
+  <INH_W15_Road_Forge_Ruins>崩れた炉の作業場で、灰の下から使い込まれた鋳型が見つかった。</INH_W15_Road_Forge_Ruins>
+  <INH_W15_Road_Forge_Stranded>炉の鍛冶師が水を使い果たし、冷えた工具を積んだ荷車のそばで助けを待つ。</INH_W15_Road_Forge_Stranded>
+  <INH_W15_Road_Forge_Checkpoint>炉の関所の番人が火の始末を尋ね、乾いた草原を渡る者に注意を促す。</INH_W15_Road_Forge_Checkpoint>
+  <INH_W15_Road_Forge_Performers>炉の旅芸人が金床を鳴らし、その拍子に合わせて見習いの失敗談を演じる。</INH_W15_Road_Forge_Performers>
+  <INH_W15_Road_Forge_SwarmScout>炉の古い燃料置き場に、還元群の偵察機が残した新しい焼け跡がある。</INH_W15_Road_Forge_SwarmScout>
+  <INH_W15_Road_Whitecrown_Trader>白冠の行商人が丁寧に包んだ薬草を見せ、暖かな布を求めている。</INH_W15_Road_Whitecrown_Trader>
+  <INH_W15_Road_Whitecrown_Ruins>白冠の古い休憩所が雪解けの下から現れ、壁には旅人の印が残っている。</INH_W15_Road_Whitecrown_Ruins>
+  <INH_W15_Road_Whitecrown_Stranded>白冠の案内人が吹雪で仲間とはぐれ、岩陰で火を守っている。</INH_W15_Road_Whitecrown_Stranded>
+  <INH_W15_Road_Whitecrown_Checkpoint>白冠の関所では、見張りが山道の天候を伝え、帰り道を忘れぬよう念を押す。</INH_W15_Road_Whitecrown_Checkpoint>
+  <INH_W15_Road_Whitecrown_Performers>白冠の旅芸人が白い布を風になびかせ、山を越えた兄妹の物語を語る。</INH_W15_Road_Whitecrown_Performers>
+  <INH_W15_Road_Whitecrown_SwarmScout>白冠の峠に残る細い足跡は、還元群の偵察機が雪の上を通ったことを示している。</INH_W15_Road_Whitecrown_SwarmScout>
+  <INH_W15_Road_Tidering_Trader>潮環の行商人が塩と乾いた網を積み、旅の水を分けてほしいと頼む。</INH_W15_Road_Tidering_Trader>
+  <INH_W15_Road_Tidering_Ruins>潮が引いた道の脇に、潮環の古い船着き場の杭が姿を現している。</INH_W15_Road_Tidering_Ruins>
+  <INH_W15_Road_Tidering_Stranded>潮環の漁師が壊れた荷車を押せず、波が届く前に荷を運び出そうとしている。</INH_W15_Road_Tidering_Stranded>
+  <INH_W15_Road_Tidering_Checkpoint>潮環の関所の見張りが潮の時刻を告げ、浅瀬を渡る道を砂に描く。</INH_W15_Road_Tidering_Checkpoint>
+  <INH_W15_Road_Tidering_Performers>潮環の旅芸人が貝殻を鳴らし、帰港を待つ家族の歌を歌う。</INH_W15_Road_Tidering_Performers>
+  <INH_W15_Road_Tidering_SwarmScout>潮環の浜辺に、還元群の偵察機が残した跡が波打ち際まで続いている。</INH_W15_Road_Tidering_SwarmScout>
+  <INH_W15_Road_Skymark_Trader>空標の行商人が風向きを記した地図を広げ、丈夫な紐と交換したいと言う。</INH_W15_Road_Skymark_Trader>
+  <INH_W15_Road_Skymark_Ruins>空標の古い観測台で、倒れた柱の下から色あせた方角の印が見つかった。</INH_W15_Road_Skymark_Ruins>
+  <INH_W15_Road_Skymark_Stranded>空標の測量士が地図を風に飛ばされ、丘の斜面で紙片を集めている。</INH_W15_Road_Skymark_Stranded>
+  <INH_W15_Road_Skymark_Checkpoint>空標の関所の番人が旗の向きを見上げ、安全な尾根道を旅人に教える。</INH_W15_Road_Skymark_Checkpoint>
+  <INH_W15_Road_Skymark_Performers>空標の旅芸人が紙の鳥を飛ばし、遠くへ旅立つ友を見送る劇を演じる。</INH_W15_Road_Skymark_Performers>
+  <INH_W15_Road_Skymark_SwarmScout>空標の旗の下で、還元群の偵察機が高台への道を行き来している。</INH_W15_Road_Skymark_SwarmScout>
+</LanguageData>

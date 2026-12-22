@@ -1,0 +1,183 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <INH_Backstory_Starmound_Echo.title>Roll call mimic</INH_Backstory_Starmound_Echo.title>
+  <INH_Backstory_Starmound_Echo.titleShort>Echo</INH_Backstory_Starmound_Echo.titleShort>
+  <INH_Backstory_Starmound_Echo.description>On nights when the Starmound dead were called by name, [PAWN_nameDef] hid under the steps and answered “Here” in each familiar voice. An old woman came to put a stop to it. “Could you do my little brother just once more?”</INH_Backstory_Starmound_Echo.description>
+  <INH_Backstory_Starmound_PaperSky.title>Pinprick cartographer</INH_Backstory_Starmound_PaperSky.title>
+  <INH_Backstory_Starmound_PaperSky.titleShort>Mapmaker</INH_Backstory_Starmound_PaperSky.titleShort>
+  <INH_Backstory_Starmound_PaperSky.description>Held to a lamp, a sheet of pinpricks gave back the night sky over Starmound. Among the stars on the first chart [PAWN_nameDef] ever sold was a baker’s window that lit up just before dawn.</INH_Backstory_Starmound_PaperSky.description>
+  <INH_Backstory_Starmound_StoneEar.title>Vault listener</INH_Backstory_Starmound_StoneEar.title>
+  <INH_Backstory_Starmound_StoneEar.titleShort>Listener</INH_Backstory_Starmound_StoneEar.titleShort>
+  <INH_Backstory_Starmound_StoneEar.description>Water crept along the joints of the stone vaults at Starmound. Small enough to slip behind the shelves, [PAWN_nameDef] traced leaks by ear. Then came the first rain above ground. Where to start on a ceiling that big?</INH_Backstory_Starmound_StoneEar.description>
+  <INH_Backstory_Starmound_SeedWake.title>Funeral reaper</INH_Backstory_Starmound_SeedWake.title>
+  <INH_Backstory_Starmound_SeedWake.titleShort>Reaper</INH_Backstory_Starmound_SeedWake.titleShort>
+  <INH_Backstory_Starmound_SeedWake.description>Each funeral procession scattered a handful of rootwheat in the Starmound fields. At year’s end [PAWN_nameDef] picked the heads in order of ripening and baked a round loaf for every household, weighing each one out to the gram.</INH_Backstory_Starmound_SeedWake.description>
+  <INH_Backstory_Starmound_BorrowedHand.title>Apprentice scribe</INH_Backstory_Starmound_BorrowedHand.title>
+  <INH_Backstory_Starmound_BorrowedHand.titleShort>Scribe</INH_Backstory_Starmound_BorrowedHand.titleShort>
+  <INH_Backstory_Starmound_BorrowedHand.description>At a Starmound infirmary [PAWN_nameDef] wrote letters for people whose hands shook. It paid to keep the pen poised after “All my love.” Most people got to the point just as the envelope was about to be sealed.</INH_Backstory_Starmound_BorrowedHand.description>
+  <INH_Backstory_Starmound_LastLine.title>Wedding mason</INH_Backstory_Starmound_LastLine.title>
+  <INH_Backstory_Starmound_LastLine.titleShort>Mason</INH_Backstory_Starmound_LastLine.titleShort>
+  <INH_Backstory_Starmound_LastLine.description>A Starmound couple came to fill the line left blank on their wedding stone. Nine dogs’ names. [PAWN_nameDef] reground three chisels and cut every name the same size, right down to the last and longest.</INH_Backstory_Starmound_LastLine.description>
+  <INH_Backstory_Starmound_NightKey.title>Stone chime tuner</INH_Backstory_Starmound_NightKey.title>
+  <INH_Backstory_Starmound_NightKey.titleShort>Tuner</INH_Backstory_Starmound_NightKey.titleShort>
+  <INH_Backstory_Starmound_NightKey.description>Once the Starmound masons were asleep, [PAWN_nameDef] shaved slivers off the backs of the chime stones. One night a stubborn hum led all the way across the square to a hairline crack in the cistern wall.</INH_Backstory_Starmound_NightKey.description>
+  <INH_Backstory_Starmound_Sleeve.title>Homecoming tailor</INH_Backstory_Starmound_Sleeve.title>
+  <INH_Backstory_Starmound_Sleeve.titleShort>Tailor</INH_Backstory_Starmound_Sleeve.titleShort>
+  <INH_Backstory_Starmound_Sleeve.description>Before the Starmound homecoming rite, [PAWN_nameDef] let down the sleeves of old coats. Grandfather’s blue, an aunt’s gold, a brother’s green. With the youngest child’s choice of scarlet, the whole family hung from the needle.</INH_Backstory_Starmound_Sleeve.description>
+  <INH_Backstory_Starmound_Watch.title>Tower escort</INH_Backstory_Starmound_Watch.title>
+  <INH_Backstory_Starmound_Watch.titleShort>Escort</INH_Backstory_Starmound_Watch.titleShort>
+  <INH_Backstory_Starmound_Watch.description>As the wounded came down the Starmound stele tower, [PAWN_nameDef] gave ground one landing at a time. The last bullet went into the lock on the front doors. A stretcher couldn’t make the turn at the back.</INH_Backstory_Starmound_Watch.description>
+  <INH_Backstory_Starmound_Vein.title>Vein portraitist</INH_Backstory_Starmound_Vein.title>
+  <INH_Backstory_Starmound_Vein.titleShort>Artist</INH_Backstory_Starmound_Vein.titleShort>
+  <INH_Backstory_Starmound_Vein.description>At a Starmound clinic [PAWN_nameDef] traced the mineral veins in each patient’s skin. Held up to the light, years of tracings showed a shoulder dipping to spare an old wound. Seeing the picture, the patient finally pointed to where it hurt.</INH_Backstory_Starmound_Vein.description>
+  <INH_Backstory_Irontree_Crust.title>Pot scraper</INH_Backstory_Irontree_Crust.title>
+  <INH_Backstory_Irontree_Crust.titleShort>Scraper</INH_Backstory_Irontree_Crust.titleShort>
+  <INH_Backstory_Irontree_Crust.description>The best bit of Irontree root porridge stuck to the pot. Tired of seeing [PAWN_nameDef] last in line, the cook handed over the ladle. From the next morning on, every bowl held a shard of golden crust.</INH_Backstory_Irontree_Crust.description>
+  <INH_Backstory_Irontree_Sapling.title>Sapling tender</INH_Backstory_Irontree_Sapling.title>
+  <INH_Backstory_Irontree_Sapling.titleShort>Grower</INH_Backstory_Irontree_Sapling.titleShort>
+  <INH_Backstory_Irontree_Sapling.description>Of all the saplings adopted by the Irontree children, only the one in [PAWN_nameDef]’s care grew sideways. Every time someone staked it upright, little hands untied the knots at night. By the third summer there was a shady seat for two.</INH_Backstory_Irontree_Sapling.description>
+  <INH_Backstory_Irontree_Bark.title>Bark boat maker</INH_Backstory_Irontree_Bark.title>
+  <INH_Backstory_Irontree_Bark.titleShort>Carver</INH_Backstory_Irontree_Bark.titleShort>
+  <INH_Backstory_Irontree_Bark.description>After rain [PAWN_nameDef] carved boats from flakes of bark shed from one arm and sailed them down Irontree ditches. The tiny fish cut into the hulls won such a following that armloads of bark arrived from the next valley.</INH_Backstory_Irontree_Bark.description>
+  <INH_Backstory_Irontree_Boar.title>Boar lookout</INH_Backstory_Irontree_Boar.title>
+  <INH_Backstory_Irontree_Boar.titleShort>Lookout</INH_Backstory_Irontree_Boar.titleShort>
+  <INH_Backstory_Irontree_Boar.description>The boar raiding the Irontree tuber beds stepped neatly over the tripwire. After a night studying its gait, [PAWN_nameDef] took down the wire. A well-aimed pebble rang the tin can and the boar sat down hard in the mud.</INH_Backstory_Irontree_Boar.description>
+  <INH_Backstory_Irontree_Hive.title>Bee eavesdropper</INH_Backstory_Irontree_Hive.title>
+  <INH_Backstory_Irontree_Hive.titleShort>Bee minder</INH_Backstory_Irontree_Hive.titleShort>
+  <INH_Backstory_Irontree_Hive.description>One wall of the round Irontree house stayed warm all winter. With an ear to the wood, [PAWN_nameDef] could hear bees humming in the same key as Mother. The tune changed the day the hive split in spring.</INH_Backstory_Irontree_Hive.description>
+  <INH_Backstory_Irontree_Hinge.title>Living door joiner</INH_Backstory_Irontree_Hinge.title>
+  <INH_Backstory_Irontree_Hinge.titleShort>Joiner</INH_Backstory_Irontree_Hinge.titleShort>
+  <INH_Backstory_Irontree_Hinge.description>Every spring the doors stuck in Irontree homes. From years of scrape marks on a jamb, [PAWN_nameDef] devised a hinge that slid as the trunk thickened. For the first time in ages the couple inside could slam a door during a row.</INH_Backstory_Irontree_Hinge.description>
+  <INH_Backstory_Irontree_Graft.title>Graft surgeon</INH_Backstory_Irontree_Graft.title>
+  <INH_Backstory_Irontree_Graft.titleShort>Surgeon</INH_Backstory_Irontree_Graft.titleShort>
+  <INH_Backstory_Irontree_Graft.description>An Irontree woodcutter came in with a sheet of bark torn from one arm. Reading the forks in its veins, [PAWN_nameDef] found which end went up and spent the night stitching it back. Next year a bud broke at the edge of the scar.</INH_Backstory_Irontree_Graft.description>
+  <INH_Backstory_Irontree_Lease.title>Shade arbiter</INH_Backstory_Irontree_Lease.title>
+  <INH_Backstory_Irontree_Lease.titleShort>Arbiter</INH_Backstory_Irontree_Lease.titleShort>
+  <INH_Backstory_Irontree_Lease.description>Two Irontree farms laid claim to the shade of a single tree. With pegs and string [PAWN_nameDef] tracked the shadow until midsummer, marking out a narrow strip. At the settlement dinner they served soup made from mushrooms grown along it.</INH_Backstory_Irontree_Lease.description>
+  <INH_Backstory_Irontree_RootCellar.title>Root cellar digger</INH_Backstory_Irontree_RootCellar.title>
+  <INH_Backstory_Irontree_RootCellar.titleShort>Digger</INH_Backstory_Irontree_RootCellar.titleShort>
+  <INH_Backstory_Irontree_RootCellar.description>On striking a thick root under an Irontree storehouse, [PAWN_nameDef] traded pick for spoon. So many fine roots survived the digging that bags of fruit hung like bunches of grapes from the cellar roof.</INH_Backstory_Irontree_RootCellar.description>
+  <INH_Backstory_Irontree_Hook.title>Windfall clearer</INH_Backstory_Irontree_Hook.title>
+  <INH_Backstory_Irontree_Hook.titleShort>Hook hand</INH_Backstory_Irontree_Hook.titleShort>
+  <INH_Backstory_Irontree_Hook.description>A storm left a pack animal pinned beneath a tree on the Irontree road. [PAWN_nameDef] sank a cant hook into the trunk and took each kick of the shaft on one shoulder. Only when the beast wriggled free did the trapped sleeve come to light.</INH_Backstory_Irontree_Hook.description>
+  <INH_Backstory_Forge_Palm.title>Charcoal measurer</INH_Backstory_Forge_Palm.title>
+  <INH_Backstory_Forge_Palm.titleShort>Measurer</INH_Backstory_Forge_Palm.titleShort>
+  <INH_Backstory_Forge_Palm.description>In Forge a double handful of charcoal boiled the morning kettle. One winter there was always some left. [PAWN_nameDef] spent a week inspecting the kettle and flue. The figures finally came right when two growing hands were laid against Mother’s.</INH_Backstory_Forge_Palm.description>
+  <INH_Backstory_Forge_Cat.title>Cat bed keeper</INH_Backstory_Forge_Cat.title>
+  <INH_Backstory_Forge_Cat.titleShort>Cat minder</INH_Backstory_Forge_Cat.titleShort>
+  <INH_Backstory_Forge_Cat.description>Basket in arms, [PAWN_nameDef] followed the cat between the warm and cool rooms of a Forge home. It always skipped one floorboard. Underneath, a steam pipe had sprouted a fine white whisker.</INH_Backstory_Forge_Cat.description>
+  <INH_Backstory_Forge_Scale.title>Spark collector</INH_Backstory_Forge_Scale.title>
+  <INH_Backstory_Forge_Scale.titleShort>Collector</INH_Backstory_Forge_Scale.titleShort>
+  <INH_Backstory_Forge_Scale.description>At each hammer blow in the Forge smithy, a black flower bloomed on [PAWN_nameDef]’s magnet. Sorted by size, the flakes of iron made feathers for a little bird whose wings trembled whenever the door swung open.</INH_Backstory_Forge_Scale.description>
+  <INH_Backstory_Forge_Knock.title>Tunnel drummer</INH_Backstory_Forge_Knock.title>
+  <INH_Backstory_Forge_Knock.titleShort>Drummer</INH_Backstory_Forge_Knock.titleShort>
+  <INH_Backstory_Forge_Knock.description>Too young for a Forge mining crew, [PAWN_nameDef] beat the noon signal on a pipe at the pit mouth. One extra tap from below meant Father was working late and there would be one less lunch tin to scrub.</INH_Backstory_Forge_Knock.description>
+  <INH_Backstory_Forge_Dumpling.title>Dawn hawker</INH_Backstory_Forge_Dumpling.title>
+  <INH_Backstory_Forge_Dumpling.titleShort>Hawker</INH_Backstory_Forge_Dumpling.titleShort>
+  <INH_Backstory_Forge_Dumpling.description>At the Forge gates [PAWN_nameDef] sold hot hearth dumplings to the night shift at dawn. Anyone with a bandaged hand got two half moons. With one tucked inside a coat, the other could be eaten without help.</INH_Backstory_Forge_Dumpling.description>
+  <INH_Backstory_Forge_Temper.title>Quench singer</INH_Backstory_Forge_Temper.title>
+  <INH_Backstory_Forge_Temper.titleShort>Singer</INH_Backstory_Forge_Temper.titleShort>
+  <INH_Backstory_Forge_Temper.description>A hot steel plate changed pitch as it cooled in the Forge workshop. [PAWN_nameDef] sang, tapped the plate and drenched it the instant the two notes met. The first tool issued to an apprentice was a tuning fork.</INH_Backstory_Forge_Temper.description>
+  <INH_Backstory_Forge_Scar.title>Burn ward nurse</INH_Backstory_Forge_Scar.title>
+  <INH_Backstory_Forge_Scar.titleShort>Nurse</INH_Backstory_Forge_Scar.titleShort>
+  <INH_Backstory_Forge_Scar.description>By the time a heat-resistant Forge smith admitted to pain, the burn usually ran deep. On the midnight soup round [PAWN_nameDef] steered anyone who took the bowl with the wrong hand straight to the examination table.</INH_Backstory_Forge_Scar.description>
+  <INH_Backstory_Forge_Counterweight.title>Hoist designer</INH_Backstory_Forge_Counterweight.title>
+  <INH_Backstory_Forge_Counterweight.titleShort>Designer</INH_Backstory_Forge_Counterweight.titleShort>
+  <INH_Backstory_Forge_Counterweight.description>When a lift jammed halfway up a Forge mine shaft, [PAWN_nameDef] had the riders shout their weights in turn and eased the cage down by taking iron bars off the counterweight. By morning the cage had a scale in the floor.</INH_Backstory_Forge_Counterweight.description>
+  <INH_Backstory_Forge_Rivet.title>Shield line riveter</INH_Backstory_Forge_Rivet.title>
+  <INH_Backstory_Forge_Rivet.titleShort>Riveter</INH_Backstory_Forge_Rivet.titleShort>
+  <INH_Backstory_Forge_Rivet.description>Each time the shield line at the Forge gate fell back a pace, [PAWN_nameDef] hammered loose rivets home from behind. When the enemy broke through, all that came to hand was a stubby hammer. It swung nicely in the gap between shields.</INH_Backstory_Forge_Rivet.description>
+  <INH_Backstory_Forge_Flue.title>Chimney sniper</INH_Backstory_Forge_Flue.title>
+  <INH_Backstory_Forge_Flue.titleShort>Shooter</INH_Backstory_Forge_Flue.titleShort>
+  <INH_Backstory_Forge_Flue.description>High on a Forge chimney, [PAWN_nameDef] could read the wind in a hundred trails of smoke. One shot took the roof out from under an advancing raider. The repair bill came to a single tile.</INH_Backstory_Forge_Flue.description>
+  <INH_Backstory_Whitecrown_Twig.title>Branch bearer</INH_Backstory_Whitecrown_Twig.title>
+  <INH_Backstory_Whitecrown_Twig.titleShort>Bearer</INH_Backstory_Whitecrown_Twig.titleShort>
+  <INH_Backstory_Whitecrown_Twig.description>Three paces separated two feuding houses at the Whitecrown spring greeting. [PAWN_nameDef] spent the morning in the woods picking two very long branches. When the leaves touched, laughter broke out on both sides.</INH_Backstory_Whitecrown_Twig.description>
+  <INH_Backstory_Whitecrown_Spur.title>False trail maker</INH_Backstory_Whitecrown_Spur.title>
+  <INH_Backstory_Whitecrown_Spur.titleShort>Trickster</INH_Backstory_Whitecrown_Spur.titleShort>
+  <INH_Backstory_Whitecrown_Spur.description>Whitecrown hunters crowded round the yard, arguing over a six-legged beast. In the shed [PAWN_nameDef] was trying hard to keep quiet, clutching a pair of old shoes with three deer hooves nailed to each.</INH_Backstory_Whitecrown_Spur.description>
+  <INH_Backstory_Whitecrown_Arcade.title>Arcade piper</INH_Backstory_Whitecrown_Arcade.title>
+  <INH_Backstory_Whitecrown_Arcade.titleShort>Piper</INH_Backstory_Whitecrown_Arcade.titleShort>
+  <INH_Backstory_Whitecrown_Arcade.description>The far wall of a Whitecrown arcade would finish a tune for any piper. Playing the same phrase over and over, [PAWN_nameDef] edged back a step at a time until one evening a single flute managed a duet.</INH_Backstory_Whitecrown_Arcade.description>
+  <INH_Backstory_Whitecrown_Ladle.title>Root room taster</INH_Backstory_Whitecrown_Ladle.title>
+  <INH_Backstory_Whitecrown_Ladle.titleShort>Taster</INH_Backstory_Whitecrown_Ladle.titleShort>
+  <INH_Backstory_Whitecrown_Ladle.description>In a Whitecrown root room [PAWN_nameDef] tended the stew for a grandmother with bad teeth. One evening it took so many tastes to be sure the meat was tender that Grandmother got a single, exquisitely soft carrot.</INH_Backstory_Whitecrown_Ladle.description>
+  <INH_Backstory_Whitecrown_Horn.title>Horn guard tester</INH_Backstory_Whitecrown_Horn.title>
+  <INH_Backstory_Whitecrown_Horn.titleShort>Tester</INH_Backstory_Whitecrown_Horn.titleShort>
+  <INH_Backstory_Whitecrown_Horn.description>Whitecrown children sparred in leather caps to protect growing horns. After every tumble [PAWN_nameDef] got back up, chalk in hand, to circle any seam that had rubbed a partner’s ear raw.</INH_Backstory_Whitecrown_Horn.description>
+  <INH_Backstory_Whitecrown_Seal.title>Bridal seal cutter</INH_Backstory_Whitecrown_Seal.title>
+  <INH_Backstory_Whitecrown_Seal.titleShort>Engraver</INH_Backstory_Whitecrown_Seal.titleShort>
+  <INH_Backstory_Whitecrown_Seal.description>Two Whitecrown family seals stamped together had to yield a single beast. Given an eagle and a rabbit, [PAWN_nameDef] spent three nights turning the ears into wings. The brides named the creature together.</INH_Backstory_Whitecrown_Seal.description>
+  <INH_Backstory_Whitecrown_Pass.title>Snow pass hunter</INH_Backstory_Whitecrown_Pass.title>
+  <INH_Backstory_Whitecrown_Pass.titleShort>Hunter</INH_Backstory_Whitecrown_Pass.titleShort>
+  <INH_Backstory_Whitecrown_Pass.description>After a blizzard, hoofprints circled the Whitecrown pass. [PAWN_nameDef] slung the rifle, dug through the snow and cut an old fence open. The next morning a wolf that had followed the herd to the lodge fell to a single shot.</INH_Backstory_Whitecrown_Pass.description>
+  <INH_Backstory_Whitecrown_Host.title>Wayside innkeeper</INH_Backstory_Whitecrown_Host.title>
+  <INH_Backstory_Whitecrown_Host.titleShort>Innkeeper</INH_Backstory_Whitecrown_Host.titleShort>
+  <INH_Backstory_Whitecrown_Host.description>Two rival companies arrived together at a Whitecrown lodge. [PAWN_nameDef] stabled their mounts together and set a single table. By the time the roast was carved, both captains were complaining about the same stallion.</INH_Backstory_Whitecrown_Host.description>
+  <INH_Backstory_Whitecrown_Splint.title>Horn setter</INH_Backstory_Whitecrown_Splint.title>
+  <INH_Backstory_Whitecrown_Splint.titleShort>Setter</INH_Backstory_Whitecrown_Splint.titleShort>
+  <INH_Backstory_Whitecrown_Splint.description>A Whitecrown rider broke a horn in a fall. When the splint pulled the rider’s head sideways, [PAWN_nameDef] dressed the sound horn with an ornament of equal weight. On discharge day the whole riding party wanted one.</INH_Backstory_Whitecrown_Splint.description>
+  <INH_Backstory_Whitecrown_Lintel.title>Crown gate builder</INH_Backstory_Whitecrown_Lintel.title>
+  <INH_Backstory_Whitecrown_Lintel.titleShort>Builder</INH_Backstory_Whitecrown_Lintel.titleShort>
+  <INH_Backstory_Whitecrown_Lintel.description>When the Whitecrown gate came under attack, [PAWN_nameDef] axed through a post and dropped the lintel across the road. The new lintel went up a foot higher. Father had always caught his horns there.</INH_Backstory_Whitecrown_Lintel.description>
+  <INH_Backstory_Tidering_Rafter.title>Ceiling painter</INH_Backstory_Tidering_Rafter.title>
+  <INH_Backstory_Tidering_Rafter.titleShort>Painter</INH_Backstory_Tidering_Rafter.titleShort>
+  <INH_Backstory_Tidering_Rafter.description>Each leap of a fish in the Tidering courtyard scattered light across the ceiling. Standing on the bed, [PAWN_nameDef] painted as many fish as the ripples allowed. A little brother recovering from illness counted the school each morning.</INH_Backstory_Tidering_Rafter.description>
+  <INH_Backstory_Tidering_Shoal.title>Shallows buyer</INH_Backstory_Tidering_Shoal.title>
+  <INH_Backstory_Tidering_Shoal.titleShort>Buyer</INH_Backstory_Tidering_Shoal.titleShort>
+  <INH_Backstory_Tidering_Shoal.description>With one pierced copper coin [PAWN_nameDef] went down to the Tidering fish market. Scraps bought at dusk made rich stock to sell at dawn. By summer’s end the string holding the coins had snapped twice.</INH_Backstory_Tidering_Shoal.description>
+  <INH_Backstory_Tidering_Lock.title>Lock diver</INH_Backstory_Tidering_Lock.title>
+  <INH_Backstory_Tidering_Lock.titleShort>Diver</INH_Backstory_Tidering_Lock.titleShort>
+  <INH_Backstory_Tidering_Lock.description>Only a child could fit beneath the old Tidering sluice. Brushing weed from delicate gills, [PAWN_nameDef] tapped a loose peg home with a mallet. To an older brother waiting above, it sounded like a horse crossing the bridge.</INH_Backstory_Tidering_Lock.description>
+  <INH_Backstory_Tidering_Circle.title>Dish pilot</INH_Backstory_Tidering_Circle.title>
+  <INH_Backstory_Tidering_Circle.titleShort>Pilot</INH_Backstory_Tidering_Circle.titleShort>
+  <INH_Backstory_Tidering_Circle.description>At a Tidering table the floating dishes always jammed at Grandfather’s seat. [PAWN_nameDef] sent out little potato boats one at a time, each loaded with peas. While Grandfather picked off the peas, the rest sailed past.</INH_Backstory_Tidering_Circle.description>
+  <INH_Backstory_Tidering_Reed.title>Reed bird caller</INH_Backstory_Tidering_Reed.title>
+  <INH_Backstory_Tidering_Reed.titleShort>Caller</INH_Backstory_Tidering_Reed.titleShort>
+  <INH_Backstory_Tidering_Reed.description>When [PAWN_nameDef] called ducks through a reed in the Tidering marsh, one flew the wrong way. Leaving a borrowed hunting bow behind, the young hunter followed it to a mate with a broken arrow caught in one wing.</INH_Backstory_Tidering_Reed.description>
+  <INH_Backstory_Tidering_TideClock.title>Tidal surveyor</INH_Backstory_Tidering_TideClock.title>
+  <INH_Backstory_Tidering_TideClock.titleShort>Surveyor</INH_Backstory_Tidering_TideClock.titleShort>
+  <INH_Backstory_Tidering_TideClock.description>Test pits on the Tidering flats led [PAWN_nameDef] to a river buried under the sand. On the flood tide a silver shoal of fry swept into town along the exact course marked out by the stakes.</INH_Backstory_Tidering_TideClock.description>
+  <INH_Backstory_Tidering_Brine.title>Salt pan medic</INH_Backstory_Tidering_Brine.title>
+  <INH_Backstory_Tidering_Brine.titleShort>Medic</INH_Backstory_Tidering_Brine.titleShort>
+  <INH_Backstory_Tidering_Brine.description>Salt bloomed white on the finned ears of Tidering salt workers. [PAWN_nameDef] split fleshy leaves grown in the lee of the dike and dabbed the cool sap into the cracks. At noon the queue ran the length of the garden.</INH_Backstory_Tidering_Brine.description>
+  <INH_Backstory_Tidering_Ferry.title>Ferry guard</INH_Backstory_Tidering_Ferry.title>
+  <INH_Backstory_Tidering_Ferry.titleShort>Guard</INH_Backstory_Tidering_Ferry.titleShort>
+  <INH_Backstory_Tidering_Ferry.description>At the first arrow the Tidering ferryman cut the rope. [PAWN_nameDef] poled the boat clear with a hooked spear and took up a bow as the current caught it. All the way across, the passengers studied the grain of the wet floorboards.</INH_Backstory_Tidering_Ferry.description>
+  <INH_Backstory_Tidering_Flood.title>Water chime mender</INH_Backstory_Tidering_Flood.title>
+  <INH_Backstory_Tidering_Flood.titleShort>Mender</INH_Backstory_Tidering_Flood.titleShort>
+  <INH_Backstory_Tidering_Flood.description>A Tidering musician brought in a water chime that went sharp at the same bar every night. [PAWN_nameDef] waited for a full house. Lengthening the one pipe warmed by the crowd kept the notes clear to the end.</INH_Backstory_Tidering_Flood.description>
+  <INH_Backstory_Tidering_Oyster.title>Oyster bed heir</INH_Backstory_Tidering_Oyster.title>
+  <INH_Backstory_Tidering_Oyster.titleShort>Farmer</INH_Backstory_Tidering_Oyster.titleShort>
+  <INH_Backstory_Tidering_Oyster.description>Six families laid claim to the oyster beds [PAWN_nameDef] inherited from an uncle in Tidering. At low tide they gathered on the beach. Each family told its side over freshly shucked oysters. By the time the tide came in, all six had agreed on a share of the work and the catch.</INH_Backstory_Tidering_Oyster.description>
+  <INH_Backstory_Skymark_Ember.title>Hill lamplighter</INH_Backstory_Skymark_Ember.title>
+  <INH_Backstory_Skymark_Ember.titleShort>Lamplighter</INH_Backstory_Skymark_Ember.titleShort>
+  <INH_Backstory_Skymark_Ember.description>The flame passed uphill to light the Skymark lamps always died at the same doorstep. To avoid another apology downhill, [PAWN_nameDef] cut a sheltered window into an old lunch tin. Next winter every lamp on the hill smelled faintly of pickled plum.</INH_Backstory_Skymark_Ember.description>
+  <INH_Backstory_Skymark_Sugar.title>Sugar star maker</INH_Backstory_Skymark_Sugar.title>
+  <INH_Backstory_Skymark_Sugar.titleShort>Confectioner</INH_Backstory_Skymark_Sugar.titleShort>
+  <INH_Backstory_Skymark_Sugar.description>After boiling the sugar too long for a Skymark feast, [PAWN_nameDef] trailed a thread of caramel right round the table. In the morning children crawled underneath, snapping off lengths of comet tail to eat.</INH_Backstory_Skymark_Sugar.description>
+  <INH_Backstory_Skymark_Window.title>Bedside astronomer</INH_Backstory_Skymark_Window.title>
+  <INH_Backstory_Skymark_Window.titleShort>Stargazer</INH_Backstory_Skymark_Window.titleShort>
+  <INH_Backstory_Skymark_Window.description>Whenever a guest took the bed in the Skymark observatory, [PAWN_nameDef] slept on the floor. A shift of the pillow brought different stars out from behind the skylight frame. By morning a chalk atlas covered the boards.</INH_Backstory_Skymark_Window.description>
+  <INH_Backstory_Skymark_Whistle.title>Fog whistler</INH_Backstory_Skymark_Whistle.title>
+  <INH_Backstory_Skymark_Whistle.titleShort>Whistler</INH_Backstory_Skymark_Whistle.titleShort>
+  <INH_Backstory_Skymark_Whistle.description>On foggy mornings Skymark children whistled the goats home. Both pairs of ears pricked, [PAWN_nameDef] caught a poor imitation from the ravine below. A lost traveler was blowing for dear life through a gap in his teeth.</INH_Backstory_Skymark_Whistle.description>
+  <INH_Backstory_Skymark_Kite.title>Kite string archer</INH_Backstory_Skymark_Kite.title>
+  <INH_Backstory_Skymark_Kite.titleShort>Archer</INH_Backstory_Skymark_Kite.titleShort>
+  <INH_Backstory_Skymark_Kite.description>Whenever a kite fouled the Skymark signal station, [PAWN_nameDef] cut the line with a tiny blade fitted to an arrow. The station offered a job. The first pay packet went straight back to cover all those kites.</INH_Backstory_Skymark_Kite.description>
+  <INH_Backstory_Skymark_Relay.title>Pass signaler</INH_Backstory_Skymark_Relay.title>
+  <INH_Backstory_Skymark_Relay.titleShort>Signaler</INH_Backstory_Skymark_Relay.titleShort>
+  <INH_Backstory_Skymark_Relay.description>A distress light blinked once on a Skymark pass and vanished in snow. [PAWN_nameDef] fired a flare toward the next peak and searched the belly of the clouds for an answer. All night three villages passed one name back and forth.</INH_Backstory_Skymark_Relay.description>
+  <INH_Backstory_Skymark_Loom.title>Lightweaver</INH_Backstory_Skymark_Loom.title>
+  <INH_Backstory_Skymark_Loom.titleShort>Weaver</INH_Backstory_Skymark_Loom.titleShort>
+  <INH_Backstory_Skymark_Loom.description>Skymark cloth carries a single thread of light handed down from Starmound. So little children could follow a parent at night, [PAWN_nameDef] ran it from collar to hem. The evening the coats went on display, small hands reached up from every side.</INH_Backstory_Skymark_Loom.description>
+  <INH_Backstory_Skymark_Ledge.title>Cliff seed keeper</INH_Backstory_Skymark_Ledge.title>
+  <INH_Backstory_Skymark_Ledge.titleShort>Seed keeper</INH_Backstory_Skymark_Ledge.titleShort>
+  <INH_Backstory_Skymark_Ledge.description>In the cliff gardens of Skymark, [PAWN_nameDef] saved seed from heads that held fast in a gale. On the autumn rounds with the goats, it became clear that the birds at the foot of the cliff had moved up one terrace.</INH_Backstory_Skymark_Ledge.description>
+  <INH_Backstory_Skymark_Silence.title>Quiet room keeper</INH_Backstory_Skymark_Silence.title>
+  <INH_Backstory_Skymark_Silence.titleShort>Keeper</INH_Backstory_Skymark_Silence.titleShort>
+  <INH_Backstory_Skymark_Silence.description>After a lightning strike, Skymark operators heard signals even in their sleep. [PAWN_nameDef] packed the walls with wool and bound the latch in leather. At dawn one operator sprang up in alarm at having overslept, then yawned for the first time in weeks.</INH_Backstory_Skymark_Silence.description>
+  <INH_Backstory_Skymark_Cairn.title>Marker stone rigger</INH_Backstory_Skymark_Cairn.title>
+  <INH_Backstory_Skymark_Cairn.titleShort>Rigger</INH_Backstory_Skymark_Cairn.titleShort>
+  <INH_Backstory_Skymark_Cairn.description>A Skymark couple wanted their wedding stones on opposite sides of a gorge. [PAWN_nameDef] split the rock, walked a line across and drove the anchor pins home. On the wedding night three tugs came down the rope. Time for a toast.</INH_Backstory_Skymark_Cairn.description>
+</LanguageData>

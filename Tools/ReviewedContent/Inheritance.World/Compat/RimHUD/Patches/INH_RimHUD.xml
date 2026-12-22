@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Patch>
+  <Operation Class="PatchOperationFindMod" MayRequire="Jaxe.RimHUD">
+    <mods><li>RimHUD</li></mods>
+    <match Class="PatchOperationSequence">
+      <operations>
+        <li Class="PatchOperationConditional">
+          <xpath>Defs/MainButtonDef[defName="INH_SphereDashboard"][not(tabWindowClass) and not(workerClass)]</xpath>
+          <match Class="PatchOperationAdd">
+            <xpath>Defs/MainButtonDef[defName="INH_SphereDashboard"][not(tabWindowClass) and not(workerClass)]</xpath>
+            <value><tabWindowClass>Inheritance.World.RimWorld17MainTabBridge</tabWindowClass></value>
+          </match>
+        </li>
+        <li Class="PatchOperationConditional">
+          <xpath>Defs/MainButtonDef[defName="INH_SphereDashboard"][not(order) and not(../MainButtonDef[order=95])]</xpath>
+          <match Class="PatchOperationAdd">
+            <xpath>Defs/MainButtonDef[defName="INH_SphereDashboard"][not(order) and not(../MainButtonDef[order=95])]</xpath>
+            <value><order>95</order></value>
+          </match>
+        </li>
+      </operations>
+    </match>
+  </Operation>
+</Patch>

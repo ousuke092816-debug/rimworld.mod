@@ -1,0 +1,27 @@
+[h1]Inheritance Sphere[/h1]
+Eine Erweiterung für RimWorld 1.7 über ein Zuhause über Generationen hinweg. Entdecke sechs Kulturen, Städte, Diplomatie, Geschichten und Siedlungsentwicklung.
+
+[h2]Installation[/h2]
+Im Steam Workshop abonnieren und den Download abwarten. In der Modliste nach Basisspiel und verwendeten DLCs nacheinander Inheritance.Core, Inheritance.World und Inheritance.Colony aktivieren und das Spiel neu starten.
+
+[h2]DLC-Unterstützung[/h2]
+[list]
+[*][b]Royalty[/b] — Unterstützt und optional. Zugehörige Inhalte sind verfügbar, wenn das DLC vorhanden und aktiviert ist.
+[*][b]Ideology[/b] — Unterstützt und optional. Zugehörige Inhalte sind verfügbar, wenn das DLC vorhanden und aktiviert ist.
+[*][b]Biotech[/b] — Unterstützt und optional. Zugehörige Inhalte sind verfügbar, wenn das DLC vorhanden und aktiviert ist.
+[*][b]Odyssey[/b] — Unterstützt und optional. Zugehörige Inhalte sind verfügbar, wenn das DLC vorhanden und aktiviert ist.
+[/list]
+Andere DLCs liegen außerhalb des unterstützten Umfangs.
+
+[h2]FAQ[/h2]
+[b]Ist ein DLC erforderlich?[/b]
+Nein, das Basisspiel genügt.
+
+[b]Kann ich es zu einem bestehenden Spielstand hinzufügen oder entfernen?[/b]
+Kompatibilität ist nicht garantiert. Sichere deinen Spielstand vor Änderungen; ein neues Spiel wird empfohlen.
+
+[b]Funktioniert es mit anderen Mods?[/b]
+Das hängt von der Kombination ab. Bitte melde Probleme mit Modliste und Protokollen.
+
+[b]Welche Spielsprachen gibt es?[/b]
+Japanisch und Englisch. Eine Übersetzung dieser Seite bedeutet keine Übersetzung im Spiel.

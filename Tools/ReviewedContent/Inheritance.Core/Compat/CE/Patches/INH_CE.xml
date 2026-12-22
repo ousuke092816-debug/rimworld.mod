@@ -1,0 +1,94 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Patch>
+  <Operation Class="PatchOperationFindMod" MayRequire="CETeam.CombatExtended">
+    <mods><li>Combat Extended</li></mods>
+    <match Class="PatchOperationSequence">
+      <operations>
+        <li Class="PatchOperationConditional">
+          <xpath>Defs/ThingDef[defName="INH_Wep_StarmoundEchoGun" or defName="INH_Wep_StarmoundHammer"][not(weaponTags)]</xpath>
+          <match Class="PatchOperationAdd">
+            <xpath>Defs/ThingDef[defName="INH_Wep_StarmoundEchoGun" or defName="INH_Wep_StarmoundHammer"][not(weaponTags)]</xpath>
+            <value><weaponTags><li>INH_Weapon_starmound</li></weaponTags></value>
+          </match>
+        </li>
+        <li Class="PatchOperationConditional">
+          <xpath>Defs/ThingDef[defName="INH_App_StarmoundArmor" or defName="INH_App_StarmoundMantle"]/apparel[not(tags)]</xpath>
+          <match Class="PatchOperationAdd">
+            <xpath>Defs/ThingDef[defName="INH_App_StarmoundArmor" or defName="INH_App_StarmoundMantle"]/apparel[not(tags)]</xpath>
+            <value><tags><li>INH_Apparel_starmound</li></tags></value>
+          </match>
+        </li>
+        <li Class="PatchOperationConditional">
+          <xpath>Defs/ThingDef[defName="INH_Wep_IrontreeBlowgun" or defName="INH_Wep_IrontreeSpear"][not(weaponTags)]</xpath>
+          <match Class="PatchOperationAdd">
+            <xpath>Defs/ThingDef[defName="INH_Wep_IrontreeBlowgun" or defName="INH_Wep_IrontreeSpear"][not(weaponTags)]</xpath>
+            <value><weaponTags><li>INH_Weapon_irontree</li></weaponTags></value>
+          </match>
+        </li>
+        <li Class="PatchOperationConditional">
+          <xpath>Defs/ThingDef[defName="INH_App_IrontreeCoat" or defName="INH_App_IrontreeHood"]/apparel[not(tags)]</xpath>
+          <match Class="PatchOperationAdd">
+            <xpath>Defs/ThingDef[defName="INH_App_IrontreeCoat" or defName="INH_App_IrontreeHood"]/apparel[not(tags)]</xpath>
+            <value><tags><li>INH_Apparel_irontree</li></tags></value>
+          </match>
+        </li>
+        <li Class="PatchOperationConditional">
+          <xpath>Defs/ThingDef[defName="INH_Wep_ForgeMaul" or defName="INH_Wep_ForgeShotgun"][not(weaponTags)]</xpath>
+          <match Class="PatchOperationAdd">
+            <xpath>Defs/ThingDef[defName="INH_Wep_ForgeMaul" or defName="INH_Wep_ForgeShotgun"][not(weaponTags)]</xpath>
+            <value><weaponTags><li>INH_Weapon_forge</li></weaponTags></value>
+          </match>
+        </li>
+        <li Class="PatchOperationConditional">
+          <xpath>Defs/ThingDef[defName="INH_App_ForgeArmor" or defName="INH_App_ForgeMask"]/apparel[not(tags)]</xpath>
+          <match Class="PatchOperationAdd">
+            <xpath>Defs/ThingDef[defName="INH_App_ForgeArmor" or defName="INH_App_ForgeMask"]/apparel[not(tags)]</xpath>
+            <value><tags><li>INH_Apparel_forge</li></tags></value>
+          </match>
+        </li>
+        <li Class="PatchOperationConditional">
+          <xpath>Defs/ThingDef[defName="INH_Wep_WhitecrownBow" or defName="INH_Wep_WhitecrownSpear"][not(weaponTags)]</xpath>
+          <match Class="PatchOperationAdd">
+            <xpath>Defs/ThingDef[defName="INH_Wep_WhitecrownBow" or defName="INH_Wep_WhitecrownSpear"][not(weaponTags)]</xpath>
+            <value><weaponTags><li>INH_Weapon_whitecrown</li></weaponTags></value>
+          </match>
+        </li>
+        <li Class="PatchOperationConditional">
+          <xpath>Defs/ThingDef[defName="INH_App_WhitecrownCoat" or defName="INH_App_WhitecrownHelm"]/apparel[not(tags)]</xpath>
+          <match Class="PatchOperationAdd">
+            <xpath>Defs/ThingDef[defName="INH_App_WhitecrownCoat" or defName="INH_App_WhitecrownHelm"]/apparel[not(tags)]</xpath>
+            <value><tags><li>INH_Apparel_whitecrown</li></tags></value>
+          </match>
+        </li>
+        <li Class="PatchOperationConditional">
+          <xpath>Defs/ThingDef[defName="INH_Wep_TideringHarpoon" or defName="INH_Wep_TideringWaterJet"][not(weaponTags)]</xpath>
+          <match Class="PatchOperationAdd">
+            <xpath>Defs/ThingDef[defName="INH_Wep_TideringHarpoon" or defName="INH_Wep_TideringWaterJet"][not(weaponTags)]</xpath>
+            <value><weaponTags><li>INH_Weapon_tidering</li></weaponTags></value>
+          </match>
+        </li>
+        <li Class="PatchOperationConditional">
+          <xpath>Defs/ThingDef[defName="INH_App_TideringBoots" or defName="INH_App_TideringCoat"]/apparel[not(tags)]</xpath>
+          <match Class="PatchOperationAdd">
+            <xpath>Defs/ThingDef[defName="INH_App_TideringBoots" or defName="INH_App_TideringCoat"]/apparel[not(tags)]</xpath>
+            <value><tags><li>INH_Apparel_tidering</li></tags></value>
+          </match>
+        </li>
+        <li Class="PatchOperationConditional">
+          <xpath>Defs/ThingDef[defName="INH_Wep_SkymarkRifle" or defName="INH_Wep_SkymarkSword"][not(weaponTags)]</xpath>
+          <match Class="PatchOperationAdd">
+            <xpath>Defs/ThingDef[defName="INH_Wep_SkymarkRifle" or defName="INH_Wep_SkymarkSword"][not(weaponTags)]</xpath>
+            <value><weaponTags><li>INH_Weapon_skymark</li></weaponTags></value>
+          </match>
+        </li>
+        <li Class="PatchOperationConditional">
+          <xpath>Defs/ThingDef[defName="INH_App_SkymarkCoat" or defName="INH_App_SkymarkGoggles"]/apparel[not(tags)]</xpath>
+          <match Class="PatchOperationAdd">
+            <xpath>Defs/ThingDef[defName="INH_App_SkymarkCoat" or defName="INH_App_SkymarkGoggles"]/apparel[not(tags)]</xpath>
+            <value><tags><li>INH_Apparel_skymark</li></tags></value>
+          </match>
+        </li>
+      </operations>
+    </match>
+  </Operation>
+</Patch>

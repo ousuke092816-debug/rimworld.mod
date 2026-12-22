@@ -1,3 +1,4 @@
+using Inheritance.Core;
 using System;
 using System.Collections.Generic;
 using System.Globalization;
@@ -15,7 +16,7 @@ namespace Inheritance.Colony
         private readonly string cityId,entityId;
         private Vector2 scroll;
         public bool Rendered { get; private set; }
-        public override Vector2 InitialSize { get { return new Vector2(1080,680); } }
+        public override Vector2 InitialSize { get { return WindowUi.Size(1080,680); } }
 
         public DelegatedSupplyPreviewWindow(ColonyService service,string city,string entity)
         {
@@ -23,7 +24,14 @@ namespace Inheritance.Colony
             doCloseX=true; forcePause=true; absorbInputAroundWindow=true;
         }
 
+        private Vector2 viewportScroll;
+
         public override void DoWindowContents(Rect rect)
+        {
+            WindowUi.Draw(rect, ref viewportScroll, 650f, 370f, doCloseButton, DrawContents);
+        }
+
+        private void DrawContents(Rect rect)
         {
             if (Event.current.type == EventType.Repaint) Rendered=true;
             GameFont previousFont=Text.Font; bool previousWrap=Text.WordWrap;
@@ -32,9 +40,9 @@ namespace Inheritance.Colony
             {
                 string warning=T("INH_SupplyPreviewWarning");
                 float titleHeight=Height(T("INH_SupplyPreviewTitle"),rect.width-36);
-                Widgets.Label(new Rect(0,0,rect.width-36,titleHeight),T("INH_SupplyPreviewTitle"));
+                WindowUi.Label(new Rect(0,0,rect.width-36,titleHeight),T("INH_SupplyPreviewTitle"));
                 float footerHeight=Height(warning,rect.width);
-                Widgets.Label(new Rect(0,rect.height-footerHeight,rect.width,footerHeight),warning);
+                WindowUi.Label(new Rect(0,rect.height-footerHeight,rect.width,footerHeight),warning);
                 var area=new Rect(0,titleHeight+8,rect.width,Math.Max(24,rect.height-titleHeight-footerHeight-24));
                 float width=Math.Max(80,area.width-22);
                 var blocks=new List<PreviewBlock>();
@@ -122,7 +130,7 @@ namespace Inheritance.Colony
                 foreach (string line in block.Lines) total+=Height(line,width)+4;
                 total+=12;
             }
-            Widgets.BeginScrollView(area,ref scroll,new Rect(0,0,width,Math.Max(area.height,total)));
+            WindowUi.BeginScrollView(area,ref scroll,new Rect(0,0,width,Math.Max(area.height,total)));
             try
             {
                 float y=0;
@@ -133,7 +141,7 @@ namespace Inheritance.Colony
                         string line=block.Lines[index];
                         float height=Height(line,width);
                         var lineRect=new Rect(0,y,width,height);
-                        Widgets.Label(lineRect,line);
+                        WindowUi.Label(lineRect,line);
                         TooltipHandler.TipRegion(lineRect,index == block.Lines.Length-1 && !string.IsNullOrEmpty(block.Tooltip) ? block.Tooltip : line);
                         y+=height+4;
                     }

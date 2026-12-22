@@ -1,13 +1,27 @@
 [CmdletBinding()]
 param(
-    [Parameter(Mandatory = $true)][string]$Prompt,
+    [string]$Prompt = '',
+    [string]$PromptFile = '',
     [ValidateSet('read-only', 'workspace-write')][string]$Sandbox = 'read-only',
-    [ValidateSet('low', 'medium', 'high')][string]$ReasoningEffort = 'medium',
+    [ValidateSet('low', 'medium', 'high', 'xhigh')][string]$ReasoningEffort = 'medium',
     [string]$Model = 'gpt-6.1-terra',
     [string]$WorkingDir = '',
     [string]$OutputFile
 )
 $ErrorActionPreference = 'Stop'
+$utf8NoBom = New-Object System.Text.UTF8Encoding($false)
+$OutputEncoding = $utf8NoBom
+try { [Console]::InputEncoding = $utf8NoBom } catch {}
+try { [Console]::OutputEncoding = $utf8NoBom } catch {}
+if (-not [string]::IsNullOrWhiteSpace($PromptFile)) {
+    if (-not (Test-Path -LiteralPath $PromptFile -PathType Leaf)) {
+        throw "Prompt file not found: $PromptFile"
+    }
+    $Prompt = Get-Content -LiteralPath $PromptFile -Raw -Encoding UTF8
+}
+if ([string]::IsNullOrWhiteSpace($Prompt)) {
+    throw "Either -Prompt or -PromptFile must be provided."
+}
 if ([string]::IsNullOrWhiteSpace($WorkingDir)) {
     $WorkingDir = Split-Path $PSScriptRoot -Parent
 }

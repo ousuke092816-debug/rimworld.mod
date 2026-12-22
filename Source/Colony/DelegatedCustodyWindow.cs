@@ -1,3 +1,4 @@
+using Inheritance.Core;
 using System;
 using System.Collections.Generic;
 using System.Linq;
@@ -58,23 +59,30 @@ namespace Inheritance.Colony
         private Caravan caravan;
         private Vector2 candidateScroll,residentScroll,pendingScroll;
         public bool Rendered { get; private set; }
-        public override Vector2 InitialSize { get { return new Vector2(1080,660); } }
+        public override Vector2 InitialSize { get { return WindowUi.Size(1080,660); } }
         public DelegatedCustodyWindow(ColonyService service)
         { this.service=service; Commands=new DelegatedCustodyCommandController(service); doCloseX=true; forcePause=true; absorbInputAroundWindow=true; }
         public void SelectCity(string id)
         { cityId=id; candidateScroll=Vector2.zero; residentScroll=Vector2.zero; pendingScroll=Vector2.zero; }
         public void SelectCaravan(Caravan original)
         { caravan=original; candidateScroll=Vector2.zero; }
+        private Vector2 viewportScroll;
+
         public override void DoWindowContents(Rect rect)
         {
+            WindowUi.Draw(rect, ref viewportScroll, 1044f, 604f, doCloseButton, DrawContents);
+        }
+
+        private void DrawContents(Rect rect)
+        {
             if (Event.current.type == EventType.Repaint) Rendered=true;
-            Widgets.Label(new Rect(0,0,rect.width-226,32),"INH_DelegatedCustodyTitle".Translate().ToString());
-            Widgets.Label(new Rect(0,36,rect.width,48),"INH_DelegatedCustodyHelp".Translate().ToString());
-            Widgets.Label(new Rect(0,rect.height-56,rect.width,56),"INH_DelegatedFrozenWarning".Translate().ToString());
+            WindowUi.Label(new Rect(0,0,rect.width-226,32),"INH_DelegatedCustodyTitle".Translate().ToString());
+            WindowUi.Label(new Rect(0,36,rect.width,48),"INH_DelegatedCustodyHelp".Translate().ToString());
+            WindowUi.Label(new Rect(0,rect.height-56,rect.width,56),"INH_DelegatedFrozenWarning".Translate().ToString());
             var sites=service.Bases.Where(b => b.Mode == BaseMode.Delegated).ToArray();
             if (cityId != null && !sites.Any(b => b.Id == cityId)) SelectCity(null);
             var site=sites.SingleOrDefault(b => b.Id == cityId);
-            if (site != null && site.Tile >= 0 && Widgets.ButtonText(new Rect(rect.width-216,0,206,30),"INH_DelegatedOpenMaintenance".Translate().ToString()))
+            if (site != null && site.Tile >= 0 && WindowUi.ButtonText(new Rect(rect.width-216,0,206,30),"INH_DelegatedOpenMaintenance".Translate().ToString()))
                 ColonyOverview.Run(delegate { var window=new DelegatedMaintenanceWindow(service); window.SelectCity(cityId); Find.WindowStack.Add(window); });
             DelegatedCaravanSnapshot[] caravans;
             DelegatedStorePawnSnapshot[] candidates;
@@ -89,11 +97,11 @@ namespace Inheritance.Colony
                 pending=cityId != null ? service.DelegatedCustodyPending(cityId) : new DelegatedPendingSnapshot[0];
             }
             catch (InvalidOperationException)
-            { Widgets.Label(new Rect(0,96,rect.width,60),"INH_DelegatedReadUnavailable".Translate().ToString()); return; }
+            { WindowUi.Label(new Rect(0,96,rect.width,60),"INH_DelegatedReadUnavailable".Translate().ToString()); return; }
             float half=(rect.width-16)/2;
-            Widgets.Label(new Rect(0,90,half,24),"INH_DelegatedSite".Translate().ToString());
-            Widgets.Label(new Rect(half+16,90,half,24),"INH_DelegatedCaravan".Translate().ToString());
-            if (Widgets.ButtonText(new Rect(0,116,half,30),site == null ? "INH_DelegatedChooseSite".Translate().ToString() : site.Name))
+            WindowUi.Label(new Rect(0,90,half,24),"INH_DelegatedSite".Translate().ToString());
+            WindowUi.Label(new Rect(half+16,90,half,24),"INH_DelegatedCaravan".Translate().ToString());
+            if (WindowUi.ButtonText(new Rect(0,116,half,30),site == null ? "INH_DelegatedChooseSite".Translate().ToString() : site.Name))
             {
                 var options=new List<FloatMenuOption>();
                 options.Add(new FloatMenuOption("INH_DelegatedNewSite".Translate().ToString(),delegate { SelectCity(null); }));
@@ -101,23 +109,23 @@ namespace Inheritance.Colony
                 Find.WindowStack.Add(new FloatMenu(options));
             }
             var selected=caravans.SingleOrDefault(c => ReferenceEquals(c.Caravan,caravan));
-            if (Widgets.ButtonText(new Rect(half+16,116,half,30),selected == null ? "INH_DelegatedChooseCaravan".Translate().ToString() : selected.Name))
+            if (WindowUi.ButtonText(new Rect(half+16,116,half,30),selected == null ? "INH_DelegatedChooseCaravan".Translate().ToString() : selected.Name))
             {
                 if (caravans.Length > 0)
                     Find.WindowStack.Add(new FloatMenu(caravans.Select(c => new FloatMenuOption(c.Name,delegate { SelectCaravan(c.Caravan); })).ToList()));
                 else Find.WindowStack.Add(new Dialog_MessageBox("INH_DelegatedNoCaravans".Translate().ToString()));
             }
-            Widgets.Label(new Rect(0,156,110,30),"INH_DelegatedNewSiteName".Translate().ToString());
+            WindowUi.Label(new Rect(0,156,110,30),"INH_DelegatedNewSiteName".Translate().ToString());
             siteName=Widgets.TextField(new Rect(116,156,rect.width-326,30),siteName);
             bool enabled=GUI.enabled;
             GUI.enabled=enabled && service.DelegatedCustodyCommandsReady && selected != null && selected.CanRegister && !string.IsNullOrEmpty(siteName.Trim());
-            if (Widgets.ButtonText(new Rect(rect.width-202,156,198,30),"INH_DelegatedRegisterHere".Translate().ToString()))
+            if (WindowUi.ButtonText(new Rect(rect.width-202,156,198,30),"INH_DelegatedRegisterHere".Translate().ToString()))
                 ColonyOverview.Run(delegate { string city=Commands.Register(caravan,siteName.Trim()); SelectCity(city); siteName=""; });
             GUI.enabled=enabled;
             string notice=site != null && site.Tile < 0 ? Problem("Unlocated") :
                 selected != null && selected.Problem != "None" && !string.IsNullOrEmpty(selected.Problem) ? Problem(selected.Problem) :
                 !service.DelegatedCustodyCommandsReady ? "INH_DelegatedDisabled".Translate().ToString() : "INH_DelegatedRegisterHelp".Translate().ToString();
-            Widgets.Label(new Rect(0,192,rect.width,40),notice);
+            WindowUi.Label(new Rect(0,192,rect.width,40),notice);
             float panelHeight=rect.height-410;
             DrawCandidates(new Rect(0,236,half,panelHeight),candidates);
             DrawResidents(new Rect(half+16,236,half,panelHeight),residents);
@@ -125,23 +133,26 @@ namespace Inheritance.Colony
         }
         private void DrawCandidates(Rect panel,DelegatedStorePawnSnapshot[] candidates)
         {
-            Widgets.Label(new Rect(panel.x,panel.y,panel.width,26),"INH_DelegatedCandidates".Translate().ToString());
+            WindowUi.Label(new Rect(panel.x,panel.y,panel.width,26),"INH_DelegatedCandidates".Translate().ToString());
             var area=new Rect(panel.x,panel.y+30,panel.width,panel.height-30);
             var content=new Rect(0,0,panel.width-20,Math.Max(area.height,candidates.Length*100+60));
-            Widgets.BeginScrollView(area,ref candidateScroll,content);
-            if (candidates.Length == 0) Widgets.Label(new Rect(0,0,content.width,58),"INH_DelegatedNoCandidates".Translate().ToString());
-            float y=0;
-            foreach (var candidate in candidates)
+            WindowUi.BeginScrollView(area,ref candidateScroll,content);
+            try
             {
-                Widgets.Label(new Rect(0,y,content.width-150,26),candidate.Name);
-                Widgets.Label(new Rect(0,y+28,content.width-150,26),Details(candidate.Kind,candidate.Items));
-                Widgets.Label(new Rect(0,y+56,content.width,40),Problem(candidate.Problem));
-                bool enabled=GUI.enabled; GUI.enabled=enabled && service.DelegatedCustodyCommandsReady && candidate.CanStore;
-                if (Widgets.ButtonText(new Rect(content.width-144,y+8,140,30),"INH_DelegatedStore".Translate().ToString()))
-                    ColonyOverview.Run(delegate { Commands.Store(cityId,caravan,candidate.Pawn); });
-                GUI.enabled=enabled; y+=100;
+                if (candidates.Length == 0) WindowUi.Label(new Rect(0,0,content.width,58),"INH_DelegatedNoCandidates".Translate().ToString());
+                float y=0;
+                foreach (var candidate in candidates)
+                {
+                    WindowUi.Label(new Rect(0,y,content.width-150,26),candidate.Name);
+                    WindowUi.Label(new Rect(0,y+28,content.width-150,26),Details(candidate.Kind,candidate.Items));
+                    WindowUi.Label(new Rect(0,y+56,content.width,40),Problem(candidate.Problem));
+                    bool enabled=GUI.enabled; GUI.enabled=enabled && service.DelegatedCustodyCommandsReady && candidate.CanStore;
+                    if (WindowUi.ButtonText(new Rect(content.width-144,y+8,140,30),"INH_DelegatedStore".Translate().ToString()))
+                        ColonyOverview.Run(delegate { Commands.Store(cityId,caravan,candidate.Pawn); });
+                    GUI.enabled=enabled; y+=100;
+                }
             }
-            Widgets.EndScrollView();
+            finally { Widgets.EndScrollView(); }
         }
         public DelegatedSupplyPreviewWindow OpenSupplyPreview(string city,string entity)
         {
@@ -152,50 +163,56 @@ namespace Inheritance.Colony
 
         private void DrawResidents(Rect panel,DelegatedResidentSnapshot[] residents)
         {
-            Widgets.Label(new Rect(panel.x,panel.y,panel.width,26),"INH_DelegatedResidents".Translate().ToString());
+            WindowUi.Label(new Rect(panel.x,panel.y,panel.width,26),"INH_DelegatedResidents".Translate().ToString());
             var area=new Rect(panel.x,panel.y+30,panel.width,panel.height-30);
             var content=new Rect(0,0,panel.width-20,Math.Max(area.height,residents.Length*126+60));
-            Widgets.BeginScrollView(area,ref residentScroll,content);
-            if (residents.Length == 0) Widgets.Label(new Rect(0,0,content.width,58),"INH_DelegatedNoResidents".Translate().ToString());
-            float y=0;
-            foreach (var resident in residents)
+            WindowUi.BeginScrollView(area,ref residentScroll,content);
+            try
             {
-                Widgets.Label(new Rect(0,y,content.width-150,26),resident.Name);
-                Widgets.Label(new Rect(0,y+28,content.width-150,26),Details(resident.Kind,resident.Items));
-                string originalCaravanLabel="INH_DelegatedOriginalCaravan".Translate(CaravanName(resident.CaravanName)).ToString();
-                var originalCaravanRect=new Rect(0,y+56,content.width-150,26);
-                Widgets.Label(originalCaravanRect,originalCaravanLabel);
-                TooltipHandler.TipRegion(originalCaravanRect,originalCaravanLabel);
-                Widgets.Label(new Rect(0,y+84,content.width,38),Problem(resident.Problem));
-                bool enabled=GUI.enabled; GUI.enabled=enabled && resident.CanRelease;
-                if (Widgets.ButtonText(new Rect(content.width-144,y+8,140,30),"INH_DelegatedRelease".Translate().ToString()))
-                    ColonyOverview.Run(delegate { Commands.Release(cityId,resident.EntityId,resident.Caravan); });
-                GUI.enabled=enabled;
-                if (Widgets.ButtonText(new Rect(content.width-144,y+44,140,30),"INH_DelegatedOpenSupplyPreview".Translate().ToString()))
-                    ColonyOverview.Run(delegate { OpenSupplyPreview(cityId,resident.EntityId); });
-                y+=126;
+                if (residents.Length == 0) WindowUi.Label(new Rect(0,0,content.width,58),"INH_DelegatedNoResidents".Translate().ToString());
+                float y=0;
+                foreach (var resident in residents)
+                {
+                    WindowUi.Label(new Rect(0,y,content.width-150,26),resident.Name);
+                    WindowUi.Label(new Rect(0,y+28,content.width-150,26),Details(resident.Kind,resident.Items));
+                    string originalCaravanLabel="INH_DelegatedOriginalCaravan".Translate(CaravanName(resident.CaravanName)).ToString();
+                    var originalCaravanRect=new Rect(0,y+56,content.width-150,26);
+                    WindowUi.Label(originalCaravanRect,originalCaravanLabel);
+                    TooltipHandler.TipRegion(originalCaravanRect,originalCaravanLabel);
+                    WindowUi.Label(new Rect(0,y+84,content.width,38),Problem(resident.Problem));
+                    bool enabled=GUI.enabled; GUI.enabled=enabled && resident.CanRelease;
+                    if (WindowUi.ButtonText(new Rect(content.width-144,y+8,140,30),"INH_DelegatedRelease".Translate().ToString()))
+                        ColonyOverview.Run(delegate { Commands.Release(cityId,resident.EntityId,resident.Caravan); });
+                    GUI.enabled=enabled;
+                    if (WindowUi.ButtonText(new Rect(content.width-144,y+44,140,30),"INH_DelegatedOpenSupplyPreview".Translate().ToString()))
+                        ColonyOverview.Run(delegate { OpenSupplyPreview(cityId,resident.EntityId); });
+                    y+=126;
+                }
             }
-            Widgets.EndScrollView();
+            finally { Widgets.EndScrollView(); }
         }
         private void DrawPending(Rect panel,DelegatedPendingSnapshot[] pending)
         {
-            Widgets.Label(new Rect(panel.x,panel.y,panel.width,26),"INH_DelegatedPending".Translate().ToString());
+            WindowUi.Label(new Rect(panel.x,panel.y,panel.width,26),"INH_DelegatedPending".Translate().ToString());
             var area=new Rect(panel.x,panel.y+30,panel.width,panel.height-30);
             var content=new Rect(0,0,panel.width-20,Math.Max(area.height,pending.Length*76+32));
-            Widgets.BeginScrollView(area,ref pendingScroll,content);
-            if (pending.Length == 0) Widgets.Label(new Rect(0,0,content.width,30),"INH_DelegatedNoPending".Translate().ToString());
-            float y=0;
-            foreach (var intent in pending)
+            WindowUi.BeginScrollView(area,ref pendingScroll,content);
+            try
             {
-                string action=(intent.IsRelease ? "INH_DelegatedRelease" : "INH_DelegatedStore").Translate().ToString();
-                Widgets.Label(new Rect(0,y,content.width-176,28),"INH_DelegatedPendingRow".Translate(intent.Name,action,CaravanName(intent.CaravanName)).ToString());
-                Widgets.Label(new Rect(0,y+30,content.width-176,42),Problem(intent.Problem));
-                bool enabled=GUI.enabled; GUI.enabled=enabled && intent.CanResume;
-                if (Widgets.ButtonText(new Rect(content.width-170,y+8,166,30),"INH_DelegatedRetry".Translate().ToString()))
-                    ColonyOverview.Run(delegate { Commands.Resume(intent.Id); });
-                GUI.enabled=enabled; y+=76;
+                if (pending.Length == 0) WindowUi.Label(new Rect(0,0,content.width,30),"INH_DelegatedNoPending".Translate().ToString());
+                float y=0;
+                foreach (var intent in pending)
+                {
+                    string action=(intent.IsRelease ? "INH_DelegatedRelease" : "INH_DelegatedStore").Translate().ToString();
+                    WindowUi.Label(new Rect(0,y,content.width-176,28),"INH_DelegatedPendingRow".Translate(intent.Name,action,CaravanName(intent.CaravanName)).ToString());
+                    WindowUi.Label(new Rect(0,y+30,content.width-176,42),Problem(intent.Problem));
+                    bool enabled=GUI.enabled; GUI.enabled=enabled && intent.CanResume;
+                    if (WindowUi.ButtonText(new Rect(content.width-170,y+8,166,30),"INH_DelegatedRetry".Translate().ToString()))
+                        ColonyOverview.Run(delegate { Commands.Resume(intent.Id); });
+                    GUI.enabled=enabled; y+=76;
+                }
             }
-            Widgets.EndScrollView();
+            finally { Widgets.EndScrollView(); }
         }
         private static string CaravanName(string name)
         { return string.IsNullOrEmpty(name) ? "INH_DelegatedMissingCaravan".Translate().ToString() : name; }

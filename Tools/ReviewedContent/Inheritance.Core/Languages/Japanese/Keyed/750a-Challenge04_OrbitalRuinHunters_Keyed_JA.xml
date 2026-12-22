@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <INH_750a_Orbital_Title>空標軌道遺跡調査団</INH_750a_Orbital_Title>
+  <INH_750a_Orbital_Summary>空標の調査団を率い、古代軌道リレーと六文化の遺跡を調べよう。</INH_750a_Orbital_Summary>
+  <INH_750a_Orbital_Start>限られた物資で入植し、調査の拠点を築く。</INH_750a_Orbital_Start>
+  <INH_750a_Orbital_Relay>古代軌道リレーの痕跡を調べ、記録を持ち帰る。</INH_750a_Orbital_Relay>
+  <INH_750a_Orbital_Starmound>星墓の遺跡を走査し、記録する。</INH_750a_Orbital_Starmound>
+  <INH_750a_Orbital_Irontree>鉄樹の遺跡を走査し、記録する。</INH_750a_Orbital_Irontree>
+  <INH_750a_Orbital_Forge>炉の遺跡を走査し、記録する。</INH_750a_Orbital_Forge>
+  <INH_750a_Orbital_Whitecrown>白冠の遺跡を走査し、記録する。</INH_750a_Orbital_Whitecrown>
+  <INH_750a_Orbital_Tidering>潮環の遺跡を走査し、記録する。</INH_750a_Orbital_Tidering>
+  <INH_750a_Orbital_Skymark>空標の遺跡を走査し、記録する。</INH_750a_Orbital_Skymark>
+  <INH_750a_Orbital_Supplies>移動と調査に備え、食料と医薬品を確保する。</INH_750a_Orbital_Supplies>
+  <INH_750a_Orbital_Safety>調査員の安全を守り、無理な遠征を避ける。</INH_750a_Orbital_Safety>
+  <INH_750a_Orbital_Record>発見した場所と調査結果を記録する。</INH_750a_Orbital_Record>
+  <INH_750a_Orbital_Odyssey>軌道への道も調査する。</INH_750a_Orbital_Odyssey>
+  <INH_750a_Orbital_Fallback>このシナリオには Odyssey が必要。</INH_750a_Orbital_Fallback>
+  <INH_750a_Orbital_Threat>還元群の脅威に備え、帰路を確保する。</INH_750a_Orbital_Threat>
+  <INH_750a_Orbital_Inheritance>集めた記録を継承圏の未来に役立てる。</INH_750a_Orbital_Inheritance>
+  <INH_750a_Orbital_Lira>リラ・継ぎ手の物語を思い、失われた知識をつなぐ。</INH_750a_Orbital_Lira>
+  <INH_750a_Orbital_Home>この星の家へ帰り、調査の成果を分かち合う。</INH_750a_Orbital_Home>
+  <INH_750a_Orbital_Goal>六文化の記録をそろえ、調査団を帰還させることを目指す。</INH_750a_Orbital_Goal>
+</LanguageData>

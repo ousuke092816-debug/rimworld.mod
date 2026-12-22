@@ -1,4 +1,4 @@
-using System;
+﻿using System;
 using System.Collections.Generic;
 using System.Globalization;
 using System.Linq;
@@ -12,7 +12,7 @@ namespace Inheritance.Core
     {
         public const int CurrentSchemaVersion = 9;
         private int schemaVersion = CurrentSchemaVersion;
-        private string saveScopeId, producerVersion = "0.4.16", gameVersion, worldMode = "vanilla";
+        private string saveScopeId, producerVersion = "0.7.0-rc1", gameVersion, worldMode = "vanilla";
         private long nextSequence = 1;
         private List<ModuleStamp> moduleStamps = new List<ModuleStamp>();
         private List<string> migrations = new List<string>();
@@ -40,7 +40,7 @@ namespace Inheritance.Core
             if (moduleStamps == null || migrations == null) throw new InvalidOperationException("Missing save header metadata");
         }
         internal void UpdateProducer(ModuleCatalogue modules)
-        { producerVersion = "0.4.16"; gameVersion = VersionControl.CurrentVersionString; moduleStamps = modules.Stamps(); }
+        { producerVersion = "0.7.0-rc1"; gameVersion = VersionControl.CurrentVersionString; moduleStamps = modules.Stamps(); }
         internal void ChooseMode(string mode) { if (loaded) throw new InvalidOperationException("A loaded world cannot change mode"); worldMode = mode; ValidateIdentity(); }
         internal SaveHeader MigrateTwo(ModuleCatalogue modules)
         {
@@ -200,6 +200,7 @@ namespace Inheritance.Core
         private void Initialize(bool fromLoad)
         {
             if (initialized) return; initialized = true;
+            if (blockReason != null) return;
             try
             {
                 bool allowNewMode = !fromLoad;
@@ -342,12 +343,20 @@ namespace Inheritance.Core
         public override void ExposeData()
         {
             base.ExposeData();
+            int sourceSchema = 0;
             if (Scribe.mode == LoadSaveMode.LoadingVars)
             {
                 loaded = true; ledger = null; initialized = false; worldValidated = false; modulesValidated = false;
                 supplyIntents = null; supplyTransfers = null;
-                loadedSupplyTransferNodePresent = Scribe.loader.curXmlParent.SelectSingleNode("inheritanceRationSupplyTransfers") != null;
-                loadedSupplyNodePresent = Scribe.loader.curXmlParent.SelectSingleNode("inheritanceRationSupplyIntents") != null;
+                blockReason = null;
+                try
+                {
+                    var parent = Scribe.loader == null ? null : Scribe.loader.curXmlParent;
+                    sourceSchema = CoreSaveLayout.Inspect(parent);
+                    loadedSupplyTransferNodePresent = parent.SelectSingleNode("inheritanceRationSupplyTransfers") != null;
+                    loadedSupplyNodePresent = parent.SelectSingleNode("inheritanceRationSupplyIntents") != null;
+                }
+                catch (FormatException ex) { blockReason = ex.Message; }
             }
             if (Scribe.mode == LoadSaveMode.Saving)
             {
@@ -368,7 +377,13 @@ namespace Inheritance.Core
                     if (string.IsNullOrEmpty(worldPayload)) throw new InvalidOperationException("World save snapshot is missing");
                 }
             }
+            if (blockReason != null) return;
             Scribe_Deep.Look(ref header, "inheritanceHeader");
+            if (Scribe.mode == LoadSaveMode.LoadingVars && (header == null ? 0 : header.SchemaVersion) != sourceSchema)
+            {
+                blockReason = "Core header does not match the saved schema";
+                return;
+            }
             Scribe_Deep.Look(ref savedLedger, "inheritanceLedger");
             // A Core-owned string remains readable even when the optional World assembly is absent.
             Scribe_Values.Look(ref worldPayload,"inheritanceWorldPayload");

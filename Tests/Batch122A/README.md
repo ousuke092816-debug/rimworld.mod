@@ -1,0 +1,9 @@
+# Batch 122A: detached deterministic replay audit
+
+The model is a synthetic campaign journal, independent of the game and its save files. Each actor has one signed 64-bit counter. `Set` and `Add` take a canonical decimal integer; overflow is rejected. Command sequences begin at 1, ticks are nondecreasing in 0..5000, and commands at one tick retain journal order. `CreateJournal` computes each expected post-command SHA-256; XML import checks syntax and structure, and `Audit` verifies the expected hashes against replay.
+
+Snapshots are versioned binary data: a little-endian 32-bit magic `0x31525049`, tick as int32, last sequence as int64, count as int32, then actor/value entries in ordinal actor order. Each actor is a BinaryWriter UTF-8 string (7-bit encoded byte length followed by bytes); values are little-endian int64. Actors contain only ASCII letters, digits, and underscore, with at most 128 characters. The hash covers the entire snapshot, including tick and sequence. This is a private synthetic audit format, not a RimWorld save format or a compatibility promise.
+
+Run A is continuous. Run B starts independently, compares every post-command and end-of-tick hash against run A, and serializes and reloads after commands at each requested tick. Reload hashes are compared immediately. The optional fault flips one bit in a counter after the chosen tick's commands; the result identifies the first differing tick, last command sequence, phase, and both hashes. A bad expected hash is reported separately before run B. Successful equality does not prove anything about game integration, save compatibility, cryptographic authenticity, or commands outside this model.
+
+`Run.ps1` compiles the model and dedicated tests with C# 5 and warnings as errors. The existing `Build/Run-PureTests.ps1` uses a fixed source list and does not include this model.

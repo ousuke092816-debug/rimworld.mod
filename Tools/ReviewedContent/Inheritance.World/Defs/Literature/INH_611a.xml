@@ -1,0 +1,933 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+  <BackstoryDef>
+    <defName>INH_Backstory_Starmound_Echo</defName>
+    <title>Roll call mimic</title>
+    <titleShort>Echo</titleShort>
+    <description>On nights when the Starmound dead were called by name, [PAWN_nameDef] hid under the steps and answered “Here” in each familiar voice. An old woman came to put a stop to it. “Could you do my little brother just once more?”</description>
+    <slot>Childhood</slot>
+    <skillGains>
+      <Social>3</Social>
+      <Artistic>2</Artistic>
+      <Shooting>-1</Shooting>
+    </skillGains>
+    <spawnCategories>
+      <li>INH_BackstoryCat_Starmound</li>
+    </spawnCategories>
+  </BackstoryDef>
+  <BackstoryDef>
+    <defName>INH_Backstory_Starmound_PaperSky</defName>
+    <title>Pinprick cartographer</title>
+    <titleShort>Mapmaker</titleShort>
+    <description>Held to a lamp, a sheet of pinpricks gave back the night sky over Starmound. Among the stars on the first chart [PAWN_nameDef] ever sold was a baker’s window that lit up just before dawn.</description>
+    <slot>Childhood</slot>
+    <skillGains>
+      <Artistic>3</Artistic>
+      <Intellectual>2</Intellectual>
+      <Melee>-1</Melee>
+    </skillGains>
+    <spawnCategories>
+      <li>INH_BackstoryCat_Starmound</li>
+    </spawnCategories>
+  </BackstoryDef>
+  <BackstoryDef>
+    <defName>INH_Backstory_Starmound_StoneEar</defName>
+    <title>Vault listener</title>
+    <titleShort>Listener</titleShort>
+    <description>Water crept along the joints of the stone vaults at Starmound. Small enough to slip behind the shelves, [PAWN_nameDef] traced leaks by ear. Then came the first rain above ground. Where to start on a ceiling that big?</description>
+    <slot>Childhood</slot>
+    <skillGains>
+      <Mining>3</Mining>
+      <Construction>2</Construction>
+      <Social>-1</Social>
+    </skillGains>
+    <spawnCategories>
+      <li>INH_BackstoryCat_Starmound</li>
+    </spawnCategories>
+  </BackstoryDef>
+  <BackstoryDef>
+    <defName>INH_Backstory_Starmound_SeedWake</defName>
+    <title>Funeral reaper</title>
+    <titleShort>Reaper</titleShort>
+    <description>Each funeral procession scattered a handful of rootwheat in the Starmound fields. At year’s end [PAWN_nameDef] picked the heads in order of ripening and baked a round loaf for every household, weighing each one out to the gram.</description>
+    <slot>Childhood</slot>
+    <skillGains>
+      <Plants>3</Plants>
+      <Cooking>2</Cooking>
+      <Shooting>-1</Shooting>
+    </skillGains>
+    <spawnCategories>
+      <li>INH_BackstoryCat_Starmound</li>
+    </spawnCategories>
+  </BackstoryDef>
+  <BackstoryDef>
+    <defName>INH_Backstory_Starmound_BorrowedHand</defName>
+    <title>Apprentice scribe</title>
+    <titleShort>Scribe</titleShort>
+    <description>At a Starmound infirmary [PAWN_nameDef] wrote letters for people whose hands shook. It paid to keep the pen poised after “All my love.” Most people got to the point just as the envelope was about to be sealed.</description>
+    <slot>Childhood</slot>
+    <skillGains>
+      <Intellectual>3</Intellectual>
+      <Social>2</Social>
+      <Crafting>-1</Crafting>
+    </skillGains>
+    <spawnCategories>
+      <li>INH_BackstoryCat_Starmound</li>
+    </spawnCategories>
+  </BackstoryDef>
+  <BackstoryDef>
+    <defName>INH_Backstory_Starmound_LastLine</defName>
+    <title>Wedding mason</title>
+    <titleShort>Mason</titleShort>
+    <description>A Starmound couple came to fill the line left blank on their wedding stone. Nine dogs’ names. [PAWN_nameDef] reground three chisels and cut every name the same size, right down to the last and longest.</description>
+    <slot>Adulthood</slot>
+    <skillGains>
+      <Construction>4</Construction>
+      <Artistic>3</Artistic>
+      <Mining>2</Mining>
+      <Shooting>-2</Shooting>
+    </skillGains>
+    <spawnCategories>
+      <li>INH_BackstoryCat_Starmound</li>
+    </spawnCategories>
+  </BackstoryDef>
+  <BackstoryDef>
+    <defName>INH_Backstory_Starmound_NightKey</defName>
+    <title>Stone chime tuner</title>
+    <titleShort>Tuner</titleShort>
+    <description>Once the Starmound masons were asleep, [PAWN_nameDef] shaved slivers off the backs of the chime stones. One night a stubborn hum led all the way across the square to a hairline crack in the cistern wall.</description>
+    <slot>Adulthood</slot>
+    <skillGains>
+      <Artistic>4</Artistic>
+      <Crafting>3</Crafting>
+      <Intellectual>2</Intellectual>
+      <Melee>-2</Melee>
+    </skillGains>
+    <spawnCategories>
+      <li>INH_BackstoryCat_Starmound</li>
+    </spawnCategories>
+  </BackstoryDef>
+  <BackstoryDef>
+    <defName>INH_Backstory_Starmound_Sleeve</defName>
+    <title>Homecoming tailor</title>
+    <titleShort>Tailor</titleShort>
+    <description>Before the Starmound homecoming rite, [PAWN_nameDef] let down the sleeves of old coats. Grandfather’s blue, an aunt’s gold, a brother’s green. With the youngest child’s choice of scarlet, the whole family hung from the needle.</description>
+    <slot>Adulthood</slot>
+    <skillGains>
+      <Crafting>4</Crafting>
+      <Social>3</Social>
+      <Artistic>1</Artistic>
+      <Mining>-1</Mining>
+    </skillGains>
+    <spawnCategories>
+      <li>INH_BackstoryCat_Starmound</li>
+    </spawnCategories>
+  </BackstoryDef>
+  <BackstoryDef>
+    <defName>INH_Backstory_Starmound_Watch</defName>
+    <title>Tower escort</title>
+    <titleShort>Escort</titleShort>
+    <description>As the wounded came down the Starmound stele tower, [PAWN_nameDef] gave ground one landing at a time. The last bullet went into the lock on the front doors. A stretcher couldn’t make the turn at the back.</description>
+    <slot>Adulthood</slot>
+    <skillGains>
+      <Shooting>4</Shooting>
+      <Melee>3</Melee>
+      <Medicine>2</Medicine>
+      <Artistic>-2</Artistic>
+    </skillGains>
+    <spawnCategories>
+      <li>INH_BackstoryCat_Starmound</li>
+    </spawnCategories>
+  </BackstoryDef>
+  <BackstoryDef>
+    <defName>INH_Backstory_Starmound_Vein</defName>
+    <title>Vein portraitist</title>
+    <titleShort>Artist</titleShort>
+    <description>At a Starmound clinic [PAWN_nameDef] traced the mineral veins in each patient’s skin. Held up to the light, years of tracings showed a shoulder dipping to spare an old wound. Seeing the picture, the patient finally pointed to where it hurt.</description>
+    <slot>Adulthood</slot>
+    <skillGains>
+      <Medicine>4</Medicine>
+      <Intellectual>3</Intellectual>
+      <Artistic>2</Artistic>
+      <Mining>-2</Mining>
+    </skillGains>
+    <spawnCategories>
+      <li>INH_BackstoryCat_Starmound</li>
+    </spawnCategories>
+  </BackstoryDef>
+  <BackstoryDef>
+    <defName>INH_Backstory_Irontree_Crust</defName>
+    <title>Pot scraper</title>
+    <titleShort>Scraper</titleShort>
+    <description>The best bit of Irontree root porridge stuck to the pot. Tired of seeing [PAWN_nameDef] last in line, the cook handed over the ladle. From the next morning on, every bowl held a shard of golden crust.</description>
+    <slot>Childhood</slot>
+    <skillGains>
+      <Cooking>3</Cooking>
+      <Social>2</Social>
+      <Intellectual>-1</Intellectual>
+    </skillGains>
+    <spawnCategories>
+      <li>INH_BackstoryCat_Irontree</li>
+    </spawnCategories>
+  </BackstoryDef>
+  <BackstoryDef>
+    <defName>INH_Backstory_Irontree_Sapling</defName>
+    <title>Sapling tender</title>
+    <titleShort>Grower</titleShort>
+    <description>Of all the saplings adopted by the Irontree children, only the one in [PAWN_nameDef]’s care grew sideways. Every time someone staked it upright, little hands untied the knots at night. By the third summer there was a shady seat for two.</description>
+    <slot>Childhood</slot>
+    <skillGains>
+      <Plants>3</Plants>
+      <Construction>2</Construction>
+      <Shooting>-1</Shooting>
+    </skillGains>
+    <spawnCategories>
+      <li>INH_BackstoryCat_Irontree</li>
+    </spawnCategories>
+  </BackstoryDef>
+  <BackstoryDef>
+    <defName>INH_Backstory_Irontree_Bark</defName>
+    <title>Bark boat maker</title>
+    <titleShort>Carver</titleShort>
+    <description>After rain [PAWN_nameDef] carved boats from flakes of bark shed from one arm and sailed them down Irontree ditches. The tiny fish cut into the hulls won such a following that armloads of bark arrived from the next valley.</description>
+    <slot>Childhood</slot>
+    <skillGains>
+      <Crafting>3</Crafting>
+      <Artistic>2</Artistic>
+      <Mining>-1</Mining>
+    </skillGains>
+    <spawnCategories>
+      <li>INH_BackstoryCat_Irontree</li>
+    </spawnCategories>
+  </BackstoryDef>
+  <BackstoryDef>
+    <defName>INH_Backstory_Irontree_Boar</defName>
+    <title>Boar lookout</title>
+    <titleShort>Lookout</titleShort>
+    <description>The boar raiding the Irontree tuber beds stepped neatly over the tripwire. After a night studying its gait, [PAWN_nameDef] took down the wire. A well-aimed pebble rang the tin can and the boar sat down hard in the mud.</description>
+    <slot>Childhood</slot>
+    <skillGains>
+      <Shooting>3</Shooting>
+      <Animals>2</Animals>
+      <Cooking>-1</Cooking>
+    </skillGains>
+    <spawnCategories>
+      <li>INH_BackstoryCat_Irontree</li>
+    </spawnCategories>
+  </BackstoryDef>
+  <BackstoryDef>
+    <defName>INH_Backstory_Irontree_Hive</defName>
+    <title>Bee eavesdropper</title>
+    <titleShort>Bee minder</titleShort>
+    <description>One wall of the round Irontree house stayed warm all winter. With an ear to the wood, [PAWN_nameDef] could hear bees humming in the same key as Mother. The tune changed the day the hive split in spring.</description>
+    <slot>Childhood</slot>
+    <skillGains>
+      <Animals>3</Animals>
+      <Intellectual>2</Intellectual>
+      <Melee>-1</Melee>
+    </skillGains>
+    <spawnCategories>
+      <li>INH_BackstoryCat_Irontree</li>
+    </spawnCategories>
+  </BackstoryDef>
+  <BackstoryDef>
+    <defName>INH_Backstory_Irontree_Hinge</defName>
+    <title>Living door joiner</title>
+    <titleShort>Joiner</titleShort>
+    <description>Every spring the doors stuck in Irontree homes. From years of scrape marks on a jamb, [PAWN_nameDef] devised a hinge that slid as the trunk thickened. For the first time in ages the couple inside could slam a door during a row.</description>
+    <slot>Adulthood</slot>
+    <skillGains>
+      <Construction>4</Construction>
+      <Plants>3</Plants>
+      <Crafting>2</Crafting>
+      <Mining>-2</Mining>
+    </skillGains>
+    <spawnCategories>
+      <li>INH_BackstoryCat_Irontree</li>
+    </spawnCategories>
+  </BackstoryDef>
+  <BackstoryDef>
+    <defName>INH_Backstory_Irontree_Graft</defName>
+    <title>Graft surgeon</title>
+    <titleShort>Surgeon</titleShort>
+    <description>An Irontree woodcutter came in with a sheet of bark torn from one arm. Reading the forks in its veins, [PAWN_nameDef] found which end went up and spent the night stitching it back. Next year a bud broke at the edge of the scar.</description>
+    <slot>Adulthood</slot>
+    <skillGains>
+      <Medicine>4</Medicine>
+      <Plants>3</Plants>
+      <Crafting>2</Crafting>
+      <Shooting>-2</Shooting>
+    </skillGains>
+    <spawnCategories>
+      <li>INH_BackstoryCat_Irontree</li>
+    </spawnCategories>
+  </BackstoryDef>
+  <BackstoryDef>
+    <defName>INH_Backstory_Irontree_Lease</defName>
+    <title>Shade arbiter</title>
+    <titleShort>Arbiter</titleShort>
+    <description>Two Irontree farms laid claim to the shade of a single tree. With pegs and string [PAWN_nameDef] tracked the shadow until midsummer, marking out a narrow strip. At the settlement dinner they served soup made from mushrooms grown along it.</description>
+    <slot>Adulthood</slot>
+    <skillGains>
+      <Social>4</Social>
+      <Intellectual>3</Intellectual>
+      <Plants>1</Plants>
+      <Melee>-1</Melee>
+    </skillGains>
+    <spawnCategories>
+      <li>INH_BackstoryCat_Irontree</li>
+    </spawnCategories>
+  </BackstoryDef>
+  <BackstoryDef>
+    <defName>INH_Backstory_Irontree_RootCellar</defName>
+    <title>Root cellar digger</title>
+    <titleShort>Digger</titleShort>
+    <description>On striking a thick root under an Irontree storehouse, [PAWN_nameDef] traded pick for spoon. So many fine roots survived the digging that bags of fruit hung like bunches of grapes from the cellar roof.</description>
+    <slot>Adulthood</slot>
+    <skillGains>
+      <Mining>4</Mining>
+      <Construction>3</Construction>
+      <Cooking>2</Cooking>
+      <Artistic>-2</Artistic>
+    </skillGains>
+    <spawnCategories>
+      <li>INH_BackstoryCat_Irontree</li>
+    </spawnCategories>
+  </BackstoryDef>
+  <BackstoryDef>
+    <defName>INH_Backstory_Irontree_Hook</defName>
+    <title>Windfall clearer</title>
+    <titleShort>Hook hand</titleShort>
+    <description>A storm left a pack animal pinned beneath a tree on the Irontree road. [PAWN_nameDef] sank a cant hook into the trunk and took each kick of the shaft on one shoulder. Only when the beast wriggled free did the trapped sleeve come to light.</description>
+    <slot>Adulthood</slot>
+    <skillGains>
+      <Melee>4</Melee>
+      <Construction>3</Construction>
+      <Animals>2</Animals>
+      <Social>-2</Social>
+    </skillGains>
+    <spawnCategories>
+      <li>INH_BackstoryCat_Irontree</li>
+    </spawnCategories>
+  </BackstoryDef>
+  <BackstoryDef>
+    <defName>INH_Backstory_Forge_Palm</defName>
+    <title>Charcoal measurer</title>
+    <titleShort>Measurer</titleShort>
+    <description>In Forge a double handful of charcoal boiled the morning kettle. One winter there was always some left. [PAWN_nameDef] spent a week inspecting the kettle and flue. The figures finally came right when two growing hands were laid against Mother’s.</description>
+    <slot>Childhood</slot>
+    <skillGains>
+      <Intellectual>3</Intellectual>
+      <Cooking>2</Cooking>
+      <Shooting>-1</Shooting>
+    </skillGains>
+    <spawnCategories>
+      <li>INH_BackstoryCat_Forge</li>
+    </spawnCategories>
+  </BackstoryDef>
+  <BackstoryDef>
+    <defName>INH_Backstory_Forge_Cat</defName>
+    <title>Cat bed keeper</title>
+    <titleShort>Cat minder</titleShort>
+    <description>Basket in arms, [PAWN_nameDef] followed the cat between the warm and cool rooms of a Forge home. It always skipped one floorboard. Underneath, a steam pipe had sprouted a fine white whisker.</description>
+    <slot>Childhood</slot>
+    <skillGains>
+      <Animals>3</Animals>
+      <Construction>2</Construction>
+      <Melee>-1</Melee>
+    </skillGains>
+    <spawnCategories>
+      <li>INH_BackstoryCat_Forge</li>
+    </spawnCategories>
+  </BackstoryDef>
+  <BackstoryDef>
+    <defName>INH_Backstory_Forge_Scale</defName>
+    <title>Spark collector</title>
+    <titleShort>Collector</titleShort>
+    <description>At each hammer blow in the Forge smithy, a black flower bloomed on [PAWN_nameDef]’s magnet. Sorted by size, the flakes of iron made feathers for a little bird whose wings trembled whenever the door swung open.</description>
+    <slot>Childhood</slot>
+    <skillGains>
+      <Crafting>3</Crafting>
+      <Artistic>2</Artistic>
+      <Social>-1</Social>
+    </skillGains>
+    <spawnCategories>
+      <li>INH_BackstoryCat_Forge</li>
+    </spawnCategories>
+  </BackstoryDef>
+  <BackstoryDef>
+    <defName>INH_Backstory_Forge_Knock</defName>
+    <title>Tunnel drummer</title>
+    <titleShort>Drummer</titleShort>
+    <description>Too young for a Forge mining crew, [PAWN_nameDef] beat the noon signal on a pipe at the pit mouth. One extra tap from below meant Father was working late and there would be one less lunch tin to scrub.</description>
+    <slot>Childhood</slot>
+    <skillGains>
+      <Mining>3</Mining>
+      <Melee>2</Melee>
+      <Artistic>-1</Artistic>
+    </skillGains>
+    <spawnCategories>
+      <li>INH_BackstoryCat_Forge</li>
+    </spawnCategories>
+  </BackstoryDef>
+  <BackstoryDef>
+    <defName>INH_Backstory_Forge_Dumpling</defName>
+    <title>Dawn hawker</title>
+    <titleShort>Hawker</titleShort>
+    <description>At the Forge gates [PAWN_nameDef] sold hot hearth dumplings to the night shift at dawn. Anyone with a bandaged hand got two half moons. With one tucked inside a coat, the other could be eaten without help.</description>
+    <slot>Childhood</slot>
+    <skillGains>
+      <Social>3</Social>
+      <Cooking>2</Cooking>
+      <Mining>-1</Mining>
+    </skillGains>
+    <spawnCategories>
+      <li>INH_BackstoryCat_Forge</li>
+    </spawnCategories>
+  </BackstoryDef>
+  <BackstoryDef>
+    <defName>INH_Backstory_Forge_Temper</defName>
+    <title>Quench singer</title>
+    <titleShort>Singer</titleShort>
+    <description>A hot steel plate changed pitch as it cooled in the Forge workshop. [PAWN_nameDef] sang, tapped the plate and drenched it the instant the two notes met. The first tool issued to an apprentice was a tuning fork.</description>
+    <slot>Adulthood</slot>
+    <skillGains>
+      <Crafting>4</Crafting>
+      <Artistic>3</Artistic>
+      <Intellectual>2</Intellectual>
+      <Shooting>-2</Shooting>
+    </skillGains>
+    <spawnCategories>
+      <li>INH_BackstoryCat_Forge</li>
+    </spawnCategories>
+  </BackstoryDef>
+  <BackstoryDef>
+    <defName>INH_Backstory_Forge_Scar</defName>
+    <title>Burn ward nurse</title>
+    <titleShort>Nurse</titleShort>
+    <description>By the time a heat-resistant Forge smith admitted to pain, the burn usually ran deep. On the midnight soup round [PAWN_nameDef] steered anyone who took the bowl with the wrong hand straight to the examination table.</description>
+    <slot>Adulthood</slot>
+    <skillGains>
+      <Medicine>4</Medicine>
+      <Social>3</Social>
+      <Cooking>2</Cooking>
+      <Melee>-2</Melee>
+    </skillGains>
+    <spawnCategories>
+      <li>INH_BackstoryCat_Forge</li>
+    </spawnCategories>
+  </BackstoryDef>
+  <BackstoryDef>
+    <defName>INH_Backstory_Forge_Counterweight</defName>
+    <title>Hoist designer</title>
+    <titleShort>Designer</titleShort>
+    <description>When a lift jammed halfway up a Forge mine shaft, [PAWN_nameDef] had the riders shout their weights in turn and eased the cage down by taking iron bars off the counterweight. By morning the cage had a scale in the floor.</description>
+    <slot>Adulthood</slot>
+    <skillGains>
+      <Intellectual>4</Intellectual>
+      <Construction>3</Construction>
+      <Mining>2</Mining>
+      <Animals>-2</Animals>
+    </skillGains>
+    <spawnCategories>
+      <li>INH_BackstoryCat_Forge</li>
+    </spawnCategories>
+  </BackstoryDef>
+  <BackstoryDef>
+    <defName>INH_Backstory_Forge_Rivet</defName>
+    <title>Shield line riveter</title>
+    <titleShort>Riveter</titleShort>
+    <description>Each time the shield line at the Forge gate fell back a pace, [PAWN_nameDef] hammered loose rivets home from behind. When the enemy broke through, all that came to hand was a stubby hammer. It swung nicely in the gap between shields.</description>
+    <slot>Adulthood</slot>
+    <skillGains>
+      <Melee>4</Melee>
+      <Crafting>3</Crafting>
+      <Medicine>1</Medicine>
+      <Intellectual>-1</Intellectual>
+    </skillGains>
+    <spawnCategories>
+      <li>INH_BackstoryCat_Forge</li>
+    </spawnCategories>
+  </BackstoryDef>
+  <BackstoryDef>
+    <defName>INH_Backstory_Forge_Flue</defName>
+    <title>Chimney sniper</title>
+    <titleShort>Shooter</titleShort>
+    <description>High on a Forge chimney, [PAWN_nameDef] could read the wind in a hundred trails of smoke. One shot took the roof out from under an advancing raider. The repair bill came to a single tile.</description>
+    <slot>Adulthood</slot>
+    <skillGains>
+      <Shooting>4</Shooting>
+      <Construction>3</Construction>
+      <Intellectual>2</Intellectual>
+      <Social>-2</Social>
+    </skillGains>
+    <spawnCategories>
+      <li>INH_BackstoryCat_Forge</li>
+    </spawnCategories>
+  </BackstoryDef>
+  <BackstoryDef>
+    <defName>INH_Backstory_Whitecrown_Twig</defName>
+    <title>Branch bearer</title>
+    <titleShort>Bearer</titleShort>
+    <description>Three paces separated two feuding houses at the Whitecrown spring greeting. [PAWN_nameDef] spent the morning in the woods picking two very long branches. When the leaves touched, laughter broke out on both sides.</description>
+    <slot>Childhood</slot>
+    <skillGains>
+      <Social>3</Social>
+      <Plants>2</Plants>
+      <Shooting>-1</Shooting>
+    </skillGains>
+    <spawnCategories>
+      <li>INH_BackstoryCat_Whitecrown</li>
+    </spawnCategories>
+  </BackstoryDef>
+  <BackstoryDef>
+    <defName>INH_Backstory_Whitecrown_Spur</defName>
+    <title>False trail maker</title>
+    <titleShort>Trickster</titleShort>
+    <description>Whitecrown hunters crowded round the yard, arguing over a six-legged beast. In the shed [PAWN_nameDef] was trying hard to keep quiet, clutching a pair of old shoes with three deer hooves nailed to each.</description>
+    <slot>Childhood</slot>
+    <skillGains>
+      <Animals>3</Animals>
+      <Crafting>2</Crafting>
+      <Cooking>-1</Cooking>
+    </skillGains>
+    <spawnCategories>
+      <li>INH_BackstoryCat_Whitecrown</li>
+    </spawnCategories>
+  </BackstoryDef>
+  <BackstoryDef>
+    <defName>INH_Backstory_Whitecrown_Arcade</defName>
+    <title>Arcade piper</title>
+    <titleShort>Piper</titleShort>
+    <description>The far wall of a Whitecrown arcade would finish a tune for any piper. Playing the same phrase over and over, [PAWN_nameDef] edged back a step at a time until one evening a single flute managed a duet.</description>
+    <slot>Childhood</slot>
+    <skillGains>
+      <Artistic>3</Artistic>
+      <Intellectual>2</Intellectual>
+      <Melee>-1</Melee>
+    </skillGains>
+    <spawnCategories>
+      <li>INH_BackstoryCat_Whitecrown</li>
+    </spawnCategories>
+  </BackstoryDef>
+  <BackstoryDef>
+    <defName>INH_Backstory_Whitecrown_Ladle</defName>
+    <title>Root room taster</title>
+    <titleShort>Taster</titleShort>
+    <description>In a Whitecrown root room [PAWN_nameDef] tended the stew for a grandmother with bad teeth. One evening it took so many tastes to be sure the meat was tender that Grandmother got a single, exquisitely soft carrot.</description>
+    <slot>Childhood</slot>
+    <skillGains>
+      <Cooking>3</Cooking>
+      <Medicine>2</Medicine>
+      <Mining>-1</Mining>
+    </skillGains>
+    <spawnCategories>
+      <li>INH_BackstoryCat_Whitecrown</li>
+    </spawnCategories>
+  </BackstoryDef>
+  <BackstoryDef>
+    <defName>INH_Backstory_Whitecrown_Horn</defName>
+    <title>Horn guard tester</title>
+    <titleShort>Tester</titleShort>
+    <description>Whitecrown children sparred in leather caps to protect growing horns. After every tumble [PAWN_nameDef] got back up, chalk in hand, to circle any seam that had rubbed a partner’s ear raw.</description>
+    <slot>Childhood</slot>
+    <skillGains>
+      <Melee>3</Melee>
+      <Medicine>2</Medicine>
+      <Intellectual>-1</Intellectual>
+    </skillGains>
+    <spawnCategories>
+      <li>INH_BackstoryCat_Whitecrown</li>
+    </spawnCategories>
+  </BackstoryDef>
+  <BackstoryDef>
+    <defName>INH_Backstory_Whitecrown_Seal</defName>
+    <title>Bridal seal cutter</title>
+    <titleShort>Engraver</titleShort>
+    <description>Two Whitecrown family seals stamped together had to yield a single beast. Given an eagle and a rabbit, [PAWN_nameDef] spent three nights turning the ears into wings. The brides named the creature together.</description>
+    <slot>Adulthood</slot>
+    <skillGains>
+      <Artistic>4</Artistic>
+      <Crafting>3</Crafting>
+      <Social>2</Social>
+      <Shooting>-2</Shooting>
+    </skillGains>
+    <spawnCategories>
+      <li>INH_BackstoryCat_Whitecrown</li>
+    </spawnCategories>
+  </BackstoryDef>
+  <BackstoryDef>
+    <defName>INH_Backstory_Whitecrown_Pass</defName>
+    <title>Snow pass hunter</title>
+    <titleShort>Hunter</titleShort>
+    <description>After a blizzard, hoofprints circled the Whitecrown pass. [PAWN_nameDef] slung the rifle, dug through the snow and cut an old fence open. The next morning a wolf that had followed the herd to the lodge fell to a single shot.</description>
+    <slot>Adulthood</slot>
+    <skillGains>
+      <Shooting>4</Shooting>
+      <Animals>3</Animals>
+      <Cooking>2</Cooking>
+      <Social>-2</Social>
+    </skillGains>
+    <spawnCategories>
+      <li>INH_BackstoryCat_Whitecrown</li>
+    </spawnCategories>
+  </BackstoryDef>
+  <BackstoryDef>
+    <defName>INH_Backstory_Whitecrown_Host</defName>
+    <title>Wayside innkeeper</title>
+    <titleShort>Innkeeper</titleShort>
+    <description>Two rival companies arrived together at a Whitecrown lodge. [PAWN_nameDef] stabled their mounts together and set a single table. By the time the roast was carved, both captains were complaining about the same stallion.</description>
+    <slot>Adulthood</slot>
+    <skillGains>
+      <Social>4</Social>
+      <Cooking>3</Cooking>
+      <Animals>2</Animals>
+      <Mining>-2</Mining>
+    </skillGains>
+    <spawnCategories>
+      <li>INH_BackstoryCat_Whitecrown</li>
+    </spawnCategories>
+  </BackstoryDef>
+  <BackstoryDef>
+    <defName>INH_Backstory_Whitecrown_Splint</defName>
+    <title>Horn setter</title>
+    <titleShort>Setter</titleShort>
+    <description>A Whitecrown rider broke a horn in a fall. When the splint pulled the rider’s head sideways, [PAWN_nameDef] dressed the sound horn with an ornament of equal weight. On discharge day the whole riding party wanted one.</description>
+    <slot>Adulthood</slot>
+    <skillGains>
+      <Medicine>4</Medicine>
+      <Crafting>3</Crafting>
+      <Animals>1</Animals>
+      <Melee>-1</Melee>
+    </skillGains>
+    <spawnCategories>
+      <li>INH_BackstoryCat_Whitecrown</li>
+    </spawnCategories>
+  </BackstoryDef>
+  <BackstoryDef>
+    <defName>INH_Backstory_Whitecrown_Lintel</defName>
+    <title>Crown gate builder</title>
+    <titleShort>Builder</titleShort>
+    <description>When the Whitecrown gate came under attack, [PAWN_nameDef] axed through a post and dropped the lintel across the road. The new lintel went up a foot higher. Father had always caught his horns there.</description>
+    <slot>Adulthood</slot>
+    <skillGains>
+      <Construction>4</Construction>
+      <Melee>3</Melee>
+      <Mining>2</Mining>
+      <Artistic>-2</Artistic>
+    </skillGains>
+    <spawnCategories>
+      <li>INH_BackstoryCat_Whitecrown</li>
+    </spawnCategories>
+  </BackstoryDef>
+  <BackstoryDef>
+    <defName>INH_Backstory_Tidering_Rafter</defName>
+    <title>Ceiling painter</title>
+    <titleShort>Painter</titleShort>
+    <description>Each leap of a fish in the Tidering courtyard scattered light across the ceiling. Standing on the bed, [PAWN_nameDef] painted as many fish as the ripples allowed. A little brother recovering from illness counted the school each morning.</description>
+    <slot>Childhood</slot>
+    <skillGains>
+      <Artistic>3</Artistic>
+      <Animals>2</Animals>
+      <Mining>-1</Mining>
+    </skillGains>
+    <spawnCategories>
+      <li>INH_BackstoryCat_Tidering</li>
+    </spawnCategories>
+  </BackstoryDef>
+  <BackstoryDef>
+    <defName>INH_Backstory_Tidering_Shoal</defName>
+    <title>Shallows buyer</title>
+    <titleShort>Buyer</titleShort>
+    <description>With one pierced copper coin [PAWN_nameDef] went down to the Tidering fish market. Scraps bought at dusk made rich stock to sell at dawn. By summer’s end the string holding the coins had snapped twice.</description>
+    <slot>Childhood</slot>
+    <skillGains>
+      <Social>3</Social>
+      <Cooking>2</Cooking>
+      <Melee>-1</Melee>
+    </skillGains>
+    <spawnCategories>
+      <li>INH_BackstoryCat_Tidering</li>
+    </spawnCategories>
+  </BackstoryDef>
+  <BackstoryDef>
+    <defName>INH_Backstory_Tidering_Lock</defName>
+    <title>Lock diver</title>
+    <titleShort>Diver</titleShort>
+    <description>Only a child could fit beneath the old Tidering sluice. Brushing weed from delicate gills, [PAWN_nameDef] tapped a loose peg home with a mallet. To an older brother waiting above, it sounded like a horse crossing the bridge.</description>
+    <slot>Childhood</slot>
+    <skillGains>
+      <Construction>3</Construction>
+      <Crafting>2</Crafting>
+      <Shooting>-1</Shooting>
+    </skillGains>
+    <spawnCategories>
+      <li>INH_BackstoryCat_Tidering</li>
+    </spawnCategories>
+  </BackstoryDef>
+  <BackstoryDef>
+    <defName>INH_Backstory_Tidering_Circle</defName>
+    <title>Dish pilot</title>
+    <titleShort>Pilot</titleShort>
+    <description>At a Tidering table the floating dishes always jammed at Grandfather’s seat. [PAWN_nameDef] sent out little potato boats one at a time, each loaded with peas. While Grandfather picked off the peas, the rest sailed past.</description>
+    <slot>Childhood</slot>
+    <skillGains>
+      <Cooking>3</Cooking>
+      <Social>2</Social>
+      <Mining>-1</Mining>
+    </skillGains>
+    <spawnCategories>
+      <li>INH_BackstoryCat_Tidering</li>
+    </spawnCategories>
+  </BackstoryDef>
+  <BackstoryDef>
+    <defName>INH_Backstory_Tidering_Reed</defName>
+    <title>Reed bird caller</title>
+    <titleShort>Caller</titleShort>
+    <description>When [PAWN_nameDef] called ducks through a reed in the Tidering marsh, one flew the wrong way. Leaving a borrowed hunting bow behind, the young hunter followed it to a mate with a broken arrow caught in one wing.</description>
+    <slot>Childhood</slot>
+    <skillGains>
+      <Animals>3</Animals>
+      <Shooting>2</Shooting>
+      <Construction>-1</Construction>
+    </skillGains>
+    <spawnCategories>
+      <li>INH_BackstoryCat_Tidering</li>
+    </spawnCategories>
+  </BackstoryDef>
+  <BackstoryDef>
+    <defName>INH_Backstory_Tidering_TideClock</defName>
+    <title>Tidal surveyor</title>
+    <titleShort>Surveyor</titleShort>
+    <description>Test pits on the Tidering flats led [PAWN_nameDef] to a river buried under the sand. On the flood tide a silver shoal of fry swept into town along the exact course marked out by the stakes.</description>
+    <slot>Adulthood</slot>
+    <skillGains>
+      <Intellectual>4</Intellectual>
+      <Mining>3</Mining>
+      <Construction>2</Construction>
+      <Cooking>-2</Cooking>
+    </skillGains>
+    <spawnCategories>
+      <li>INH_BackstoryCat_Tidering</li>
+    </spawnCategories>
+  </BackstoryDef>
+  <BackstoryDef>
+    <defName>INH_Backstory_Tidering_Brine</defName>
+    <title>Salt pan medic</title>
+    <titleShort>Medic</titleShort>
+    <description>Salt bloomed white on the finned ears of Tidering salt workers. [PAWN_nameDef] split fleshy leaves grown in the lee of the dike and dabbed the cool sap into the cracks. At noon the queue ran the length of the garden.</description>
+    <slot>Adulthood</slot>
+    <skillGains>
+      <Medicine>4</Medicine>
+      <Plants>3</Plants>
+      <Intellectual>2</Intellectual>
+      <Melee>-2</Melee>
+    </skillGains>
+    <spawnCategories>
+      <li>INH_BackstoryCat_Tidering</li>
+    </spawnCategories>
+  </BackstoryDef>
+  <BackstoryDef>
+    <defName>INH_Backstory_Tidering_Ferry</defName>
+    <title>Ferry guard</title>
+    <titleShort>Guard</titleShort>
+    <description>At the first arrow the Tidering ferryman cut the rope. [PAWN_nameDef] poled the boat clear with a hooked spear and took up a bow as the current caught it. All the way across, the passengers studied the grain of the wet floorboards.</description>
+    <slot>Adulthood</slot>
+    <skillGains>
+      <Melee>4</Melee>
+      <Shooting>3</Shooting>
+      <Construction>2</Construction>
+      <Cooking>-2</Cooking>
+    </skillGains>
+    <spawnCategories>
+      <li>INH_BackstoryCat_Tidering</li>
+    </spawnCategories>
+  </BackstoryDef>
+  <BackstoryDef>
+    <defName>INH_Backstory_Tidering_Flood</defName>
+    <title>Water chime mender</title>
+    <titleShort>Mender</titleShort>
+    <description>A Tidering musician brought in a water chime that went sharp at the same bar every night. [PAWN_nameDef] waited for a full house. Lengthening the one pipe warmed by the crowd kept the notes clear to the end.</description>
+    <slot>Adulthood</slot>
+    <skillGains>
+      <Crafting>4</Crafting>
+      <Artistic>3</Artistic>
+      <Intellectual>1</Intellectual>
+      <Mining>-1</Mining>
+    </skillGains>
+    <spawnCategories>
+      <li>INH_BackstoryCat_Tidering</li>
+    </spawnCategories>
+  </BackstoryDef>
+  <BackstoryDef>
+    <defName>INH_Backstory_Tidering_Oyster</defName>
+    <title>Oyster bed heir</title>
+    <titleShort>Farmer</titleShort>
+    <description>Six families laid claim to the oyster beds [PAWN_nameDef] inherited from an uncle in Tidering. At low tide they gathered on the beach. Each family told its side over freshly shucked oysters. By the time the tide came in, all six had agreed on a share of the work and the catch.</description>
+    <slot>Adulthood</slot>
+    <skillGains>
+      <Animals>4</Animals>
+      <Social>3</Social>
+      <Cooking>2</Cooking>
+      <Mining>-2</Mining>
+    </skillGains>
+    <spawnCategories>
+      <li>INH_BackstoryCat_Tidering</li>
+    </spawnCategories>
+  </BackstoryDef>
+  <BackstoryDef>
+    <defName>INH_Backstory_Skymark_Ember</defName>
+    <title>Hill lamplighter</title>
+    <titleShort>Lamplighter</titleShort>
+    <description>The flame passed uphill to light the Skymark lamps always died at the same doorstep. To avoid another apology downhill, [PAWN_nameDef] cut a sheltered window into an old lunch tin. Next winter every lamp on the hill smelled faintly of pickled plum.</description>
+    <slot>Childhood</slot>
+    <skillGains>
+      <Construction>3</Construction>
+      <Crafting>2</Crafting>
+      <Animals>-1</Animals>
+    </skillGains>
+    <spawnCategories>
+      <li>INH_BackstoryCat_Skymark</li>
+    </spawnCategories>
+  </BackstoryDef>
+  <BackstoryDef>
+    <defName>INH_Backstory_Skymark_Sugar</defName>
+    <title>Sugar star maker</title>
+    <titleShort>Confectioner</titleShort>
+    <description>After boiling the sugar too long for a Skymark feast, [PAWN_nameDef] trailed a thread of caramel right round the table. In the morning children crawled underneath, snapping off lengths of comet tail to eat.</description>
+    <slot>Childhood</slot>
+    <skillGains>
+      <Cooking>3</Cooking>
+      <Artistic>2</Artistic>
+      <Mining>-1</Mining>
+    </skillGains>
+    <spawnCategories>
+      <li>INH_BackstoryCat_Skymark</li>
+    </spawnCategories>
+  </BackstoryDef>
+  <BackstoryDef>
+    <defName>INH_Backstory_Skymark_Window</defName>
+    <title>Bedside astronomer</title>
+    <titleShort>Stargazer</titleShort>
+    <description>Whenever a guest took the bed in the Skymark observatory, [PAWN_nameDef] slept on the floor. A shift of the pillow brought different stars out from behind the skylight frame. By morning a chalk atlas covered the boards.</description>
+    <slot>Childhood</slot>
+    <skillGains>
+      <Intellectual>3</Intellectual>
+      <Artistic>2</Artistic>
+      <Melee>-1</Melee>
+    </skillGains>
+    <spawnCategories>
+      <li>INH_BackstoryCat_Skymark</li>
+    </spawnCategories>
+  </BackstoryDef>
+  <BackstoryDef>
+    <defName>INH_Backstory_Skymark_Whistle</defName>
+    <title>Fog whistler</title>
+    <titleShort>Whistler</titleShort>
+    <description>On foggy mornings Skymark children whistled the goats home. Both pairs of ears pricked, [PAWN_nameDef] caught a poor imitation from the ravine below. A lost traveler was blowing for dear life through a gap in his teeth.</description>
+    <slot>Childhood</slot>
+    <skillGains>
+      <Animals>3</Animals>
+      <Social>2</Social>
+      <Cooking>-1</Cooking>
+    </skillGains>
+    <spawnCategories>
+      <li>INH_BackstoryCat_Skymark</li>
+    </spawnCategories>
+  </BackstoryDef>
+  <BackstoryDef>
+    <defName>INH_Backstory_Skymark_Kite</defName>
+    <title>Kite string archer</title>
+    <titleShort>Archer</titleShort>
+    <description>Whenever a kite fouled the Skymark signal station, [PAWN_nameDef] cut the line with a tiny blade fitted to an arrow. The station offered a job. The first pay packet went straight back to cover all those kites.</description>
+    <slot>Childhood</slot>
+    <skillGains>
+      <Shooting>3</Shooting>
+      <Crafting>2</Crafting>
+      <Social>-1</Social>
+    </skillGains>
+    <spawnCategories>
+      <li>INH_BackstoryCat_Skymark</li>
+    </spawnCategories>
+  </BackstoryDef>
+  <BackstoryDef>
+    <defName>INH_Backstory_Skymark_Relay</defName>
+    <title>Pass signaler</title>
+    <titleShort>Signaler</titleShort>
+    <description>A distress light blinked once on a Skymark pass and vanished in snow. [PAWN_nameDef] fired a flare toward the next peak and searched the belly of the clouds for an answer. All night three villages passed one name back and forth.</description>
+    <slot>Adulthood</slot>
+    <skillGains>
+      <Intellectual>4</Intellectual>
+      <Social>3</Social>
+      <Shooting>2</Shooting>
+      <Plants>-2</Plants>
+    </skillGains>
+    <spawnCategories>
+      <li>INH_BackstoryCat_Skymark</li>
+    </spawnCategories>
+  </BackstoryDef>
+  <BackstoryDef>
+    <defName>INH_Backstory_Skymark_Loom</defName>
+    <title>Lightweaver</title>
+    <titleShort>Weaver</titleShort>
+    <description>Skymark cloth carries a single thread of light handed down from Starmound. So little children could follow a parent at night, [PAWN_nameDef] ran it from collar to hem. The evening the coats went on display, small hands reached up from every side.</description>
+    <slot>Adulthood</slot>
+    <skillGains>
+      <Crafting>4</Crafting>
+      <Artistic>3</Artistic>
+      <Social>2</Social>
+      <Mining>-2</Mining>
+    </skillGains>
+    <spawnCategories>
+      <li>INH_BackstoryCat_Skymark</li>
+    </spawnCategories>
+  </BackstoryDef>
+  <BackstoryDef>
+    <defName>INH_Backstory_Skymark_Ledge</defName>
+    <title>Cliff seed keeper</title>
+    <titleShort>Seed keeper</titleShort>
+    <description>In the cliff gardens of Skymark, [PAWN_nameDef] saved seed from heads that held fast in a gale. On the autumn rounds with the goats, it became clear that the birds at the foot of the cliff had moved up one terrace.</description>
+    <slot>Adulthood</slot>
+    <skillGains>
+      <Plants>4</Plants>
+      <Construction>3</Construction>
+      <Animals>2</Animals>
+      <Melee>-2</Melee>
+    </skillGains>
+    <spawnCategories>
+      <li>INH_BackstoryCat_Skymark</li>
+    </spawnCategories>
+  </BackstoryDef>
+  <BackstoryDef>
+    <defName>INH_Backstory_Skymark_Silence</defName>
+    <title>Quiet room keeper</title>
+    <titleShort>Keeper</titleShort>
+    <description>After a lightning strike, Skymark operators heard signals even in their sleep. [PAWN_nameDef] packed the walls with wool and bound the latch in leather. At dawn one operator sprang up in alarm at having overslept, then yawned for the first time in weeks.</description>
+    <slot>Adulthood</slot>
+    <skillGains>
+      <Medicine>4</Medicine>
+      <Construction>3</Construction>
+      <Intellectual>1</Intellectual>
+      <Artistic>-1</Artistic>
+    </skillGains>
+    <spawnCategories>
+      <li>INH_BackstoryCat_Skymark</li>
+    </spawnCategories>
+  </BackstoryDef>
+  <BackstoryDef>
+    <defName>INH_Backstory_Skymark_Cairn</defName>
+    <title>Marker stone rigger</title>
+    <titleShort>Rigger</titleShort>
+    <description>A Skymark couple wanted their wedding stones on opposite sides of a gorge. [PAWN_nameDef] split the rock, walked a line across and drove the anchor pins home. On the wedding night three tugs came down the rope. Time for a toast.</description>
+    <slot>Adulthood</slot>
+    <skillGains>
+      <Mining>4</Mining>
+      <Melee>3</Melee>
+      <Construction>2</Construction>
+      <Cooking>-2</Cooking>
+    </skillGains>
+    <spawnCategories>
+      <li>INH_BackstoryCat_Skymark</li>
+    </spawnCategories>
+  </BackstoryDef>
+</Defs>

@@ -1,0 +1,29 @@
+param([string]$Root = (Split-Path $PSScriptRoot -Parent), [string]$Output = '')
+$ErrorActionPreference = 'Stop'
+if (-not $Output) { $Output = Join-Path $Root 'work/codex-terra-wave12/535a-CompleteScribeRegistry.md' }
+$node = (Get-Command node.exe -ErrorAction Stop).Source
+$js = @'
+const fs=require('fs'),path=require('path'),crypto=require('crypto');
+const root=process.argv[2], out=process.argv[3];
+function files(d){return fs.readdirSync(d,{withFileTypes:true}).flatMap(e=>e.isDirectory()?files(path.join(d,e.name)):e.isFile()&&e.name.endsWith('.cs')?[path.join(d,e.name)]:[])}
+// Retain offsets and string tokens while masking comments and literals for structural scans.
+function mask(s){let a=s.split('');let i=0;while(i<s.length){let start=i, end=i;if(s[i]=='/'&&s[i+1]=='/'){end=s.indexOf('\n',i);if(end<0)end=s.length;}else if(s[i]=='/'&&s[i+1]=='*'){end=s.indexOf('*/',i+2);if(end<0)throw Error('unclosed comment');end+=2;}else if(s[i]=='"'||s[i]=="'"||(s[i]=='@'&&s[i+1]=='"')){let verb=s[i]=='@', q=verb?'"':s[i];end=i+(verb?2:1);while(end<s.length){if(verb&&s[end]=='"'&&s[end+1]=='"'){end+=2;continue}if(!verb&&s[end]=='\\'){end+=2;continue}if(s[end++]==q)break}if(end>s.length||s[end-1]!=q)throw Error('unclosed literal');}else{i++;continue}for(let j=start;j<end;j++)if(s[j]!='\n'&&s[j]!='\r')a[j]=' ';i=end;}return a.join('')}
+function splitArgs(s,m,start){let stack=[],args=[],last=start;for(let i=start;i<m.length;i++){let c=m[i];if(c=='('||c=='['||c=='{')stack.push(c);else if(c==')'){if(!stack.length){args.push(s.slice(last,i).trim());return {args,end:i}}stack.pop()}else if(c==']'||c=='}')stack.pop();else if(c==','&&!stack.length){args.push(s.slice(last,i).trim());last=i+1}}throw Error('unclosed invocation')}
+let rows=[], manifest=[], unresolved=[];
+for(const dir of ['Core','World','Colony'])for(const f of files(path.join(root,'Source',dir)).sort()){
+ let s=fs.readFileSync(f,'utf8'),m=mask(s),rel=path.relative(root,f).replace(/\\/g,'/');manifest.push(rel+' '+crypto.createHash('sha256').update(fs.readFileSync(f)).digest('hex'));
+ let scopes=[],stack=[],re=/\b(class|struct)\s+(\w+)[^{;]*\{|[{}]/g, match;
+ while((match=re.exec(m))){if(match[1]){let x={name:match[2],start:match.index,end:m.length};scopes.push(x);stack.push(x)}else if(match[0]=='{')stack.push(null);else {let x=stack.pop();if(x)x.end=match.index}}
+ const call=/\b(Scribe_\w+)\s*\.\s*(\w+)(?:\s*<[^;(){}]*>)?\s*\(/g;
+ while((match=call.exec(m))){let p=match.index, parsed=splitArgs(s,m,call.lastIndex), a=parsed.args;call.lastIndex=parsed.end+1;let scope=scopes.filter(x=>x.start<p&&p<x.end).sort((x,y)=>y.start-x.start)[0];let line=s.slice(0,p).split('\n').length;let key=a[1]||'', literal=/^"(?:[^"\\]|\\.)*"$/.test(key);if(!literal)unresolved.push(rel+':'+line+' '+key);rows.push({file:rel,line,scope:scope?scope.name:'<unresolved>',api:match[1]+'.'+match[2],field:a[0]||'',key,def:match[1]=='Scribe_Values'?(a.length>=3?'explicit: '+a[2]:'omitted'): 'not applicable; args: '+a.slice(2).join(', '),all:a.join(', ')})}
+}
+let groups=new Map();for(let r of rows){let k=r.file+'|'+r.scope+'|'+r.key;if(!groups.has(k))groups.set(k,[]);groups.get(k).push(r)}let collisions=[...groups.values()].filter(g=>g.length>1);
+function esc(x){return String(x).replace(/\|/g,'\\|').replace(/\s+/g,' ').replace(/`/g,"'")}
+let z=['# SaveHeader schema 9: Scribe static registry','',`Source files: ${manifest.length}; calls: ${rows.length}; types with calls: ${new Set(rows.map(r=>r.file+'|'+r.scope)).size}; repeated literal keys in same file/type: ${collisions.length}; nonliteral keys: ${unresolved.length}.`,'','Scope: all .cs files under Source/Core, Source/World, Source/Colony. Calls are listed by enclosing lexical type; file/type is a conservative approximation of the serialized node, not proof of runtime collision. Repeated keys are candidates, including conditional read/write branches. Separate types can serialize into the same node; inheritance, helper methods, dynamic labels and runtime paths require manual review. This is a static snapshot, not a save compatibility test.','', '## Backward compatibility contract', '', '- Preserve existing serialized key spelling, node structure, type and interpretation. Renaming or removal requires an explicit migration and validation with old saves.', '- For missing fields, inspect the listed Scribe_Values explicit default or omitted argument and the field initializer and post-load code. An omitted default does not establish a safe migration value. Collection and deep arguments are modes, not scalar defaults.', '- Do not infer schema migration coverage or collision freedom across serialized nodes from this inventory. Validate old-save loading and round trips separately.', '', '## Repeated key candidates', ''];
+if(!collisions.length)z.push('None in the file/type grouping.');else for(let g of collisions)z.push('- '+esc(g[0].scope)+' '+esc(g[0].key)+': '+g.map(r=>r.file+':'+r.line).join(', '));
+z.push('','## Nonliteral or unresolved keys','');z.push(...(unresolved.length?unresolved.map(x=>'- '+esc(x)):['None.']));z.push('','## Complete calls','');
+let last='';for(let r of rows){let group=r.file+' / '+r.scope;if(group!=last){z.push('',`### ${esc(group)}`,'','| Line | API | Field | Key | Default or remaining arguments |','|---:|---|---|---|---|');last=group}z.push(`| ${r.line} | ${esc(r.api)} | ${esc(r.field)} | ${esc(r.key)} | ${esc(r.def)} |`)}
+z.push('','## Source snapshot SHA-256','',...manifest.map(x=>'- `'+x+'`'),'');fs.mkdirSync(path.dirname(out),{recursive:true});fs.writeFileSync(out,z.join('\n'),'utf8');console.log(JSON.stringify({files:manifest.length,calls:rows.length,types:new Set(rows.map(r=>r.file+'|'+r.scope)).size,duplicates:collisions.length,unresolved:unresolved.length,output:out}));
+'@
+$js | & $node - $Root $Output
+if ($LASTEXITCODE -ne 0) { throw "Audit failed: $LASTEXITCODE" }

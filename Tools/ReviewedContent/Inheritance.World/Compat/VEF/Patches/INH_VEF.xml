@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Patch>
+  <Operation Class="PatchOperationFindMod" MayRequire="OskarPotocki.VanillaFactionsExpanded.Core">
+    <mods><li>Vanilla Expanded Framework</li></mods>
+    <match Class="PatchOperationSequence">
+      <operations>
+        <li Class="PatchOperationConditional">
+          <xpath>Defs/WorldObjectDef[@Name="INH_WorldObjectBase" and @ParentName="StaticWorldObjectBase"][not(worldObjectClass)]</xpath>
+          <match Class="PatchOperationAdd">
+            <xpath>Defs/WorldObjectDef[@Name="INH_WorldObjectBase" and @ParentName="StaticWorldObjectBase"][not(worldObjectClass)]</xpath>
+            <value><worldObjectClass>Settlement</worldObjectClass></value>
+          </match>
+        </li>
+        <li Class="PatchOperationConditional">
+          <xpath>Defs/FactionDef[defName="INH_Faction_Starmound" or defName="INH_Faction_Irontree" or defName="INH_Faction_Forge" or defName="INH_Faction_Whitecrown" or defName="INH_Faction_Tidering" or defName="INH_Faction_Skymark"][not(maxConfigurableAtWorldCreation) and requiredCountAtGameStart=1]</xpath>
+          <match Class="PatchOperationAdd">
+            <xpath>Defs/FactionDef[defName="INH_Faction_Starmound" or defName="INH_Faction_Irontree" or defName="INH_Faction_Forge" or defName="INH_Faction_Whitecrown" or defName="INH_Faction_Tidering" or defName="INH_Faction_Skymark"][not(maxConfigurableAtWorldCreation) and requiredCountAtGameStart=1]</xpath>
+            <value><maxConfigurableAtWorldCreation>1</maxConfigurableAtWorldCreation></value>
+          </match>
+        </li>
+      </operations>
+    </match>
+  </Operation>
+</Patch>

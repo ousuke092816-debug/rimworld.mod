@@ -1,0 +1,103 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <INH_WorldTitle>Inheritance Sphere — Mundo</INH_WorldTitle>
+  <INH_WorldNewWorld>Adicionar as cidades abstratas das seis nações a novos mundos</INH_WorldNewWorld>
+  <INH_WorldOverview>Visão geral das seis nações</INH_WorldOverview>
+  <INH_WorldPeace>Em paz</INH_WorldPeace>
+  <INH_WorldCapital>Capital</INH_WorldCapital>
+  <INH_WorldTemporary>Capital provisória</INH_WorldTemporary>
+  <INH_WorldLocation>Coordenadas no mundo: {0}</INH_WorldLocation>
+  <INH_Culture_starmound>Cultura de Starmound</INH_Culture_starmound>
+  <INH_Culture_irontree>Cultura de Irontree</INH_Culture_irontree>
+  <INH_Culture_forge>Cultura de Forge</INH_Culture_forge>
+  <INH_Culture_whitecrown>Cultura de Whitecrown</INH_Culture_whitecrown>
+  <INH_Culture_tidering>Cultura de Tidering</INH_Culture_tidering>
+  <INH_Culture_skymark>Cultura de Skymark</INH_Culture_skymark>
+  <INH_CoreTitle>Inheritance Sphere — Núcleo</INH_CoreTitle>
+  <INH_Modules>Módulos de Inheritance Sphere carregados: {0}</INH_Modules>
+  <INH_Diagnostics>Ativar registro detalhado de diagnóstico</INH_Diagnostics>
+  <INH_SaveScope>Identificador do mundo: {0}</INH_SaveScope>
+  <INH_NoWorld>Um identificador de salvamento será atribuído ao iniciar uma nova partida.</INH_NoWorld>
+  <INH_ColonyTitle>Inheritance Sphere — Colônia</INH_ColonyTitle>
+  <INH_ColonyRegisterMaps>Registrar os mapas atuais do jogador no coordenador</INH_ColonyRegisterMaps>
+  <INH_ColonyOverview>Bases e transportes</INH_ColonyOverview>
+  <INH_ColonyDirect>Controle direto</INH_ColonyDirect>
+  <INH_ColonyDelegated>Gestão delegada</INH_ColonyDelegated>
+  <INH_ColonyNoTransport>Nenhum transporte registrado.</INH_ColonyNoTransport>
+  <INH_ColonyMapStock>{0} colonos e {1} unidades de aço no mapa</INH_ColonyMapStock>
+  <INH_Transport_Planning>Planejamento</INH_Transport_Planning>
+  <INH_Transport_Reserved>Reservado</INH_Transport_Reserved>
+  <INH_Transport_Departing>Partida em andamento</INH_Transport_Departing>
+  <INH_Transport_InTransit>Em trânsito</INH_Transport_InTransit>
+  <INH_Transport_Arriving>Chegada em andamento</INH_Transport_Arriving>
+  <INH_Transport_Arrived>Concluído</INH_Transport_Arrived>
+  <INH_Transport_Cancelling>Cancelamento em andamento</INH_Transport_Cancelling>
+  <INH_Transport_Cancelled>Cancelado</INH_Transport_Cancelled>
+  <INH_ColonyPhysicalRow>{0} → {1}  |  Transporte físico: {2} personagens / {3} itens solicitados  |  {4}</INH_ColonyPhysicalRow>
+  <INH_ColonyPhysicalAttention>O grupo ou a carga mudou. O transporte foi suspenso; confira os itens originais.</INH_ColonyPhysicalAttention>
+  <INH_Physical_Reserved>Reservado</INH_Physical_Reserved>
+  <INH_Physical_Departing>Verificação da partida</INH_Physical_Departing>
+  <INH_Physical_InTransit>Em trânsito</INH_Physical_InTransit>
+  <INH_Physical_Arriving>Verificação da chegada</INH_Physical_Arriving>
+  <INH_Physical_Arrived>Concluído</INH_Physical_Arrived>
+  <INH_Physical_Cancelled>Cancelado</INH_Physical_Cancelled>
+  <INH_Physical_NeedsAttention>Requer atenção</INH_Physical_NeedsAttention>
+  <INH_ColonyEnablePhysical>Ativar o protótipo de transporte físico</INH_ColonyEnablePhysical>
+  <INH_ColonyEnablePhysicalHint>Transporta personagens e mercadorias entre bases registradas sob controle direto. O transporte físico para bases delegadas ainda não está disponível.</INH_ColonyEnablePhysicalHint>
+  <INH_ColonyNewPhysical>Planejar transporte</INH_ColonyNewPhysical>
+  <INH_ColonyDispatch>Enviar</INH_ColonyDispatch>
+  <INH_ColonyCancel>Cancelar reserva</INH_ColonyCancel>
+  <INH_ColonyResumeRoute>Retomar rota</INH_ColonyResumeRoute>
+  <INH_ColonyEnter>Entrar no destino</INH_ColonyEnter>
+  <INH_ColonyCommandRefused>Não foi possível executar a ação. Verifique o estado do transporte, a posição do grupo e a carga restante. Uma caravana que já partiu pode retomar a rota pela lista de transportes.</INH_ColonyCommandRefused>
+  <INH_ColonyOrderHelp>A reserva não movimenta nada imediatamente. Inicie a partida pela lista de transportes para formar uma caravana com os personagens e as mercadorias selecionados.</INH_ColonyOrderHelp>
+  <INH_ColonySource>Origem</INH_ColonySource>
+  <INH_ColonyDestination>Destino</INH_ColonyDestination>
+  <INH_ColonyChooseBase>Escolher base</INH_ColonyChooseBase>
+  <INH_ColonyNeedTwoBases>Registre no coordenador pelo menos duas bases sob controle direto do jogador.</INH_ColonyNeedTwoBases>
+  <INH_ColonyChooseSource>Escolha uma origem para selecionar os personagens e a carga.</INH_ColonyChooseSource>
+  <INH_ColonyParty>Grupo de viagem</INH_ColonyParty>
+  <INH_ColonyCargo>Carga e quantidades</INH_ColonyCargo>
+  <INH_ColonyNoParty>Nenhum personagem está pronto para partir. Verifique a convocação, os ferimentos e outras reservas.</INH_ColonyNoParty>
+  <INH_ColonyNoCargo>Nenhuma carga disponível. Verifique os itens proibidos e outras reservas.</INH_ColonyNoCargo>
+  <INH_ColonyAvailable>Disponível: {0}</INH_ColonyAvailable>
+  <INH_ColonyJourneySupply>Provisões de viagem</INH_ColonyJourneySupply>
+  <INH_ColonySupplyHint>As provisões de viagem podem ser consumidas. O transporte será suspenso se faltarem mercadorias destinadas à entrega.</INH_ColonySupplyHint>
+  <INH_ColonyOrderSummary>{0} personagens, {1} itens selecionados</INH_ColonyOrderSummary>
+  <INH_ColonyReserve>Reservar transporte</INH_ColonyReserve>
+  <INH_ColonySearchCargo>Pesquisar carga</INH_ColonySearchCargo>
+  <INH_ColonyLossItem>{0}: {1} previstos, {2} restantes</INH_ColonyLossItem>
+  <INH_ColonyLossHelp>Confira as quantidades previstas e as mercadorias originais restantes. Aceitar a perda permite continuar com o que restou, sem substituir os itens perdidos. Se a carga mudar, confira-a novamente. Uma rota interrompida pode ser retomada pela lista de transportes.</INH_ColonyLossHelp>
+  <INH_ColonyAcceptLoss>Aceitar perda e continuar</INH_ColonyAcceptLoss>
+  <INH_ColonyInspectLoss>Examinar perdas da entrega</INH_ColonyInspectLoss>
+  <INH_ColonyRecheck>Verificar novamente</INH_ColonyRecheck>
+  <INH_ColonyLossAccepted>Perdas de entrega confirmadas: {0} itens</INH_ColonyLossAccepted>
+  <INH_ColonyLossTotal>Novas perdas de entrega a confirmar: {0} itens</INH_ColonyLossTotal>
+  <INH_ColonyKeepHeld>Manter transporte em espera</INH_ColonyKeepHeld>
+  <INH_ColonyAnimals>Animais (devem ser acompanhados por um colono)</INH_ColonyAnimals>
+  <INH_ColonyAnimalParty>Animais acompanhantes: {0}</INH_ColonyAnimalParty>
+  <INH_ColonyAnimalOrderSummary>{0} colonos, {1} animais, {2} itens selecionados</INH_ColonyAnimalOrderSummary>
+  <INH_ColonyMass>Massa com equipamentos e itens carregados: {0} / {1} kg</INH_ColonyMass>
+  <INH_ColonyOverweight>Reduza a carga ou adicione carregadores</INH_ColonyOverweight>
+  <INH_ColonySelectionChanged>Os personagens ou a carga selecionados mudaram. Confira sua seleção.</INH_ColonySelectionChanged>
+  <INH_ColonyFoodDays>Provisões na origem: aproximadamente {0} dias</INH_ColonyFoodDays>
+  <INH_ColonyFoodUnknown>Selecione um grupo para estimar as provisões.</INH_ColonyFoodUnknown>
+  <INH_ColonyFoodUnbounded>Provisões na origem: duração ilimitada a curto prazo</INH_ColonyFoodUnbounded>
+  <INH_ColonyFoodHint>O terreno e a deterioração podem alterar esta estimativa. Os alimentos destinados à entrega também podem ser consumidos; designe provisões de viagem para permitir seu consumo sem suspender o transporte.</INH_ColonyFoodHint>
+  <INH_ColonyEnableCustody>Ativar o protótipo de custódia em crioestase</INH_ColonyEnableCustody>
+  <INH_ColonyCustody>Custódia local em crioestase</INH_ColonyCustody>
+  <INH_ColonyCustodyFrozenWarning>Durante a custódia, a alimentação normal, o envelhecimento biológico e a produção são interrompidos. A idade cronológica continua avançando com o tempo do mundo.</INH_ColonyCustodyFrozenWarning>
+  <INH_ColonyCustodyHelp>Coloque um colono ou animal em custódia com seus equipamentos, roupas e itens carregados e depois traga-o de volta a uma célula livre do mesmo mapa carregado. Cada mapa habitado deve manter pelo menos um colono elegível.</INH_ColonyCustodyHelp>
+  <INH_ColonyCustodyUnavailable>Ative a custódia em crioestase nas configurações do mod e carregue uma partida.</INH_ColonyCustodyUnavailable>
+  <INH_ColonyCustodyStoreDisabled>Ative a custódia em crioestase nas configurações do mod para guardar outros indivíduos. Os que já estão sob custódia ainda podem voltar a este mapa, e as operações pendentes podem ser retomadas.</INH_ColonyCustodyStoreDisabled>
+  <INH_ColonyCustodyNoBases>Primeiro, registre no coordenador uma base carregada do jogador.</INH_ColonyCustodyNoBases>
+  <INH_ColonyCustodyBase>Base de custódia</INH_ColonyCustodyBase>
+  <INH_ColonyCustodyCandidates>Indivíduos disponíveis neste mapa</INH_ColonyCustodyCandidates>
+  <INH_ColonyCustodyStored>Indivíduos sob custódia nesta base</INH_ColonyCustodyStored>
+  <INH_ColonyCustodyNoCandidates>Nenhum colono ou animal disponível. Verifique a convocação, a saúde e as reservas de transporte.</INH_ColonyCustodyNoCandidates>
+  <INH_ColonyCustodyNoStored>Nenhum colono ou animal sob custódia nesta base.</INH_ColonyCustodyNoStored>
+  <INH_ColonyCustodyPerson>Colono</INH_ColonyCustodyPerson>
+  <INH_ColonyCustodyAnimal>Animal</INH_ColonyCustodyAnimal>
+  <INH_ColonyCustodyDetails>{0} · Itens carregados: {1}</INH_ColonyCustodyDetails>
+  <INH_ColonyCustodyStore>Colocar em custódia</INH_ColonyCustodyStore>
+</LanguageData>

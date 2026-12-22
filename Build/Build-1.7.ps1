@@ -69,14 +69,20 @@ function Resolve-TargetDll([string]$DefaultRelative, [string]$FlatFileName) {
 
 function Invoke-CscBuild([string]$Label, [string]$OutDll, [string[]]$ExtraRefs, [string[]]$Sources) {
     if ($Sources.Count -eq 0) { throw "No source files found for $Label" }
-    $args = @('/nologo', '/noconfig', '/nostdlib+', '/target:library', '/langversion:5', '/optimize+', ('/out:' + $OutDll)) + $compilerReferences + $ExtraRefs + $Sources
+    $args = @('/nologo', '/nostdlib+', '/target:library', '/langversion:5', '/optimize+', ('/out:' + $OutDll)) + $compilerReferences + $ExtraRefs + $Sources
+    $rspFile = $OutDll + '.rsp'
+    $rspLines = foreach ($a in $args) {
+        if ($a -match '\s') { '"' + ($a -replace '"', '\"') + '"' } else { $a }
+    }
+    [IO.File]::WriteAllLines($rspFile, [string[]]$rspLines, (New-Object System.Text.UTF8Encoding($false)))
     $prevEap = $ErrorActionPreference
     $ErrorActionPreference = 'Continue'
     try {
-        $diag = @(& $CompilerPath @args 2>&1 | ForEach-Object { $_.ToString() })
+        $diag = @(& $CompilerPath '/noconfig' ('@' + $rspFile) 2>&1 | ForEach-Object { $_.ToString() })
         $code = $LASTEXITCODE
     } finally {
         $ErrorActionPreference = $prevEap
+        if (Test-Path -LiteralPath $rspFile) { Remove-Item -LiteralPath $rspFile -Force -ErrorAction SilentlyContinue }
     }
     foreach ($line in $diag) { Write-Output $line }
     if ($code -ne 0) { throw ("$Label build failed (exit $code): " + ($diag -join "`n")) }

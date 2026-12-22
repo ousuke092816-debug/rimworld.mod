@@ -50,6 +50,7 @@ namespace Inheritance.Colony
         // A loss may be acknowledged only when all original live player pawns are together in their native caravan or destination.
         private string ObserveLoss(PhysicalTransportRecord r,out int[] counts)
         {
+            RequireRoute(r.sourceId,r.destinationId);
             if (r.departureReceipt == null || r.arrivalReceipt != null || r.cancelReceipt != null ||
                 !(r.stage == PhysicalStage.NeedsAttention || r.stage == PhysicalStage.InTransit) || r.losses.Any(l => l.receipt == null))
                 throw new InvalidOperationException("Transport is not ready for loss reconciliation");
@@ -106,6 +107,7 @@ namespace Inheritance.Colony
         {
             Gate(); PhysicalGate(); var r=PhysicalJob(cause);
             if (r.stage == PhysicalStage.Arrived) return;
+            RequireRoute(r.sourceId,r.destinationId);
             if (r.stage != PhysicalStage.NeedsAttention || r.departureReceipt == null || r.losses.Any(l => l.receipt == null)) throw new InvalidOperationException("Only a departed held transport can be rechecked");
             if (PhysicalTransitMatches(r)) { r.stage=PhysicalStage.InTransit; r.problem=null; }
             else if (DeliveredMatches(r)) { r.stage=PhysicalStage.Arriving; CompletePhysicalArrival(r); }

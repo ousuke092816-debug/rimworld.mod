@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+  <ScenarioDef ParentName="ScenarioBase">
+    <defName>INH_W17_752a_SixCulturesUnited</defName>
+    <label>Six Cultures United: The Grand Joint City</label>
+    <description>Begin with six colonists and aim for cooperation with all 24 cities of the Inheritance Sphere. Choose representatives of the six cultures and six species manually; track cooperation yourself.</description>
+    <scenario>
+      <name>Six Cultures United: The Grand Joint City</name>
+      <summary>Six colonists, six cultures, six species, and 24 cities.</summary>
+      <description>Begin with six colonists and aim for cooperation with all 24 cities of the Inheritance Sphere. Choose representatives of the six cultures and six species manually; track cooperation yourself.</description>
+      <parts>
+        <li Class="ScenPart_ConfigPage_ConfigureStartingPawns"><def>ConfigPage_ConfigureStartingPawns</def><pawnCount>6</pawnCount><pawnChoiceCount>12</pawnChoiceCount></li>
+        <li Class="ScenPart_PlayerPawnsArriveMethod"><def>PlayerPawnsArriveMethod</def><method>Standing</method></li>
+        <li Class="ScenPart_StartingThing_Defined"><def>StartingThing_Defined</def><thingDef>MealSurvivalPack</thingDef><count>48</count></li>
+        <li Class="ScenPart_StartingThing_Defined"><def>StartingThing_Defined</def><thingDef>MedicineIndustrial</thingDef><count>18</count></li>
+        <li Class="ScenPart_StartingThing_Defined"><def>StartingThing_Defined</def><thingDef>Steel</thingDef><count>400</count></li>
+        <li Class="ScenPart_GameStartDialog"><def>GameStartDialog</def><textKey>INH_W17_752a_SixCulturesUnited_03</textKey><closeSound>GameStartSting</closeSound></li>
+      </parts>
+    </scenario>
+  </ScenarioDef>
+</Defs>

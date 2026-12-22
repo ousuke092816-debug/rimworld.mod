@@ -1,0 +1,83 @@
+[
+  {
+    "Sheet": "H01",
+    "Cells": [
+      { "Culture": "starmound", "Gender": "Male",   "Dir": "south" },
+      { "Culture": "starmound", "Gender": "Male",   "Dir": "east"  },
+      { "Culture": "starmound", "Gender": "Female", "Dir": "south" },
+      { "Culture": "starmound", "Gender": "Female", "Dir": "east"  }
+    ]
+  },
+  {
+    "Sheet": "H02",
+    "Cells": [
+      { "Culture": "irontree", "Gender": "Male",   "Dir": "south" },
+      { "Culture": "irontree", "Gender": "Male",   "Dir": "east"  },
+      { "Culture": "irontree", "Gender": "Female", "Dir": "south" },
+      { "Culture": "irontree", "Gender": "Female", "Dir": "east"  }
+    ]
+  },
+  {
+    "Sheet": "H03",
+    "Cells": [
+      { "Culture": "forge", "Gender": "Male",   "Dir": "south" },
+      { "Culture": "forge", "Gender": "Male",   "Dir": "east"  },
+      { "Culture": "forge", "Gender": "Female", "Dir": "south" },
+      { "Culture": "forge", "Gender": "Female", "Dir": "east"  }
+    ]
+  },
+  {
+    "Sheet": "H04",
+    "Cells": [
+      { "Culture": "whitecrown", "Gender": "Male",   "Dir": "south" },
+      { "Culture": "whitecrown", "Gender": "Male",   "Dir": "east"  },
+      { "Culture": "whitecrown", "Gender": "Female", "Dir": "south" },
+      { "Culture": "whitecrown", "Gender": "Female", "Dir": "east"  }
+    ]
+  },
+  {
+    "Sheet": "H05",
+    "Cells": [
+      { "Culture": "tidering", "Gender": "Male",   "Dir": "south" },
+      { "Culture": "tidering", "Gender": "Male",   "Dir": "east"  },
+      { "Culture": "tidering", "Gender": "Female", "Dir": "south" },
+      { "Culture": "tidering", "Gender": "Female", "Dir": "east"  }
+    ]
+  },
+  {
+    "Sheet": "H06",
+    "Cells": [
+      { "Culture": "skymark", "Gender": "Male",   "Dir": "south" },
+      { "Culture": "skymark", "Gender": "Male",   "Dir": "east"  },
+      { "Culture": "skymark", "Gender": "Female", "Dir": "south" },
+      { "Culture": "skymark", "Gender": "Female", "Dir": "east"  }
+    ]
+  },
+  {
+    "Sheet": "H07",
+    "Cells": [
+      { "Culture": "starmound", "Gender": "Male",   "Dir": "north" },
+      { "Culture": "starmound", "Gender": "Female", "Dir": "north" },
+      { "Culture": "irontree",  "Gender": "Male",   "Dir": "north" },
+      { "Culture": "irontree",  "Gender": "Female", "Dir": "north" }
+    ]
+  },
+  {
+    "Sheet": "H08",
+    "Cells": [
+      { "Culture": "forge",      "Gender": "Male",   "Dir": "north" },
+      { "Culture": "forge",      "Gender": "Female", "Dir": "north" },
+      { "Culture": "whitecrown", "Gender": "Male",   "Dir": "north" },
+      { "Culture": "whitecrown", "Gender": "Female", "Dir": "north" }
+    ]
+  },
+  {
+    "Sheet": "H09",
+    "Cells": [
+      { "Culture": "tidering", "Gender": "Male",   "Dir": "north" },
+      { "Culture": "tidering", "Gender": "Female", "Dir": "north" },
+      { "Culture": "skymark",  "Gender": "Male",   "Dir": "north" },
+      { "Culture": "skymark",  "Gender": "Female", "Dir": "north" }
+    ]
+  }
+]

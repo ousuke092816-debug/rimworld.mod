@@ -1,0 +1,7 @@
+# Batch 126A verification, 2026-12-12
+
+- Dedicated C# 5 `/warnaserror+` test: 120 checks passed in 8 ms, including metadata, both descriptions, malformed tags, deterministic canonical XML, independent SHA-256 verification, tampering, DTD/XXE rejection and culture independence.
+- The requested six-target `Build/Build-1.7.ps1` command succeeded with no warnings or errors. It used installed RimWorld **1.7.5036 rev31**, not **1.7.5033 rev1153**, so the exact-version build remains unverified.
+- The requested original `Build/Run-PureTests.ps1` failed three attempts at compilation because `work/pure-tests/Inheritance.PureTests.exe` was locked by another process. An isolated copy of the runner with only the project root and output directory adjusted passed 11,347/11,347 in 79,474 ms; it uses the same fixed input list and excludes Batch 126A. This does not make the original-path run a pass.
+- Workflow preflight verified its manifest inputs using Blender's bundled Python: `work/batch126a/preflight/Summary.md`. The WindowsApps Python alias was inaccessible. The session did not provide `get_usage_limits`, so usage measurements are unavailable.
+- The model is a publishing proposal. Existing About.xml files remain at 1.6 / 0.4.16; actual packaging, image creation, native compatibility, Workshop publication, exact-version testing and Tier 1 acceptance remain outstanding. See [README](README.md).

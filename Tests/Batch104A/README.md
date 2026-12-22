@@ -1,0 +1,9 @@
+# Batch 104A: caravan bridge
+
+Run `powershell -NoProfile -ExecutionPolicy Bypass -File C:\Inheritance\Tests\Batch104A\Run.ps1`. The fixed-list `Build/Run-PureTests.ps1` does not include this bridge; this separate runner compiles it with C# 5 and warnings as errors.
+
+The caller supplies snapshots and is responsible for native integration. Capacity is the sum of each pawn or animal's base capacity multiplied by `(1 - injuryPenalty) * (1 - weatherPenalty)`. Each cargo stack contributes count times unit mass, including food. Nutrition demand includes every pawn and animal. Food is counted only if it is nonperishable or its remaining shelf life is strictly greater than travel days plus buffer; the required nutrition covers that same horizon. This conservative rule does not simulate eating food in expiry order. Zero nutrition demand gives an unlimited food duration, represented by null. An empty caravan cannot depart.
+
+One bridge represents one formation and one caravan/market silver pair. The initial balances and ordered settlements are persisted; a positive delta credits the caravan, while a negative delta debits it. Matching retries return the original receipt and conflicting cause-key reuse fails. Failed balance checks and arithmetic overflows leave balances and receipt history unchanged. Calls must be serialized by the host. Reliable persistence of the updated bridge and coordination with external inventories, market ledgers and game saves are the host's responsibility; this pure model alone cannot make those operations atomic.
+
+The XML codec accepts only its canonical output, prohibits DTDs, and replays every settlement. SHA-256 detects inconsistencies but is not an authentication signature. The XML is a bridge snapshot, not a RimWorld Def or native save schema. No DLC-specific Defs are emitted. Policy assumptions and native game behavior require independent validation.

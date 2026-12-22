@@ -1,0 +1,13 @@
+# Batch 93A: texture-path audit contract
+
+`AssetPathFallbackRegistryModel.Scan` takes exported XML documents and an ordinal, case-sensitive inventory of texture paths that the caller has independently verified are mounted for the active load order. The inventory must include the Core fallback `World/WorldObjects/Expanding/Town`. Scan rejects malformed XML, DTDs, path elements with markup/attributes, and unsafe paths; it counts each of the five specified tags by tag and path. The inventory is a caller assertion, not a filesystem probe. Only paths occurring in the input documents become registry entries.
+
+`Rewrite(xml, true)` substitutes that fallback for registered paths missing from the inventory. `Rewrite(xml, false)` rejects missing paths. Both reject paths absent from the registry and validate the whole document before returning it. Rewriting returns XML in memory; it does not change exporter outputs or the running game. The fallback is a single Core texture: a consumer requiring directional, multi-graphic or other specialized variants needs a compatible fallback and native validation before use. Therefore this model does not guarantee that every possible graphic can load without game errors.
+
+`AssetFallbackRegistryXmlCodec` stores sorted entries in a strict canonical XML format with a SHA-256 digest and rejects inconsistent availability. A digest detects accidental or un-rehashed changes, not a forged registry. Validate inventory and DLC/load-order provenance again when accepting a registry from another source. Paths allow only slash-separated letters, digits, underscores and hyphens; dots, extensions, backslashes, whitespace, traversal and control characters are rejected. This deliberately conservative rule may reject otherwise valid game paths.
+
+The requested concrete tags are texture tags; no audio schema or audio fallback was specified, so audio paths are not audited. No DLC names, definitions or target content are embedded in the model.
+
+Run `Tests/Batch93A/Run.ps1` for isolated C# 5 warnings-as-errors tests. `Audit-GeneratedPacks.ps1` also scans existing `work/generated-packs-175033/**/Defs.xml` inputs, using only the Core fallback in its inventory; it performs no edits. The audit is an offline exercise, not proof that those packs are installed or that the game can load their graphics.
+
+The installed 1.7.5036 rev31 `Assets.zip` contained `Resources/Textures/World/WorldObjects/Expanding/Town.psd.dds.split`; its Core faction XML references the same path. The specified 1.7.5033 rev1153 archive was not available for equivalent verification in this session.

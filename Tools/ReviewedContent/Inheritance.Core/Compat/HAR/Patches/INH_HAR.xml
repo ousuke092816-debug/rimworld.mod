@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Patch>
+  <Operation Class="PatchOperationFindMod" MayRequire="erdelf.HumanoidAlienRaces">
+    <mods><li>Humanoid Alien Races</li></mods>
+    <match Class="PatchOperationSequence">
+      <operations>
+        <li Class="PatchOperationConditional">
+          <xpath>Defs/AlienRace.ThingDef_AlienRace[defName="INH_Species_Starmound" or defName="INH_Species_Irontree" or defName="INH_Species_Forge" or defName="INH_Species_Whitecrown" or defName="INH_Species_Tidering" or defName="INH_Species_Skymark"]/race[not(renderTree)]</xpath>
+          <match Class="PatchOperationAdd">
+            <xpath>Defs/AlienRace.ThingDef_AlienRace[defName="INH_Species_Starmound" or defName="INH_Species_Irontree" or defName="INH_Species_Forge" or defName="INH_Species_Whitecrown" or defName="INH_Species_Tidering" or defName="INH_Species_Skymark"]/race[not(renderTree)]</xpath>
+            <value><renderTree>Humanlike</renderTree></value>
+          </match>
+        </li>
+        <li Class="PatchOperationConditional">
+          <xpath>Defs/AlienRace.ThingDef_AlienRace[defName="INH_Species_Starmound" or defName="INH_Species_Irontree" or defName="INH_Species_Forge" or defName="INH_Species_Whitecrown" or defName="INH_Species_Tidering" or defName="INH_Species_Skymark"]/alienRace/generalSettings/alienPartGenerator[not(headTypes)]</xpath>
+          <match Class="PatchOperationAdd">
+            <xpath>Defs/AlienRace.ThingDef_AlienRace[defName="INH_Species_Starmound" or defName="INH_Species_Irontree" or defName="INH_Species_Forge" or defName="INH_Species_Whitecrown" or defName="INH_Species_Tidering" or defName="INH_Species_Skymark"]/alienRace/generalSettings/alienPartGenerator[not(headTypes)]</xpath>
+            <value><headTypes><li>Male_AverageNormal</li><li>Female_AverageNormal</li></headTypes></value>
+          </match>
+        </li>
+        <li Class="PatchOperationConditional">
+          <xpath>Defs/AlienRace.ThingDef_AlienRace[defName="INH_Species_Starmound" or defName="INH_Species_Irontree" or defName="INH_Species_Forge" or defName="INH_Species_Whitecrown" or defName="INH_Species_Tidering" or defName="INH_Species_Skymark"]/alienRace/generalSettings/alienPartGenerator[not(bodyTypes)]</xpath>
+          <match Class="PatchOperationAdd">
+            <xpath>Defs/AlienRace.ThingDef_AlienRace[defName="INH_Species_Starmound" or defName="INH_Species_Irontree" or defName="INH_Species_Forge" or defName="INH_Species_Whitecrown" or defName="INH_Species_Tidering" or defName="INH_Species_Skymark"]/alienRace/generalSettings/alienPartGenerator[not(bodyTypes)]</xpath>
+            <value><bodyTypes><li MayRequire="Ludeon.RimWorld.Biotech">Baby</li><li MayRequire="Ludeon.RimWorld.Biotech">Child</li><li>Male</li><li>Female</li></bodyTypes></value>
+          </match>
+        </li>
+        <li Class="PatchOperationConditional">
+          <xpath>Defs/AlienRace.ThingDef_AlienRace[defName="INH_Species_Starmound" or defName="INH_Species_Irontree" or defName="INH_Species_Forge" or defName="INH_Species_Whitecrown" or defName="INH_Species_Tidering" or defName="INH_Species_Skymark"]/alienRace/graphicPaths[not(skinShader)]</xpath>
+          <match Class="PatchOperationAdd">
+            <xpath>Defs/AlienRace.ThingDef_AlienRace[defName="INH_Species_Starmound" or defName="INH_Species_Irontree" or defName="INH_Species_Forge" or defName="INH_Species_Whitecrown" or defName="INH_Species_Tidering" or defName="INH_Species_Skymark"]/alienRace/graphicPaths[not(skinShader)]</xpath>
+            <value><skinShader>CutoutSkin</skinShader></value>
+          </match>
+        </li>
+      </operations>
+    </match>
+  </Operation>
+</Patch>

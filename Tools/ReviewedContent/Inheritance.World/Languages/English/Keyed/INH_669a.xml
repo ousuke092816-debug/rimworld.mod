@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <INH_W15_Outpost_Agriculture_01>Spring: The seedbeds stayed warm, and the seeds have sprouted.</INH_W15_Outpost_Agriculture_01>
+  <INH_W15_Outpost_Agriculture_02>Spring: A late frost threatens the seedlings. Cover them, move them indoors, or watch the field.</INH_W15_Outpost_Agriculture_02>
+  <INH_W15_Outpost_Agriculture_03>Summer: The crew carried water in shifts and kept the fields from drying out.</INH_W15_Outpost_Agriculture_03>
+  <INH_W15_Outpost_Agriculture_04>Summer: The irrigation channel is running low. Repair it, ration water, or wait for rain.</INH_W15_Outpost_Agriculture_04>
+  <INH_W15_Outpost_Agriculture_05>Autumn: The harvest was dried and stored for winter.</INH_W15_Outpost_Agriculture_05>
+  <INH_W15_Outpost_Agriculture_06>Autumn: The grain is still damp. Keep drying it, use it first, or put it in storage.</INH_W15_Outpost_Agriculture_06>
+  <INH_W15_Outpost_Agriculture_07>Winter: Greenhouse repairs are complete, and greens are still being harvested.</INH_W15_Outpost_Agriculture_07>
+  <INH_W15_Outpost_Agriculture_08>Winter: Greenhouse fuel is running low. Deliver more fuel, reduce cultivation, or stop heating.</INH_W15_Outpost_Agriculture_08>
+  <INH_W15_Outpost_Mining_01>Spring: The drainage channel is clear, and work in the mine has resumed.</INH_W15_Outpost_Mining_01>
+  <INH_W15_Outpost_Mining_02>Spring: Meltwater is pooling at the mine entrance. Dig a drain, halt work, or stack sandbags.</INH_W15_Outpost_Mining_02>
+  <INH_W15_Outpost_Mining_03>Summer: The crew followed the seam carefully and brought the ore out safely.</INH_W15_Outpost_Mining_03>
+  <INH_W15_Outpost_Mining_04>Summer: A mine support is creaking. Reinforce it, dig elsewhere, or stop work.</INH_W15_Outpost_Mining_04>
+  <INH_W15_Outpost_Mining_05>Autumn: The crew inspected its tools and hauled ore out before winter.</INH_W15_Outpost_Mining_05>
+  <INH_W15_Outpost_Mining_06>Autumn: The hauling path is starting to give way. Repair it, carry lighter loads, or find another route.</INH_W15_Outpost_Mining_06>
+  <INH_W15_Outpost_Mining_07>Winter: The entrance was cleared of snow and the stored ore sorted.</INH_W15_Outpost_Mining_07>
+  <INH_W15_Outpost_Mining_08>Winter: The air in the mine is stale. Fix the ventilation, withdraw outside, or shorten shifts.</INH_W15_Outpost_Mining_08>
+  <INH_W15_Outpost_Smithing_01>Spring: The forge was inspected, and the crew finished making repair fittings.</INH_W15_Outpost_Smithing_01>
+  <INH_W15_Outpost_Smithing_02>Spring: A crack has appeared in the forge wall. Repair it, reduce the heat, or stop work.</INH_W15_Outpost_Smithing_02>
+  <INH_W15_Outpost_Smithing_03>Summer: The blades were sharpened and the farm tools returned to the field.</INH_W15_Outpost_Smithing_03>
+  <INH_W15_Outpost_Smithing_04>Summer: Heat is building up in the workshop. Improve ventilation, rotate the crew sooner, or let the fire die down.</INH_W15_Outpost_Smithing_04>
+  <INH_W15_Outpost_Smithing_05>Autumn: Spare parts are ready for winter repairs.</INH_W15_Outpost_Smithing_05>
+  <INH_W15_Outpost_Smithing_06>Autumn: Metal stocks are low. Request a trade, use old tools, or postpone production.</INH_W15_Outpost_Smithing_06>
+  <INH_W15_Outpost_Smithing_07>Winter: The crew repaired broken fasteners while keeping warm.</INH_W15_Outpost_Smithing_07>
+  <INH_W15_Outpost_Smithing_08>Winter: Snow is blowing into the fuel store. Repair the roof, move the fuel, or reduce consumption.</INH_W15_Outpost_Smithing_08>
+  <INH_W15_Outpost_Trade_01>Spring: The crew traded supplies with a caravan and reconciled the ledger.</INH_W15_Outpost_Trade_01>
+  <INH_W15_Outpost_Trade_02>Spring: Muddy roads are delaying a wagon. Send help, lighten its load, or wait for it to arrive.</INH_W15_Outpost_Trade_02>
+  <INH_W15_Outpost_Trade_03>Summer: Surplus goods were exchanged for much-needed cloth.</INH_W15_Outpost_Trade_03>
+  <INH_W15_Outpost_Trade_04>Summer: Some goods got wet in the rain. Dry them, lower the price, or postpone the trade.</INH_W15_Outpost_Trade_04>
+  <INH_W15_Outpost_Trade_05>Autumn: Food and fuel deals were settled before winter.</INH_W15_Outpost_Trade_05>
+  <INH_W15_Outpost_Trade_06>Autumn: The trading partner has missed the agreed time. Send a messenger, find another partner, or wait longer.</INH_W15_Outpost_Trade_06>
+  <INH_W15_Outpost_Trade_07>Winter: Both sides agreed to share supplies through trade and set out for home.</INH_W15_Outpost_Trade_07>
+  <INH_W15_Outpost_Trade_08>Winter: A blizzard may block the journey home. Leave early, seek shelter, or wait for the weather to clear.</INH_W15_Outpost_Trade_08>
+  <INH_W15_Outpost_Medicine_01>Spring: Herbs were sorted and the clinic shelves organized.</INH_W15_Outpost_Medicine_01>
+  <INH_W15_Outpost_Medicine_02>Spring: The herb storage box is damp. Replace the box, dry the herbs, or hold off using them.</INH_W15_Outpost_Medicine_02>
+  <INH_W15_Outpost_Medicine_03>Summer: The injuries were treated and the bandage supply replenished.</INH_W15_Outpost_Medicine_03>
+  <INH_W15_Outpost_Medicine_04>Summer: A patient is developing a fever. Let them rest, bring water, or call a doctor.</INH_W15_Outpost_Medicine_04>
+  <INH_W15_Outpost_Medicine_05>Autumn: Medicines were checked and arranged so the oldest will be used first.</INH_W15_Outpost_Medicine_05>
+  <INH_W15_Outpost_Medicine_06>Autumn: Bandages are running low. Gather cloth, request a trade, or use them sparingly.</INH_W15_Outpost_Medicine_06>
+  <INH_W15_Outpost_Medicine_07>Winter: The clinic was warmed and beds made ready for patients.</INH_W15_Outpost_Medicine_07>
+  <INH_W15_Outpost_Medicine_08>Winter: The medicine store is getting too cold. Move supplies indoors, increase heating, or monitor the temperature.</INH_W15_Outpost_Medicine_08>
+</LanguageData>

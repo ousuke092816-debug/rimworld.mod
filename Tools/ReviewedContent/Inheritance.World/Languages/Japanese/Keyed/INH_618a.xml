@@ -1,0 +1,56 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <INH_IdeoVoices_Starmound_MemeTitle>家での呼び名</INH_IdeoVoices_Starmound_MemeTitle>
+  <INH_IdeoVoices_Starmound_MemeText>星墓の碑には、朝の光でようやく読めるほど浅い字がある。王も石工も、そこには台所から呼ばれた名を持つ。</INH_IdeoVoices_Starmound_MemeText>
+  <INH_IdeoVoices_Starmound_PreceptTitle>死者の名を借りるとき</INH_IdeoVoices_Starmound_PreceptTitle>
+  <INH_IdeoVoices_Starmound_PreceptText>子に故人の名を贈るなら、その人がよくした失敗も一つ話してやれ。立派な人の一生は、子供の背には重い。</INH_IdeoVoices_Starmound_PreceptText>
+  <INH_IdeoVoices_Starmound_RitualTitle>朝日の名読み</INH_IdeoVoices_Starmound_RitualTitle>
+  <INH_IdeoVoices_Starmound_RitualText>夜明けの碑庭で、遺族が石の上に水を打つ。深い字にまだ水が残るうちに、先に乾いた小さな名を子供たちが拾い読みする。</INH_IdeoVoices_Starmound_RitualText>
+  <INH_IdeoVoices_Starmound_Speech>ここに眠るのは、七つの橋を架けた人。さあ、あの人が朝ご飯に遅れると、母さんは何と呼んだかな。</INH_IdeoVoices_Starmound_Speech>
+  <INH_IdeoVoices_Starmound_Response>ねぼすけ、ねぼすけ、粥が冷めるよ。今朝は向こう岸まで聞こえたかい。</INH_IdeoVoices_Starmound_Response>
+
+  <INH_IdeoVoices_Irontree_MemeTitle>木陰の親子</INH_IdeoVoices_Irontree_MemeTitle>
+  <INH_IdeoVoices_Irontree_MemeText>鉄樹では、夏の昼に木陰が重なる家同士、互いの子をわが子とする。どの子も暑い盛りを、いくつもの家の葉音に包まれて育つ。</INH_IdeoVoices_Irontree_MemeText>
+  <INH_IdeoVoices_Irontree_PreceptTitle>昼寝の枝は残せ</INH_IdeoVoices_Irontree_PreceptTitle>
+  <INH_IdeoVoices_Irontree_PreceptText>大枝を落とす前に、昼の木陰をたどっておいで。そこで眠る子がいたら、次の枝がその背をおおう夏まで待つんだよ。</INH_IdeoVoices_Irontree_PreceptText>
+  <INH_IdeoVoices_Irontree_RitualTitle>影の引っ越し</INH_IdeoVoices_Irontree_RitualTitle>
+  <INH_IdeoVoices_Irontree_RitualText>若木の影が古木の影に届く日、二つの家で寝床を運ぶ。子供は眠ったまま。頭の上で葉ずれの音だけが変わる。</INH_IdeoVoices_Irontree_RitualText>
+  <INH_IdeoVoices_Irontree_Speech>そっちは根が張ってるよ。足元に気をつけて。ほら、この子が生まれた日に植えたのが、もうこんなに。</INH_IdeoVoices_Irontree_Speech>
+  <INH_IdeoVoices_Irontree_Response>しっ。お祝いの深根笛は、起きてから。</INH_IdeoVoices_Irontree_Response>
+
+  <INH_IdeoVoices_Forge_MemeTitle>二人目の銘</INH_IdeoVoices_Forge_MemeTitle>
+  <INH_IdeoVoices_Forge_MemeText>炉の名工は、道具に自分の銘を打つとき、隣に指二本ぶんの地金を残す。いつかそれを直す職人の取り分だ。</INH_IdeoVoices_Forge_MemeText>
+  <INH_IdeoVoices_Forge_PreceptTitle>修理の跡を磨き消すな</INH_IdeoVoices_Forge_PreceptTitle>
+  <INH_IdeoVoices_Forge_PreceptText>折れた所は、次の職人に読めるようにしておけ。同じ所で二度折れたなら、今度は図面を直せ。</INH_IdeoVoices_Forge_PreceptText>
+  <INH_IdeoVoices_Forge_RitualTitle>親方の打ち損じ</INH_IdeoVoices_Forge_RitualTitle>
+  <INH_IdeoVoices_Forge_RitualText>工房で一番年上の職人が、自作の道具を持って見習いの列に並ぶ。修理代は昔から、どこをどうしくじったか、皆の前で一席。</INH_IdeoVoices_Forge_RitualText>
+  <INH_IdeoVoices_Forge_Speech>この槌、柄が三本も折れた。一本目は木のせい、二本目は弟子のせいにした。三本目でやっと槌の頭を裏返したら、柄に当たる角が、まあ見事な刃になってたよ。</INH_IdeoVoices_Forge_Speech>
+  <INH_IdeoVoices_Forge_Response>親方、角はこっちで落とすよ。弟子には自分で話しに行きな。</INH_IdeoVoices_Forge_Response>
+
+  <INH_IdeoVoices_Whitecrown_MemeTitle>最後の一席</INH_IdeoVoices_Whitecrown_MemeTitle>
+  <INH_IdeoVoices_Whitecrown_MemeText>白冠の議場では、上座から順に席を立つ。最後に残る一人は、誰にも頭を下げずにものを言ってよい。</INH_IdeoVoices_Whitecrown_MemeText>
+  <INH_IdeoVoices_Whitecrown_PreceptTitle>結びの言葉を急ぐべからず</INH_IdeoVoices_Whitecrown_PreceptTitle>
+  <INH_IdeoVoices_Whitecrown_PreceptText>最後の一人が口を開くまで、書記は筆を置いてはならぬ。発言なきをもって一同の同意と記すことを禁ずる。</INH_IdeoVoices_Whitecrown_PreceptText>
+  <INH_IdeoVoices_Whitecrown_RitualTitle>冠を残す礼</INH_IdeoVoices_Whitecrown_RitualTitle>
+  <INH_IdeoVoices_Whitecrown_RitualText>議員は席を立つとき、冠を席に残す。書記は最後の一人の言葉を書き取り、朝までにその写しを一つ一つの冠の内に納める。</INH_IdeoVoices_Whitecrown_RitualText>
+  <INH_IdeoVoices_Whitecrown_Speech>書記様、長らくお待たせしました。橋を架ける議案に異存はございません。ただ、図面の上で東の橋脚が立つ所に、私の家がございます。</INH_IdeoVoices_Whitecrown_Speech>
+  <INH_IdeoVoices_Whitecrown_Response>一字も違えず承りました。明朝、皆様にはこの一行をひたいに当てていただきます。</INH_IdeoVoices_Whitecrown_Response>
+
+  <INH_IdeoVoices_Tidering_MemeTitle>片道の舟賃</INH_IdeoVoices_Tidering_MemeTitle>
+  <INH_IdeoVoices_Tidering_MemeText>潮環の渡しで舟を出してもらったら、お返しは向こう岸で出会った見知らぬ人に。そうやって親切は、川を上りも下りもする。</INH_IdeoVoices_Tidering_MemeText>
+  <INH_IdeoVoices_Tidering_PreceptTitle>帰りの一席を売るな</INH_IdeoVoices_Tidering_PreceptTitle>
+  <INH_IdeoVoices_Tidering_PreceptText>帰り舟には一人ぶん、金を取らぬ席を空けておけ。名を聞くのは岸を離れてから。話したければ、向こうから話す。</INH_IdeoVoices_Tidering_PreceptText>
+  <INH_IdeoVoices_Tidering_RitualTitle>櫂休めの一節</INH_IdeoVoices_Tidering_RitualTitle>
+  <INH_IdeoVoices_Tidering_RitualText>渡し守が舟歌の途中で櫂を上げる。歌がとぎれた川面を、いつもなら水音に消える小さな声が渡ってくる。</INH_IdeoVoices_Tidering_RitualText>
+  <INH_IdeoVoices_Tidering_Speech>上りは麦でいっぱいだ。下りは塩でいっぱいだ。おうい、岸のそこの人、あんたの荷は何だい。</INH_IdeoVoices_Tidering_Speech>
+  <INH_IdeoVoices_Tidering_Response>ぬれた靴が二つだけ。片方ずつなら、まだ乗るかい。</INH_IdeoVoices_Tidering_Response>
+
+  <INH_IdeoVoices_Skymark_MemeTitle>空白の星図</INH_IdeoVoices_Skymark_MemeTitle>
+  <INH_IdeoVoices_Skymark_MemeText>空標の星図で、最も多くの手を経た所は紙が薄い。そこにはまだ星が一つもない。代々の測手が指を置き、今夜こそはと空を見た所だ。</INH_IdeoVoices_Skymark_MemeText>
+  <INH_IdeoVoices_Skymark_PreceptTitle>雲の下に星を描くな</INH_IdeoVoices_Skymark_PreceptTitle>
+  <INH_IdeoVoices_Skymark_PreceptText>予報と観測は別の紙に記せ。雲で見えなかった晩も、そこにいて空を見た者は自分の名を書いてよい。</INH_IdeoVoices_Skymark_PreceptText>
+  <INH_IdeoVoices_Skymark_RitualTitle>曇天の点呼</INH_IdeoVoices_Skymark_RitualTitle>
+  <INH_IdeoVoices_Skymark_RitualText>丘の観測所で古い帳面を開き、星の見えなかった晩の当番を一人ずつ呼ぶ。今夜の夜番がその人の立った場所へ行き、同じ方角を確かめて答える。</INH_IdeoVoices_Skymark_RitualText>
+  <INH_IdeoVoices_Skymark_Speech>峠の標石、冬の三日。記録は雪。署名は、字を習いたての母です。最後の一字だけ、紙を裏から見ても読めます。</INH_IdeoVoices_Skymark_Speech>
+  <INH_IdeoVoices_Skymark_Response>峠の標石、変わりなし。雲の切れ間に星一つ。母さん、こっちの紙に、私の名で書いておくよ。</INH_IdeoVoices_Skymark_Response>
+</LanguageData>

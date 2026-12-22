@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+  <ScenarioDef ParentName="Crashlanded" MayRequire="Ludeon.RimWorld.Odyssey">
+    <defName>INH_Challenge04_OrbitalRuinHunters_750a</defName>
+    <label>Skymark Orbital Ruin Hunters</label>
+    <description>A Skymark expedition follows traces of an ancient orbital relay. Explore and record ruins of all six cultures, then return with your findings. Requires Odyssey.</description>
+    <scenario>
+      <name>Skymark Orbital Ruin Hunters</name>
+      <summary>Survive, investigate an ancient relay, and document six cultures.</summary>
+      <description>A Skymark expedition follows traces of an ancient orbital relay. Explore and record ruins of all six cultures, then return with your findings. Requires Odyssey.</description>
+    </scenario>
+  </ScenarioDef>
+</Defs>

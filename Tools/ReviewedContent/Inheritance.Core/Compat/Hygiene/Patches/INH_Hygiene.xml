@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Patch>
+  <Operation Class="PatchOperationFindMod" MayRequire="Dubwise.DubsBadHygiene">
+    <mods><li>Dubs Bad Hygiene</li></mods>
+    <match Class="PatchOperationSequence">
+      <operations>
+        <li Class="PatchOperationConditional">
+          <xpath>Defs/ThingDef[defName="HospitalBed" or defName="Bed"]/comps/li[@Class="CompProperties_AffectedByFacilities"][not(linkableFacilities) and /Defs/ThingDef[defName="INH_Arch_IrontreeBed"] and /Defs/ThingDef[defName="INH_Arch_TideringPurifier"]]</xpath>
+          <match Class="PatchOperationAdd">
+            <xpath>Defs/ThingDef[defName="HospitalBed" or defName="Bed"]/comps/li[@Class="CompProperties_AffectedByFacilities"][not(linkableFacilities) and /Defs/ThingDef[defName="INH_Arch_IrontreeBed"] and /Defs/ThingDef[defName="INH_Arch_TideringPurifier"]]</xpath>
+            <value><linkableFacilities><li>INH_Arch_IrontreeBed</li><li>INH_Arch_TideringPurifier</li></linkableFacilities></value>
+          </match>
+        </li>
+      </operations>
+    </match>
+  </Operation>
+</Patch>

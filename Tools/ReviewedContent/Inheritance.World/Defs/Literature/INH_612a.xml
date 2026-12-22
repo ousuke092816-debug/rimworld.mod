@@ -1,0 +1,3567 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+  <RulePackDef>
+    <defName>INH_612a_Starmound_Given_JA</defName>
+    <rulePack>
+      <rulesStrings>
+        <li>r_name->セレネ</li>
+        <li>r_name->オルサ</li>
+        <li>r_name->ミレト</li>
+        <li>r_name->ナイア</li>
+        <li>r_name->エノク</li>
+        <li>r_name->リュシ</li>
+        <li>r_name->タレム</li>
+        <li>r_name->エステル</li>
+        <li>r_name->サヴィ</li>
+        <li>r_name->イルマ</li>
+        <li>r_name->アトリ</li>
+        <li>r_name->ロアン</li>
+        <li>r_name->ケイラ</li>
+        <li>r_name->メネス</li>
+        <li>r_name->ネリ</li>
+        <li>r_name->イサル</li>
+        <li>r_name->ヴェスタ</li>
+        <li>r_name->ティオン</li>
+        <li>r_name->スレイ</li>
+        <li>r_name->ユノ</li>
+        <li>r_name->マレク</li>
+        <li>r_name->リゼル</li>
+        <li>r_name->エラム</li>
+        <li>r_name->ファラ</li>
+        <li>r_name->オシン</li>
+        <li>r_name->セフィ</li>
+        <li>r_name->カシア</li>
+        <li>r_name->ラザル</li>
+        <li>r_name->ニモ</li>
+        <li>r_name->テルサ</li>
+        <li>r_name->アデル</li>
+        <li>r_name->シオン</li>
+        <li>r_name->ルメ</li>
+        <li>r_name->エイダ</li>
+        <li>r_name->トビア</li>
+        <li>r_name->ペリン</li>
+        <li>r_name->アンセル</li>
+        <li>r_name->イオネ</li>
+        <li>r_name->ミラド</li>
+        <li>r_name->フィネ</li>
+        <li>r_name->ソロン</li>
+        <li>r_name->レテ</li>
+        <li>r_name->アモス</li>
+        <li>r_name->レスカ</li>
+        <li>r_name->エリム</li>
+        <li>r_name->ノアム</li>
+        <li>r_name->マイラ</li>
+        <li>r_name->ルツ</li>
+        <li>r_name->エリオ</li>
+        <li>r_name->ニナ</li>
+        <li>r_name->サミル</li>
+        <li>r_name->アストリ</li>
+        <li>r_name->モーラ</li>
+        <li>r_name->レヴィ</li>
+        <li>r_name->ミレイ</li>
+        <li>r_name->ネサ</li>
+        <li>r_name->ヨナ</li>
+        <li>r_name->エルナ</li>
+        <li>r_name->ダリア</li>
+        <li>r_name->イブリン</li>
+      </rulesStrings>
+    </rulePack>
+  </RulePackDef>
+  <RulePackDef>
+    <defName>INH_612a_Starmound_Surname_JA</defName>
+    <rulePack>
+      <rulesStrings>
+        <li>r_name->碑守</li>
+        <li>r_name->夜庭</li>
+        <li>r_name->墨井</li>
+        <li>r_name->星塚</li>
+        <li>r_name->灯野</li>
+        <li>r_name->遠鐘</li>
+        <li>r_name->弓月</li>
+        <li>r_name->薄灰</li>
+        <li>r_name->冬菫</li>
+        <li>r_name->折羽</li>
+        <li>r_name->水鏡</li>
+        <li>r_name->柘榴石</li>
+        <li>r_name->白砂</li>
+        <li>r_name->夕凪</li>
+        <li>r_name->北窓</li>
+        <li>r_name->七辻</li>
+        <li>r_name->露草</li>
+        <li>r_name->名取</li>
+        <li>r_name->帳谷</li>
+        <li>r_name->硝子浜</li>
+        <li>r_name->宵森</li>
+        <li>r_name->深井</li>
+        <li>r_name->祈坂</li>
+        <li>r_name->門柱</li>
+        <li>r_name->藍染</li>
+        <li>r_name->月瀬</li>
+        <li>r_name->黒糸</li>
+        <li>r_name->古泉</li>
+        <li>r_name->双影</li>
+        <li>r_name->雨読</li>
+        <li>r_name->雲居</li>
+        <li>r_name->鐘楼</li>
+        <li>r_name->星守</li>
+        <li>r_name->黄泉路</li>
+        <li>r_name->黒曜</li>
+        <li>r_name->枯野</li>
+        <li>r_name->弔花</li>
+        <li>r_name->石積</li>
+        <li>r_name->月丘</li>
+        <li>r_name->星霜</li>
+        <li>r_name->鈴掛</li>
+        <li>r_name->雪解</li>
+        <li>r_name->野辺</li>
+        <li>r_name->天幕</li>
+        <li>r_name->石室</li>
+        <li>r_name->菊園</li>
+        <li>r_name->暮井</li>
+        <li>r_name->千歳</li>
+        <li>r_name->綴葉</li>
+        <li>r_name->墨染</li>
+      </rulesStrings>
+    </rulePack>
+  </RulePackDef>
+  <RulePackDef>
+    <defName>INH_612a_Starmound_Title_JA</defName>
+    <rulePack>
+      <rulesStrings>
+        <li>r_name->末席の読名官</li>
+        <li>r_name->墓列の測り手</li>
+        <li>r_name->夜半の写字生</li>
+        <li>r_name->弔旗預かり</li>
+        <li>r_name->遺音の調律師</li>
+        <li>r_name->星図の証人</li>
+        <li>r_name->灯心切り</li>
+        <li>r_name->七夜の語り部</li>
+        <li>r_name->無縁塚の養親</li>
+        <li>r_name->空棺の担ぎ手</li>
+        <li>r_name->余白の校正官</li>
+        <li>r_name->墓前の代筆人</li>
+        <li>r_name->灰壺の陶工</li>
+        <li>r_name->帰還録の編者</li>
+        <li>r_name->幕間の独唱者</li>
+        <li>r_name->名碑の拓工</li>
+        <li>r_name->喪明けの使者</li>
+        <li>r_name->影時計の番人</li>
+        <li>r_name->石室の鍵役</li>
+        <li>r_name->観測席の長</li>
+        <li>r_name->石段の掃き手</li>
+        <li>r_name->偽名の聴罪師</li>
+        <li>r_name->追悼院の客卿</li>
+        <li>r_name->黎明の鐘打ち</li>
+      </rulesStrings>
+    </rulePack>
+  </RulePackDef>
+  <RulePackDef>
+    <defName>INH_612a_Starmound_Settlement_JA</defName>
+    <rulePack>
+      <rulesStrings>
+        <li>r_name->墓守の梨園</li>
+        <li>r_name->暮鐘台</li>
+        <li>r_name->双子星の辻</li>
+        <li>r_name->藍の書庫</li>
+        <li>r_name->欠け月村</li>
+        <li>r_name->夜露の段丘</li>
+        <li>r_name->白墨街</li>
+        <li>r_name->暦の果て</li>
+        <li>r_name->千灯原</li>
+        <li>r_name->石棺坂</li>
+        <li>r_name->東の弔門</li>
+        <li>r_name->三度目の春</li>
+        <li>r_name->静鐘谷</li>
+        <li>r_name->北斗見</li>
+        <li>r_name->封蝋の町</li>
+        <li>r_name->水盤広場</li>
+        <li>r_name->狭霧の納骨堂</li>
+        <li>r_name->真昼の星</li>
+        <li>r_name->花崗岩の庭</li>
+        <li>r_name->長夜泊</li>
+        <li>r_name->鴉の講堂</li>
+        <li>r_name->銀砂丘</li>
+        <li>r_name->名残の橋</li>
+        <li>r_name->一行町</li>
+        <li>r_name->雨宿りの碑</li>
+        <li>r_name->燈架岬</li>
+        <li>r_name->眠り柳</li>
+        <li>r_name->巡礼の靴音</li>
+        <li>r_name->逆さの空</li>
+        <li>r_name->黄昏の環状路</li>
+        <li>r_name->名札ヶ丘</li>
+        <li>r_name->影の短い街</li>
+        <li>r_name->音のない採石場</li>
+        <li>r_name->小石積み</li>
+        <li>r_name->月読の縁</li>
+        <li>r_name->星影ヶ淵</li>
+        <li>r_name->古い日付</li>
+        <li>r_name->空白の一里塚</li>
+        <li>r_name->石粉降り</li>
+        <li>r_name->十字の参道</li>
+        <li>r_name->巡る石畳</li>
+        <li>r_name->銀杏の墓苑</li>
+      </rulesStrings>
+    </rulePack>
+  </RulePackDef>
+  <RulePackDef>
+    <defName>INH_612a_Starmound_Ship_JA</defName>
+    <rulePack>
+      <rulesStrings>
+        <li>r_name->灯を消すな</li>
+        <li>r_name->帰りの席</li>
+        <li>r_name->弔問客</li>
+        <li>r_name->余白一寸</li>
+        <li>r_name->遠い足音</li>
+        <li>r_name->星屑拾い</li>
+        <li>r_name->七番目の柩</li>
+        <li>r_name->沈黙を破るもの</li>
+        <li>r_name->宵の渡し</li>
+        <li>r_name->もうひとつの生涯</li>
+        <li>r_name->喪服の裾</li>
+        <li>r_name->白い彗星</li>
+        <li>r_name->便りは北へ</li>
+        <li>r_name->忘れな草</li>
+        <li>r_name->名もなき客</li>
+        <li>r_name->石を浮かべて</li>
+        <li>r_name->水葬の花</li>
+        <li>r_name->終夜灯</li>
+        <li>r_name->明日また会おう</li>
+        <li>r_name->追伸</li>
+        <li>r_name->夜を縫う針</li>
+        <li>r_name->ひとりぶんの空</li>
+        <li>r_name->薄明急便</li>
+        <li>r_name->留守を頼む</li>
+      </rulesStrings>
+    </rulePack>
+  </RulePackDef>
+  <RulePackDef>
+    <defName>INH_612a_Starmound_Relic_JA</defName>
+    <rulePack>
+      <rulesStrings>
+        <li>r_name->双日の日録</li>
+        <li>r_name->名を削った銀匙</li>
+        <li>r_name->灰封じの小瓶</li>
+        <li>r_name->盲目の星見盤</li>
+        <li>r_name->煤けた喪章</li>
+        <li>r_name->風葬の鈴</li>
+        <li>r_name->最後の青インク</li>
+        <li>r_name->涙受けの貝殻</li>
+        <li>r_name->幼子の石筆</li>
+        <li>r_name->指跡の残る蝋板</li>
+        <li>r_name->四季を刻む骨片</li>
+        <li>r_name->鏡裏の家系図</li>
+        <li>r_name->墓番の片靴</li>
+        <li>r_name->日食の黒布</li>
+        <li>r_name->異郷の土袋</li>
+        <li>r_name->子守歌の譜面台</li>
+        <li>r_name->名簿の留め金</li>
+        <li>r_name->月光の種板</li>
+        <li>r_name->折れた弔辞筒</li>
+        <li>r_name->夜光の墓標釘</li>
+        <li>r_name->擦り切れた天球儀</li>
+        <li>r_name->判読不能の招待状</li>
+        <li>r_name->星墓の青銅耳飾り</li>
+        <li>r_name->記録院の砂時計</li>
+      </rulesStrings>
+    </rulePack>
+  </RulePackDef>
+  <RulePackDef>
+    <defName>INH_612a_Starmound_Work_JA</defName>
+    <rulePack>
+      <rulesStrings>
+        <li>r_name->父の名で降る雨</li>
+        <li>r_name->誰も死ななかった日の記録</li>
+        <li>r_name->九行目を空けて</li>
+        <li>r_name->墓石にも朝は来る</li>
+        <li>r_name->あの子が星を数えた順に</li>
+        <li>r_name->碑文の裏で眠る猫</li>
+        <li>r_name->喉を貸す人</li>
+        <li>r_name->喪の白を洗う</li>
+        <li>r_name->一度だけ鳴る楽器</li>
+        <li>r_name->星図からこぼれた村</li>
+        <li>r_name->埋めたのは手紙だけ</li>
+        <li>r_name->振り向くまでが葬列</li>
+        <li>r_name->月のない晩の校正</li>
+        <li>r_name->死者の靴を履いて</li>
+        <li>r_name->冬至に返す本</li>
+        <li>r_name->沈む灯の練習</li>
+        <li>r_name->空の額縁をめぐる四重奏</li>
+        <li>r_name->百年目の留守番</li>
+        <li>r_name->鐘の余韻に住む</li>
+        <li>r_name->石を選んだ姉</li>
+        <li>r_name->夜番と蛾</li>
+        <li>r_name->別れのつづり方</li>
+        <li>r_name->天の川の浅瀬</li>
+        <li>r_name->まだ温かい椅子</li>
+      </rulesStrings>
+    </rulePack>
+  </RulePackDef>
+  <RulePackDef>
+    <defName>INH_612a_Irontree_Given_JA</defName>
+    <rulePack>
+      <rulesStrings>
+        <li>r_name->トワ</li>
+        <li>r_name->カヤ</li>
+        <li>r_name->ユズ</li>
+        <li>r_name->セリ</li>
+        <li>r_name->クク</li>
+        <li>r_name->マユ</li>
+        <li>r_name->ナギ</li>
+        <li>r_name->ロク</li>
+        <li>r_name->タマ</li>
+        <li>r_name->ヒバ</li>
+        <li>r_name->サク</li>
+        <li>r_name->ウル</li>
+        <li>r_name->フキ</li>
+        <li>r_name->ノエ</li>
+        <li>r_name->リツ</li>
+        <li>r_name->アサ</li>
+        <li>r_name->オト</li>
+        <li>r_name->ミツ</li>
+        <li>r_name->コナ</li>
+        <li>r_name->スイ</li>
+        <li>r_name->ワカ</li>
+        <li>r_name->トキ</li>
+        <li>r_name->ニレ</li>
+        <li>r_name->ハツ</li>
+        <li>r_name->ユキ</li>
+        <li>r_name->ミノ</li>
+        <li>r_name->チセ</li>
+        <li>r_name->アオ</li>
+        <li>r_name->ヤエ</li>
+        <li>r_name->イチ</li>
+        <li>r_name->ナラ</li>
+        <li>r_name->ソヨ</li>
+        <li>r_name->ホノ</li>
+        <li>r_name->ムク</li>
+        <li>r_name->コハ</li>
+        <li>r_name->モリ</li>
+        <li>r_name->トチ</li>
+        <li>r_name->クルミ</li>
+        <li>r_name->スズ</li>
+        <li>r_name->フタバ</li>
+        <li>r_name->ネム</li>
+        <li>r_name->イサ</li>
+        <li>r_name->マキ</li>
+        <li>r_name->アヤ</li>
+        <li>r_name->ニナエ</li>
+        <li>r_name->エゾ</li>
+        <li>r_name->フユ</li>
+        <li>r_name->ナツ</li>
+        <li>r_name->ミキ</li>
+        <li>r_name->ササ</li>
+        <li>r_name->イネ</li>
+        <li>r_name->クコ</li>
+        <li>r_name->ホタル</li>
+        <li>r_name->キヌ</li>
+        <li>r_name->トモ</li>
+        <li>r_name->サヨ</li>
+        <li>r_name->コウ</li>
+        <li>r_name->ハル</li>
+        <li>r_name->チカ</li>
+        <li>r_name->ヒナ</li>
+      </rulesStrings>
+    </rulePack>
+  </RulePackDef>
+  <RulePackDef>
+    <defName>INH_612a_Irontree_Surname_JA</defName>
+    <rulePack>
+      <rulesStrings>
+        <li>r_name->栗生</li>
+        <li>r_name->根分</li>
+        <li>r_name->樫尾</li>
+        <li>r_name->椎葉</li>
+        <li>r_name->鹿子</li>
+        <li>r_name->榛谷</li>
+        <li>r_name->篠原</li>
+        <li>r_name->苔石</li>
+        <li>r_name->綱木</li>
+        <li>r_name->小枝</li>
+        <li>r_name->深山</li>
+        <li>r_name->蔓巻</li>
+        <li>r_name->巣箱</li>
+        <li>r_name->黒樺</li>
+        <li>r_name->赤根</li>
+        <li>r_name->小楢</li>
+        <li>r_name->土橋</li>
+        <li>r_name->茅葺</li>
+        <li>r_name->蜜川</li>
+        <li>r_name->杣口</li>
+        <li>r_name->栃倉</li>
+        <li>r_name->桑畑</li>
+        <li>r_name->樋口</li>
+        <li>r_name->谷藤</li>
+        <li>r_name->葉隠</li>
+        <li>r_name->霜柱</li>
+        <li>r_name->斑鳩</li>
+        <li>r_name->花筏</li>
+        <li>r_name->木霊</li>
+        <li>r_name->蛇沼</li>
+        <li>r_name->雁金</li>
+        <li>r_name->杖森</li>
+        <li>r_name->杉戸</li>
+        <li>r_name->蛍谷</li>
+        <li>r_name->柏木</li>
+        <li>r_name->落栗</li>
+        <li>r_name->花衣</li>
+        <li>r_name->蓑田</li>
+        <li>r_name->檜山</li>
+        <li>r_name->土倉</li>
+        <li>r_name->深根</li>
+        <li>r_name->松風</li>
+        <li>r_name->小鳥</li>
+        <li>r_name->楡坂</li>
+        <li>r_name->木立</li>
+        <li>r_name->栗林</li>
+        <li>r_name->古枝</li>
+        <li>r_name->緑陰</li>
+        <li>r_name->藤棚</li>
+        <li>r_name->露木</li>
+      </rulesStrings>
+    </rulePack>
+  </RulePackDef>
+  <RulePackDef>
+    <defName>INH_612a_Irontree_Title_JA</defName>
+    <rulePack>
+      <rulesStrings>
+        <li>r_name->年輪読み</li>
+        <li>r_name->苗木の里親</li>
+        <li>r_name->枝医者</li>
+        <li>r_name->大樹の添え木</li>
+        <li>r_name->腐葉土の世話役</li>
+        <li>r_name->巣立ちの見届け人</li>
+        <li>r_name->森境の歩き手</li>
+        <li>r_name->下草刈り</li>
+        <li>r_name->木陰の裁き手</li>
+        <li>r_name->蜜蜂の嫁取り</li>
+        <li>r_name->樹皮の織り手</li>
+        <li>r_name->春芽の数え役</li>
+        <li>r_name->茸道の先達</li>
+        <li>r_name->斧を止める者</li>
+        <li>r_name->根橋の綱師</li>
+        <li>r_name->樹冠の夜警</li>
+        <li>r_name->接ぎ穂の旅人</li>
+        <li>r_name->落葉の寝床番</li>
+        <li>r_name->木守りの子</li>
+        <li>r_name->森火の嗅ぎ手</li>
+        <li>r_name->鞘豆の選り手</li>
+        <li>r_name->古株の相談役</li>
+        <li>r_name->雨粒の聞き手</li>
+        <li>r_name->種倉の祖母</li>
+      </rulesStrings>
+    </rulePack>
+  </RulePackDef>
+  <RulePackDef>
+    <defName>INH_612a_Irontree_Settlement_JA</defName>
+    <rulePack>
+      <rulesStrings>
+        <li>r_name->栃の木陰</li>
+        <li>r_name->苔むす木戸</li>
+        <li>r_name->逆根の森</li>
+        <li>r_name->熊棚</li>
+        <li>r_name->榛の挿し木</li>
+        <li>r_name->枝越しの里</li>
+        <li>r_name->赤土の窪</li>
+        <li>r_name->栗鼠の橋</li>
+        <li>r_name->青樫宿</li>
+        <li>r_name->鹿の産屋</li>
+        <li>r_name->丸太市</li>
+        <li>r_name->樹上の井戸</li>
+        <li>r_name->十抱え</li>
+        <li>r_name->芽吹き沢</li>
+        <li>r_name->風穴の桑</li>
+        <li>r_name->根結び</li>
+        <li>r_name->二股の大杉</li>
+        <li>r_name->葉擦れ村</li>
+        <li>r_name->茸の輪</li>
+        <li>r_name->鉈休め</li>
+        <li>r_name->落ち実の坂</li>
+        <li>r_name->枝垂れの門</li>
+        <li>r_name->野蜂原</li>
+        <li>r_name->蘭の谷間</li>
+        <li>r_name->倒木砦</li>
+        <li>r_name->胡桃の殻</li>
+        <li>r_name->茨の内</li>
+        <li>r_name->水楢台</li>
+        <li>r_name->雨の苗床</li>
+        <li>r_name->梟の止まり木</li>
+        <li>r_name->樹液の渡り</li>
+        <li>r_name->日向ぼっこの切株</li>
+        <li>r_name->木肌の坂</li>
+        <li>r_name->杏の砦</li>
+        <li>r_name->南の樹洞</li>
+        <li>r_name->双葉の里</li>
+        <li>r_name->青虫横丁</li>
+        <li>r_name->雨待ちの段畑</li>
+        <li>r_name->羊歯の門</li>
+        <li>r_name->木炭沢</li>
+        <li>r_name->花粉谷</li>
+        <li>r_name->冬越しの洞</li>
+      </rulesStrings>
+    </rulePack>
+  </RulePackDef>
+  <RulePackDef>
+    <defName>INH_612a_Irontree_Ship_JA</defName>
+    <rulePack>
+      <rulesStrings>
+        <li>r_name->種を遠くへ</li>
+        <li>r_name->三枚葉</li>
+        <li>r_name->飛ぶどんぐり</li>
+        <li>r_name->土の匂い</li>
+        <li>r_name->木登り</li>
+        <li>r_name->梢の向こう</li>
+        <li>r_name->森を運ぶ舟</li>
+        <li>r_name->葉裏の風</li>
+        <li>r_name->渡り蜂</li>
+        <li>r_name->太い根</li>
+        <li>r_name->ひと握りの春</li>
+        <li>r_name->山葡萄</li>
+        <li>r_name->藪抜け</li>
+        <li>r_name->鶫の便り</li>
+        <li>r_name->若木の背比べ</li>
+        <li>r_name->古巣</li>
+        <li>r_name->苔衣</li>
+        <li>r_name->帰り花</li>
+        <li>r_name->野兎の抜け道</li>
+        <li>r_name->新月の伐採</li>
+        <li>r_name->遠根</li>
+        <li>r_name->鳥の食べ残し</li>
+        <li>r_name->木漏れ日</li>
+        <li>r_name->落ち葉に乗って</li>
+      </rulesStrings>
+    </rulePack>
+  </RulePackDef>
+  <RulePackDef>
+    <defName>INH_612a_Irontree_Relic_JA</defName>
+    <rulePack>
+      <rulesStrings>
+        <li>r_name->根接ぎの小刀</li>
+        <li>r_name->樫の乳歯</li>
+        <li>r_name->祖木の炭片</li>
+        <li>r_name->斧を包んだ産着</li>
+        <li>r_name->鳥寄せの実笛</li>
+        <li>r_name->百年蔓の結び目</li>
+        <li>r_name->枝紋の手袋</li>
+        <li>r_name->最初の植え穴の土</li>
+        <li>r_name->空洞の鹿角</li>
+        <li>r_name->茸染めの肩掛け</li>
+        <li>r_name->苗の背丈棒</li>
+        <li>r_name->冬眠種の筒</li>
+        <li>r_name->種会の木椀</li>
+        <li>r_name->双葉の留め針</li>
+        <li>r_name->木挽きの音叉</li>
+        <li>r_name->若葉の琥珀</li>
+        <li>r_name->嵐を耐えた鳥籠</li>
+        <li>r_name->雷裂きの板</li>
+        <li>r_name->縄梯子の一段</li>
+        <li>r_name->榛の割り印</li>
+        <li>r_name->父樹の樹皮帯</li>
+        <li>r_name->苔庭の露瓶</li>
+        <li>r_name->焼けた巣の銀糸</li>
+        <li>r_name->鉄樹の植林鍬</li>
+      </rulesStrings>
+    </rulePack>
+  </RulePackDef>
+  <RulePackDef>
+    <defName>INH_612a_Irontree_Work_JA</defName>
+    <rulePack>
+      <rulesStrings>
+        <li>r_name->木になる前の森</li>
+        <li>r_name->巣箱に春を貸す</li>
+        <li>r_name->熊と分けた最後の梨</li>
+        <li>r_name->雨だれの根をたどる</li>
+        <li>r_name->虫食いの葉の星空</li>
+        <li>r_name->森の背を借りて</li>
+        <li>r_name->伐らずに架けた橋</li>
+        <li>r_name->婆さまは今年も芽を出す</li>
+        <li>r_name->木の実を隠した場所</li>
+        <li>r_name->枝を渡る子守歌</li>
+        <li>r_name->土を踏まずに育つ</li>
+        <li>r_name->斧の柄にも花が咲く</li>
+        <li>r_name->落葉を踏む二人</li>
+        <li>r_name->根は境を知らぬ</li>
+        <li>r_name->あけびの口が開くころ</li>
+        <li>r_name->樹洞からの眺め</li>
+        <li>r_name->芽が出るまでの嘘</li>
+        <li>r_name->枝打ちのあとの月</li>
+        <li>r_name->山鳩が黙った朝</li>
+        <li>r_name->森ひとつぶ</li>
+        <li>r_name->兄の名を持つ若木</li>
+        <li>r_name->雨を編む指</li>
+        <li>r_name->遠吠えの届く畑</li>
+        <li>r_name->年輪に椅子を並べて</li>
+      </rulesStrings>
+    </rulePack>
+  </RulePackDef>
+  <RulePackDef>
+    <defName>INH_612a_Forge_Given_JA</defName>
+    <rulePack>
+      <rulesStrings>
+        <li>r_name->ブラム</li>
+        <li>r_name->ゲダ</li>
+        <li>r_name->キット</li>
+        <li>r_name->ロッタ</li>
+        <li>r_name->ダグ</li>
+        <li>r_name->ベルカ</li>
+        <li>r_name->イヴォ</li>
+        <li>r_name->ガレン</li>
+        <li>r_name->オッタ</li>
+        <li>r_name->リヴ</li>
+        <li>r_name->ヘス</li>
+        <li>r_name->ポル</li>
+        <li>r_name->グレタ</li>
+        <li>r_name->バルド</li>
+        <li>r_name->テス</li>
+        <li>r_name->ニク</li>
+        <li>r_name->ラグナ</li>
+        <li>r_name->ゾラ</li>
+        <li>r_name->ドルフ</li>
+        <li>r_name->エッダ</li>
+        <li>r_name->ケル</li>
+        <li>r_name->ルッツ</li>
+        <li>r_name->ボリス</li>
+        <li>r_name->タシュ</li>
+        <li>r_name->ネダ</li>
+        <li>r_name->クラウス</li>
+        <li>r_name->イング</li>
+        <li>r_name->ゴラン</li>
+        <li>r_name->フェン</li>
+        <li>r_name->マグダ</li>
+        <li>r_name->ロイ</li>
+        <li>r_name->バシュ</li>
+        <li>r_name->シグ</li>
+        <li>r_name->ヘルガ</li>
+        <li>r_name->ドム</li>
+        <li>r_name->ヴァル</li>
+        <li>r_name->エリク</li>
+        <li>r_name->ブリタ</li>
+        <li>r_name->ザック</li>
+        <li>r_name->オルガ</li>
+        <li>r_name->ギル</li>
+        <li>r_name->ペトラ</li>
+        <li>r_name->ルド</li>
+        <li>r_name->ヘンク</li>
+        <li>r_name->カト</li>
+        <li>r_name->ダニ</li>
+        <li>r_name->エルゼ</li>
+        <li>r_name->クララ</li>
+        <li>r_name->ゲルト</li>
+        <li>r_name->ソーレン</li>
+        <li>r_name->ミラ</li>
+        <li>r_name->ヴォルフ</li>
+        <li>r_name->ウラ</li>
+        <li>r_name->ベン</li>
+        <li>r_name->トルガ</li>
+        <li>r_name->ハンス</li>
+        <li>r_name->レナ</li>
+        <li>r_name->ヨハン</li>
+        <li>r_name->アグネ</li>
+        <li>r_name->フリッツ</li>
+      </rulesStrings>
+    </rulePack>
+  </RulePackDef>
+  <RulePackDef>
+    <defName>INH_612a_Forge_Surname_JA</defName>
+    <rulePack>
+      <rulesStrings>
+        <li>r_name->火口</li>
+        <li>r_name->鎚頭</li>
+        <li>r_name->鋳掛</li>
+        <li>r_name->赤銅</li>
+        <li>r_name->鎖屋</li>
+        <li>r_name->真鍮</li>
+        <li>r_name->鍋底</li>
+        <li>r_name->鋼巻</li>
+        <li>r_name->火箸</li>
+        <li>r_name->火薬壺</li>
+        <li>r_name->研屋</li>
+        <li>r_name->黒鉄</li>
+        <li>r_name->鉄床</li>
+        <li>r_name->炭焼</li>
+        <li>r_name->鋲打</li>
+        <li>r_name->片刃</li>
+        <li>r_name->六角</li>
+        <li>r_name->錫森</li>
+        <li>r_name->焼石</li>
+        <li>r_name->鉄輪</li>
+        <li>r_name->楔</li>
+        <li>r_name->歯車</li>
+        <li>r_name->錠前</li>
+        <li>r_name->石炭坂</li>
+        <li>r_name->鉄屑</li>
+        <li>r_name->鋸歯</li>
+        <li>r_name->坩堝</li>
+        <li>r_name->火花</li>
+        <li>r_name->金床谷</li>
+        <li>r_name->熔岩</li>
+        <li>r_name->桶屋</li>
+        <li>r_name->焼印</li>
+        <li>r_name->鋳山</li>
+        <li>r_name->火守</li>
+        <li>r_name->鋼鉄</li>
+        <li>r_name->鐘鋳</li>
+        <li>r_name->焼杉</li>
+        <li>r_name->黒鎚</li>
+        <li>r_name->鍛冶</li>
+        <li>r_name->刃先</li>
+        <li>r_name->板金</li>
+        <li>r_name->赤釘</li>
+        <li>r_name->火坂</li>
+        <li>r_name->炭井</li>
+        <li>r_name->火打</li>
+        <li>r_name->輪留</li>
+        <li>r_name->炭粉</li>
+        <li>r_name->小槌</li>
+        <li>r_name->金輪</li>
+        <li>r_name->鞴</li>
+      </rulesStrings>
+    </rulePack>
+  </RulePackDef>
+  <RulePackDef>
+    <defName>INH_612a_Forge_Title_JA</defName>
+    <rulePack>
+      <rulesStrings>
+        <li>r_name->一番鎚</li>
+        <li>r_name->火色見</li>
+        <li>r_name->夜勤の笛吹き</li>
+        <li>r_name->大釜の匙役</li>
+        <li>r_name->火種の里親</li>
+        <li>r_name->鋳型彫り</li>
+        <li>r_name->薪割り頭</li>
+        <li>r_name->鉄粉拾い</li>
+        <li>r_name->冷却槽の水番</li>
+        <li>r_name->鋼の味見役</li>
+        <li>r_name->鋸の歯医者</li>
+        <li>r_name->寸法の仲裁人</li>
+        <li>r_name->継ぎ目隠し</li>
+        <li>r_name->灰出し親方</li>
+        <li>r_name->工房の財布</li>
+        <li>r_name->試し斬り役</li>
+        <li>r_name->鎖を解く者</li>
+        <li>r_name->地金の買い手</li>
+        <li>r_name->古鉄の鑑定人</li>
+        <li>r_name->砥石回し</li>
+        <li>r_name->鐘肌の磨き手</li>
+        <li>r_name->百丁の師</li>
+        <li>r_name->送風管の耳</li>
+        <li>r_name->火落とし役</li>
+      </rulesStrings>
+    </rulePack>
+  </RulePackDef>
+  <RulePackDef>
+    <defName>INH_612a_Forge_Settlement_JA</defName>
+    <rulePack>
+      <rulesStrings>
+        <li>r_name->釘一本</li>
+        <li>r_name->煙突横丁</li>
+        <li>r_name->鎚音町</li>
+        <li>r_name->灰の雪原</li>
+        <li>r_name->赤錆峠</li>
+        <li>r_name->鋳物ヶ浜</li>
+        <li>r_name->吹子谷</li>
+        <li>r_name->鉄屑の都</li>
+        <li>r_name->三番坑</li>
+        <li>r_name->焼入れ池</li>
+        <li>r_name->石切場の宿</li>
+        <li>r_name->火傷坂</li>
+        <li>r_name->刃物市</li>
+        <li>r_name->煮え湯沢</li>
+        <li>r_name->大車輪</li>
+        <li>r_name->火床裏</li>
+        <li>r_name->砥石原</li>
+        <li>r_name->銅貨橋</li>
+        <li>r_name->ねじ山</li>
+        <li>r_name->鎖の門</li>
+        <li>r_name->欠けた金床</li>
+        <li>r_name->夜明け工区</li>
+        <li>r_name->鍋鳴り</li>
+        <li>r_name->火除け堀</li>
+        <li>r_name->黒煙台</li>
+        <li>r_name->砂型村</li>
+        <li>r_name->炭俵</li>
+        <li>r_name->鋲の路地</li>
+        <li>r_name->七つの窯</li>
+        <li>r_name->長柄町</li>
+        <li>r_name->湯気の市場</li>
+        <li>r_name->大槌の踵</li>
+        <li>r_name->鉱石の丘</li>
+        <li>r_name->夜鍋町</li>
+        <li>r_name->焼き締め村</li>
+        <li>r_name->水車の歯</li>
+        <li>r_name->銅板屋根</li>
+        <li>r_name->赤煉瓦通り</li>
+        <li>r_name->熱砂坑</li>
+        <li>r_name->金型の庫</li>
+        <li>r_name->鋼の雨</li>
+        <li>r_name->火花橋</li>
+      </rulesStrings>
+    </rulePack>
+  </RulePackDef>
+  <RulePackDef>
+    <defName>INH_612a_Forge_Ship_JA</defName>
+    <rulePack>
+      <rulesStrings>
+        <li>r_name->右に一打</li>
+        <li>r_name->予備の心臓</li>
+        <li>r_name->鋼燕</li>
+        <li>r_name->火吹き娘</li>
+        <li>r_name->修理上がり</li>
+        <li>r_name->鋼の悲鳴</li>
+        <li>r_name->弾丸より遅く</li>
+        <li>r_name->頑固な蝶番</li>
+        <li>r_name->納期は昨日</li>
+        <li>r_name->煤の尾</li>
+        <li>r_name->湯上がり</li>
+        <li>r_name->溶けぬ釘</li>
+        <li>r_name->夜通し働け</li>
+        <li>r_name->十馬力</li>
+        <li>r_name->赤熱</li>
+        <li>r_name->頭上注意</li>
+        <li>r_name->無傷で返せ</li>
+        <li>r_name->焼きたて</li>
+        <li>r_name->鉄腹</li>
+        <li>r_name->火の車</li>
+        <li>r_name->解体無用</li>
+        <li>r_name->踊る鋳塊</li>
+        <li>r_name->替えの利く翼</li>
+        <li>r_name->一生保証</li>
+      </rulesStrings>
+    </rulePack>
+  </RulePackDef>
+  <RulePackDef>
+    <defName>INH_612a_Forge_Relic_JA</defName>
+    <rulePack>
+      <rulesStrings>
+        <li>r_name->親方の曲尺</li>
+        <li>r_name->歯のない鑢</li>
+        <li>r_name->片耳の湯桶</li>
+        <li>r_name->煤の下の金箔</li>
+        <li>r_name->初打ちの鉄片</li>
+        <li>r_name->師弟の二人鋸</li>
+        <li>r_name->刻み違いの定規</li>
+        <li>r_name->祝砲の撃鉄</li>
+        <li>r_name->煤染めの革手袋</li>
+        <li>r_name->熱で笑う面</li>
+        <li>r_name->炉の火種瓶</li>
+        <li>r_name->焼け残りの賃金帳</li>
+        <li>r_name->刃こぼれの冠</li>
+        <li>r_name->真鍮の親指</li>
+        <li>r_name->銅線の結婚指輪</li>
+        <li>r_name->火床の煉瓦</li>
+        <li>r_name->封じた送風弁</li>
+        <li>r_name->不合格の名剣</li>
+        <li>r_name->最終便の歯止め</li>
+        <li>r_name->煤竹の笛</li>
+        <li>r_name->奇数の分銅</li>
+        <li>r_name->試作品の義足</li>
+        <li>r_name->鉄粉の砂絵</li>
+        <li>r_name->千打ちの革紐</li>
+      </rulesStrings>
+    </rulePack>
+  </RulePackDef>
+  <RulePackDef>
+    <defName>INH_612a_Forge_Work_JA</defName>
+    <rulePack>
+      <rulesStrings>
+        <li>r_name->火と口喧嘩</li>
+        <li>r_name->左手だけの行進曲</li>
+        <li>r_name->穴のあいた給料日</li>
+        <li>r_name->母の拳は鉄より硬い</li>
+        <li>r_name->金床が歌う音階</li>
+        <li>r_name->刃をつけずに渡した剣</li>
+        <li>r_name->九人で持つ匙</li>
+        <li>r_name->煙突掃除の見た星</li>
+        <li>r_name->働かない歯車</li>
+        <li>r_name->今日の火傷は明日の地図</li>
+        <li>r_name->一番安い王冠</li>
+        <li>r_name->鋳型を割る音</li>
+        <li>r_name->鐘になる前の鍋</li>
+        <li>r_name->焼き直し三度</li>
+        <li>r_name->鉄にも喉がある</li>
+        <li>r_name->釘の曲がる日</li>
+        <li>r_name->親方が黙る五秒</li>
+        <li>r_name->煙は別料金</li>
+        <li>r_name->冷めるまで抱いて</li>
+        <li>r_name->火花の数だけ言い訳</li>
+        <li>r_name->鋼に残る小指の跡</li>
+        <li>r_name->百年もつ椅子の脚</li>
+        <li>r_name->夜勤明けの太陽</li>
+        <li>r_name->鎚を置いたら踊れ</li>
+      </rulesStrings>
+    </rulePack>
+  </RulePackDef>
+  <RulePackDef>
+    <defName>INH_612a_Whitecrown_Given_JA</defName>
+    <rulePack>
+      <rulesStrings>
+        <li>r_name->エレオラ</li>
+        <li>r_name->カシアン</li>
+        <li>r_name->オレリア</li>
+        <li>r_name->アルマン</li>
+        <li>r_name->ヴィオラ</li>
+        <li>r_name->ソレーヌ</li>
+        <li>r_name->ジュリアン</li>
+        <li>r_name->メルシア</li>
+        <li>r_name->イザボー</li>
+        <li>r_name->エメリク</li>
+        <li>r_name->フロラン</li>
+        <li>r_name->アリーヌ</li>
+        <li>r_name->セヴラン</li>
+        <li>r_name->テオドラ</li>
+        <li>r_name->コレット</li>
+        <li>r_name->ルシアン</li>
+        <li>r_name->アンリ</li>
+        <li>r_name->セシル</li>
+        <li>r_name->アデルモ</li>
+        <li>r_name->クロード</li>
+        <li>r_name->ビアンカ</li>
+        <li>r_name->ルネ</li>
+        <li>r_name->エロイ</li>
+        <li>r_name->マティルダ</li>
+        <li>r_name->オディール</li>
+        <li>r_name->ベアトリス</li>
+        <li>r_name->ラウル</li>
+        <li>r_name->フェリクス</li>
+        <li>r_name->ヴィヴィアン</li>
+        <li>r_name->クレマンス</li>
+        <li>r_name->エドガル</li>
+        <li>r_name->トリスタン</li>
+        <li>r_name->ロザリン</li>
+        <li>r_name->アガト</li>
+        <li>r_name->オクタヴ</li>
+        <li>r_name->マルセル</li>
+        <li>r_name->アニエス</li>
+        <li>r_name->ジゼル</li>
+        <li>r_name->リオネル</li>
+        <li>r_name->イレーヌ</li>
+        <li>r_name->エリアス</li>
+        <li>r_name->ロラン</li>
+        <li>r_name->ニコラ</li>
+        <li>r_name->オーギュスト</li>
+        <li>r_name->エミリエン</li>
+        <li>r_name->サビーヌ</li>
+        <li>r_name->テレーズ</li>
+        <li>r_name->ルイーズ</li>
+        <li>r_name->アンブロワーズ</li>
+        <li>r_name->ジェローム</li>
+        <li>r_name->ポーリーヌ</li>
+        <li>r_name->ガブリエル</li>
+        <li>r_name->ルシール</li>
+        <li>r_name->ディアーヌ</li>
+        <li>r_name->ローズ</li>
+        <li>r_name->エティエンヌ</li>
+        <li>r_name->アナイス</li>
+        <li>r_name->セレスタ</li>
+        <li>r_name->ジャック</li>
+        <li>r_name->イヴ</li>
+      </rulesStrings>
+    </rulePack>
+  </RulePackDef>
+  <RulePackDef>
+    <defName>INH_612a_Whitecrown_Surname_JA</defName>
+    <rulePack>
+      <rulesStrings>
+        <li>r_name->ベルクール</li>
+        <li>r_name->モンブリ</li>
+        <li>r_name->デュリス</li>
+        <li>r_name->ヴァレル</li>
+        <li>r_name->ダルジャン</li>
+        <li>r_name->クレヴォー</li>
+        <li>r_name->ボーモン</li>
+        <li>r_name->ドレスネ</li>
+        <li>r_name->エヴラール</li>
+        <li>r_name->ロシェ</li>
+        <li>r_name->グランシエル</li>
+        <li>r_name->ヴェルヌ</li>
+        <li>r_name->ブランシェ</li>
+        <li>r_name->ラクロワ</li>
+        <li>r_name->サンヴァル</li>
+        <li>r_name->フォンテーヌ</li>
+        <li>r_name->ノヴァール</li>
+        <li>r_name->ディヴェール</li>
+        <li>r_name->ヴァンクール</li>
+        <li>r_name->ロゼール</li>
+        <li>r_name->シャルモン</li>
+        <li>r_name->ヴェール</li>
+        <li>r_name->モーレル</li>
+        <li>r_name->ドーヴ</li>
+        <li>r_name->ルブラン</li>
+        <li>r_name->マルブレ</li>
+        <li>r_name->アルカン</li>
+        <li>r_name->バスティド</li>
+        <li>r_name->クラレット</li>
+        <li>r_name->デルフィン</li>
+        <li>r_name->プレシ</li>
+        <li>r_name->ラヴィーニュ</li>
+        <li>r_name->ベルリーヴ</li>
+        <li>r_name->レノー</li>
+        <li>r_name->マルシャン</li>
+        <li>r_name->ラフィット</li>
+        <li>r_name->ローレン</li>
+        <li>r_name->ヴィリエ</li>
+        <li>r_name->デュヴァル</li>
+        <li>r_name->モンクレール</li>
+        <li>r_name->ボネ</li>
+        <li>r_name->シュヴァリエ</li>
+        <li>r_name->ペリエ</li>
+        <li>r_name->ダルクール</li>
+        <li>r_name->ルグラン</li>
+        <li>r_name->パスカル</li>
+        <li>r_name->フェリエ</li>
+        <li>r_name->リヴィエール</li>
+        <li>r_name->オメール</li>
+        <li>r_name->ラトゥール</li>
+      </rulesStrings>
+    </rulePack>
+  </RulePackDef>
+  <RulePackDef>
+    <defName>INH_612a_Whitecrown_Title_JA</defName>
+    <rulePack>
+      <rulesStrings>
+        <li>r_name->白杖卿</li>
+        <li>r_name->停戦の立会人</li>
+        <li>r_name->空席の代理人</li>
+        <li>r_name->勅書朗読官</li>
+        <li>r_name->異議を預かる者</li>
+        <li>r_name->客殿の侍従</li>
+        <li>r_name->雪解けの特使</li>
+        <li>r_name->席次裁定官</li>
+        <li>r_name->印璽尚書</li>
+        <li>r_name->証言の秤手</li>
+        <li>r_name->紋章縫い</li>
+        <li>r_name->遠国の弁護人</li>
+        <li>r_name->冠持ち</li>
+        <li>r_name->赦免状の起草官</li>
+        <li>r_name->回廊の調停役</li>
+        <li>r_name->割符預かり</li>
+        <li>r_name->礼砲指揮官</li>
+        <li>r_name->晩餐の毒見役</li>
+        <li>r_name->盟約の乳母</li>
+        <li>r_name->冬議会の議長</li>
+        <li>r_name->無言の陪審員</li>
+        <li>r_name->招かれざる顧問</li>
+        <li>r_name->大広間の扉番</li>
+        <li>r_name->末子の後見人</li>
+      </rulesStrings>
+    </rulePack>
+  </RulePackDef>
+  <RulePackDef>
+    <defName>INH_612a_Whitecrown_Settlement_JA</defName>
+    <rulePack>
+      <rulesStrings>
+        <li>r_name->白絹の都</li>
+        <li>r_name->議席ヶ原</li>
+        <li>r_name->鏡の階段</li>
+        <li>r_name->銀杖の関</li>
+        <li>r_name->降雪宮</li>
+        <li>r_name->許しの庭</li>
+        <li>r_name->条約橋</li>
+        <li>r_name->香水路</li>
+        <li>r_name->鶴の離宮</li>
+        <li>r_name->大理石街</li>
+        <li>r_name->北の使館</li>
+        <li>r_name->冬薔薇</li>
+        <li>r_name->鳩の評議所</li>
+        <li>r_name->九家の丘</li>
+        <li>r_name->王手門</li>
+        <li>r_name->白葡萄の丘</li>
+        <li>r_name->勅許市</li>
+        <li>r_name->小さな法廷</li>
+        <li>r_name->仮面舞踏の広場</li>
+        <li>r_name->孔雀小路</li>
+        <li>r_name->騎士の宿</li>
+        <li>r_name->朝議台</li>
+        <li>r_name->象牙の門</li>
+        <li>r_name->新暦村</li>
+        <li>r_name->雪庇の城</li>
+        <li>r_name->絹傘の市場</li>
+        <li>r_name->判決の泉</li>
+        <li>r_name->階段のない宮殿</li>
+        <li>r_name->月桂樹の席</li>
+        <li>r_name->雪上の円卓</li>
+        <li>r_name->両岸領</li>
+        <li>r_name->合議の鐘</li>
+        <li>r_name->旧法院</li>
+        <li>r_name->白亜の庭</li>
+        <li>r_name->決闘ヶ原</li>
+        <li>r_name->雪靴の宿</li>
+        <li>r_name->白樺の条約地</li>
+        <li>r_name->鞍置き場</li>
+        <li>r_name->凍る噴水</li>
+        <li>r_name->白金の欄干</li>
+        <li>r_name->晩餐の丘</li>
+        <li>r_name->南の控え間</li>
+      </rulesStrings>
+    </rulePack>
+  </RulePackDef>
+  <RulePackDef>
+    <defName>INH_612a_Whitecrown_Ship_JA</defName>
+    <rulePack>
+      <rulesStrings>
+        <li>r_name->信任状</li>
+        <li>r_name->外交特権</li>
+        <li>r_name->第三の署名</li>
+        <li>r_name->薄氷の礼</li>
+        <li>r_name->御前にて</li>
+        <li>r_name->雪中の使い</li>
+        <li>r_name->王妃の手袋</li>
+        <li>r_name->異議あり</li>
+        <li>r_name->永久休会</li>
+        <li>r_name->白鳩の翼</li>
+        <li>r_name->最恵国</li>
+        <li>r_name->名誉にかけて</li>
+        <li>r_name->雪の勅使</li>
+        <li>r_name->撤回する権利</li>
+        <li>r_name->候補者</li>
+        <li>r_name->先にお通しを</li>
+        <li>r_name->無冠</li>
+        <li>r_name->和睦の朝</li>
+        <li>r_name->水晶の階</li>
+        <li>r_name->ご返答を待つ</li>
+        <li>r_name->慇懃なる雷鳴</li>
+        <li>r_name->玉座の影</li>
+        <li>r_name->恩赦の風</li>
+        <li>r_name->夜会服</li>
+      </rulesStrings>
+    </rulePack>
+  </RulePackDef>
+  <RulePackDef>
+    <defName>INH_612a_Whitecrown_Relic_JA</defName>
+    <rulePack>
+      <rulesStrings>
+        <li>r_name->封を切らぬ赦免状</li>
+        <li>r_name->敗者の署名台</li>
+        <li>r_name->無刻の印章</li>
+        <li>r_name->雪花の肩章</li>
+        <li>r_name->白冠の議事槌</li>
+        <li>r_name->講和の卓布</li>
+        <li>r_name->議長の割れ眼鏡</li>
+        <li>r_name->毒見役の銀歯</li>
+        <li>r_name->二枚舌の扇</li>
+        <li>r_name->縁談の駒</li>
+        <li>r_name->反対票の黒石</li>
+        <li>r_name->戴冠式の踏み台</li>
+        <li>r_name->証人席の手すり</li>
+        <li>r_name->白貂の襟</li>
+        <li>r_name->大使の旅行鞄</li>
+        <li>r_name->半分の国境札</li>
+        <li>r_name->蝋封の短剣</li>
+        <li>r_name->客人の塩入れ</li>
+        <li>r_name->夜会の片眼鏡</li>
+        <li>r_name->先王の靴べら</li>
+        <li>r_name->絹張りの法典</li>
+        <li>r_name->撤回状の紙片</li>
+        <li>r_name->密談の耳飾り</li>
+        <li>r_name->署名のない勲記</li>
+      </rulesStrings>
+    </rulePack>
+  </RulePackDef>
+  <RulePackDef>
+    <defName>INH_612a_Whitecrown_Work_JA</defName>
+    <rulePack>
+      <rulesStrings>
+        <li>r_name->誰が椅子を引くのか</li>
+        <li>r_name->冬の動議</li>
+        <li>r_name->王が遅れた夜</li>
+        <li>r_name->半歩下がって踊る</li>
+        <li>r_name->署名のあとの震え</li>
+        <li>r_name->茶が冷めるまでの平和</li>
+        <li>r_name->窓拭きの見た戴冠式</li>
+        <li>r_name->沈黙を賛成とみなす</li>
+        <li>r_name->招待客は敵ばかり</li>
+        <li>r_name->焼き菓子と最後通牒</li>
+        <li>r_name->正装のまま逃げて</li>
+        <li>r_name->白い手袋の内側</li>
+        <li>r_name->椅子より低い国境</li>
+        <li>r_name->判事の娘の裁き</li>
+        <li>r_name->冠の重さを量る朝</li>
+        <li>r_name->廊下で決まった歴史</li>
+        <li>r_name->無礼をお許しください</li>
+        <li>r_name->二人の使節と一脚の椅子</li>
+        <li>r_name->父への反対票</li>
+        <li>r_name->銀器の中の群衆</li>
+        <li>r_name->ここからは私の言葉で</li>
+        <li>r_name->雪は両軍に降る</li>
+        <li>r_name->手紙の宛名を変えるだけ</li>
+        <li>r_name->退位のための円舞曲</li>
+      </rulesStrings>
+    </rulePack>
+  </RulePackDef>
+  <RulePackDef>
+    <defName>INH_612a_Tidering_Given_JA</defName>
+    <rulePack>
+      <rulesStrings>
+        <li>r_name->マレア</li>
+        <li>r_name->ルア</li>
+        <li>r_name->カイ</li>
+        <li>r_name->サフィ</li>
+        <li>r_name->ナロ</li>
+        <li>r_name->イネス</li>
+        <li>r_name->モアナ</li>
+        <li>r_name->テオ</li>
+        <li>r_name->アマ</li>
+        <li>r_name->ラフィ</li>
+        <li>r_name->スラ</li>
+        <li>r_name->ネル</li>
+        <li>r_name->パコ</li>
+        <li>r_name->ロサ</li>
+        <li>r_name->オリ</li>
+        <li>r_name->ベラ</li>
+        <li>r_name->タロ</li>
+        <li>r_name->アズル</li>
+        <li>r_name->マヌ</li>
+        <li>r_name->コラ</li>
+        <li>r_name->ジャナ</li>
+        <li>r_name->ミカ</li>
+        <li>r_name->アリ</li>
+        <li>r_name->ナニ</li>
+        <li>r_name->エナ</li>
+        <li>r_name->ポア</li>
+        <li>r_name->レイ</li>
+        <li>r_name->オナ</li>
+        <li>r_name->タウ</li>
+        <li>r_name->リオ</li>
+        <li>r_name->サナ</li>
+        <li>r_name->ロロ</li>
+        <li>r_name->ピリ</li>
+        <li>r_name->アロ</li>
+        <li>r_name->ヴェラ</li>
+        <li>r_name->ミロ</li>
+        <li>r_name->サロ</li>
+        <li>r_name->ペペ</li>
+        <li>r_name->ネレ</li>
+        <li>r_name->カナ</li>
+        <li>r_name->ヨリ</li>
+        <li>r_name->マウ</li>
+        <li>r_name->モナ</li>
+        <li>r_name->イカ</li>
+        <li>r_name->セラ</li>
+        <li>r_name->オラ</li>
+        <li>r_name->パル</li>
+        <li>r_name->マリ</li>
+        <li>r_name->レモ</li>
+        <li>r_name->ウミ</li>
+        <li>r_name->サンゴ</li>
+        <li>r_name->リナ</li>
+        <li>r_name->ミナ</li>
+        <li>r_name->ルイ</li>
+        <li>r_name->ボア</li>
+        <li>r_name->メラ</li>
+        <li>r_name->ココ</li>
+        <li>r_name->ルナ</li>
+        <li>r_name->タナ</li>
+        <li>r_name->シマ</li>
+      </rulesStrings>
+    </rulePack>
+  </RulePackDef>
+  <RulePackDef>
+    <defName>INH_612a_Tidering_Surname_JA</defName>
+    <rulePack>
+      <rulesStrings>
+        <li>r_name->汐入</li>
+        <li>r_name->真珠</li>
+        <li>r_name->網代</li>
+        <li>r_name->海松</li>
+        <li>r_name->帆継</li>
+        <li>r_name->塩屋</li>
+        <li>r_name->渦巻</li>
+        <li>r_name->白波</li>
+        <li>r_name->櫂田</li>
+        <li>r_name->波間</li>
+        <li>r_name->砂州</li>
+        <li>r_name->鰯</li>
+        <li>r_name->浜風</li>
+        <li>r_name->岬</li>
+        <li>r_name->海猫</li>
+        <li>r_name->浮木</li>
+        <li>r_name->七瀬</li>
+        <li>r_name->沖見</li>
+        <li>r_name->貝塚</li>
+        <li>r_name->磯辺</li>
+        <li>r_name->銛手</li>
+        <li>r_name->入江</li>
+        <li>r_name->泡坂</li>
+        <li>r_name->浅葱</li>
+        <li>r_name->錨屋</li>
+        <li>r_name->船大工</li>
+        <li>r_name->鮫肌</li>
+        <li>r_name->真水</li>
+        <li>r_name->珊瑚</li>
+        <li>r_name->青海</li>
+        <li>r_name->海老網</li>
+        <li>r_name->凪浦</li>
+        <li>r_name->塩浜</li>
+        <li>r_name->舵屋</li>
+        <li>r_name->海草</li>
+        <li>r_name->帆坂</li>
+        <li>r_name->磯貝</li>
+        <li>r_name->大波</li>
+        <li>r_name->河口</li>
+        <li>r_name->真鯛</li>
+        <li>r_name->魚住</li>
+        <li>r_name->沖田</li>
+        <li>r_name->海月</li>
+        <li>r_name->鯨骨</li>
+        <li>r_name->凪野</li>
+        <li>r_name->小舟</li>
+        <li>r_name->渚</li>
+        <li>r_name->瀬戸</li>
+        <li>r_name->波音</li>
+        <li>r_name->潮路</li>
+      </rulesStrings>
+    </rulePack>
+  </RulePackDef>
+  <RulePackDef>
+    <defName>INH_612a_Tidering_Title_JA</defName>
+    <rulePack>
+      <rulesStrings>
+        <li>r_name->潮時の告げ手</li>
+        <li>r_name->沖の算盤</li>
+        <li>r_name->網繕いの母</li>
+        <li>r_name->灯台の代番</li>
+        <li>r_name->真珠の目利き</li>
+        <li>r_name->舫い綱の名人</li>
+        <li>r_name->浮市の仲買人</li>
+        <li>r_name->塩田の歌頭</li>
+        <li>r_name->浅瀬の案内人</li>
+        <li>r_name->夜釣りの長</li>
+        <li>r_name->水樽の検め役</li>
+        <li>r_name->迷い舟の迎え手</li>
+        <li>r_name->湾口の旗振り</li>
+        <li>r_name->風待ち宿の女将</li>
+        <li>r_name->櫂の拍子取り</li>
+        <li>r_name->波止場の貸し手</li>
+        <li>r_name->素潜りの師</li>
+        <li>r_name->漂着物の裁定人</li>
+        <li>r_name->干物の競売人</li>
+        <li>r_name->湾を渡す花嫁</li>
+        <li>r_name->海図の継ぎ師</li>
+        <li>r_name->運賃の交渉人</li>
+        <li>r_name->帆布の染め手</li>
+        <li>r_name->海鳥の通訳</li>
+      </rulesStrings>
+    </rulePack>
+  </RulePackDef>
+  <RulePackDef>
+    <defName>INH_612a_Tidering_Settlement_JA</defName>
+    <rulePack>
+      <rulesStrings>
+        <li>r_name->干潮市</li>
+        <li>r_name->蛸壺横丁</li>
+        <li>r_name->二枚貝の港</li>
+        <li>r_name->虹の防波堤</li>
+        <li>r_name->珊瑚庭</li>
+        <li>r_name->錨なき泊</li>
+        <li>r_name->南風浦</li>
+        <li>r_name->塩の階段</li>
+        <li>r_name->鯨の脇腹</li>
+        <li>r_name->燈台下</li>
+        <li>r_name->魚籠島</li>
+        <li>r_name->黒潮の肘</li>
+        <li>r_name->潮騒の橋</li>
+        <li>r_name->貝貨町</li>
+        <li>r_name->沈み桟橋</li>
+        <li>r_name->青い水門</li>
+        <li>r_name->蟹の茶屋</li>
+        <li>r_name->鴎の台所</li>
+        <li>r_name->白帆の輪</li>
+        <li>r_name->帆柱林</li>
+        <li>r_name->砂糖岬</li>
+        <li>r_name->十六夜浜</li>
+        <li>r_name->浮樽村</li>
+        <li>r_name->波切の岩</li>
+        <li>r_name->遠浅の宿</li>
+        <li>r_name->鮪の尾</li>
+        <li>r_name->水売り辻</li>
+        <li>r_name->夜光入江</li>
+        <li>r_name->西の網小屋</li>
+        <li>r_name->古銭の礁</li>
+        <li>r_name->陸酔い坂</li>
+        <li>r_name->真珠の奥座敷</li>
+        <li>r_name->塩桶の坂</li>
+        <li>r_name->砂嘴の宿</li>
+        <li>r_name->錨の野</li>
+        <li>r_name->海老の腰</li>
+        <li>r_name->藻の運河</li>
+        <li>r_name->三角帆の港</li>
+        <li>r_name->海霧棚</li>
+        <li>r_name->舷窓街</li>
+        <li>r_name->十本櫂</li>
+        <li>r_name->夕焼けの小島</li>
+      </rulesStrings>
+    </rulePack>
+  </RulePackDef>
+  <RulePackDef>
+    <defName>INH_612a_Tidering_Ship_JA</defName>
+    <rulePack>
+      <rulesStrings>
+        <li>r_name->お代は帰りに</li>
+        <li>r_name->帆に月を</li>
+        <li>r_name->横歩き</li>
+        <li>r_name->潮の嫁入り</li>
+        <li>r_name->釣り銭なし</li>
+        <li>r_name->沖の一杯</li>
+        <li>r_name->空樽の勇気</li>
+        <li>r_name->銀鱗</li>
+        <li>r_name->磯笛</li>
+        <li>r_name->大漁祈願</li>
+        <li>r_name->渡し賃は歌ひとつ</li>
+        <li>r_name->朝市に間に合え</li>
+        <li>r_name->舵取り猫</li>
+        <li>r_name->背びれ</li>
+        <li>r_name->半分は風</li>
+        <li>r_name->約束の岬</li>
+        <li>r_name->波まかせ</li>
+        <li>r_name->船底の月</li>
+        <li>r_name->遠くの雨</li>
+        <li>r_name->泳げぬ船長</li>
+        <li>r_name->貝の耳</li>
+        <li>r_name->七つの寄港地</li>
+        <li>r_name->酔い覚まし</li>
+        <li>r_name->鯨が笑う</li>
+      </rulesStrings>
+    </rulePack>
+  </RulePackDef>
+  <RulePackDef>
+    <defName>INH_612a_Tidering_Relic_JA</defName>
+    <rulePack>
+      <rulesStrings>
+        <li>r_name->真珠秤</li>
+        <li>r_name->溺れぬ銅貨</li>
+        <li>r_name->凪を呼ぶ法螺</li>
+        <li>r_name->濡れた船荷帳</li>
+        <li>r_name->海玻璃の指貫</li>
+        <li>r_name->難破船の食卓鈴</li>
+        <li>r_name->初漁の釣針</li>
+        <li>r_name->波形の借用証</li>
+        <li>r_name->潮環の通行貝</li>
+        <li>r_name->嵐縫いの帆針</li>
+        <li>r_name->水夫の骨牌</li>
+        <li>r_name->浮標の赤帽</li>
+        <li>r_name->月を映す塩皿</li>
+        <li>r_name->引き潮の砂絵</li>
+        <li>r_name->舵輪の握り</li>
+        <li>r_name->船酔い除けの梅干し</li>
+        <li>r_name->濡れない火打石</li>
+        <li>r_name->稚魚紋の浮子</li>
+        <li>r_name->鮫除けの銅鈴</li>
+        <li>r_name->鮫歯のそろばん</li>
+        <li>r_name->港を閉じた鎖</li>
+        <li>r_name->櫂から削った杓子</li>
+        <li>r_name->塩漬けの恋文</li>
+        <li>r_name->貝殻の婚礼冠</li>
+      </rulesStrings>
+    </rulePack>
+  </RulePackDef>
+  <RulePackDef>
+    <defName>INH_612a_Tidering_Work_JA</defName>
+    <rulePack>
+      <rulesStrings>
+        <li>r_name->潮が引けばここは道</li>
+        <li>r_name->魚を売って海を買う</li>
+        <li>r_name->船長は勘定が苦手</li>
+        <li>r_name->母の櫂は短かった</li>
+        <li>r_name->塩の値で泣く</li>
+        <li>r_name->鯨の影で昼寝</li>
+        <li>r_name->浮市の下を泳ぐ子</li>
+        <li>r_name->二度売られた朝日</li>
+        <li>r_name->干した網に風が掛かる</li>
+        <li>r_name->雨水一杯のご馳走</li>
+        <li>r_name->帰港のたびに背が伸びる</li>
+        <li>r_name->片舷だけのお祭り</li>
+        <li>r_name->海鳥に宛てた請求書</li>
+        <li>r_name->浮きも沈みも二人分</li>
+        <li>r_name->珊瑚は船を覚えている</li>
+        <li>r_name->競りのあとにも響く歌</li>
+        <li>r_name->波を畳む</li>
+        <li>r_name->灯台守の曇り眼鏡</li>
+        <li>r_name->三日遅れの追い風</li>
+        <li>r_name->靴の中に小さな浜</li>
+        <li>r_name->帆布に染みた果汁</li>
+        <li>r_name->夕餉までに島ひとつ</li>
+        <li>r_name->舟底を叩く隣人</li>
+        <li>r_name->沖から見える台所</li>
+      </rulesStrings>
+    </rulePack>
+  </RulePackDef>
+  <RulePackDef>
+    <defName>INH_612a_Skymark_Given_JA</defName>
+    <rulePack>
+      <rulesStrings>
+        <li>r_name->ゼフ</li>
+        <li>r_name->イリ</li>
+        <li>r_name->カイト</li>
+        <li>r_name->エコーラ</li>
+        <li>r_name->アヴィ</li>
+        <li>r_name->シル</li>
+        <li>r_name->ネヴ</li>
+        <li>r_name->ロフ</li>
+        <li>r_name->キラ</li>
+        <li>r_name->タリ</li>
+        <li>r_name->ウィン</li>
+        <li>r_name->エア</li>
+        <li>r_name->ソル</li>
+        <li>r_name->レン</li>
+        <li>r_name->ハロ</li>
+        <li>r_name->ヴェガ</li>
+        <li>r_name->クイン</li>
+        <li>r_name->リフ</li>
+        <li>r_name->アステル</li>
+        <li>r_name->ルク</li>
+        <li>r_name->ケスト</li>
+        <li>r_name->フィン</li>
+        <li>r_name->アリク</li>
+        <li>r_name->サイ</li>
+        <li>r_name->ユール</li>
+        <li>r_name->ノヴァ</li>
+        <li>r_name->ペリ</li>
+        <li>r_name->キオ</li>
+        <li>r_name->リネ</li>
+        <li>r_name->アルト</li>
+        <li>r_name->ジン</li>
+        <li>r_name->スカイ</li>
+        <li>r_name->トル</li>
+        <li>r_name->ニア</li>
+        <li>r_name->イオ</li>
+        <li>r_name->セナ</li>
+        <li>r_name->ウィル</li>
+        <li>r_name->レム</li>
+        <li>r_name->キリ</li>
+        <li>r_name->オル</li>
+        <li>r_name->ネオ</li>
+        <li>r_name->メイ</li>
+        <li>r_name->アーク</li>
+        <li>r_name->エズ</li>
+        <li>r_name->セイル</li>
+        <li>r_name->リズ</li>
+        <li>r_name->アイラ</li>
+        <li>r_name->カフ</li>
+        <li>r_name->ニル</li>
+        <li>r_name->ジェット</li>
+        <li>r_name->ヴァン</li>
+        <li>r_name->トレイ</li>
+        <li>r_name->シア</li>
+        <li>r_name->アッシュ</li>
+        <li>r_name->フィア</li>
+        <li>r_name->サラ</li>
+        <li>r_name->オリオ</li>
+        <li>r_name->キャル</li>
+        <li>r_name->ネルス</li>
+        <li>r_name->ライ</li>
+      </rulesStrings>
+    </rulePack>
+  </RulePackDef>
+  <RulePackDef>
+    <defName>INH_612a_Skymark_Surname_JA</defName>
+    <rulePack>
+      <rulesStrings>
+        <li>r_name->風間</li>
+        <li>r_name->羽根</li>
+        <li>r_name->高嶺</li>
+        <li>r_name->雲雀</li>
+        <li>r_name->空井</li>
+        <li>r_name->雷光</li>
+        <li>r_name->霞野</li>
+        <li>r_name->矢羽</li>
+        <li>r_name->晴山</li>
+        <li>r_name->遠目</li>
+        <li>r_name->笛吹</li>
+        <li>r_name->日輪</li>
+        <li>r_name->風切</li>
+        <li>r_name->夕映</li>
+        <li>r_name->鳶</li>
+        <li>r_name->虹橋</li>
+        <li>r_name->上弦</li>
+        <li>r_name->風見</li>
+        <li>r_name->弦巻</li>
+        <li>r_name->測屋</li>
+        <li>r_name->白雲</li>
+        <li>r_name->方位</li>
+        <li>r_name->早鐘</li>
+        <li>r_name->塔上</li>
+        <li>r_name->風穴</li>
+        <li>r_name->夜鷹</li>
+        <li>r_name->信号</li>
+        <li>r_name->遠峰</li>
+        <li>r_name->真北</li>
+        <li>r_name->光野</li>
+        <li>r_name->双翼</li>
+        <li>r_name->稲妻</li>
+        <li>r_name->風下</li>
+        <li>r_name->星野</li>
+        <li>r_name->赤雲</li>
+        <li>r_name->塔守</li>
+        <li>r_name->黒羽</li>
+        <li>r_name->曙</li>
+        <li>r_name->遠山</li>
+        <li>r_name->北風</li>
+        <li>r_name->風路</li>
+        <li>r_name->日向</li>
+        <li>r_name->火箭</li>
+        <li>r_name->空木</li>
+        <li>r_name->青羽</li>
+        <li>r_name->流星</li>
+        <li>r_name->音羽</li>
+        <li>r_name->雨宮</li>
+        <li>r_name->高見</li>
+        <li>r_name->夕空</li>
+      </rulesStrings>
+    </rulePack>
+  </RulePackDef>
+  <RulePackDef>
+    <defName>INH_612a_Skymark_Title_JA</defName>
+    <rulePack>
+      <rulesStrings>
+        <li>r_name->西風の報せ手</li>
+        <li>r_name->塔間の走者</li>
+        <li>r_name->夜空の製図士</li>
+        <li>r_name->雲底測り</li>
+        <li>r_name->気球の綱持ち</li>
+        <li>r_name->風速の読み手</li>
+        <li>r_name->無線の耳</li>
+        <li>r_name->雷鳴の秒読み</li>
+        <li>r_name->上昇流の案内役</li>
+        <li>r_name->灯列の調整師</li>
+        <li>r_name->頂上の独り番</li>
+        <li>r_name->星間の測距士</li>
+        <li>r_name->高所の綱渡り</li>
+        <li>r_name->信号旗の詩人</li>
+        <li>r_name->航跡の清書係</li>
+        <li>r_name->風船追い</li>
+        <li>r_name->無音域の伝令</li>
+        <li>r_name->試験飛行士</li>
+        <li>r_name->落下傘の畳み手</li>
+        <li>r_name->気圧計の医者</li>
+        <li>r_name->鳥群の観測員</li>
+        <li>r_name->光路の番人</li>
+        <li>r_name->視界の保証人</li>
+        <li>r_name->救難波の聞き手</li>
+      </rulesStrings>
+    </rulePack>
+  </RulePackDef>
+  <RulePackDef>
+    <defName>INH_612a_Skymark_Settlement_JA</defName>
+    <rulePack>
+      <rulesStrings>
+        <li>r_name->風上台</li>
+        <li>r_name->薄雲の駅</li>
+        <li>r_name->折れた翼</li>
+        <li>r_name->観測塔七号</li>
+        <li>r_name->天頂市</li>
+        <li>r_name->雨雲の縁</li>
+        <li>r_name->逆風峠</li>
+        <li>r_name->青の滑走路</li>
+        <li>r_name->吹き流しの里</li>
+        <li>r_name->稲光岩</li>
+        <li>r_name->飛び石の塔</li>
+        <li>r_name->反響谷</li>
+        <li>r_name->双眼の丘</li>
+        <li>r_name->雲海港</li>
+        <li>r_name->高空桟橋</li>
+        <li>r_name->圏外村</li>
+        <li>r_name->風力九</li>
+        <li>r_name->星見梯子</li>
+        <li>r_name->光点集落</li>
+        <li>r_name->落下試験場</li>
+        <li>r_name->羽休め</li>
+        <li>r_name->水平線街</li>
+        <li>r_name->凧市</li>
+        <li>r_name->鳥道の関</li>
+        <li>r_name->雪雲の上</li>
+        <li>r_name->陽炎台</li>
+        <li>r_name->夜明けの屋根</li>
+        <li>r_name->無風孔</li>
+        <li>r_name->朝焼けの縞</li>
+        <li>r_name->千尺の窓</li>
+        <li>r_name->雲間の井戸</li>
+        <li>r_name->北極星の庭</li>
+        <li>r_name->落雷の峰</li>
+        <li>r_name->雲梯の砦</li>
+        <li>r_name->稜線の家</li>
+        <li>r_name->大気の窓</li>
+        <li>r_name->雪目坂</li>
+        <li>r_name->飛行日和</li>
+        <li>r_name->風車通り</li>
+        <li>r_name->紙飛行場</li>
+        <li>r_name->信号塔の足元</li>
+        <li>r_name->離陸台</li>
+      </rulesStrings>
+    </rulePack>
+  </RulePackDef>
+  <RulePackDef>
+    <defName>INH_612a_Skymark_Ship_JA</defName>
+    <rulePack>
+      <rulesStrings>
+        <li>r_name->応答願う</li>
+        <li>r_name->着地未定</li>
+        <li>r_name->青天井</li>
+        <li>r_name->夜間飛行</li>
+        <li>r_name->落ちるより速く</li>
+        <li>r_name->正午の影</li>
+        <li>r_name->上を見ろ</li>
+        <li>r_name->白い軌跡</li>
+        <li>r_name->借り物の風</li>
+        <li>r_name->さかさま</li>
+        <li>r_name->定時連絡</li>
+        <li>r_name->雲を裂く針</li>
+        <li>r_name->高度を保て</li>
+        <li>r_name->風下へ</li>
+        <li>r_name->一瞬の晴れ間</li>
+        <li>r_name->地図の外</li>
+        <li>r_name->返事は二拍</li>
+        <li>r_name->遠雷</li>
+        <li>r_name->燕返し</li>
+        <li>r_name->見切り発車</li>
+        <li>r_name->片道切符</li>
+        <li>r_name->空白域</li>
+        <li>r_name->四方よし</li>
+        <li>r_name->夜の伝書鳩</li>
+      </rulesStrings>
+    </rulePack>
+  </RulePackDef>
+  <RulePackDef>
+    <defName>INH_612a_Skymark_Relic_JA</defName>
+    <rulePack>
+      <rulesStrings>
+        <li>r_name->凍った風向計</li>
+        <li>r_name->空標の信号鏡</li>
+        <li>r_name->着地の石膏型</li>
+        <li>r_name->一羽目の発信器</li>
+        <li>r_name->青空の色見本</li>
+        <li>r_name->気球の焦げ布</li>
+        <li>r_name->高さを刻んだ杖</li>
+        <li>r_name->初飛行の膝当て</li>
+        <li>r_name->凧糸の石巻き</li>
+        <li>r_name->消えた塔の呼出符</li>
+        <li>r_name->砂嵐の防塵眼鏡</li>
+        <li>r_name->飛行士の欠けた笛</li>
+        <li>r_name->風洞の紙鳥</li>
+        <li>r_name->雲を量った天秤</li>
+        <li>r_name->帰投針</li>
+        <li>r_name->雷を受けた指輪</li>
+        <li>r_name->夜空の乾板</li>
+        <li>r_name->観測員の湯たんぽ</li>
+        <li>r_name->無線塔の最後の螺子</li>
+        <li>r_name->気圧の手帳</li>
+        <li>r_name->降下服の銀紐</li>
+        <li>r_name->折り畳みの日時計</li>
+        <li>r_name->最北の標識灯</li>
+        <li>r_name->沈黙を録った円盤</li>
+      </rulesStrings>
+    </rulePack>
+  </RulePackDef>
+  <RulePackDef>
+    <defName>INH_612a_Skymark_Work_JA</defName>
+    <rulePack>
+      <rulesStrings>
+        <li>r_name->地面の小さくなる速さ</li>
+        <li>r_name->空に定規を当てる</li>
+        <li>r_name->風速ゼロの恋歌</li>
+        <li>r_name->届かなかった三拍</li>
+        <li>r_name->飛ぶには重い手紙</li>
+        <li>r_name->鳥の高さで会おう</li>
+        <li>r_name->雲に住所を尋ねる</li>
+        <li>r_name->塔の下の小さな海</li>
+        <li>r_name->雷鳴より先に笑う</li>
+        <li>r_name->墜落を言い換える練習</li>
+        <li>r_name->雪原に落ちた青</li>
+        <li>r_name->風が止むと聞こえる</li>
+        <li>r_name->地図を裏返しても空</li>
+        <li>r_name->旗を振る君の腕</li>
+        <li>r_name->観測者のくしゃみ</li>
+        <li>r_name->飛行船の影を追って</li>
+        <li>r_name->明日の風を売る店</li>
+        <li>r_name->見晴らしだけは満点</li>
+        <li>r_name->落下傘が開くまで</li>
+        <li>r_name->雲の上ではささやいて</li>
+        <li>r_name->一羽ぶんの誤差</li>
+        <li>r_name->夕日を二度見る方法</li>
+        <li>r_name->応答なしの向こう側</li>
+        <li>r_name->帰り道は真下</li>
+      </rulesStrings>
+    </rulePack>
+  </RulePackDef>
+  <RulePackDef>
+    <defName>INH_612a_Starmound_Given_EN</defName>
+    <rulePack>
+      <rulesStrings>
+        <li>r_name->Selene</li>
+        <li>r_name->Orsa</li>
+        <li>r_name->Milet</li>
+        <li>r_name->Naia</li>
+        <li>r_name->Enoch</li>
+        <li>r_name->Lys</li>
+        <li>r_name->Tarem</li>
+        <li>r_name->Estelle</li>
+        <li>r_name->Savi</li>
+        <li>r_name->Irma</li>
+        <li>r_name->Atli</li>
+        <li>r_name->Roan</li>
+        <li>r_name->Keira</li>
+        <li>r_name->Menes</li>
+        <li>r_name->Neri</li>
+        <li>r_name->Isar</li>
+        <li>r_name->Vesta</li>
+        <li>r_name->Thion</li>
+        <li>r_name->Sulei</li>
+        <li>r_name->Juno</li>
+        <li>r_name->Marek</li>
+        <li>r_name->Lisel</li>
+        <li>r_name->Elam</li>
+        <li>r_name->Farah</li>
+        <li>r_name->Ossin</li>
+        <li>r_name->Sephie</li>
+        <li>r_name->Cassia</li>
+        <li>r_name->Lazar</li>
+        <li>r_name->Nimo</li>
+        <li>r_name->Tersa</li>
+        <li>r_name->Adele</li>
+        <li>r_name->Sion</li>
+        <li>r_name->Lume</li>
+        <li>r_name->Ada</li>
+        <li>r_name->Tobia</li>
+        <li>r_name->Perrin</li>
+        <li>r_name->Ansel</li>
+        <li>r_name->Ione</li>
+        <li>r_name->Mirad</li>
+        <li>r_name->Fineh</li>
+        <li>r_name->Solon</li>
+        <li>r_name->Lethe</li>
+        <li>r_name->Amos</li>
+        <li>r_name->Reska</li>
+        <li>r_name->Elim</li>
+        <li>r_name->Noam</li>
+        <li>r_name->Myra</li>
+        <li>r_name->Ruth</li>
+        <li>r_name->Elio</li>
+        <li>r_name->Nina</li>
+        <li>r_name->Samir</li>
+        <li>r_name->Astri</li>
+        <li>r_name->Maura</li>
+        <li>r_name->Levi</li>
+        <li>r_name->Mirei</li>
+        <li>r_name->Nessa</li>
+        <li>r_name->Jonah</li>
+        <li>r_name->Erna</li>
+        <li>r_name->Dahlia</li>
+        <li>r_name->Evelyn</li>
+      </rulesStrings>
+    </rulePack>
+  </RulePackDef>
+  <RulePackDef>
+    <defName>INH_612a_Starmound_Surname_EN</defName>
+    <rulePack>
+      <rulesStrings>
+        <li>r_name->Stoneward</li>
+        <li>r_name->Nightgarth</li>
+        <li>r_name->Inkwell</li>
+        <li>r_name->Starbarrow</li>
+        <li>r_name->Wickfield</li>
+        <li>r_name->Farbell</li>
+        <li>r_name->Crescent</li>
+        <li>r_name->Ashpale</li>
+        <li>r_name->Winterviolet</li>
+        <li>r_name->Foldwing</li>
+        <li>r_name->Stillwater</li>
+        <li>r_name->Garnet</li>
+        <li>r_name->Whitesand</li>
+        <li>r_name->Evencalm</li>
+        <li>r_name->Northlight</li>
+        <li>r_name->Sevenways</li>
+        <li>r_name->Dayflower</li>
+        <li>r_name->Nametaker</li>
+        <li>r_name->Ledgerdale</li>
+        <li>r_name->Glass Beach</li>
+        <li>r_name->Gloamingwood</li>
+        <li>r_name->Deepwell</li>
+        <li>r_name->Prayerhill</li>
+        <li>r_name->Gatepost</li>
+        <li>r_name->Indigo</li>
+        <li>r_name->Moonford</li>
+        <li>r_name->Blackthread</li>
+        <li>r_name->Oldspring</li>
+        <li>r_name->Twinshade</li>
+        <li>r_name->Rainreader</li>
+        <li>r_name->Cloudrest</li>
+        <li>r_name->Belfry</li>
+        <li>r_name->Starward</li>
+        <li>r_name->Underway</li>
+        <li>r_name->Obsidian</li>
+        <li>r_name->Winterfield</li>
+        <li>r_name->Wreath</li>
+        <li>r_name->Mason</li>
+        <li>r_name->Moonhill</li>
+        <li>r_name->Longyears</li>
+        <li>r_name->Bellhanger</li>
+        <li>r_name->Thaw</li>
+        <li>r_name->Lea</li>
+        <li>r_name->Canopy</li>
+        <li>r_name->Vault</li>
+        <li>r_name->Chrysanthemum</li>
+        <li>r_name->Duskwell</li>
+        <li>r_name->Millen</li>
+        <li>r_name->Bookbinder</li>
+        <li>r_name->Inkdye</li>
+      </rulesStrings>
+    </rulePack>
+  </RulePackDef>
+  <RulePackDef>
+    <defName>INH_612a_Starmound_Title_EN</defName>
+    <rulePack>
+      <rulesStrings>
+        <li>r_name->Junior Reader of Names</li>
+        <li>r_name->Surveyor of Graves</li>
+        <li>r_name->Midnight Copyist</li>
+        <li>r_name->Keeper of Mourning Flags</li>
+        <li>r_name->Tuner of Lost Sounds</li>
+        <li>r_name->Witness to the Charts</li>
+        <li>r_name->Wick Trimmer</li>
+        <li>r_name->Teller of Seven Nights</li>
+        <li>r_name->Fosterer of the Unclaimed</li>
+        <li>r_name->Bearer of the Empty Coffin</li>
+        <li>r_name->Proofreader of the Margins</li>
+        <li>r_name->Graveside Scribe</li>
+        <li>r_name->Potter of Urns</li>
+        <li>r_name->Editor of the Homecoming Roll</li>
+        <li>r_name->Soloist of the Interval</li>
+        <li>r_name->Stone Rubbing Master</li>
+        <li>r_name->Herald of Mourning's End</li>
+        <li>r_name->Warden of the Shadow Clock</li>
+        <li>r_name->Keyholder of the Vault</li>
+        <li>r_name->Chief Observer</li>
+        <li>r_name->Sweeper of Steps</li>
+        <li>r_name->Confessor of Aliases</li>
+        <li>r_name->Visiting Fellow of Remembrance</li>
+        <li>r_name->Dawn Bell Ringer</li>
+      </rulesStrings>
+    </rulePack>
+  </RulePackDef>
+  <RulePackDef>
+    <defName>INH_612a_Starmound_Settlement_EN</defName>
+    <rulePack>
+      <rulesStrings>
+        <li>r_name->Sexton's Orchard</li>
+        <li>r_name->Vesper Hill</li>
+        <li>r_name->Twin Star Crossing</li>
+        <li>r_name->Indigo Archive</li>
+        <li>r_name->Waning Moon</li>
+        <li>r_name->Dewfall Terrace</li>
+        <li>r_name->Chalk Row</li>
+        <li>r_name->Calendar's End</li>
+        <li>r_name->Thousand Lamps</li>
+        <li>r_name->Sarcophagus Rise</li>
+        <li>r_name->East Mourning Gate</li>
+        <li>r_name->Third Spring</li>
+        <li>r_name->Hushbell Vale</li>
+        <li>r_name->Dipper Watch</li>
+        <li>r_name->Waxseal</li>
+        <li>r_name->Basin Square</li>
+        <li>r_name->Mistvault</li>
+        <li>r_name->Noonstar</li>
+        <li>r_name->Granite Court</li>
+        <li>r_name->Longnight Haven</li>
+        <li>r_name->Raven Hall</li>
+        <li>r_name->Silver Dunes</li>
+        <li>r_name->Farewell Bridge</li>
+        <li>r_name->Single Line</li>
+        <li>r_name->Shelter Stone</li>
+        <li>r_name->Lamprack Point</li>
+        <li>r_name->Drowsing Willow</li>
+        <li>r_name->Pilgrim's Tread</li>
+        <li>r_name->Sky Below</li>
+        <li>r_name->Dusk Ring Road</li>
+        <li>r_name->Nameplate Hill</li>
+        <li>r_name->Shortshadow</li>
+        <li>r_name->Silent Quarry</li>
+        <li>r_name->Cairnstead</li>
+        <li>r_name->Moonreader's Rim</li>
+        <li>r_name->Starlit Pool</li>
+        <li>r_name->Old Date</li>
+        <li>r_name->Blank Milestone</li>
+        <li>r_name->Dustfall</li>
+        <li>r_name->Pilgrim's Cross</li>
+        <li>r_name->Winding Pavement</li>
+        <li>r_name->Ginkgo Close</li>
+      </rulesStrings>
+    </rulePack>
+  </RulePackDef>
+  <RulePackDef>
+    <defName>INH_612a_Starmound_Ship_EN</defName>
+    <rulePack>
+      <rulesStrings>
+        <li>r_name->Keep the Lamp Lit</li>
+        <li>r_name->A Seat Home</li>
+        <li>r_name->The Mourner</li>
+        <li>r_name->An Inch of Margin</li>
+        <li>r_name->Distant Footfalls</li>
+        <li>r_name->Stardust Gleaner</li>
+        <li>r_name->Seventh Casket</li>
+        <li>r_name->Silence Breaker</li>
+        <li>r_name->Evening Ferry</li>
+        <li>r_name->Another Lifetime</li>
+        <li>r_name->Hem of Black</li>
+        <li>r_name->White Comet</li>
+        <li>r_name->Letters North</li>
+        <li>r_name->Forget Me Not</li>
+        <li>r_name->Guest Unknown</li>
+        <li>r_name->Stones Afloat</li>
+        <li>r_name->Wreath at Sea</li>
+        <li>r_name->Watchlight</li>
+        <li>r_name->Until Tomorrow</li>
+        <li>r_name->Postscript</li>
+        <li>r_name->Needle Through Night</li>
+        <li>r_name->Sky for One</li>
+        <li>r_name->Twilight Express</li>
+        <li>r_name->Mind the House</li>
+      </rulesStrings>
+    </rulePack>
+  </RulePackDef>
+  <RulePackDef>
+    <defName>INH_612a_Starmound_Relic_EN</defName>
+    <rulePack>
+      <rulesStrings>
+        <li>r_name->Journal of Two Suns</li>
+        <li>r_name->Silver Spoon with a Name Filed Off</li>
+        <li>r_name->Ash Vial</li>
+        <li>r_name->Blind Astrolabe</li>
+        <li>r_name->Sooty Armband</li>
+        <li>r_name->Sky Burial Bell</li>
+        <li>r_name->Last of the Blue Ink</li>
+        <li>r_name->Shell for Tears</li>
+        <li>r_name->Child's Slate Pencil</li>
+        <li>r_name->Fingerprinted Wax Tablet</li>
+        <li>r_name->Bone Tally of Seasons</li>
+        <li>r_name->Pedigree Behind the Mirror</li>
+        <li>r_name->Sexton's Lone Shoe</li>
+        <li>r_name->Eclipse Veil</li>
+        <li>r_name->Pouch of Foreign Soil</li>
+        <li>r_name->Lullaby Stand</li>
+        <li>r_name->Roll Book Clasp</li>
+        <li>r_name->Moonlit Photographic Plate</li>
+        <li>r_name->Broken Eulogy Case</li>
+        <li>r_name->Luminous Grave Spike</li>
+        <li>r_name->Worn Celestial Globe</li>
+        <li>r_name->Illegible Invitation</li>
+        <li>r_name->Starmound Bronze Earring</li>
+        <li>r_name->Archive Hourglass</li>
+      </rulesStrings>
+    </rulePack>
+  </RulePackDef>
+  <RulePackDef>
+    <defName>INH_612a_Starmound_Work_EN</defName>
+    <rulePack>
+      <rulesStrings>
+        <li>r_name->Rain in My Father's Name</li>
+        <li>r_name->A Day Without a Death</li>
+        <li>r_name->Leave the Ninth Line Blank</li>
+        <li>r_name->Morning Comes to Stone</li>
+        <li>r_name->In the Order She Counted Stars</li>
+        <li>r_name->The Cat Behind the Epitaph</li>
+        <li>r_name->A Voice on Loan</li>
+        <li>r_name->Washing the Mourning Whites</li>
+        <li>r_name->An Instrument Played Once</li>
+        <li>r_name->A Village Left Off the Chart</li>
+        <li>r_name->Only Letters Were Buried</li>
+        <li>r_name->The Procession Ends When You Turn</li>
+        <li>r_name->Proofreading on a Moonless Night</li>
+        <li>r_name->In the Shoes of the Dead</li>
+        <li>r_name->A Book Due at Solstice</li>
+        <li>r_name->Rehearsal for a Setting Light</li>
+        <li>r_name->Quartet for an Empty Frame</li>
+        <li>r_name->Keeping House in Year One Hundred</li>
+        <li>r_name->Living in the Aftertone</li>
+        <li>r_name->My Sister Chose the Stone</li>
+        <li>r_name->The Watchman and the Moth</li>
+        <li>r_name->How to Spell Goodbye</li>
+        <li>r_name->Shallows of the Milky Way</li>
+        <li>r_name->The Chair Is Still Warm</li>
+      </rulesStrings>
+    </rulePack>
+  </RulePackDef>
+  <RulePackDef>
+    <defName>INH_612a_Irontree_Given_EN</defName>
+    <rulePack>
+      <rulesStrings>
+        <li>r_name->Towa</li>
+        <li>r_name->Kaya</li>
+        <li>r_name->Yuzu</li>
+        <li>r_name->Seri</li>
+        <li>r_name->Kuku</li>
+        <li>r_name->Mayu</li>
+        <li>r_name->Nagi</li>
+        <li>r_name->Roku</li>
+        <li>r_name->Tama</li>
+        <li>r_name->Hiba</li>
+        <li>r_name->Saku</li>
+        <li>r_name->Uru</li>
+        <li>r_name->Fuki</li>
+        <li>r_name->Noe</li>
+        <li>r_name->Ritsu</li>
+        <li>r_name->Asa</li>
+        <li>r_name->Oto</li>
+        <li>r_name->Mitsu</li>
+        <li>r_name->Kona</li>
+        <li>r_name->Sui</li>
+        <li>r_name->Waka</li>
+        <li>r_name->Toki</li>
+        <li>r_name->Nire</li>
+        <li>r_name->Hatsu</li>
+        <li>r_name->Yuki</li>
+        <li>r_name->Mino</li>
+        <li>r_name->Chise</li>
+        <li>r_name->Ao</li>
+        <li>r_name->Yae</li>
+        <li>r_name->Ichi</li>
+        <li>r_name->Nara</li>
+        <li>r_name->Soyo</li>
+        <li>r_name->Hono</li>
+        <li>r_name->Muku</li>
+        <li>r_name->Koha</li>
+        <li>r_name->Mori</li>
+        <li>r_name->Tochi</li>
+        <li>r_name->Kurumi</li>
+        <li>r_name->Suzu</li>
+        <li>r_name->Futaba</li>
+        <li>r_name->Nemu</li>
+        <li>r_name->Isa</li>
+        <li>r_name->Maki</li>
+        <li>r_name->Aya</li>
+        <li>r_name->Ninae</li>
+        <li>r_name->Ezo</li>
+        <li>r_name->Fuyu</li>
+        <li>r_name->Natsu</li>
+        <li>r_name->Miki</li>
+        <li>r_name->Sasa</li>
+        <li>r_name->Ine</li>
+        <li>r_name->Kuko</li>
+        <li>r_name->Hotaru</li>
+        <li>r_name->Kinu</li>
+        <li>r_name->Tomo</li>
+        <li>r_name->Sayo</li>
+        <li>r_name->Kou</li>
+        <li>r_name->Haru</li>
+        <li>r_name->Chika</li>
+        <li>r_name->Hina</li>
+      </rulesStrings>
+    </rulePack>
+  </RulePackDef>
+  <RulePackDef>
+    <defName>INH_612a_Irontree_Surname_EN</defName>
+    <rulePack>
+      <rulesStrings>
+        <li>r_name->Chestnut</li>
+        <li>r_name->Rootsplit</li>
+        <li>r_name->Oakridge</li>
+        <li>r_name->Leafshade</li>
+        <li>r_name->Fawnspot</li>
+        <li>r_name->Hazeldale</li>
+        <li>r_name->Canefield</li>
+        <li>r_name->Mossrock</li>
+        <li>r_name->Cordwood</li>
+        <li>r_name->Twig</li>
+        <li>r_name->Wildwood</li>
+        <li>r_name->Vinecoil</li>
+        <li>r_name->Birdhouse</li>
+        <li>r_name->Blackbirch</li>
+        <li>r_name->Redroot</li>
+        <li>r_name->Littleoak</li>
+        <li>r_name->Earthbridge</li>
+        <li>r_name->Thatch</li>
+        <li>r_name->Honeybrook</li>
+        <li>r_name->Woodgate</li>
+        <li>r_name->Buckeye</li>
+        <li>r_name->Mulberry</li>
+        <li>r_name->Spout</li>
+        <li>r_name->Glenvine</li>
+        <li>r_name->Leafcloak</li>
+        <li>r_name->Frostneedle</li>
+        <li>r_name->Grosbeak</li>
+        <li>r_name->Petalraft</li>
+        <li>r_name->Echo</li>
+        <li>r_name->Snakefen</li>
+        <li>r_name->Wildgoose</li>
+        <li>r_name->Staffwood</li>
+        <li>r_name->Cedargate</li>
+        <li>r_name->Firefly</li>
+        <li>r_name->Oakley</li>
+        <li>r_name->Burr</li>
+        <li>r_name->Blossomcoat</li>
+        <li>r_name->Strawcape</li>
+        <li>r_name->Cypress</li>
+        <li>r_name->Claybarn</li>
+        <li>r_name->Deeproot</li>
+        <li>r_name->Pinewind</li>
+        <li>r_name->Finch</li>
+        <li>r_name->Elmhill</li>
+        <li>r_name->Grove</li>
+        <li>r_name->Chestnut Wood</li>
+        <li>r_name->Elderbough</li>
+        <li>r_name->Greenshade</li>
+        <li>r_name->Wisteria</li>
+        <li>r_name->Dewwood</li>
+      </rulesStrings>
+    </rulePack>
+  </RulePackDef>
+  <RulePackDef>
+    <defName>INH_612a_Irontree_Title_EN</defName>
+    <rulePack>
+      <rulesStrings>
+        <li>r_name->Ring Reader</li>
+        <li>r_name->Fosterer of Saplings</li>
+        <li>r_name->Bough Surgeon</li>
+        <li>r_name->Prop of the Great Tree</li>
+        <li>r_name->Keeper of Leaf Mold</li>
+        <li>r_name->Witness to First Flight</li>
+        <li>r_name->Boundary Walker</li>
+        <li>r_name->Brush Cutter</li>
+        <li>r_name->Shade Judge</li>
+        <li>r_name->Bee Matchmaker</li>
+        <li>r_name->Bark Weaver</li>
+        <li>r_name->Bud Counter</li>
+        <li>r_name->Mushroom Guide</li>
+        <li>r_name->Stayer of Axes</li>
+        <li>r_name->Root Bridge Roper</li>
+        <li>r_name->Canopy Watch</li>
+        <li>r_name->Wandering Grafter</li>
+        <li>r_name->Leaf Bed Tender</li>
+        <li>r_name->Child of the Last Fruit</li>
+        <li>r_name->Fire Sniffer</li>
+        <li>r_name->Bean Sorter</li>
+        <li>r_name->Elder of the Stump</li>
+        <li>r_name->Rain Listener</li>
+        <li>r_name->Grandmother of the Seed Store</li>
+      </rulesStrings>
+    </rulePack>
+  </RulePackDef>
+  <RulePackDef>
+    <defName>INH_612a_Irontree_Settlement_EN</defName>
+    <rulePack>
+      <rulesStrings>
+        <li>r_name->Buckeye Shade</li>
+        <li>r_name->Mossgate</li>
+        <li>r_name->Upturned Roots</li>
+        <li>r_name->Bear Shelf</li>
+        <li>r_name->Hazel Cutting</li>
+        <li>r_name->Overbough</li>
+        <li>r_name->Red Loam Hollow</li>
+        <li>r_name->Squirrel Bridge</li>
+        <li>r_name->Green Oak Lodge</li>
+        <li>r_name->Fawning Ground</li>
+        <li>r_name->Log Market</li>
+        <li>r_name->Treetop Well</li>
+        <li>r_name->Ten Armspans</li>
+        <li>r_name->Budbreak Brook</li>
+        <li>r_name->Mulberry Vent</li>
+        <li>r_name->Rootknot</li>
+        <li>r_name->Forked Cedar</li>
+        <li>r_name->Rustle</li>
+        <li>r_name->Mushroom Ring</li>
+        <li>r_name->Blade Rest</li>
+        <li>r_name->Windfall Slope</li>
+        <li>r_name->Weeping Gate</li>
+        <li>r_name->Wildbee Meadow</li>
+        <li>r_name->Orchid Glen</li>
+        <li>r_name->Fallen Log Fort</li>
+        <li>r_name->Walnut Shell</li>
+        <li>r_name->Within the Briars</li>
+        <li>r_name->Oakwater Rise</li>
+        <li>r_name->Rain Nursery</li>
+        <li>r_name->Owl Perch</li>
+        <li>r_name->Sap Crossing</li>
+        <li>r_name->Sunning Stump</li>
+        <li>r_name->Bark Hill</li>
+        <li>r_name->Apricot Fort</li>
+        <li>r_name->Southern Hollow</li>
+        <li>r_name->Twin Leaves</li>
+        <li>r_name->Caterpillar Lane</li>
+        <li>r_name->Dry Terraces</li>
+        <li>r_name->Fern Gate</li>
+        <li>r_name->Charcoal Creek</li>
+        <li>r_name->Pollen Vale</li>
+        <li>r_name->Winter Den</li>
+      </rulesStrings>
+    </rulePack>
+  </RulePackDef>
+  <RulePackDef>
+    <defName>INH_612a_Irontree_Ship_EN</defName>
+    <rulePack>
+      <rulesStrings>
+        <li>r_name->Seeds Afar</li>
+        <li>r_name->Trefoil</li>
+        <li>r_name->Flying Acorn</li>
+        <li>r_name->Scent of Earth</li>
+        <li>r_name->Tree Climber</li>
+        <li>r_name->Beyond the Crown</li>
+        <li>r_name->Forest Bearer</li>
+        <li>r_name->Wind Under Leaves</li>
+        <li>r_name->Wandering Bee</li>
+        <li>r_name->Taproot</li>
+        <li>r_name->A Handful of Spring</li>
+        <li>r_name->Wild Grape</li>
+        <li>r_name->Brush Runner</li>
+        <li>r_name->Thrush Post</li>
+        <li>r_name->Sapling Race</li>
+        <li>r_name->Old Nest</li>
+        <li>r_name->Mantle of Moss</li>
+        <li>r_name->Second Bloom</li>
+        <li>r_name->Hare's Shortcut</li>
+        <li>r_name->New Moon Felling</li>
+        <li>r_name->Farroot</li>
+        <li>r_name->What the Birds Left</li>
+        <li>r_name->Dappled Light</li>
+        <li>r_name->Aboard a Falling Leaf</li>
+      </rulesStrings>
+    </rulePack>
+  </RulePackDef>
+  <RulePackDef>
+    <defName>INH_612a_Irontree_Relic_EN</defName>
+    <rulePack>
+      <rulesStrings>
+        <li>r_name->Root Grafting Knife</li>
+        <li>r_name->Oak's Milk Tooth</li>
+        <li>r_name->Charcoal of the First Tree</li>
+        <li>r_name->Swaddling Cloth for an Axe</li>
+        <li>r_name->Nut Whistle</li>
+        <li>r_name->Knot of the Century Vine</li>
+        <li>r_name->Gloves of the Branch Sign</li>
+        <li>r_name->Soil from the First Planting</li>
+        <li>r_name->Hollow Antler</li>
+        <li>r_name->Mushroom Dyed Shawl</li>
+        <li>r_name->Sapling Gauge</li>
+        <li>r_name->Dormant Seed Tube</li>
+        <li>r_name->Seed Council Bowl</li>
+        <li>r_name->Cotyledon Pin</li>
+        <li>r_name->Sawyer's Tuning Fork</li>
+        <li>r_name->New Leaf in Amber</li>
+        <li>r_name->Stormworn Birdcage</li>
+        <li>r_name->Plank Split by Lightning</li>
+        <li>r_name->Rope Ladder Rung</li>
+        <li>r_name->Split Hazel Seal</li>
+        <li>r_name->Sash of the Father Tree</li>
+        <li>r_name->Moss Garden Dew Flask</li>
+        <li>r_name->Silver Thread from a Burnt Nest</li>
+        <li>r_name->Irontree Planting Hoe</li>
+      </rulesStrings>
+    </rulePack>
+  </RulePackDef>
+  <RulePackDef>
+    <defName>INH_612a_Irontree_Work_EN</defName>
+    <rulePack>
+      <rulesStrings>
+        <li>r_name->The Forest Before the Trees</li>
+        <li>r_name->Lending Spring to a Nest Box</li>
+        <li>r_name->Sharing the Last Pear with a Bear</li>
+        <li>r_name->Tracing Rain to Its Roots</li>
+        <li>r_name->Stars Through a Moth-Eaten Leaf</li>
+        <li>r_name->On the Forest's Back</li>
+        <li>r_name->A Bridge of Living Trees</li>
+        <li>r_name->Granny Sprouts Again</li>
+        <li>r_name->Where the Nuts Are Buried</li>
+        <li>r_name->Lullaby Across the Branches</li>
+        <li>r_name->Growing Up Above Ground</li>
+        <li>r_name->Even an Axe Handle Blooms</li>
+        <li>r_name->Two in the Leaf Litter</li>
+        <li>r_name->Roots Know No Borders</li>
+        <li>r_name->When the Chocolate Vine Splits Open</li>
+        <li>r_name->View from a Hollow Tree</li>
+        <li>r_name->A Lie Until Germination</li>
+        <li>r_name->The Moon After Pruning</li>
+        <li>r_name->The Morning the Doves Fell Silent</li>
+        <li>r_name->One Seed of Forest</li>
+        <li>r_name->A Sapling Named for My Brother</li>
+        <li>r_name->Fingers Weaving Rain</li>
+        <li>r_name->Fields Within Howling Distance</li>
+        <li>r_name->Chairs Around the Rings</li>
+      </rulesStrings>
+    </rulePack>
+  </RulePackDef>
+  <RulePackDef>
+    <defName>INH_612a_Forge_Given_EN</defName>
+    <rulePack>
+      <rulesStrings>
+        <li>r_name->Bram</li>
+        <li>r_name->Geda</li>
+        <li>r_name->Kit</li>
+        <li>r_name->Lotta</li>
+        <li>r_name->Dag</li>
+        <li>r_name->Belka</li>
+        <li>r_name->Ivo</li>
+        <li>r_name->Garen</li>
+        <li>r_name->Ottar</li>
+        <li>r_name->Riv</li>
+        <li>r_name->Hess</li>
+        <li>r_name->Pol</li>
+        <li>r_name->Greta</li>
+        <li>r_name->Baldo</li>
+        <li>r_name->Tess</li>
+        <li>r_name->Nik</li>
+        <li>r_name->Ragna</li>
+        <li>r_name->Zora</li>
+        <li>r_name->Dolf</li>
+        <li>r_name->Edda</li>
+        <li>r_name->Kel</li>
+        <li>r_name->Lutz</li>
+        <li>r_name->Boris</li>
+        <li>r_name->Tash</li>
+        <li>r_name->Neda</li>
+        <li>r_name->Klaus</li>
+        <li>r_name->Ing</li>
+        <li>r_name->Goran</li>
+        <li>r_name->Fen</li>
+        <li>r_name->Magda</li>
+        <li>r_name->Roy</li>
+        <li>r_name->Bash</li>
+        <li>r_name->Sig</li>
+        <li>r_name->Helga</li>
+        <li>r_name->Dom</li>
+        <li>r_name->Val</li>
+        <li>r_name->Erik</li>
+        <li>r_name->Brita</li>
+        <li>r_name->Zak</li>
+        <li>r_name->Olga</li>
+        <li>r_name->Gil</li>
+        <li>r_name->Petra</li>
+        <li>r_name->Rud</li>
+        <li>r_name->Henk</li>
+        <li>r_name->Kat</li>
+        <li>r_name->Dani</li>
+        <li>r_name->Else</li>
+        <li>r_name->Klara</li>
+        <li>r_name->Gert</li>
+        <li>r_name->Soren</li>
+        <li>r_name->Mila</li>
+        <li>r_name->Wolf</li>
+        <li>r_name->Ulla</li>
+        <li>r_name->Ben</li>
+        <li>r_name->Torga</li>
+        <li>r_name->Hans</li>
+        <li>r_name->Lena</li>
+        <li>r_name->Johan</li>
+        <li>r_name->Agne</li>
+        <li>r_name->Fritz</li>
+      </rulesStrings>
+    </rulePack>
+  </RulePackDef>
+  <RulePackDef>
+    <defName>INH_612a_Forge_Surname_EN</defName>
+    <rulePack>
+      <rulesStrings>
+        <li>r_name->Tinder</li>
+        <li>r_name->Hammerhead</li>
+        <li>r_name->Tinker</li>
+        <li>r_name->Copper</li>
+        <li>r_name->Chainwright</li>
+        <li>r_name->Brass</li>
+        <li>r_name->Potbottom</li>
+        <li>r_name->Steelcoil</li>
+        <li>r_name->Tongs</li>
+        <li>r_name->Powderpot</li>
+        <li>r_name->Grinder</li>
+        <li>r_name->Blackiron</li>
+        <li>r_name->Anvil</li>
+        <li>r_name->Collier</li>
+        <li>r_name->Riveter</li>
+        <li>r_name->Singleedge</li>
+        <li>r_name->Hex</li>
+        <li>r_name->Tinwood</li>
+        <li>r_name->Hotstone</li>
+        <li>r_name->Ironhoop</li>
+        <li>r_name->Wedge</li>
+        <li>r_name->Cog</li>
+        <li>r_name->Lock</li>
+        <li>r_name->Coalhill</li>
+        <li>r_name->Scrap</li>
+        <li>r_name->Sawtooth</li>
+        <li>r_name->Crucible</li>
+        <li>r_name->Sparks</li>
+        <li>r_name->Anvildale</li>
+        <li>r_name->Lava</li>
+        <li>r_name->Cooper</li>
+        <li>r_name->Brand</li>
+        <li>r_name->Castmount</li>
+        <li>r_name->Firewarden</li>
+        <li>r_name->Steel</li>
+        <li>r_name->Bellfounder</li>
+        <li>r_name->Charwood</li>
+        <li>r_name->Blackhammer</li>
+        <li>r_name->Smith</li>
+        <li>r_name->Edge</li>
+        <li>r_name->Tinsmith</li>
+        <li>r_name->Rednail</li>
+        <li>r_name->Flamehill</li>
+        <li>r_name->Coalwell</li>
+        <li>r_name->Flint</li>
+        <li>r_name->Chock</li>
+        <li>r_name->Coaldust</li>
+        <li>r_name->Mallet</li>
+        <li>r_name->Goldring</li>
+        <li>r_name->Bellows</li>
+      </rulesStrings>
+    </rulePack>
+  </RulePackDef>
+  <RulePackDef>
+    <defName>INH_612a_Forge_Title_EN</defName>
+    <rulePack>
+      <rulesStrings>
+        <li>r_name->First Hammer</li>
+        <li>r_name->Heat Judge</li>
+        <li>r_name->Night Shift Piper</li>
+        <li>r_name->Ladle Master</li>
+        <li>r_name->Fosterer of Embers</li>
+        <li>r_name->Mold Carver</li>
+        <li>r_name->Chief Splitter</li>
+        <li>r_name->Gatherer of Filings</li>
+        <li>r_name->Quench Tank Tender</li>
+        <li>r_name->Steel Taster</li>
+        <li>r_name->Saw Dentist</li>
+        <li>r_name->Arbiter of Measures</li>
+        <li>r_name->Seam Hider</li>
+        <li>r_name->Ash Master</li>
+        <li>r_name->Workshop Purser</li>
+        <li>r_name->Blade Tester</li>
+        <li>r_name->Chain Breaker</li>
+        <li>r_name->Ingot Buyer</li>
+        <li>r_name->Scrap Appraiser</li>
+        <li>r_name->Grindstone Turner</li>
+        <li>r_name->Bell Polisher</li>
+        <li>r_name->Master of a Hundred Tools</li>
+        <li>r_name->Ear of the Blast Pipe</li>
+        <li>r_name->Keeper of the Last Embers</li>
+      </rulesStrings>
+    </rulePack>
+  </RulePackDef>
+  <RulePackDef>
+    <defName>INH_612a_Forge_Settlement_EN</defName>
+    <rulePack>
+      <rulesStrings>
+        <li>r_name->One Nail</li>
+        <li>r_name->Chimney Lane</li>
+        <li>r_name->Hammerdin</li>
+        <li>r_name->Ash Snowfield</li>
+        <li>r_name->Rust Pass</li>
+        <li>r_name->Castings Beach</li>
+        <li>r_name->Bellows Gorge</li>
+        <li>r_name->Scrap City</li>
+        <li>r_name->Shaft Three</li>
+        <li>r_name->Quench Pond</li>
+        <li>r_name->Quarry Inn</li>
+        <li>r_name->Burn Hill</li>
+        <li>r_name->Blade Market</li>
+        <li>r_name->Scaldwater</li>
+        <li>r_name->Great Wheel</li>
+        <li>r_name->Back of the Hearth</li>
+        <li>r_name->Grindstone Flat</li>
+        <li>r_name->Copper Penny Bridge</li>
+        <li>r_name->Threadcrest</li>
+        <li>r_name->Chain Gate</li>
+        <li>r_name->Broken Anvil</li>
+        <li>r_name->Dawn Works</li>
+        <li>r_name->Clatterpot</li>
+        <li>r_name->Firebreak Ditch</li>
+        <li>r_name->Smoke Bluff</li>
+        <li>r_name->Sandcast</li>
+        <li>r_name->Coal Sack</li>
+        <li>r_name->Rivet Alley</li>
+        <li>r_name->Seven Kilns</li>
+        <li>r_name->Longhaft</li>
+        <li>r_name->Steam Bazaar</li>
+        <li>r_name->Hammer Heel</li>
+        <li>r_name->Ore Hill</li>
+        <li>r_name->Late Shift</li>
+        <li>r_name->Stoneware</li>
+        <li>r_name->Milltooth</li>
+        <li>r_name->Copper Roof</li>
+        <li>r_name->Red Brick Row</li>
+        <li>r_name->Hot Sand Pit</li>
+        <li>r_name->Die Store</li>
+        <li>r_name->Steel Rain</li>
+        <li>r_name->Spark Bridge</li>
+      </rulesStrings>
+    </rulePack>
+  </RulePackDef>
+  <RulePackDef>
+    <defName>INH_612a_Forge_Ship_EN</defName>
+    <rulePack>
+      <rulesStrings>
+        <li>r_name->One Blow Right</li>
+        <li>r_name->Spare Heart</li>
+        <li>r_name->Steel Swallow</li>
+        <li>r_name->Spitfire Lass</li>
+        <li>r_name->Fresh from Repairs</li>
+        <li>r_name->Screech of Steel</li>
+        <li>r_name->Slower Than a Bullet</li>
+        <li>r_name->Stubborn Hinge</li>
+        <li>r_name->Due Yesterday</li>
+        <li>r_name->Trail of Soot</li>
+        <li>r_name->Fresh from the Bath</li>
+        <li>r_name->Unmelting Nail</li>
+        <li>r_name->All Night Shift</li>
+        <li>r_name->Ten Horsepower</li>
+        <li>r_name->Red Heat</li>
+        <li>r_name->Mind Your Head</li>
+        <li>r_name->Bring It Back Whole</li>
+        <li>r_name->Fresh Baked</li>
+        <li>r_name->Iron Belly</li>
+        <li>r_name->Wheels of Fire</li>
+        <li>r_name->Do Not Scrap</li>
+        <li>r_name->Dancing Ingot</li>
+        <li>r_name->Spare Wing</li>
+        <li>r_name->Lifetime Guarantee</li>
+      </rulesStrings>
+    </rulePack>
+  </RulePackDef>
+  <RulePackDef>
+    <defName>INH_612a_Forge_Relic_EN</defName>
+    <rulePack>
+      <rulesStrings>
+        <li>r_name->Master's Square</li>
+        <li>r_name->Smooth File</li>
+        <li>r_name->One-Eared Bucket</li>
+        <li>r_name->Gold Leaf Under Soot</li>
+        <li>r_name->Shard of the First Strike</li>
+        <li>r_name->Master and Apprentice Saw</li>
+        <li>r_name->Misruled Yardstick</li>
+        <li>r_name->Salute Hammer</li>
+        <li>r_name->Soot-Stained Gloves</li>
+        <li>r_name->Grinning Heat Mask</li>
+        <li>r_name->Forge Ember Flask</li>
+        <li>r_name->Singed Wage Book</li>
+        <li>r_name->Crown of Chipped Blades</li>
+        <li>r_name->Brass Thumb</li>
+        <li>r_name->Copper Wire Wedding Ring</li>
+        <li>r_name->Hearth Brick</li>
+        <li>r_name->Sealed Blast Valve</li>
+        <li>r_name->Rejected Master Sword</li>
+        <li>r_name->Last Train Chock</li>
+        <li>r_name->Smoked Bamboo Flute</li>
+        <li>r_name->Odd Weight</li>
+        <li>r_name->Prototype Leg</li>
+        <li>r_name->Iron Dust Picture</li>
+        <li>r_name->Thousand-Blow Strap</li>
+      </rulesStrings>
+    </rulePack>
+  </RulePackDef>
+  <RulePackDef>
+    <defName>INH_612a_Forge_Work_EN</defName>
+    <rulePack>
+      <rulesStrings>
+        <li>r_name->Picking a Fight with Fire</li>
+        <li>r_name->March for the Left Hand</li>
+        <li>r_name->Payday with a Hole in It</li>
+        <li>r_name->Mother's Fist Is Harder Than Iron</li>
+        <li>r_name->Scales for a Singing Anvil</li>
+        <li>r_name->A Sword Given Dull</li>
+        <li>r_name->Nine to Lift a Spoon</li>
+        <li>r_name->Stars of the Chimney Sweep</li>
+        <li>r_name->The Cog That Went on Strike</li>
+        <li>r_name->Today's Burns Are Tomorrow's Map</li>
+        <li>r_name->The Cheapest Crown</li>
+        <li>r_name->The Sound of Breaking the Mold</li>
+        <li>r_name->The Pot Before It Was a Bell</li>
+        <li>r_name->Thrice Reforged</li>
+        <li>r_name->Even Iron Has a Throat</li>
+        <li>r_name->A Day for Bent Nails</li>
+        <li>r_name->Five Seconds of Silence from the Boss</li>
+        <li>r_name->Smoke Costs Extra</li>
+        <li>r_name->Hold It Until It Cools</li>
+        <li>r_name->An Excuse for Every Spark</li>
+        <li>r_name->A Little Finger in Steel</li>
+        <li>r_name->A Chair Leg Built for a Century</li>
+        <li>r_name->Sun at the End of Night Shift</li>
+        <li>r_name->Hammers Down and Dance</li>
+      </rulesStrings>
+    </rulePack>
+  </RulePackDef>
+  <RulePackDef>
+    <defName>INH_612a_Whitecrown_Given_EN</defName>
+    <rulePack>
+      <rulesStrings>
+        <li>r_name->Eleora</li>
+        <li>r_name->Cassian</li>
+        <li>r_name->Aurelia</li>
+        <li>r_name->Armand</li>
+        <li>r_name->Viola</li>
+        <li>r_name->Solène</li>
+        <li>r_name->Julian</li>
+        <li>r_name->Mercia</li>
+        <li>r_name->Isabeau</li>
+        <li>r_name->Emeric</li>
+        <li>r_name->Florent</li>
+        <li>r_name->Aline</li>
+        <li>r_name->Severin</li>
+        <li>r_name->Theodora</li>
+        <li>r_name->Colette</li>
+        <li>r_name->Lucien</li>
+        <li>r_name->Henri</li>
+        <li>r_name->Cécile</li>
+        <li>r_name->Adelmo</li>
+        <li>r_name->Claude</li>
+        <li>r_name->Bianca</li>
+        <li>r_name->René</li>
+        <li>r_name->Eloy</li>
+        <li>r_name->Matilda</li>
+        <li>r_name->Odile</li>
+        <li>r_name->Beatrice</li>
+        <li>r_name->Raoul</li>
+        <li>r_name->Felix</li>
+        <li>r_name->Vivian</li>
+        <li>r_name->Clémence</li>
+        <li>r_name->Edgar</li>
+        <li>r_name->Tristan</li>
+        <li>r_name->Rosaline</li>
+        <li>r_name->Agathe</li>
+        <li>r_name->Octave</li>
+        <li>r_name->Marcel</li>
+        <li>r_name->Agnès</li>
+        <li>r_name->Giselle</li>
+        <li>r_name->Lionel</li>
+        <li>r_name->Irène</li>
+        <li>r_name->Elias</li>
+        <li>r_name->Roland</li>
+        <li>r_name->Nicolas</li>
+        <li>r_name->Auguste</li>
+        <li>r_name->Émilien</li>
+        <li>r_name->Sabine</li>
+        <li>r_name->Thérèse</li>
+        <li>r_name->Louise</li>
+        <li>r_name->Ambroise</li>
+        <li>r_name->Jérôme</li>
+        <li>r_name->Pauline</li>
+        <li>r_name->Gabriel</li>
+        <li>r_name->Lucille</li>
+        <li>r_name->Diane</li>
+        <li>r_name->Rose</li>
+        <li>r_name->Étienne</li>
+        <li>r_name->Anaïs</li>
+        <li>r_name->Célesta</li>
+        <li>r_name->Jacques</li>
+        <li>r_name->Yves</li>
+      </rulesStrings>
+    </rulePack>
+  </RulePackDef>
+  <RulePackDef>
+    <defName>INH_612a_Whitecrown_Surname_EN</defName>
+    <rulePack>
+      <rulesStrings>
+        <li>r_name->Bellecour</li>
+        <li>r_name->Montbrie</li>
+        <li>r_name->Dulys</li>
+        <li>r_name->Valère</li>
+        <li>r_name->Dargent</li>
+        <li>r_name->Clairvaux</li>
+        <li>r_name->Beaumont</li>
+        <li>r_name->Doresnay</li>
+        <li>r_name->Evrard</li>
+        <li>r_name->Rocher</li>
+        <li>r_name->Grandciel</li>
+        <li>r_name->Verne</li>
+        <li>r_name->Blanchet</li>
+        <li>r_name->Lacroix</li>
+        <li>r_name->Saintval</li>
+        <li>r_name->Fontaine</li>
+        <li>r_name->Novare</li>
+        <li>r_name->D'Hiver</li>
+        <li>r_name->Vancour</li>
+        <li>r_name->Rosère</li>
+        <li>r_name->Charmont</li>
+        <li>r_name->Vert</li>
+        <li>r_name->Morel</li>
+        <li>r_name->D'Aube</li>
+        <li>r_name->Leblanc</li>
+        <li>r_name->Marbré</li>
+        <li>r_name->Arcan</li>
+        <li>r_name->Bastide</li>
+        <li>r_name->Claret</li>
+        <li>r_name->Delphin</li>
+        <li>r_name->Plessis</li>
+        <li>r_name->Lavigne</li>
+        <li>r_name->Bellerive</li>
+        <li>r_name->Renaud</li>
+        <li>r_name->Marchand</li>
+        <li>r_name->Lafitte</li>
+        <li>r_name->Laurens</li>
+        <li>r_name->Villiers</li>
+        <li>r_name->Duval</li>
+        <li>r_name->Montclair</li>
+        <li>r_name->Bonnet</li>
+        <li>r_name->Chevalier</li>
+        <li>r_name->Perrier</li>
+        <li>r_name->D'Harcourt</li>
+        <li>r_name->Legrand</li>
+        <li>r_name->Pascal</li>
+        <li>r_name->Ferrier</li>
+        <li>r_name->Rivière</li>
+        <li>r_name->Omer</li>
+        <li>r_name->Latour</li>
+      </rulesStrings>
+    </rulePack>
+  </RulePackDef>
+  <RulePackDef>
+    <defName>INH_612a_Whitecrown_Title_EN</defName>
+    <rulePack>
+      <rulesStrings>
+        <li>r_name->Lord of the White Staff</li>
+        <li>r_name->Witness to the Truce</li>
+        <li>r_name->Proxy for the Absent</li>
+        <li>r_name->Reader of Decrees</li>
+        <li>r_name->Keeper of Objections</li>
+        <li>r_name->Chamberlain of Guests</li>
+        <li>r_name->Envoy of the Thaw</li>
+        <li>r_name->Arbiter of Precedence</li>
+        <li>r_name->Lord Keeper of the Seal</li>
+        <li>r_name->Weigher of Testimony</li>
+        <li>r_name->Heraldic Embroiderer</li>
+        <li>r_name->Advocate for Distant Lands</li>
+        <li>r_name->Crown Bearer</li>
+        <li>r_name->Drafter of Pardons</li>
+        <li>r_name->Cloister Mediator</li>
+        <li>r_name->Keeper of Tallies</li>
+        <li>r_name->Master of Salutes</li>
+        <li>r_name->Banquet Taster</li>
+        <li>r_name->Nurse of the Pact</li>
+        <li>r_name->Speaker of the Winter Council</li>
+        <li>r_name->Silent Juror</li>
+        <li>r_name->Uninvited Counsel</li>
+        <li>r_name->Doorkeeper of the Great Hall</li>
+        <li>r_name->Guardian of the Youngest</li>
+      </rulesStrings>
+    </rulePack>
+  </RulePackDef>
+  <RulePackDef>
+    <defName>INH_612a_Whitecrown_Settlement_EN</defName>
+    <rulePack>
+      <rulesStrings>
+        <li>r_name->Whitesilk</li>
+        <li>r_name->Council Green</li>
+        <li>r_name->Mirror Stair</li>
+        <li>r_name->Silver Staff Gate</li>
+        <li>r_name->Snowfall Palace</li>
+        <li>r_name->Pardon Court</li>
+        <li>r_name->Treaty Bridge</li>
+        <li>r_name->Perfume Canal</li>
+        <li>r_name->Crane Villa</li>
+        <li>r_name->Marble Row</li>
+        <li>r_name->Northern Legation</li>
+        <li>r_name->Winter Rose</li>
+        <li>r_name->Dove Moot</li>
+        <li>r_name->Nine Houses</li>
+        <li>r_name->Checkgate</li>
+        <li>r_name->White Grape Hill</li>
+        <li>r_name->Chartertown</li>
+        <li>r_name->Little Assize</li>
+        <li>r_name->Masque Square</li>
+        <li>r_name->Peacock Lane</li>
+        <li>r_name->Knight's Rest</li>
+        <li>r_name->Morning Council</li>
+        <li>r_name->Ivory Gate</li>
+        <li>r_name->New Calendar</li>
+        <li>r_name->Cornice Keep</li>
+        <li>r_name->Silk Parasol Market</li>
+        <li>r_name->Verdict Spring</li>
+        <li>r_name->Stairless Palace</li>
+        <li>r_name->Laurel Seat</li>
+        <li>r_name->Round Table in Snow</li>
+        <li>r_name->Both Banks</li>
+        <li>r_name->House of the Council Bell</li>
+        <li>r_name->Old Tribunal</li>
+        <li>r_name->Chalk Court</li>
+        <li>r_name->Duelists' Field</li>
+        <li>r_name->Snowshoe Lodge</li>
+        <li>r_name->Birch Treaty Grounds</li>
+        <li>r_name->Saddler's Yard</li>
+        <li>r_name->Frozen Fountain</li>
+        <li>r_name->Platinum Rail</li>
+        <li>r_name->Banquet Hill</li>
+        <li>r_name->South Antechamber</li>
+      </rulesStrings>
+    </rulePack>
+  </RulePackDef>
+  <RulePackDef>
+    <defName>INH_612a_Whitecrown_Ship_EN</defName>
+    <rulePack>
+      <rulesStrings>
+        <li>r_name->Credentials</li>
+        <li>r_name->Diplomatic Immunity</li>
+        <li>r_name->Third Signature</li>
+        <li>r_name->Courtesy on Thin Ice</li>
+        <li>r_name->In Your Presence</li>
+        <li>r_name->Envoy in Snow</li>
+        <li>r_name->Queen's Glove</li>
+        <li>r_name->Objection</li>
+        <li>r_name->Adjourned Forever</li>
+        <li>r_name->White Dove's Wing</li>
+        <li>r_name->Most Favored Nation</li>
+        <li>r_name->Upon My Honor</li>
+        <li>r_name->Imperial Courier of Snow</li>
+        <li>r_name->Right of Withdrawal</li>
+        <li>r_name->The Candidate</li>
+        <li>r_name->After You</li>
+        <li>r_name->Uncrowned</li>
+        <li>r_name->Morning of Accord</li>
+        <li>r_name->Crystal Stair</li>
+        <li>r_name->Awaiting Your Reply</li>
+        <li>r_name->Courteous Thunder</li>
+        <li>r_name->Throne's Shadow</li>
+        <li>r_name->Wind of Clemency</li>
+        <li>r_name->Evening Dress</li>
+      </rulesStrings>
+    </rulePack>
+  </RulePackDef>
+  <RulePackDef>
+    <defName>INH_612a_Whitecrown_Relic_EN</defName>
+    <rulePack>
+      <rulesStrings>
+        <li>r_name->Unopened Pardon</li>
+        <li>r_name->Loser's Writing Desk</li>
+        <li>r_name->Blank Signet</li>
+        <li>r_name->Snowflake Epaulet</li>
+        <li>r_name->Whitecrown Council Gavel</li>
+        <li>r_name->Peace Table Linen</li>
+        <li>r_name->Speaker's Cracked Spectacles</li>
+        <li>r_name->Taster's Silver Tooth</li>
+        <li>r_name->Fan of Two Tongues</li>
+        <li>r_name->Marriage Pawn</li>
+        <li>r_name->Black Stone of Dissent</li>
+        <li>r_name->Coronation Footstool</li>
+        <li>r_name->Witness Rail</li>
+        <li>r_name->Ermine Collar</li>
+        <li>r_name->Ambassador's Valise</li>
+        <li>r_name->Half a Border Token</li>
+        <li>r_name->Dagger Sealed in Wax</li>
+        <li>r_name->Guest's Saltcellar</li>
+        <li>r_name->Ballroom Monocle</li>
+        <li>r_name->Late King's Shoehorn</li>
+        <li>r_name->Silkbound Code</li>
+        <li>r_name->Scrap of a Retraction</li>
+        <li>r_name->Earrings of the Secret Council</li>
+        <li>r_name->Unsigned Citation</li>
+      </rulesStrings>
+    </rulePack>
+  </RulePackDef>
+  <RulePackDef>
+    <defName>INH_612a_Whitecrown_Work_EN</defName>
+    <rulePack>
+      <rulesStrings>
+        <li>r_name->Who Pulls Out the Chair</li>
+        <li>r_name->Winter Motion</li>
+        <li>r_name->The Night the King Was Late</li>
+        <li>r_name->A Dance Half a Step Behind</li>
+        <li>r_name->Tremor After Signing</li>
+        <li>r_name->Peace Until the Tea Goes Cold</li>
+        <li>r_name->Coronation Through a Window Cleaner's Eyes</li>
+        <li>r_name->Silence Counts as Assent</li>
+        <li>r_name->Every Guest an Enemy</li>
+        <li>r_name->Pastries and an Ultimatum</li>
+        <li>r_name->Flight in Full Dress</li>
+        <li>r_name->Inside a White Glove</li>
+        <li>r_name->A Border Lower Than a Chair</li>
+        <li>r_name->Judgment of the Judge's Daughter</li>
+        <li>r_name->Weighing the Crown at Dawn</li>
+        <li>r_name->History Made in the Hallway</li>
+        <li>r_name->Forgive My Insolence</li>
+        <li>r_name->Two Envoys and One Chair</li>
+        <li>r_name->A Vote Against My Father</li>
+        <li>r_name->Crowds in the Silverware</li>
+        <li>r_name->From Here On in My Own Words</li>
+        <li>r_name->Snow Falls on Both Armies</li>
+        <li>r_name->Just Change the Address</li>
+        <li>r_name->Waltz for an Abdication</li>
+      </rulesStrings>
+    </rulePack>
+  </RulePackDef>
+  <RulePackDef>
+    <defName>INH_612a_Tidering_Given_EN</defName>
+    <rulePack>
+      <rulesStrings>
+        <li>r_name->Marea</li>
+        <li>r_name->Lua</li>
+        <li>r_name->Kai</li>
+        <li>r_name->Safi</li>
+        <li>r_name->Naro</li>
+        <li>r_name->Ines</li>
+        <li>r_name->Moana</li>
+        <li>r_name->Teo</li>
+        <li>r_name->Ama</li>
+        <li>r_name->Rafi</li>
+        <li>r_name->Sula</li>
+        <li>r_name->Nel</li>
+        <li>r_name->Paco</li>
+        <li>r_name->Rosa</li>
+        <li>r_name->Ori</li>
+        <li>r_name->Vera</li>
+        <li>r_name->Taro</li>
+        <li>r_name->Azul</li>
+        <li>r_name->Manu</li>
+        <li>r_name->Cora</li>
+        <li>r_name->Jana</li>
+        <li>r_name->Mika</li>
+        <li>r_name->Ari</li>
+        <li>r_name->Nani</li>
+        <li>r_name->Ena</li>
+        <li>r_name->Poa</li>
+        <li>r_name->Lei</li>
+        <li>r_name->Ona</li>
+        <li>r_name->Tau</li>
+        <li>r_name->Rio</li>
+        <li>r_name->Sana</li>
+        <li>r_name->Lolo</li>
+        <li>r_name->Pili</li>
+        <li>r_name->Aro</li>
+        <li>r_name->Vela</li>
+        <li>r_name->Milo</li>
+        <li>r_name->Salo</li>
+        <li>r_name->Pepe</li>
+        <li>r_name->Nere</li>
+        <li>r_name->Kana</li>
+        <li>r_name->Yori</li>
+        <li>r_name->Mau</li>
+        <li>r_name->Mona</li>
+        <li>r_name->Ika</li>
+        <li>r_name->Sera</li>
+        <li>r_name->Ola</li>
+        <li>r_name->Pal</li>
+        <li>r_name->Mari</li>
+        <li>r_name->Remo</li>
+        <li>r_name->Umi</li>
+        <li>r_name->Sango</li>
+        <li>r_name->Lina</li>
+        <li>r_name->Mina</li>
+        <li>r_name->Rui</li>
+        <li>r_name->Boa</li>
+        <li>r_name->Mela</li>
+        <li>r_name->Coco</li>
+        <li>r_name->Luna</li>
+        <li>r_name->Tana</li>
+        <li>r_name->Shima</li>
+      </rulesStrings>
+    </rulePack>
+  </RulePackDef>
+  <RulePackDef>
+    <defName>INH_612a_Tidering_Surname_EN</defName>
+    <rulePack>
+      <rulesStrings>
+        <li>r_name->Floodtide</li>
+        <li>r_name->Pearl</li>
+        <li>r_name->Weir</li>
+        <li>r_name->Seapine</li>
+        <li>r_name->Sailsmith</li>
+        <li>r_name->Salter</li>
+        <li>r_name->Eddy</li>
+        <li>r_name->Whitecap</li>
+        <li>r_name->Oarfield</li>
+        <li>r_name->Swell</li>
+        <li>r_name->Sandbar</li>
+        <li>r_name->Sardine</li>
+        <li>r_name->Shorewind</li>
+        <li>r_name->Point</li>
+        <li>r_name->Gull</li>
+        <li>r_name->Driftwood</li>
+        <li>r_name->Seven Shoals</li>
+        <li>r_name->Lookout</li>
+        <li>r_name->Shellmound</li>
+        <li>r_name->Rockshore</li>
+        <li>r_name->Harpoon</li>
+        <li>r_name->Cove</li>
+        <li>r_name->Foamcrest</li>
+        <li>r_name->Aqua</li>
+        <li>r_name->Anchorsmith</li>
+        <li>r_name->Shipwright</li>
+        <li>r_name->Sharkskin</li>
+        <li>r_name->Freshwater</li>
+        <li>r_name->Coral</li>
+        <li>r_name->Bluewater</li>
+        <li>r_name->Shrimpnet</li>
+        <li>r_name->Calmbay</li>
+        <li>r_name->Saltshore</li>
+        <li>r_name->Rudder</li>
+        <li>r_name->Kelp</li>
+        <li>r_name->Sailhill</li>
+        <li>r_name->Limpet</li>
+        <li>r_name->Breaker</li>
+        <li>r_name->Estuary</li>
+        <li>r_name->Bream</li>
+        <li>r_name->Fishhome</li>
+        <li>r_name->Seafield</li>
+        <li>r_name->Jellyfish</li>
+        <li>r_name->Whalebone</li>
+        <li>r_name->Calmsea</li>
+        <li>r_name->Skiff</li>
+        <li>r_name->Strand</li>
+        <li>r_name->Narrows</li>
+        <li>r_name->Surf</li>
+        <li>r_name->Tideway</li>
+      </rulesStrings>
+    </rulePack>
+  </RulePackDef>
+  <RulePackDef>
+    <defName>INH_612a_Tidering_Title_EN</defName>
+    <rulePack>
+      <rulesStrings>
+        <li>r_name->Tide Caller</li>
+        <li>r_name->Offshore Reckoner</li>
+        <li>r_name->Mother of Net Menders</li>
+        <li>r_name->Relief Lightkeeper</li>
+        <li>r_name->Pearl Grader</li>
+        <li>r_name->Mooring Master</li>
+        <li>r_name->Floating Market Broker</li>
+        <li>r_name->Salt Pan Cantor</li>
+        <li>r_name->Shoal Pilot</li>
+        <li>r_name->Chief Night Fisher</li>
+        <li>r_name->Water Cask Inspector</li>
+        <li>r_name->Finder of Lost Boats</li>
+        <li>r_name->Harbor Signaler</li>
+        <li>r_name->Windbound Innkeeper</li>
+        <li>r_name->Oar Caller</li>
+        <li>r_name->Wharf Lender</li>
+        <li>r_name->Diving Tutor</li>
+        <li>r_name->Judge of Flotsam</li>
+        <li>r_name->Dried Fish Auctioneer</li>
+        <li>r_name->Bride Across the Bay</li>
+        <li>r_name->Chart Mender</li>
+        <li>r_name->Freight Bargainer</li>
+        <li>r_name->Sail Dyer</li>
+        <li>r_name->Interpreter of Seabirds</li>
+      </rulesStrings>
+    </rulePack>
+  </RulePackDef>
+  <RulePackDef>
+    <defName>INH_612a_Tidering_Settlement_EN</defName>
+    <rulePack>
+      <rulesStrings>
+        <li>r_name->Low Tide Market</li>
+        <li>r_name->Octopus Pot Alley</li>
+        <li>r_name->Clamshell Harbor</li>
+        <li>r_name->Rainbow Breakwater</li>
+        <li>r_name->Coral Garden</li>
+        <li>r_name->Anchorless Haven</li>
+        <li>r_name->Southwind Bay</li>
+        <li>r_name->Salt Stair</li>
+        <li>r_name->Whale's Flank</li>
+        <li>r_name->Under the Lighthouse</li>
+        <li>r_name->Creel Island</li>
+        <li>r_name->Black Current Bend</li>
+        <li>r_name->Surf Bridge</li>
+        <li>r_name->Shellcoin</li>
+        <li>r_name->Sunken Pier</li>
+        <li>r_name->Blue Sluice</li>
+        <li>r_name->Crab Teahouse</li>
+        <li>r_name->Gull's Kitchen</li>
+        <li>r_name->Ring of White Sails</li>
+        <li>r_name->Mastwood</li>
+        <li>r_name->Sugar Cape</li>
+        <li>r_name->Sixteenth Moon Beach</li>
+        <li>r_name->Caskfloat</li>
+        <li>r_name->Wavebreaker Rock</li>
+        <li>r_name->Shallows Inn</li>
+        <li>r_name->Tuna Tail</li>
+        <li>r_name->Water Seller's Corner</li>
+        <li>r_name->Glow Cove</li>
+        <li>r_name->West Net Shed</li>
+        <li>r_name->Penny Reef</li>
+        <li>r_name->Landsick Hill</li>
+        <li>r_name->Pearl Haven</li>
+        <li>r_name->Salt Tub Hill</li>
+        <li>r_name->Sandspit Inn</li>
+        <li>r_name->Anchor Field</li>
+        <li>r_name->Shrimp Bend</li>
+        <li>r_name->Kelp Canal</li>
+        <li>r_name->Lateen Harbor</li>
+        <li>r_name->Fog Bank</li>
+        <li>r_name->Porthole Row</li>
+        <li>r_name->Ten Oars</li>
+        <li>r_name->Sunset Islet</li>
+      </rulesStrings>
+    </rulePack>
+  </RulePackDef>
+  <RulePackDef>
+    <defName>INH_612a_Tidering_Ship_EN</defName>
+    <rulePack>
+      <rulesStrings>
+        <li>r_name->Pay on Return</li>
+        <li>r_name->Moon in the Sail</li>
+        <li>r_name->Sidestep</li>
+        <li>r_name->Tidal Wedding</li>
+        <li>r_name->Exact Change</li>
+        <li>r_name->One Offshore</li>
+        <li>r_name->Empty Barrel Courage</li>
+        <li>r_name->Silverscale</li>
+        <li>r_name->Shore Whistle</li>
+        <li>r_name->Here's to a Full Net</li>
+        <li>r_name->A Song for Passage</li>
+        <li>r_name->Race to Market</li>
+        <li>r_name->Cat at the Helm</li>
+        <li>r_name->Dorsal Fin</li>
+        <li>r_name->Half Wind</li>
+        <li>r_name->Promised Cape</li>
+        <li>r_name->At the Mercy of Waves</li>
+        <li>r_name->Moon in the Bilge</li>
+        <li>r_name->Rain Afar</li>
+        <li>r_name->Captain Can't Swim</li>
+        <li>r_name->Ear of a Shell</li>
+        <li>r_name->Seven Ports of Call</li>
+        <li>r_name->Sober Up</li>
+        <li>r_name->Whale's Laugh</li>
+      </rulesStrings>
+    </rulePack>
+  </RulePackDef>
+  <RulePackDef>
+    <defName>INH_612a_Tidering_Relic_EN</defName>
+    <rulePack>
+      <rulesStrings>
+        <li>r_name->Pearl Balance</li>
+        <li>r_name->Unsinkable Coin</li>
+        <li>r_name->Conch of Calms</li>
+        <li>r_name->Waterlogged Manifest</li>
+        <li>r_name->Sea Glass Thimble</li>
+        <li>r_name->Wreck's Dinner Bell</li>
+        <li>r_name->Hook of the First Catch</li>
+        <li>r_name->Wave-Cut IOU</li>
+        <li>r_name->Tidering Passage Shell</li>
+        <li>r_name->Storm Sail Needle</li>
+        <li>r_name->Sailor's Domino</li>
+        <li>r_name->Red Buoy Cap</li>
+        <li>r_name->Salt Dish of Moonlight</li>
+        <li>r_name->Ebb Tide Sand Painting</li>
+        <li>r_name->Helm Grip</li>
+        <li>r_name->Pickled Plum for Seasickness</li>
+        <li>r_name->Dry Flint</li>
+        <li>r_name->Float with a Fry Motif</li>
+        <li>r_name->Copper Shark Bell</li>
+        <li>r_name->Shark Tooth Abacus</li>
+        <li>r_name->Chain That Closed the Port</li>
+        <li>r_name->Ladle Carved from an Oar</li>
+        <li>r_name->Salted Love Letter</li>
+        <li>r_name->Shell Wedding Crown</li>
+      </rulesStrings>
+    </rulePack>
+  </RulePackDef>
+  <RulePackDef>
+    <defName>INH_612a_Tidering_Work_EN</defName>
+    <rulePack>
+      <rulesStrings>
+        <li>r_name->At Low Tide We Walk</li>
+        <li>r_name->Sell Fish to Buy the Sea</li>
+        <li>r_name->The Captain Can't Add</li>
+        <li>r_name->Mother's Oar Was Short</li>
+        <li>r_name->For the Price of Salt</li>
+        <li>r_name->A Nap in a Whale's Shadow</li>
+        <li>r_name->The Child Beneath the Market</li>
+        <li>r_name->Sunrise Sold Twice</li>
+        <li>r_name->Dry Nets Catch the Wind</li>
+        <li>r_name->A Feast of Rainwater</li>
+        <li>r_name->Taller at Every Landfall</li>
+        <li>r_name->A Portside Festival</li>
+        <li>r_name->Invoice for a Seabird</li>
+        <li>r_name->We Rise and Sink for Two</li>
+        <li>r_name->Coral Remembers Ships</li>
+        <li>r_name->A Song Beyond the Last Bid</li>
+        <li>r_name->Fold the Waves</li>
+        <li>r_name->The Keeper's Foggy Glasses</li>
+        <li>r_name->A Tailwind Three Days Late</li>
+        <li>r_name->A Beach in My Shoe</li>
+        <li>r_name->Fruit Stains on Sailcloth</li>
+        <li>r_name->An Island Before Supper</li>
+        <li>r_name->Neighbor Knocking on the Hull</li>
+        <li>r_name->Kitchen Lights from Sea</li>
+      </rulesStrings>
+    </rulePack>
+  </RulePackDef>
+  <RulePackDef>
+    <defName>INH_612a_Skymark_Given_EN</defName>
+    <rulePack>
+      <rulesStrings>
+        <li>r_name->Zeph</li>
+        <li>r_name->Irie</li>
+        <li>r_name->Kite</li>
+        <li>r_name->Echora</li>
+        <li>r_name->Avi</li>
+        <li>r_name->Sil</li>
+        <li>r_name->Nev</li>
+        <li>r_name->Rof</li>
+        <li>r_name->Kira</li>
+        <li>r_name->Tali</li>
+        <li>r_name->Wynn</li>
+        <li>r_name->Eir</li>
+        <li>r_name->Sol</li>
+        <li>r_name->Ren</li>
+        <li>r_name->Halo</li>
+        <li>r_name->Vega</li>
+        <li>r_name->Quinn</li>
+        <li>r_name->Riff</li>
+        <li>r_name->Aster</li>
+        <li>r_name->Lux</li>
+        <li>r_name->Kest</li>
+        <li>r_name->Finn</li>
+        <li>r_name->Arik</li>
+        <li>r_name->Cy</li>
+        <li>r_name->Yul</li>
+        <li>r_name->Nova</li>
+        <li>r_name->Peri</li>
+        <li>r_name->Kio</li>
+        <li>r_name->Linne</li>
+        <li>r_name->Alto</li>
+        <li>r_name->Jin</li>
+        <li>r_name->Skye</li>
+        <li>r_name->Tor</li>
+        <li>r_name->Nia</li>
+        <li>r_name->Io</li>
+        <li>r_name->Sena</li>
+        <li>r_name->Wil</li>
+        <li>r_name->Rem</li>
+        <li>r_name->Kiri</li>
+        <li>r_name->Orl</li>
+        <li>r_name->Neo</li>
+        <li>r_name->Mei</li>
+        <li>r_name->Arc</li>
+        <li>r_name->Ez</li>
+        <li>r_name->Sail</li>
+        <li>r_name->Liz</li>
+        <li>r_name->Isla</li>
+        <li>r_name->Caph</li>
+        <li>r_name->Nil</li>
+        <li>r_name->Jet</li>
+        <li>r_name->Van</li>
+        <li>r_name->Trey</li>
+        <li>r_name->Sia</li>
+        <li>r_name->Ash</li>
+        <li>r_name->Fia</li>
+        <li>r_name->Sara</li>
+        <li>r_name->Orio</li>
+        <li>r_name->Cal</li>
+        <li>r_name->Nels</li>
+        <li>r_name->Rai</li>
+      </rulesStrings>
+    </rulePack>
+  </RulePackDef>
+  <RulePackDef>
+    <defName>INH_612a_Skymark_Surname_EN</defName>
+    <rulePack>
+      <rulesStrings>
+        <li>r_name->Windgap</li>
+        <li>r_name->Feather</li>
+        <li>r_name->Highpeak</li>
+        <li>r_name->Lark</li>
+        <li>r_name->Skywell</li>
+        <li>r_name->Bolt</li>
+        <li>r_name->Hazefield</li>
+        <li>r_name->Fletch</li>
+        <li>r_name->Fairmount</li>
+        <li>r_name->Farsight</li>
+        <li>r_name->Piper</li>
+        <li>r_name->Sunwheel</li>
+        <li>r_name->Swiftwing</li>
+        <li>r_name->Afterglow</li>
+        <li>r_name->Kitehawk</li>
+        <li>r_name->Rainbow Bridge</li>
+        <li>r_name->Waxing Moon</li>
+        <li>r_name->Vane</li>
+        <li>r_name->Coil</li>
+        <li>r_name->Surveyor</li>
+        <li>r_name->Whitecloud</li>
+        <li>r_name->Bearing</li>
+        <li>r_name->Quickbell</li>
+        <li>r_name->Towerhead</li>
+        <li>r_name->Windhole</li>
+        <li>r_name->Nighthawk</li>
+        <li>r_name->Signal</li>
+        <li>r_name->Farpeak</li>
+        <li>r_name->Truenorth</li>
+        <li>r_name->Lightfield</li>
+        <li>r_name->Twinwing</li>
+        <li>r_name->Lightning</li>
+        <li>r_name->Lee</li>
+        <li>r_name->Starfield</li>
+        <li>r_name->Redcloud</li>
+        <li>r_name->Towerkeep</li>
+        <li>r_name->Blackwing</li>
+        <li>r_name->Dawn</li>
+        <li>r_name->Farhill</li>
+        <li>r_name->Northwind</li>
+        <li>r_name->Airway</li>
+        <li>r_name->Sunward</li>
+        <li>r_name->Rocket</li>
+        <li>r_name->Skywood</li>
+        <li>r_name->Bluefeather</li>
+        <li>r_name->Meteor</li>
+        <li>r_name->Songwing</li>
+        <li>r_name->Rainhall</li>
+        <li>r_name->Highview</li>
+        <li>r_name->Eveningsky</li>
+      </rulesStrings>
+    </rulePack>
+  </RulePackDef>
+  <RulePackDef>
+    <defName>INH_612a_Skymark_Title_EN</defName>
+    <rulePack>
+      <rulesStrings>
+        <li>r_name->Herald of the West Wind</li>
+        <li>r_name->Tower Runner</li>
+        <li>r_name->Night Sky Cartographer</li>
+        <li>r_name->Cloud Base Observer</li>
+        <li>r_name->Balloon Handler</li>
+        <li>r_name->Wind Reader</li>
+        <li>r_name->Radio Ear</li>
+        <li>r_name->Thunder Counter</li>
+        <li>r_name->Thermal Guide</li>
+        <li>r_name->Beacon Aligner</li>
+        <li>r_name->Lone Summit Watch</li>
+        <li>r_name->Stellar Surveyor</li>
+        <li>r_name->High Wire Walker</li>
+        <li>r_name->Semaphore Poet</li>
+        <li>r_name->Flight Path Scribe</li>
+        <li>r_name->Balloon Chaser</li>
+        <li>r_name->Courier of the Silent Zone</li>
+        <li>r_name->Test Pilot</li>
+        <li>r_name->Parachute Packer</li>
+        <li>r_name->Barometer Doctor</li>
+        <li>r_name->Flock Observer</li>
+        <li>r_name->Keeper of the Light Path</li>
+        <li>r_name->Guarantor of Visibility</li>
+        <li>r_name->Distress Monitor</li>
+      </rulesStrings>
+    </rulePack>
+  </RulePackDef>
+  <RulePackDef>
+    <defName>INH_612a_Skymark_Settlement_EN</defName>
+    <rulePack>
+      <rulesStrings>
+        <li>r_name->Upwind Bluff</li>
+        <li>r_name->Cirrus Station</li>
+        <li>r_name->Broken Wing</li>
+        <li>r_name->Watchtower Seven</li>
+        <li>r_name->Zenith</li>
+        <li>r_name->Raincloud Rim</li>
+        <li>r_name->Headwind Pass</li>
+        <li>r_name->Blue Runway</li>
+        <li>r_name->Windsock Vale</li>
+        <li>r_name->Flash Rock</li>
+        <li>r_name->Stepping Stone Spires</li>
+        <li>r_name->Echo Canyon</li>
+        <li>r_name->Binocular Hill</li>
+        <li>r_name->Cloudsea Port</li>
+        <li>r_name->High Pier</li>
+        <li>r_name->Out of Range</li>
+        <li>r_name->Force Nine</li>
+        <li>r_name->Stargazer's Ladder</li>
+        <li>r_name->Pinprick</li>
+        <li>r_name->Drop Zone</li>
+        <li>r_name->Roost</li>
+        <li>r_name->Horizon Row</li>
+        <li>r_name->Kite Market</li>
+        <li>r_name->Flyway Gate</li>
+        <li>r_name->Above the Snow</li>
+        <li>r_name->Heat Haze Mesa</li>
+        <li>r_name->Roof of Dawn</li>
+        <li>r_name->Dead Calm</li>
+        <li>r_name->Red Morning Band</li>
+        <li>r_name->Window at a Thousand Feet</li>
+        <li>r_name->Well in the Clouds</li>
+        <li>r_name->Polaris Court</li>
+        <li>r_name->Thunder Peak</li>
+        <li>r_name->Sky Ladder Fort</li>
+        <li>r_name->Ridge House</li>
+        <li>r_name->Air Window</li>
+        <li>r_name->Snowblind Rise</li>
+        <li>r_name->Fair Flying</li>
+        <li>r_name->Windmill Street</li>
+        <li>r_name->Paper Airfield</li>
+        <li>r_name->Beacon Foot</li>
+        <li>r_name->Launchpad</li>
+      </rulesStrings>
+    </rulePack>
+  </RulePackDef>
+  <RulePackDef>
+    <defName>INH_612a_Skymark_Ship_EN</defName>
+    <rulePack>
+      <rulesStrings>
+        <li>r_name->Come In Please</li>
+        <li>r_name->Landing Undecided</li>
+        <li>r_name->Open Sky</li>
+        <li>r_name->Night Flight</li>
+        <li>r_name->Faster Than Falling</li>
+        <li>r_name->Noon Shadow</li>
+        <li>r_name->Look Up</li>
+        <li>r_name->White Streak</li>
+        <li>r_name->Borrowed Wind</li>
+        <li>r_name->Upside Down</li>
+        <li>r_name->Radio Check</li>
+        <li>r_name->Cloud Needle</li>
+        <li>r_name->Hold Altitude</li>
+        <li>r_name->Downwind</li>
+        <li>r_name->Brief Clearing</li>
+        <li>r_name->Off the Map</li>
+        <li>r_name->Two Clicks for Yes</li>
+        <li>r_name->Distant Thunder</li>
+        <li>r_name->Swallow Turn</li>
+        <li>r_name->Early Departure</li>
+        <li>r_name->One-Way Ticket</li>
+        <li>r_name->Blind Spot</li>
+        <li>r_name->All Clear</li>
+        <li>r_name->Night Courier</li>
+      </rulesStrings>
+    </rulePack>
+  </RulePackDef>
+  <RulePackDef>
+    <defName>INH_612a_Skymark_Relic_EN</defName>
+    <rulePack>
+      <rulesStrings>
+        <li>r_name->Frozen Wind Vane</li>
+        <li>r_name->Skymark Signal Mirror</li>
+        <li>r_name->Landing Cast</li>
+        <li>r_name->First Bird's Transmitter</li>
+        <li>r_name->Sky Blue Swatch</li>
+        <li>r_name->Scorched Balloon Silk</li>
+        <li>r_name->Altitude Staff</li>
+        <li>r_name->First Flight Knee Guard</li>
+        <li>r_name->Stone Kite Reel</li>
+        <li>r_name->Call Sign of the Lost Tower</li>
+        <li>r_name->Sandstorm Goggles</li>
+        <li>r_name->Pilot's Chipped Whistle</li>
+        <li>r_name->Wind Tunnel Paper Bird</li>
+        <li>r_name->Balance That Weighed a Cloud</li>
+        <li>r_name->Homing Needle</li>
+        <li>r_name->Lightning-Struck Ring</li>
+        <li>r_name->Night Sky Plate</li>
+        <li>r_name->Observer's Hot Water Bottle</li>
+        <li>r_name->Last Screw of the Radio Tower</li>
+        <li>r_name->Pressure Log</li>
+        <li>r_name->Silver Cord of the Jump Suit</li>
+        <li>r_name->Folding Sundial</li>
+        <li>r_name->Northernmost Beacon</li>
+        <li>r_name->Disc of Recorded Silence</li>
+      </rulesStrings>
+    </rulePack>
+  </RulePackDef>
+  <RulePackDef>
+    <defName>INH_612a_Skymark_Work_EN</defName>
+    <rulePack>
+      <rulesStrings>
+        <li>r_name->How Fast the Ground Shrinks</li>
+        <li>r_name->A Ruler Against the Sky</li>
+        <li>r_name->Love Song at Zero Wind</li>
+        <li>r_name->Three Clicks Lost in Transit</li>
+        <li>r_name->A Letter Too Heavy to Fly</li>
+        <li>r_name->Meet Me at Bird Height</li>
+        <li>r_name->Asking a Cloud for Its Address</li>
+        <li>r_name->A Little Sea Below the Tower</li>
+        <li>r_name->Laugh Before the Thunder</li>
+        <li>r_name->Other Ways to Say We Fell</li>
+        <li>r_name->A Patch of Blue on Snow</li>
+        <li>r_name->What You Hear When the Wind Drops</li>
+        <li>r_name->Even the Back of the Map Is Sky</li>
+        <li>r_name->Your Arm Waving the Flag</li>
+        <li>r_name->The Observer Sneezes</li>
+        <li>r_name->Chasing an Airship's Shadow</li>
+        <li>r_name->A Shop Selling Tomorrow's Wind</li>
+        <li>r_name->Full Marks for the View</li>
+        <li>r_name->Until the Chute Opens</li>
+        <li>r_name->Whisper Above the Clouds</li>
+        <li>r_name->A Margin of One Bird</li>
+        <li>r_name->How to See Sunset Twice</li>
+        <li>r_name->Beyond Radio Silence</li>
+        <li>r_name->The Way Home Is Straight Down</li>
+      </rulesStrings>
+    </rulePack>
+  </RulePackDef>
+</Defs>

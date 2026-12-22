@@ -1,0 +1,58 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+  <IncidentDef>
+    <defName>INH_Incident_IrontreeGroveBlessing</defName>
+    <label>Irontree grove blessing</label>
+    <category>Misc</category>
+    <targetTags><li>Map_PlayerHome</li></targetTags>
+    <workerClass>Inheritance.World.RimWorld17Incident_IrontreeGroveBlessing</workerClass>
+    <baseChance>0</baseChance>
+    <letterLabel>Irontree grove blessing</letterLabel>
+    <letterText>Growth quickens in the grove. Irontree has sent wood and herbal medicine.</letterText>
+    <letterDef>PositiveEvent</letterDef>
+  </IncidentDef>
+  <IncidentDef>
+    <defName>INH_Incident_ForgeMasterworkTrial</defName>
+    <label>Forge masterwork trial</label>
+    <category>Misc</category>
+    <targetTags><li>Map_PlayerHome</li></targetTags>
+    <workerClass>Inheritance.World.RimWorld17Incident_ForgeMasterworkTrial</workerClass>
+    <baseChance>0</baseChance>
+    <letterLabel>Forge masterwork trial</letterLabel>
+    <letterText>Forge has sent steel and components for a masterwork trial.</letterText>
+    <letterDef>PositiveEvent</letterDef>
+  </IncidentDef>
+  <IncidentDef>
+    <defName>INH_Incident_WhitecrownCouncilEnvoy</defName>
+    <label>Whitecrown council envoy</label>
+    <category>Misc</category>
+    <targetTags><li>Map_PlayerHome</li></targetTags>
+    <workerClass>Inheritance.World.RimWorld17Incident_WhitecrownCouncilEnvoy</workerClass>
+    <baseChance>0</baseChance>
+    <letterLabel>Whitecrown council envoy</letterLabel>
+    <letterText>A Whitecrown envoy offers to mediate between Starmound and Irontree.</letterText>
+    <letterDef>PositiveEvent</letterDef>
+  </IncidentDef>
+  <IncidentDef>
+    <defName>INH_Incident_TideringTradeConvoy</defName>
+    <label>Tidering trade convoy</label>
+    <category>Misc</category>
+    <targetTags><li>Map_PlayerHome</li></targetTags>
+    <workerClass>Inheritance.World.RimWorld17Incident_TideringTradeConvoy</workerClass>
+    <baseChance>0</baseChance>
+    <letterLabel>Tidering trade convoy</letterLabel>
+    <letterText>A Tidering caravan brings goods and an exchange bonus.</letterText>
+    <letterDef>PositiveEvent</letterDef>
+  </IncidentDef>
+  <IncidentDef>
+    <defName>INH_Incident_SkymarkObservatorySignal</defName>
+    <label>Skymark observatory signal</label>
+    <category>Misc</category>
+    <targetTags><li>Map_PlayerHome</li></targetTags>
+    <workerClass>Inheritance.World.RimWorld17Incident_SkymarkObservatorySignal</workerClass>
+    <baseChance>0</baseChance>
+    <letterLabel>Skymark observatory signal</letterLabel>
+    <letterText>Skymark has transmitted the coordinates of Observatory City.</letterText>
+    <letterDef>PositiveEvent</letterDef>
+  </IncidentDef>
+</Defs>

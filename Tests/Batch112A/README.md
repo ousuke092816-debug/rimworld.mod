@@ -1,0 +1,9 @@
+# Batch 112A: cultural backstory XML
+
+`CultureBackstoryXmlExporter.ExportDefsXml()` returns the base-game `Defs` document. `ExportDefInjectedXml(false)` and `ExportDefInjectedXml(true)` return the English and Japanese `LanguageData` documents, respectively; save these under the corresponding `Languages/<language>/DefInjected/BackstoryDef/` directories. All outputs are deterministic strings and no files or game state are changed by the exporter.
+
+There are six cultures and eight roles per culture: four childhood and four adulthood. Childhood skill modifiers total +4 and adulthood modifiers total +7, with individual values between -1 and +5. Archivists and archive pupils disable the vanilla `Violent` work tag; other roles have no work disables. These are provisional balance choices. All entries are base-game definitions with no DLC-only references; no `MayRequire` is needed.
+
+The game must be configured to select each `INH_BackstoryCat_<Culture>` category for suitable pawns. This exporter does not modify pawn kinds, faction filters, mod XML or existing content packs, and exporting alone does not install the definitions. The descriptions use `[PAWN_nameDef]`, the literal syntax in the installed vanilla BackstoryDef XML; the braces shown in the task are not used by those definitions. The installed game is 1.7.5036 rev31; behavior on the requested 1.7.5033 rev1153 and actual in-game loading are not established by these offline tests.
+
+The dedicated test verifies all definitions, category/slot counts, names, skills, tags, localization parity, canonical Japanese culture names, pawn tokens and determinism. Run `powershell -NoProfile -ExecutionPolicy Bypass -File Tests/Batch112A/Run-Tests.ps1`; it compiles with C# 5, warnings as errors, and System.Xml. The fixed-list `Build/Run-PureTests.ps1` does not include this batch.

@@ -1,0 +1,18 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <INH_Incident_IrontreeGroveBlessing.label>鉄樹の森の祝福</INH_Incident_IrontreeGroveBlessing.label>
+  <INH_Incident_IrontreeGroveBlessing.letterLabel>鉄樹の森の祝福</INH_Incident_IrontreeGroveBlessing.letterLabel>
+  <INH_Incident_IrontreeGroveBlessing.letterText>森の生長が早まり、鉄樹から木材と薬草が届きました。</INH_Incident_IrontreeGroveBlessing.letterText>
+  <INH_Incident_ForgeMasterworkTrial.label>炉の名工試練</INH_Incident_ForgeMasterworkTrial.label>
+  <INH_Incident_ForgeMasterworkTrial.letterLabel>炉の名工試練</INH_Incident_ForgeMasterworkTrial.letterLabel>
+  <INH_Incident_ForgeMasterworkTrial.letterText>炉から名工試練のためのスチールとコンポーネントが届きました。</INH_Incident_ForgeMasterworkTrial.letterText>
+  <INH_Incident_WhitecrownCouncilEnvoy.label>白冠の評議会特使</INH_Incident_WhitecrownCouncilEnvoy.label>
+  <INH_Incident_WhitecrownCouncilEnvoy.letterLabel>白冠の評議会特使</INH_Incident_WhitecrownCouncilEnvoy.letterLabel>
+  <INH_Incident_WhitecrownCouncilEnvoy.letterText>白冠の特使が星墓と鉄樹の仲裁を申し出ました。</INH_Incident_WhitecrownCouncilEnvoy.letterText>
+  <INH_Incident_TideringTradeConvoy.label>潮環の交易隊</INH_Incident_TideringTradeConvoy.label>
+  <INH_Incident_TideringTradeConvoy.letterLabel>潮環の交易隊</INH_Incident_TideringTradeConvoy.letterLabel>
+  <INH_Incident_TideringTradeConvoy.letterText>潮環の交易隊が商品と交易奨励金を届けに来ました。</INH_Incident_TideringTradeConvoy.letterText>
+  <INH_Incident_SkymarkObservatorySignal.label>空標の観測信号</INH_Incident_SkymarkObservatorySignal.label>
+  <INH_Incident_SkymarkObservatorySignal.letterLabel>空標の観測信号</INH_Incident_SkymarkObservatorySignal.letterLabel>
+  <INH_Incident_SkymarkObservatorySignal.letterText>空標から観測市の座標が届きました。</INH_Incident_SkymarkObservatorySignal.letterText>
+</LanguageData>

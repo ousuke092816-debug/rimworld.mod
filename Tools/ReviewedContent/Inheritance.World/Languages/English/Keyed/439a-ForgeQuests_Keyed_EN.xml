@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <INH_Forge_MasterTrial_Title>The Master Smith's Trial</INH_Forge_MasterTrial_Title>
+  <INH_Forge_MasterTrial_Story>A master smith of the Forge seeks a work that demonstrates skill. Choose the materials and finish a piece worthy of the effort.</INH_Forge_MasterTrial_Story>
+  <INH_Forge_TemperTrial_Title>The Tempering Oath</INH_Forge_TemperTrial_Title>
+  <INH_Forge_TemperTrial_Story>Artisans of the Forge seek a tool that can withstand demanding tempering. Pass a fading craft on to the next generation.</INH_Forge_TemperTrial_Story>
+  <INH_Forge_RareVein_Title>Defend the Rare Vein</INH_Forge_RareVein_Title>
+  <INH_Forge_RareVein_Story>Prospectors of the Forge have found a rare vein. Protect the mining site from those who have heard the news.</INH_Forge_RareVein_Story>
+  <INH_Forge_VeinConvoy_Title>The Road Back from the Vein</INH_Forge_VeinConvoy_Title>
+  <INH_Forge_VeinConvoy_Story>A Forge mining team is ready to transport its ore. Prepare for an attack and help the team return safely.</INH_Forge_VeinConvoy_Story>
+  <INH_Forge_CoreRepair_Title>The Cooling Core</INH_Forge_CoreRepair_Title>
+  <INH_Forge_CoreRepair_Story>The Forge's core has cracked. Its artisans seek materials and assistance for the repairs.</INH_Forge_CoreRepair_Story>
+  <INH_Forge_CoreRenewal_Title>A New Hearth</INH_Forge_CoreRenewal_Title>
+  <INH_Forge_CoreRenewal_Story>Artisans of the Forge plan to rebuild an old core and light it again. Help them prepare.</INH_Forge_CoreRenewal_Story>
+</LanguageData>

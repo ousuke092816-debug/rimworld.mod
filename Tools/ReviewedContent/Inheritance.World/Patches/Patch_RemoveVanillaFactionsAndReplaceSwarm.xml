@@ -1,0 +1,581 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Patch>
+  <Operation Class="PatchOperationSequence">
+    <operations>
+      <li Class="PatchOperationConditional">
+        <xpath>Defs/FactionDef[defName='OutlanderCivil' or defName='OutlanderRough' or defName='TribeCivil' or defName='TribeRough' or defName='TribeSavage' or defName='Pirate']/*[self::requiredCountAtGameStart or self::startingCountAtWorldCreation or self::maxConfigurableAtWorldCreation or self::settlementGenerationWeight or self::raidCommonalityFromPointsCurve]</xpath>
+        <match Class="PatchOperationRemove">
+          <xpath>Defs/FactionDef[defName='OutlanderCivil' or defName='OutlanderRough' or defName='TribeCivil' or defName='TribeRough' or defName='TribeSavage' or defName='Pirate']/*[self::requiredCountAtGameStart or self::startingCountAtWorldCreation or self::maxConfigurableAtWorldCreation or self::settlementGenerationWeight or self::raidCommonalityFromPointsCurve]</xpath>
+        </match>
+      </li>
+      <li Class="PatchOperationConditional">
+        <xpath>Defs/FactionDef[defName='OutlanderCivil' or defName='OutlanderRough' or defName='TribeCivil' or defName='TribeRough' or defName='TribeSavage' or defName='Pirate']</xpath>
+        <match Class="PatchOperationAdd">
+          <xpath>Defs/FactionDef[defName='OutlanderCivil' or defName='OutlanderRough' or defName='TribeCivil' or defName='TribeRough' or defName='TribeSavage' or defName='Pirate']</xpath>
+          <value><requiredCountAtGameStart>0</requiredCountAtGameStart><startingCountAtWorldCreation>0</startingCountAtWorldCreation><maxConfigurableAtWorldCreation>0</maxConfigurableAtWorldCreation><settlementGenerationWeight>0</settlementGenerationWeight><raidCommonalityFromPointsCurve Inherit="False"><points><li>(0, 0)</li></points></raidCommonalityFromPointsCurve></value>
+        </match>
+      </li>
+      <li Class="PatchOperationConditional">
+        <xpath>Defs/FactionDef[defName='Ancients' or defName='AncientsHostile' or defName='Mechanoid' or defName='Insect']/*[self::requiredCountAtGameStart or self::startingCountAtWorldCreation or self::maxConfigurableAtWorldCreation or self::settlementGenerationWeight or self::raidCommonalityFromPointsCurve or self::hidden]</xpath>
+        <match Class="PatchOperationRemove">
+          <xpath>Defs/FactionDef[defName='Ancients' or defName='AncientsHostile' or defName='Mechanoid' or defName='Insect']/*[self::requiredCountAtGameStart or self::startingCountAtWorldCreation or self::maxConfigurableAtWorldCreation or self::settlementGenerationWeight or self::raidCommonalityFromPointsCurve or self::hidden]</xpath>
+        </match>
+      </li>
+      <li Class="PatchOperationConditional">
+        <xpath>Defs/FactionDef[defName='Ancients' or defName='AncientsHostile' or defName='Mechanoid' or defName='Insect']</xpath>
+        <match Class="PatchOperationAdd">
+          <xpath>Defs/FactionDef[defName='Ancients' or defName='AncientsHostile' or defName='Mechanoid' or defName='Insect']</xpath>
+          <value><requiredCountAtGameStart>1</requiredCountAtGameStart><startingCountAtWorldCreation>0</startingCountAtWorldCreation><maxConfigurableAtWorldCreation>0</maxConfigurableAtWorldCreation><settlementGenerationWeight>0</settlementGenerationWeight><raidCommonalityFromPointsCurve Inherit="False"><points><li>(0, 0)</li></points></raidCommonalityFromPointsCurve><hidden>true</hidden></value>
+        </match>
+      </li>
+      <li Class="PatchOperationConditional">
+        <xpath>Defs/WorldGenStepDef[defName='Factions']/worldGenStep</xpath>
+        <match Class="PatchOperationReplace">
+          <xpath>Defs/WorldGenStepDef[defName='Factions']/worldGenStep</xpath>
+          <value><worldGenStep Class="Inheritance.World.WorldGenStep_SixNationRoster"/></value>
+        </match>
+      </li>
+      <li Class="PatchOperationConditional">
+        <xpath>Defs[not(LetterDef[defName='INH_SixNationCommission'])]</xpath>
+        <match Class="PatchOperationAdd">
+          <xpath>Defs[not(LetterDef[defName='INH_SixNationCommission'])]</xpath>
+          <value><LetterDef ParentName="CustomChoiceLetterBase"><defName>INH_SixNationCommission</defName><letterClass>Inheritance.World.SixNationCommissionLetter</letterClass><color>(122, 180, 228)</color><flashColor>(136, 198, 248)</flashColor><flashInterval>30</flashInterval></LetterDef></value>
+        </match>
+      </li>
+      <li Class="PatchOperationConditional">
+        <xpath>Defs/FactionDef[defName='INH_Faction_Starmound' or defName='INH_Faction_Irontree' or defName='INH_Faction_Forge' or defName='INH_Faction_Whitecrown' or defName='INH_Faction_Tidering' or defName='INH_Faction_Skymark' or defName='INH_ReductionSwarm']/*[self::requiredCountAtGameStart or self::startingCountAtWorldCreation or self::maxConfigurableAtWorldCreation]</xpath>
+        <match Class="PatchOperationRemove">
+          <xpath>Defs/FactionDef[defName='INH_Faction_Starmound' or defName='INH_Faction_Irontree' or defName='INH_Faction_Forge' or defName='INH_Faction_Whitecrown' or defName='INH_Faction_Tidering' or defName='INH_Faction_Skymark' or defName='INH_ReductionSwarm']/*[self::requiredCountAtGameStart or self::startingCountAtWorldCreation or self::maxConfigurableAtWorldCreation]</xpath>
+        </match>
+      </li>
+      <li Class="PatchOperationConditional">
+        <xpath>Defs/FactionDef[defName='INH_Faction_Starmound' or defName='INH_Faction_Irontree' or defName='INH_Faction_Forge' or defName='INH_Faction_Whitecrown' or defName='INH_Faction_Tidering' or defName='INH_Faction_Skymark' or defName='INH_ReductionSwarm']</xpath>
+        <match Class="PatchOperationAdd">
+          <xpath>Defs/FactionDef[defName='INH_Faction_Starmound' or defName='INH_Faction_Irontree' or defName='INH_Faction_Forge' or defName='INH_Faction_Whitecrown' or defName='INH_Faction_Tidering' or defName='INH_Faction_Skymark' or defName='INH_ReductionSwarm']</xpath>
+          <value><requiredCountAtGameStart>1</requiredCountAtGameStart><startingCountAtWorldCreation>1</startingCountAtWorldCreation><maxConfigurableAtWorldCreation>1</maxConfigurableAtWorldCreation></value>
+        </match>
+      </li>
+      <li Class="PatchOperationConditional">
+        <xpath>Defs/FactionDef[defName='INH_Faction_Starmound']/*[self::visitorTraderKinds]</xpath>
+        <match Class="PatchOperationRemove">
+          <xpath>Defs/FactionDef[defName='INH_Faction_Starmound']/*[self::visitorTraderKinds]</xpath>
+        </match>
+      </li>
+      <li Class="PatchOperationConditional">
+        <xpath>Defs/FactionDef[defName='INH_Faction_Starmound']</xpath>
+        <match Class="PatchOperationAdd">
+          <xpath>Defs/FactionDef[defName='INH_Faction_Starmound']</xpath>
+          <value><visitorTraderKinds Inherit="False"><li>INH_Trader_Starmound_Caravan</li></visitorTraderKinds></value>
+        </match>
+      </li>
+      <li Class="PatchOperationConditional">
+        <xpath>Defs/FactionDef[defName='INH_Faction_Starmound']/colorSpectrum</xpath>
+        <match Class="PatchOperationReplace">
+          <xpath>Defs/FactionDef[defName='INH_Faction_Starmound']/colorSpectrum</xpath>
+          <value><colorSpectrum Inherit="False"><li>(0.15, 0.23, 0.48)</li></colorSpectrum></value>
+        </match>
+      </li>
+      <li Class="PatchOperationConditional">
+        <xpath>Defs/FactionDef[defName='INH_Faction_Irontree']/*[self::visitorTraderKinds]</xpath>
+        <match Class="PatchOperationRemove">
+          <xpath>Defs/FactionDef[defName='INH_Faction_Irontree']/*[self::visitorTraderKinds]</xpath>
+        </match>
+      </li>
+      <li Class="PatchOperationConditional">
+        <xpath>Defs/FactionDef[defName='INH_Faction_Irontree']</xpath>
+        <match Class="PatchOperationAdd">
+          <xpath>Defs/FactionDef[defName='INH_Faction_Irontree']</xpath>
+          <value><visitorTraderKinds Inherit="False"><li>INH_Trader_Irontree_Caravan</li></visitorTraderKinds></value>
+        </match>
+      </li>
+      <li Class="PatchOperationConditional">
+        <xpath>Defs/FactionDef[defName='INH_Faction_Irontree']/colorSpectrum</xpath>
+        <match Class="PatchOperationReplace">
+          <xpath>Defs/FactionDef[defName='INH_Faction_Irontree']/colorSpectrum</xpath>
+          <value><colorSpectrum Inherit="False"><li>(0.11, 0.40, 0.24)</li></colorSpectrum></value>
+        </match>
+      </li>
+      <li Class="PatchOperationConditional">
+        <xpath>Defs/FactionDef[defName='INH_Faction_Forge']/*[self::visitorTraderKinds]</xpath>
+        <match Class="PatchOperationRemove">
+          <xpath>Defs/FactionDef[defName='INH_Faction_Forge']/*[self::visitorTraderKinds]</xpath>
+        </match>
+      </li>
+      <li Class="PatchOperationConditional">
+        <xpath>Defs/FactionDef[defName='INH_Faction_Forge']</xpath>
+        <match Class="PatchOperationAdd">
+          <xpath>Defs/FactionDef[defName='INH_Faction_Forge']</xpath>
+          <value><visitorTraderKinds Inherit="False"><li>INH_Trader_Forge_Caravan</li></visitorTraderKinds></value>
+        </match>
+      </li>
+      <li Class="PatchOperationConditional">
+        <xpath>Defs/FactionDef[defName='INH_Faction_Forge']/colorSpectrum</xpath>
+        <match Class="PatchOperationReplace">
+          <xpath>Defs/FactionDef[defName='INH_Faction_Forge']/colorSpectrum</xpath>
+          <value><colorSpectrum Inherit="False"><li>(0.73, 0.30, 0.17)</li></colorSpectrum></value>
+        </match>
+      </li>
+      <li Class="PatchOperationConditional">
+        <xpath>Defs/FactionDef[defName='INH_Faction_Whitecrown']/*[self::visitorTraderKinds]</xpath>
+        <match Class="PatchOperationRemove">
+          <xpath>Defs/FactionDef[defName='INH_Faction_Whitecrown']/*[self::visitorTraderKinds]</xpath>
+        </match>
+      </li>
+      <li Class="PatchOperationConditional">
+        <xpath>Defs/FactionDef[defName='INH_Faction_Whitecrown']</xpath>
+        <match Class="PatchOperationAdd">
+          <xpath>Defs/FactionDef[defName='INH_Faction_Whitecrown']</xpath>
+          <value><visitorTraderKinds Inherit="False"><li>INH_Trader_Whitecrown_Caravan</li></visitorTraderKinds></value>
+        </match>
+      </li>
+      <li Class="PatchOperationConditional">
+        <xpath>Defs/FactionDef[defName='INH_Faction_Whitecrown']/colorSpectrum</xpath>
+        <match Class="PatchOperationReplace">
+          <xpath>Defs/FactionDef[defName='INH_Faction_Whitecrown']/colorSpectrum</xpath>
+          <value><colorSpectrum Inherit="False"><li>(0.92, 0.80, 0.52)</li></colorSpectrum></value>
+        </match>
+      </li>
+      <li Class="PatchOperationConditional">
+        <xpath>Defs/FactionDef[defName='INH_Faction_Tidering']/*[self::visitorTraderKinds]</xpath>
+        <match Class="PatchOperationRemove">
+          <xpath>Defs/FactionDef[defName='INH_Faction_Tidering']/*[self::visitorTraderKinds]</xpath>
+        </match>
+      </li>
+      <li Class="PatchOperationConditional">
+        <xpath>Defs/FactionDef[defName='INH_Faction_Tidering']</xpath>
+        <match Class="PatchOperationAdd">
+          <xpath>Defs/FactionDef[defName='INH_Faction_Tidering']</xpath>
+          <value><visitorTraderKinds Inherit="False"><li>INH_Trader_Tidering_Caravan</li></visitorTraderKinds></value>
+        </match>
+      </li>
+      <li Class="PatchOperationConditional">
+        <xpath>Defs/FactionDef[defName='INH_Faction_Tidering']/colorSpectrum</xpath>
+        <match Class="PatchOperationReplace">
+          <xpath>Defs/FactionDef[defName='INH_Faction_Tidering']/colorSpectrum</xpath>
+          <value><colorSpectrum Inherit="False"><li>(0.08, 0.62, 0.60)</li></colorSpectrum></value>
+        </match>
+      </li>
+      <li Class="PatchOperationConditional">
+        <xpath>Defs/FactionDef[defName='INH_Faction_Skymark']/*[self::visitorTraderKinds]</xpath>
+        <match Class="PatchOperationRemove">
+          <xpath>Defs/FactionDef[defName='INH_Faction_Skymark']/*[self::visitorTraderKinds]</xpath>
+        </match>
+      </li>
+      <li Class="PatchOperationConditional">
+        <xpath>Defs/FactionDef[defName='INH_Faction_Skymark']</xpath>
+        <match Class="PatchOperationAdd">
+          <xpath>Defs/FactionDef[defName='INH_Faction_Skymark']</xpath>
+          <value><visitorTraderKinds Inherit="False"><li>INH_Trader_Skymark_Caravan</li></visitorTraderKinds></value>
+        </match>
+      </li>
+      <li Class="PatchOperationConditional">
+        <xpath>Defs/FactionDef[defName='INH_Faction_Skymark']/colorSpectrum</xpath>
+        <match Class="PatchOperationReplace">
+          <xpath>Defs/FactionDef[defName='INH_Faction_Skymark']/colorSpectrum</xpath>
+          <value><colorSpectrum Inherit="False"><li>(0.19, 0.41, 0.88)</li></colorSpectrum></value>
+        </match>
+      </li>
+      <li Class="PatchOperationConditional">
+        <xpath>Defs/FactionDef[defName='INH_ReductionSwarm']/pawnGroupMakers/li[kindDef='Combat']/options</xpath>
+        <match Class="PatchOperationReplace">
+          <xpath>Defs/FactionDef[defName='INH_ReductionSwarm']/pawnGroupMakers/li[kindDef='Combat']/options</xpath>
+          <value><options><INH_Swarm_Glider>9</INH_Swarm_Glider><INH_Swarm_Ingestor>5</INH_Swarm_Ingestor><INH_Swarm_Carrier>4</INH_Swarm_Carrier><INH_Swarm_MembraneShield>3</INH_Swarm_MembraneShield><INH_Swarm_PressureSpitter>3</INH_Swarm_PressureSpitter><INH_Swarm_NodeCommander>2</INH_Swarm_NodeCommander><INH_Swarm_HardenedShell>1</INH_Swarm_HardenedShell><INH_Swarm_GreatReductionBed>0.4</INH_Swarm_GreatReductionBed></options></value>
+        </match>
+      </li>
+      <li Class="PatchOperationConditional">
+        <xpath>Defs/IncidentDef[defName='TraderCaravanArrival']/workerClass</xpath>
+        <match Class="PatchOperationRemove">
+          <xpath>Defs/IncidentDef[defName='TraderCaravanArrival']/workerClass</xpath>
+        </match>
+      </li>
+      <li Class="PatchOperationConditional">
+        <xpath>Defs/IncidentDef[defName='TraderCaravanArrival']</xpath>
+        <match Class="PatchOperationAdd">
+          <xpath>Defs/IncidentDef[defName='TraderCaravanArrival']</xpath>
+          <value><workerClass>Inheritance.World.SixNationCaravan</workerClass></value>
+        </match>
+      </li>
+      <li Class="PatchOperationConditional">
+        <xpath>Defs/IncidentDef[defName='OrbitalTraderArrival']/workerClass</xpath>
+        <match Class="PatchOperationRemove">
+          <xpath>Defs/IncidentDef[defName='OrbitalTraderArrival']/workerClass</xpath>
+        </match>
+      </li>
+      <li Class="PatchOperationConditional">
+        <xpath>Defs/IncidentDef[defName='OrbitalTraderArrival']</xpath>
+        <match Class="PatchOperationAdd">
+          <xpath>Defs/IncidentDef[defName='OrbitalTraderArrival']</xpath>
+          <value><workerClass>Inheritance.World.SixNationOrbital</workerClass></value>
+        </match>
+      </li>
+      <li Class="PatchOperationConditional">
+        <xpath>Defs/IncidentDef[defName='VisitorGroup']/workerClass</xpath>
+        <match Class="PatchOperationRemove">
+          <xpath>Defs/IncidentDef[defName='VisitorGroup']/workerClass</xpath>
+        </match>
+      </li>
+      <li Class="PatchOperationConditional">
+        <xpath>Defs/IncidentDef[defName='VisitorGroup']</xpath>
+        <match Class="PatchOperationAdd">
+          <xpath>Defs/IncidentDef[defName='VisitorGroup']</xpath>
+          <value><workerClass>Inheritance.World.SixNationVisit</workerClass></value>
+        </match>
+      </li>
+      <li Class="PatchOperationConditional">
+        <xpath>Defs/IncidentDef[defName='TravelerGroup']/workerClass</xpath>
+        <match Class="PatchOperationRemove">
+          <xpath>Defs/IncidentDef[defName='TravelerGroup']/workerClass</xpath>
+        </match>
+      </li>
+      <li Class="PatchOperationConditional">
+        <xpath>Defs/IncidentDef[defName='TravelerGroup']</xpath>
+        <match Class="PatchOperationAdd">
+          <xpath>Defs/IncidentDef[defName='TravelerGroup']</xpath>
+          <value><workerClass>Inheritance.World.SixNationTravel</workerClass></value>
+        </match>
+      </li>
+      <li Class="PatchOperationConditional">
+        <xpath>Defs/IncidentDef[defName='RaidFriendly']/workerClass</xpath>
+        <match Class="PatchOperationRemove">
+          <xpath>Defs/IncidentDef[defName='RaidFriendly']/workerClass</xpath>
+        </match>
+      </li>
+      <li Class="PatchOperationConditional">
+        <xpath>Defs/IncidentDef[defName='RaidFriendly']</xpath>
+        <match Class="PatchOperationAdd">
+          <xpath>Defs/IncidentDef[defName='RaidFriendly']</xpath>
+          <value><workerClass>Inheritance.World.SixNationAid</workerClass></value>
+        </match>
+      </li>
+      <li Class="PatchOperationConditional">
+        <xpath>Defs/IncidentDef[defName='RaidEnemy']/workerClass</xpath>
+        <match Class="PatchOperationRemove">
+          <xpath>Defs/IncidentDef[defName='RaidEnemy']/workerClass</xpath>
+        </match>
+      </li>
+      <li Class="PatchOperationConditional">
+        <xpath>Defs/IncidentDef[defName='RaidEnemy']</xpath>
+        <match Class="PatchOperationAdd">
+          <xpath>Defs/IncidentDef[defName='RaidEnemy']</xpath>
+          <value><workerClass>Inheritance.World.SixNationAttack</workerClass></value>
+        </match>
+      </li>
+      <li Class="PatchOperationConditional">
+        <xpath>Defs/IncidentDef[defName='Ambush']/workerClass</xpath>
+        <match Class="PatchOperationRemove">
+          <xpath>Defs/IncidentDef[defName='Ambush']/workerClass</xpath>
+        </match>
+      </li>
+      <li Class="PatchOperationConditional">
+        <xpath>Defs/IncidentDef[defName='Ambush']</xpath>
+        <match Class="PatchOperationAdd">
+          <xpath>Defs/IncidentDef[defName='Ambush']</xpath>
+          <value><workerClass>Inheritance.World.SixNationAmbush</workerClass></value>
+        </match>
+      </li>
+      <li Class="PatchOperationConditional">
+        <xpath>Defs/IncidentDef[defName='Infestation']/workerClass</xpath>
+        <match Class="PatchOperationRemove">
+          <xpath>Defs/IncidentDef[defName='Infestation']/workerClass</xpath>
+        </match>
+      </li>
+      <li Class="PatchOperationConditional">
+        <xpath>Defs/IncidentDef[defName='Infestation']</xpath>
+        <match Class="PatchOperationAdd">
+          <xpath>Defs/IncidentDef[defName='Infestation']</xpath>
+          <value><workerClass>Inheritance.World.SwarmInfestation</workerClass></value>
+        </match>
+      </li>
+      <li Class="PatchOperationConditional">
+        <xpath>Defs/IncidentDef[defName='DeepDrillInfestation']/workerClass</xpath>
+        <match Class="PatchOperationRemove">
+          <xpath>Defs/IncidentDef[defName='DeepDrillInfestation']/workerClass</xpath>
+        </match>
+      </li>
+      <li Class="PatchOperationConditional">
+        <xpath>Defs/IncidentDef[defName='DeepDrillInfestation']</xpath>
+        <match Class="PatchOperationAdd">
+          <xpath>Defs/IncidentDef[defName='DeepDrillInfestation']</xpath>
+          <value><workerClass>Inheritance.World.SwarmDrill</workerClass></value>
+        </match>
+      </li>
+      <li Class="PatchOperationConditional">
+        <xpath>Defs/IncidentDef[defName='DefoliatorShipPartCrash' or defName='PsychicEmanatorShipPartCrash']/workerClass</xpath>
+        <match Class="PatchOperationRemove">
+          <xpath>Defs/IncidentDef[defName='DefoliatorShipPartCrash' or defName='PsychicEmanatorShipPartCrash']/workerClass</xpath>
+        </match>
+      </li>
+      <li Class="PatchOperationConditional">
+        <xpath>Defs/IncidentDef[defName='DefoliatorShipPartCrash' or defName='PsychicEmanatorShipPartCrash']</xpath>
+        <match Class="PatchOperationAdd">
+          <xpath>Defs/IncidentDef[defName='DefoliatorShipPartCrash' or defName='PsychicEmanatorShipPartCrash']</xpath>
+          <value><workerClass>Inheritance.World.SwarmShip</workerClass></value>
+        </match>
+      </li>
+      <li Class="PatchOperationConditional">
+        <xpath>Defs/GenStepDef[defName='SleepingMechanoids']/genStep</xpath>
+        <match Class="PatchOperationReplace">
+          <xpath>Defs/GenStepDef[defName='SleepingMechanoids']/genStep</xpath>
+          <value><genStep Class="Inheritance.World.SwarmRuinsStep"/></value>
+        </match>
+      </li>
+      <li Class="PatchOperationConditional">
+        <xpath>Defs/GenStepDef[defName='CaveHives']/genStep</xpath>
+        <match Class="PatchOperationReplace">
+          <xpath>Defs/GenStepDef[defName='CaveHives']/genStep</xpath>
+          <value><genStep Class="Inheritance.World.SwarmCavernStep"/></value>
+        </match>
+      </li>
+      <li Class="PatchOperationConditional">
+        <xpath>Defs/QuestScriptDef[defName='OpportunitySite_BanditCamp']/*[self::randomlySelectable or self::isRootSpecial]</xpath>
+        <match Class="PatchOperationRemove">
+          <xpath>Defs/QuestScriptDef[defName='OpportunitySite_BanditCamp']/*[self::randomlySelectable or self::isRootSpecial]</xpath>
+        </match>
+      </li>
+      <li Class="PatchOperationConditional">
+        <xpath>Defs/QuestScriptDef[defName='OpportunitySite_BanditCamp']</xpath>
+        <match Class="PatchOperationAdd">
+          <xpath>Defs/QuestScriptDef[defName='OpportunitySite_BanditCamp']</xpath>
+          <value><randomlySelectable>false</randomlySelectable><isRootSpecial>true</isRootSpecial></value>
+        </match>
+      </li>
+    </operations>
+  </Operation>
+  <Operation Class="PatchOperationFindMod" MayRequire="Ludeon.RimWorld.Royalty">
+    <mods><li>Royalty</li><li>RimWorld - Royalty</li></mods>
+    <match Class="PatchOperationSequence">
+      <operations>
+        <li Class="PatchOperationConditional">
+          <xpath>Defs/FactionDef[defName='Empire' or defName='OutlanderRefugee']/*[self::requiredCountAtGameStart or self::startingCountAtWorldCreation or self::maxConfigurableAtWorldCreation or self::settlementGenerationWeight or self::raidCommonalityFromPointsCurve]</xpath>
+          <match Class="PatchOperationRemove">
+            <xpath>Defs/FactionDef[defName='Empire' or defName='OutlanderRefugee']/*[self::requiredCountAtGameStart or self::startingCountAtWorldCreation or self::maxConfigurableAtWorldCreation or self::settlementGenerationWeight or self::raidCommonalityFromPointsCurve]</xpath>
+          </match>
+        </li>
+        <li Class="PatchOperationConditional">
+          <xpath>Defs/FactionDef[defName='Empire' or defName='OutlanderRefugee']</xpath>
+          <match Class="PatchOperationAdd">
+            <xpath>Defs/FactionDef[defName='Empire' or defName='OutlanderRefugee']</xpath>
+            <value><requiredCountAtGameStart>0</requiredCountAtGameStart><startingCountAtWorldCreation>0</startingCountAtWorldCreation><maxConfigurableAtWorldCreation>0</maxConfigurableAtWorldCreation><settlementGenerationWeight>0</settlementGenerationWeight><raidCommonalityFromPointsCurve Inherit="False"><points><li>(0, 0)</li></points></raidCommonalityFromPointsCurve></value>
+          </match>
+        </li>
+        <li Class="PatchOperationConditional">
+          <xpath>Defs/IncidentDef[defName='MechCluster']/workerClass</xpath>
+          <match Class="PatchOperationRemove">
+            <xpath>Defs/IncidentDef[defName='MechCluster']/workerClass</xpath>
+          </match>
+        </li>
+        <li Class="PatchOperationConditional">
+          <xpath>Defs/IncidentDef[defName='MechCluster']</xpath>
+          <match Class="PatchOperationAdd">
+            <xpath>Defs/IncidentDef[defName='MechCluster']</xpath>
+            <value><workerClass>Inheritance.World.SwarmCluster</workerClass></value>
+          </match>
+        </li>
+        <li Class="PatchOperationConditional">
+          <xpath>Defs/IncidentDef[defName='ProblemCauser']/workerClass</xpath>
+          <match Class="PatchOperationRemove">
+            <xpath>Defs/IncidentDef[defName='ProblemCauser']/workerClass</xpath>
+          </match>
+        </li>
+        <li Class="PatchOperationConditional">
+          <xpath>Defs/IncidentDef[defName='ProblemCauser']</xpath>
+          <match Class="PatchOperationAdd">
+            <xpath>Defs/IncidentDef[defName='ProblemCauser']</xpath>
+            <value><workerClass>Inheritance.World.SwarmProblem</workerClass></value>
+          </match>
+        </li>
+        <li Class="PatchOperationConditional">
+          <xpath>Defs/IncidentDef[defName='CaravanArrivalTributeCollector']/workerClass</xpath>
+          <match Class="PatchOperationRemove">
+            <xpath>Defs/IncidentDef[defName='CaravanArrivalTributeCollector']/workerClass</xpath>
+          </match>
+        </li>
+        <li Class="PatchOperationConditional">
+          <xpath>Defs/IncidentDef[defName='CaravanArrivalTributeCollector']</xpath>
+          <match Class="PatchOperationAdd">
+            <xpath>Defs/IncidentDef[defName='CaravanArrivalTributeCollector']</xpath>
+            <value><workerClass>Inheritance.World.SixNationTribute</workerClass></value>
+          </match>
+        </li>
+        <li Class="PatchOperationConditional">
+          <xpath>Defs/IncidentDef[defName='GiveQuest_EndGame_RoyalAscent' or defName='GiveQuest_Intro_Wimp' or defName='GiveQuest_Intro_Deserter']/workerClass</xpath>
+          <match Class="PatchOperationRemove">
+            <xpath>Defs/IncidentDef[defName='GiveQuest_EndGame_RoyalAscent' or defName='GiveQuest_Intro_Wimp' or defName='GiveQuest_Intro_Deserter']/workerClass</xpath>
+          </match>
+        </li>
+        <li Class="PatchOperationConditional">
+          <xpath>Defs/IncidentDef[defName='GiveQuest_EndGame_RoyalAscent' or defName='GiveQuest_Intro_Wimp' or defName='GiveQuest_Intro_Deserter']</xpath>
+          <match Class="PatchOperationAdd">
+            <xpath>Defs/IncidentDef[defName='GiveQuest_EndGame_RoyalAscent' or defName='GiveQuest_Intro_Wimp' or defName='GiveQuest_Intro_Deserter']</xpath>
+            <value><workerClass>Inheritance.World.SixNationCommission</workerClass></value>
+          </match>
+        </li>
+        <li Class="PatchOperationConditional">
+          <xpath>Defs/GenStepDef[defName='MechCluster']/genStep</xpath>
+          <match Class="PatchOperationReplace">
+            <xpath>Defs/GenStepDef[defName='MechCluster']/genStep</xpath>
+            <value><genStep Class="Inheritance.World.SwarmClusterStep"/></value>
+          </match>
+        </li>
+        <li Class="PatchOperationConditional">
+          <xpath>Defs/GenStepDef[defName='MechClusterForceNoConditionCauser']/genStep</xpath>
+          <match Class="PatchOperationReplace">
+            <xpath>Defs/GenStepDef[defName='MechClusterForceNoConditionCauser']/genStep</xpath>
+            <value><genStep Class="Inheritance.World.SwarmClusterStep"><forceNoConditionCauser>true</forceNoConditionCauser><extraRangeToRectOfInterest>3</extraRangeToRectOfInterest></genStep></value>
+          </match>
+        </li>
+        <li Class="PatchOperationConditional">
+          <xpath>Defs/QuestScriptDef[defName='Mission_BanditCamp' or defName='ShuttleCrash_Rescue' or defName='ThreatReward_Infestation_ItemPod' or defName='ThreatReward_Infestation_Joiner' or defName='ThreatReward_MechPods_MiscReward' or defName='Hospitality_Refugee' or defName='Hospitality_Joiners']/*[self::randomlySelectable or self::isRootSpecial]</xpath>
+          <match Class="PatchOperationRemove">
+            <xpath>Defs/QuestScriptDef[defName='Mission_BanditCamp' or defName='ShuttleCrash_Rescue' or defName='ThreatReward_Infestation_ItemPod' or defName='ThreatReward_Infestation_Joiner' or defName='ThreatReward_MechPods_MiscReward' or defName='Hospitality_Refugee' or defName='Hospitality_Joiners']/*[self::randomlySelectable or self::isRootSpecial]</xpath>
+          </match>
+        </li>
+        <li Class="PatchOperationConditional">
+          <xpath>Defs/QuestScriptDef[defName='Mission_BanditCamp' or defName='ShuttleCrash_Rescue' or defName='ThreatReward_Infestation_ItemPod' or defName='ThreatReward_Infestation_Joiner' or defName='ThreatReward_MechPods_MiscReward' or defName='Hospitality_Refugee' or defName='Hospitality_Joiners']</xpath>
+          <match Class="PatchOperationAdd">
+            <xpath>Defs/QuestScriptDef[defName='Mission_BanditCamp' or defName='ShuttleCrash_Rescue' or defName='ThreatReward_Infestation_ItemPod' or defName='ThreatReward_Infestation_Joiner' or defName='ThreatReward_MechPods_MiscReward' or defName='Hospitality_Refugee' or defName='Hospitality_Joiners']</xpath>
+            <value><randomlySelectable>false</randomlySelectable><isRootSpecial>true</isRootSpecial></value>
+          </match>
+        </li>
+      </operations>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationFindMod" MayRequire="Ludeon.RimWorld.Ideology">
+    <mods><li>Ideology</li><li>RimWorld - Ideology</li></mods>
+    <match Class="PatchOperationSequence">
+      <operations>
+        <li Class="PatchOperationConditional">
+          <xpath>Defs/FactionDef[defName='TribeCannibal' or defName='NudistTribe' or defName='CannibalPirate' or defName='Beggars' or defName='Pilgrims']/*[self::requiredCountAtGameStart or self::startingCountAtWorldCreation or self::maxConfigurableAtWorldCreation or self::settlementGenerationWeight or self::raidCommonalityFromPointsCurve]</xpath>
+          <match Class="PatchOperationRemove">
+            <xpath>Defs/FactionDef[defName='TribeCannibal' or defName='NudistTribe' or defName='CannibalPirate' or defName='Beggars' or defName='Pilgrims']/*[self::requiredCountAtGameStart or self::startingCountAtWorldCreation or self::maxConfigurableAtWorldCreation or self::settlementGenerationWeight or self::raidCommonalityFromPointsCurve]</xpath>
+          </match>
+        </li>
+        <li Class="PatchOperationConditional">
+          <xpath>Defs/FactionDef[defName='TribeCannibal' or defName='NudistTribe' or defName='CannibalPirate' or defName='Beggars' or defName='Pilgrims']</xpath>
+          <match Class="PatchOperationAdd">
+            <xpath>Defs/FactionDef[defName='TribeCannibal' or defName='NudistTribe' or defName='CannibalPirate' or defName='Beggars' or defName='Pilgrims']</xpath>
+            <value><requiredCountAtGameStart>0</requiredCountAtGameStart><startingCountAtWorldCreation>0</startingCountAtWorldCreation><maxConfigurableAtWorldCreation>0</maxConfigurableAtWorldCreation><settlementGenerationWeight>0</settlementGenerationWeight><raidCommonalityFromPointsCurve Inherit="False"><points><li>(0, 0)</li></points></raidCommonalityFromPointsCurve></value>
+          </match>
+        </li>
+        <li Class="PatchOperationConditional">
+          <xpath>Defs/IncidentDef[defName='Infestation_Jelly']/workerClass</xpath>
+          <match Class="PatchOperationRemove">
+            <xpath>Defs/IncidentDef[defName='Infestation_Jelly']/workerClass</xpath>
+          </match>
+        </li>
+        <li Class="PatchOperationConditional">
+          <xpath>Defs/IncidentDef[defName='Infestation_Jelly']</xpath>
+          <match Class="PatchOperationAdd">
+            <xpath>Defs/IncidentDef[defName='Infestation_Jelly']</xpath>
+            <value><workerClass>Inheritance.World.SwarmJelly</workerClass></value>
+          </match>
+        </li>
+        <li Class="PatchOperationConditional">
+          <xpath>Defs/IncidentDef[defName='GiveQuest_Beggars' or defName='GiveQuest_ReliquaryPilgrims']/workerClass</xpath>
+          <match Class="PatchOperationRemove">
+            <xpath>Defs/IncidentDef[defName='GiveQuest_Beggars' or defName='GiveQuest_ReliquaryPilgrims']/workerClass</xpath>
+          </match>
+        </li>
+        <li Class="PatchOperationConditional">
+          <xpath>Defs/IncidentDef[defName='GiveQuest_Beggars' or defName='GiveQuest_ReliquaryPilgrims']</xpath>
+          <match Class="PatchOperationAdd">
+            <xpath>Defs/IncidentDef[defName='GiveQuest_Beggars' or defName='GiveQuest_ReliquaryPilgrims']</xpath>
+            <value><workerClass>Inheritance.World.SixNationCommission</workerClass></value>
+          </match>
+        </li>
+      </operations>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationFindMod" MayRequire="Ludeon.RimWorld.Biotech">
+    <mods><li>Biotech</li><li>RimWorld - Biotech</li></mods>
+    <match Class="PatchOperationSequence">
+      <operations>
+        <li Class="PatchOperationConditional">
+          <xpath>Defs/FactionDef[defName='TribeRoughNeanderthal' or defName='PirateYttakin' or defName='TribeSavageImpid' or defName='OutlanderRoughPig' or defName='PirateWaster' or defName='Sanguophages']/*[self::requiredCountAtGameStart or self::startingCountAtWorldCreation or self::maxConfigurableAtWorldCreation or self::settlementGenerationWeight or self::raidCommonalityFromPointsCurve]</xpath>
+          <match Class="PatchOperationRemove">
+            <xpath>Defs/FactionDef[defName='TribeRoughNeanderthal' or defName='PirateYttakin' or defName='TribeSavageImpid' or defName='OutlanderRoughPig' or defName='PirateWaster' or defName='Sanguophages']/*[self::requiredCountAtGameStart or self::startingCountAtWorldCreation or self::maxConfigurableAtWorldCreation or self::settlementGenerationWeight or self::raidCommonalityFromPointsCurve]</xpath>
+          </match>
+        </li>
+        <li Class="PatchOperationConditional">
+          <xpath>Defs/FactionDef[defName='TribeRoughNeanderthal' or defName='PirateYttakin' or defName='TribeSavageImpid' or defName='OutlanderRoughPig' or defName='PirateWaster' or defName='Sanguophages']</xpath>
+          <match Class="PatchOperationAdd">
+            <xpath>Defs/FactionDef[defName='TribeRoughNeanderthal' or defName='PirateYttakin' or defName='TribeSavageImpid' or defName='OutlanderRoughPig' or defName='PirateWaster' or defName='Sanguophages']</xpath>
+            <value><requiredCountAtGameStart>0</requiredCountAtGameStart><startingCountAtWorldCreation>0</startingCountAtWorldCreation><maxConfigurableAtWorldCreation>0</maxConfigurableAtWorldCreation><settlementGenerationWeight>0</settlementGenerationWeight><raidCommonalityFromPointsCurve Inherit="False"><points><li>(0, 0)</li></points></raidCommonalityFromPointsCurve></value>
+          </match>
+        </li>
+        <li Class="PatchOperationConditional">
+          <xpath>Defs/IncidentDef[defName='WastepackInfestation']/workerClass</xpath>
+          <match Class="PatchOperationRemove">
+            <xpath>Defs/IncidentDef[defName='WastepackInfestation']/workerClass</xpath>
+          </match>
+        </li>
+        <li Class="PatchOperationConditional">
+          <xpath>Defs/IncidentDef[defName='WastepackInfestation']</xpath>
+          <match Class="PatchOperationAdd">
+            <xpath>Defs/IncidentDef[defName='WastepackInfestation']</xpath>
+            <value><workerClass>Inheritance.World.SwarmWaste</workerClass></value>
+          </match>
+        </li>
+        <li Class="PatchOperationConditional">
+          <xpath>Defs/QuestScriptDef[defName='SanguophageShip' or defName='SanguophageMeetingHost']/*[self::randomlySelectable or self::isRootSpecial]</xpath>
+          <match Class="PatchOperationRemove">
+            <xpath>Defs/QuestScriptDef[defName='SanguophageShip' or defName='SanguophageMeetingHost']/*[self::randomlySelectable or self::isRootSpecial]</xpath>
+          </match>
+        </li>
+        <li Class="PatchOperationConditional">
+          <xpath>Defs/QuestScriptDef[defName='SanguophageShip' or defName='SanguophageMeetingHost']</xpath>
+          <match Class="PatchOperationAdd">
+            <xpath>Defs/QuestScriptDef[defName='SanguophageShip' or defName='SanguophageMeetingHost']</xpath>
+            <value><randomlySelectable>false</randomlySelectable><isRootSpecial>true</isRootSpecial></value>
+          </match>
+        </li>
+      </operations>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationFindMod" MayRequire="Ludeon.RimWorld.Odyssey">
+    <mods><li>Odyssey</li><li>RimWorld - Odyssey</li></mods>
+    <match Class="PatchOperationSequence">
+      <operations>
+        <li Class="PatchOperationConditional">
+          <xpath>Defs/FactionDef[defName='TradersGuild']/*[self::requiredCountAtGameStart or self::startingCountAtWorldCreation or self::maxConfigurableAtWorldCreation or self::settlementGenerationWeight or self::raidCommonalityFromPointsCurve]</xpath>
+          <match Class="PatchOperationRemove">
+            <xpath>Defs/FactionDef[defName='TradersGuild']/*[self::requiredCountAtGameStart or self::startingCountAtWorldCreation or self::maxConfigurableAtWorldCreation or self::settlementGenerationWeight or self::raidCommonalityFromPointsCurve]</xpath>
+          </match>
+        </li>
+        <li Class="PatchOperationConditional">
+          <xpath>Defs/FactionDef[defName='TradersGuild']</xpath>
+          <match Class="PatchOperationAdd">
+            <xpath>Defs/FactionDef[defName='TradersGuild']</xpath>
+            <value><requiredCountAtGameStart>0</requiredCountAtGameStart><startingCountAtWorldCreation>0</startingCountAtWorldCreation><maxConfigurableAtWorldCreation>0</maxConfigurableAtWorldCreation><settlementGenerationWeight>0</settlementGenerationWeight><raidCommonalityFromPointsCurve Inherit="False"><points><li>(0, 0)</li></points></raidCommonalityFromPointsCurve></value>
+          </match>
+        </li>
+        <li Class="PatchOperationConditional">
+          <xpath>Defs/FactionDef[defName='Salvagers']/*[self::requiredCountAtGameStart or self::startingCountAtWorldCreation or self::maxConfigurableAtWorldCreation or self::settlementGenerationWeight or self::raidCommonalityFromPointsCurve or self::hidden]</xpath>
+          <match Class="PatchOperationRemove">
+            <xpath>Defs/FactionDef[defName='Salvagers']/*[self::requiredCountAtGameStart or self::startingCountAtWorldCreation or self::maxConfigurableAtWorldCreation or self::settlementGenerationWeight or self::raidCommonalityFromPointsCurve or self::hidden]</xpath>
+          </match>
+        </li>
+        <li Class="PatchOperationConditional">
+          <xpath>Defs/FactionDef[defName='Salvagers']</xpath>
+          <match Class="PatchOperationAdd">
+            <xpath>Defs/FactionDef[defName='Salvagers']</xpath>
+            <value><requiredCountAtGameStart>1</requiredCountAtGameStart><startingCountAtWorldCreation>0</startingCountAtWorldCreation><maxConfigurableAtWorldCreation>0</maxConfigurableAtWorldCreation><settlementGenerationWeight>0</settlementGenerationWeight><raidCommonalityFromPointsCurve Inherit="False"><points><li>(0, 0)</li></points></raidCommonalityFromPointsCurve><hidden>true</hidden></value>
+          </match>
+        </li>
+        <li Class="PatchOperationConditional">
+          <xpath>Defs/QuestScriptDef[defName='OpportunitySite_MechanoidPlatform' or defName='OpportunitySite_OrbitalWreck' or defName='OpportunitySite_BanditCamp_Giver' or defName='OpportunitySite_ItemStash_Giver' or defName='OpportunitySite_AncientMercenaries' or defName='OpportunitySite_AncientComplex_Giver' or defName='OpportunitySite_AlphaThrumbo_Giver' or defName='Opportunity_AncientInfestedSettlement']/*[self::randomlySelectable or self::isRootSpecial]</xpath>
+          <match Class="PatchOperationRemove">
+            <xpath>Defs/QuestScriptDef[defName='OpportunitySite_MechanoidPlatform' or defName='OpportunitySite_OrbitalWreck' or defName='OpportunitySite_BanditCamp_Giver' or defName='OpportunitySite_ItemStash_Giver' or defName='OpportunitySite_AncientMercenaries' or defName='OpportunitySite_AncientComplex_Giver' or defName='OpportunitySite_AlphaThrumbo_Giver' or defName='Opportunity_AncientInfestedSettlement']/*[self::randomlySelectable or self::isRootSpecial]</xpath>
+          </match>
+        </li>
+        <li Class="PatchOperationConditional">
+          <xpath>Defs/QuestScriptDef[defName='OpportunitySite_MechanoidPlatform' or defName='OpportunitySite_OrbitalWreck' or defName='OpportunitySite_BanditCamp_Giver' or defName='OpportunitySite_ItemStash_Giver' or defName='OpportunitySite_AncientMercenaries' or defName='OpportunitySite_AncientComplex_Giver' or defName='OpportunitySite_AlphaThrumbo_Giver' or defName='Opportunity_AncientInfestedSettlement']</xpath>
+          <match Class="PatchOperationAdd">
+            <xpath>Defs/QuestScriptDef[defName='OpportunitySite_MechanoidPlatform' or defName='OpportunitySite_OrbitalWreck' or defName='OpportunitySite_BanditCamp_Giver' or defName='OpportunitySite_ItemStash_Giver' or defName='OpportunitySite_AncientMercenaries' or defName='OpportunitySite_AncientComplex_Giver' or defName='OpportunitySite_AlphaThrumbo_Giver' or defName='Opportunity_AncientInfestedSettlement']</xpath>
+            <value><randomlySelectable>false</randomlySelectable><isRootSpecial>true</isRootSpecial></value>
+          </match>
+        </li>
+      </operations>
+    </match>
+  </Operation>
+</Patch>

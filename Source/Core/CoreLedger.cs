@@ -437,6 +437,39 @@ namespace Inheritance.Core
                 }
                 if (controller != city.controller) throw new InvalidOperationException("Current controller disagrees with history");
             }
+            var initial = new Dictionary<string, long>(StringComparer.Ordinal);
+            var shipped = new Dictionary<string, long>(StringComparer.Ordinal);
+            foreach (var op in s.operations)
+            {
+                if (op.stage != OperationStage.Committed) continue;
+                if (op.kind == "create" && op.specification.kind == "lot")
+                {
+                    var root = Active(s, op.result);
+                    if (root.authority != op.specification.authority || root.item != op.specification.item ||
+                        !String.IsNullOrEmpty(root.lineage)) throw new InvalidOperationException("Invalid root lot");
+                    if (root.authority == SimulationAuthority.Abstract) initial.Add(root.id, op.specification.quantity);
+                }
+                if (op.kind != "depart") continue;
+                var reservation = s.reservations.Find(delegate(ReservationRecord row) { return row.id == op.subject; });
+                if (reservation == null || reservation.status != ReservationStatus.Consumed || reservation.closedBy != op.id)
+                    throw new InvalidOperationException("Departure does not close this reservation");
+                var parent = Active(s, reservation.lot);
+                var child = Active(s, op.result);
+                if (!initial.ContainsKey(parent.id) || child.lineage != parent.id || child.item != parent.item ||
+                    child.authority != SimulationAuthority.Abstract) throw new InvalidOperationException("Invalid child lot");
+                initial.Add(child.id, reservation.quantity);
+                long used;
+                shipped.TryGetValue(parent.id, out used);
+                shipped[parent.id] = checked(used + reservation.quantity);
+            }
+            foreach (var lot in s.entities)
+            {
+                if (lot.kind != "lot" || lot.status != EntityStatus.Active || lot.authority != SimulationAuthority.Abstract) continue;
+                long issued, used;
+                shipped.TryGetValue(lot.id, out used);
+                if (!initial.TryGetValue(lot.id, out issued) || issued < used || issued - used != lot.quantity)
+                    throw new InvalidOperationException("Journal balance mismatch for " + lot.id);
+            }
             var locked = new HashSet<string>(StringComparer.Ordinal);
             foreach (var op in s.operations.Where(x => x.stage == OperationStage.Prepared || x.stage == OperationStage.Applying || x.stage == OperationStage.NeedsReconciliation))
                 foreach (var stamp in op.before) if (!locked.Add(stamp.id)) throw new InvalidOperationException("Overlapping pending operation locks");

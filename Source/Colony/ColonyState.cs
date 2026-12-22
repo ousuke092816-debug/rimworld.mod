@@ -92,7 +92,7 @@ namespace Inheritance.Colony
         internal BaseSnapshot(BaseRecord b)
         {
             Id = b.cityId; Name = b.name; MapId = b.mapId; Tile = b.tile; Mode = b.mode;
-            var map = b.mode == BaseMode.Direct ? Find.Maps.SingleOrDefault(m => m.uniqueID == b.mapId) : null;
+            var map = b.mode == BaseMode.Direct ? ColonyService.HomeById(b.mapId) : null;
             if (map != null) { Colonists = map.mapPawns.FreeColonistsSpawned.Count; PhysicalSteel = map.listerThings.ThingsOfDef(RimWorld.ThingDefOf.Steel).Aggregate(0L,(n,t) => checked(n+t.stackCount)); }
         }
     }

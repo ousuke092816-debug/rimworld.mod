@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+  <WorldObjectDef ParentName="INH_WorldObjectBase">
+    <defName>INH_Regional</defName>
+    <worldObjectClass>Inheritance.World.RimWorld17RankedSettlement</worldObjectClass>
+    <label>regional city</label>
+    <description>A regional market serving the surrounding villages.</description>
+    <expandingIconDrawSize>0.78</expandingIconDrawSize>
+    <expandingIconPriority>8</expandingIconPriority>
+  </WorldObjectDef>
+  <WorldObjectDef ParentName="INH_WorldObjectBase">
+    <defName>INH_Frontier</defName>
+    <worldObjectClass>Inheritance.World.RimWorld17RankedSettlement</worldObjectClass>
+    <label>frontier outpost</label>
+    <description>A frontier village that welcomes traveling merchants.</description>
+    <expandingIconDrawSize>0.56</expandingIconDrawSize>
+    <expandingIconPriority>6</expandingIconPriority>
+  </WorldObjectDef>
+</Defs>

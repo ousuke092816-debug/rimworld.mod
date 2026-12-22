@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+  <ScenarioDef ParentName="ScenarioBase">
+    <defName>INH_W17_748a_LoneNomadHeir</defName>
+    <label>Lone Nomad Heir</label>
+    <description>Begin alone and set out on a pilgrimage across the 24 cities of the Inheritance Sphere. Meet people along the way and build a community together. Track the journey yourself.</description>
+    <scenario>
+      <name>Lone Nomad Heir</name>
+      <summary>One colonist, 24 cities, and a journey to find companions.</summary>
+      <description>Begin alone and set out on a pilgrimage across the 24 cities of the Inheritance Sphere. Meet people along the way and build a community together. Track the journey yourself.</description>
+      <parts>
+        <li Class="ScenPart_ConfigPage_ConfigureStartingPawns"><def>ConfigPage_ConfigureStartingPawns</def><pawnCount>1</pawnCount><pawnChoiceCount>8</pawnChoiceCount></li>
+        <li Class="ScenPart_PlayerPawnsArriveMethod"><def>PlayerPawnsArriveMethod</def><visible>false</visible><method>DropPods</method></li>
+        <li Class="ScenPart_StartingThing_Defined"><def>StartingThing_Defined</def><thingDef>MealSurvivalPack</thingDef><count>20</count></li>
+        <li Class="ScenPart_StartingThing_Defined"><def>StartingThing_Defined</def><thingDef>MedicineIndustrial</thingDef><count>10</count></li>
+        <li Class="ScenPart_GameStartDialog"><def>GameStartDialog</def><textKey>INH_W17_748a_LoneNomadHeir_03</textKey><closeSound>GameStartSting</closeSound></li>
+      </parts>
+    </scenario>
+  </ScenarioDef>
+</Defs>

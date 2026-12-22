@@ -1,0 +1,11 @@
+# Batch 73A contract
+
+This is a pure, in-memory planner, not a filesystem deployer. Supply complete file inventories under one staging root and one Mods target root, using canonical forward-slash relative paths only. Absolute paths are rejected, including paths inside the staging root. `SafeModFile` clones bytes and requires their exact lowercase SHA-256; the caller must obtain expected artifact digests from an independently trusted source. Hashes and XML state digests are integrity checks, not signatures.
+
+Every deployed path needs explicit approval. The Core, World and Colony package trees are always protected; callers must additionally provide every other protected file or subtree. Any forbidden entry makes the entire plan undeployable. Existing files not listed in the staged inventory are preserved. Backups contain the exact original bytes for updates; additions are explicitly marked for deletion on rollback. `ReadyToDeploy` checks a complete fresh target inventory and the complete backup; `VerifyRollback` checks the complete restored file inventory, including unrelated files. File metadata, empty directories, ACLs and concurrent mutations are outside this model.
+
+The planner rejects file-versus-directory collisions, replacements of protected ancestors, and case-only changes to existing names. Backup and rollback inventories must preserve the original spelling. Windows reserved names including superscript COM/LPT digits and paths that cannot be represented in XML are rejected. Sealed archives must be included in the caller's protected-path policy; no archive inventory or trust can be inferred from a filename.
+
+Run both `Tests/Batch73A/Run.ps1` and `Tests/Batch73A/Run-Safety.ps1` for the dedicated tests. The latter exercises collisions, partial-deploy rollback, and exact path verification.
+
+No atomic filesystem transaction is implemented or claimed. A future executor must independently enforce root containment, reject reparse points, symlinks and hard-link aliasing, keep trusted digests and protected-path policy outside the XML, verify backups on durable storage, prevent concurrent writes, recheck immediately before use, and implement and verify atomic file replacement and recovery. Planning alone does not establish these filesystem guarantees or authorize deployment.

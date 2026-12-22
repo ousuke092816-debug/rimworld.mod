@@ -1,0 +1,1563 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+  <RulePackDef>
+    <defName>INH_613a_Starmound_01_Art</defName>
+    <rulePack>
+      <rulesStrings>
+        <li>r_name->The Weight of an Answer</li>
+        <li>r_art_description->Three letters in the scribe’s lap are already safe from the wind. Only the fourth stone has been rubbed to the color of a palm.</li>
+        <li>r_inscription->Mother, are the stones heavy where you are?</li>
+        <li>r_image->a scribe wrapping a letter around a stone at a grave</li>
+      </rulesStrings>
+    </rulePack>
+  </RulePackDef>
+  <TaleDef>
+    <defName>INH_613a_Starmound_01_Tale</defName>
+    <label>The Weight of an Answer</label>
+    <taleClass>Tale_SinglePawn</taleClass>
+    <type>Volatile</type>
+    <baseInterest>1</baseInterest>
+    <usableForArt>true</usableForArt>
+    <rulePack>
+      <rulesStrings>
+        <li>tale_noun->[PAWN_nameDef] carving “The Weight of an Answer”</li>
+        <li>image->a scribe wrapping a letter around a stone at a grave</li>
+        <li>desc_sentence->Three letters in the scribe’s lap are already safe from the wind. Only the fourth stone has been rubbed to the color of a palm.</li>
+      </rulesStrings>
+    </rulePack>
+  </TaleDef>
+  <RulePackDef>
+    <defName>INH_613a_Starmound_02_Art</defName>
+    <rulePack>
+      <rulesStrings>
+        <li>r_name->The Back Door of the Mountain</li>
+        <li>r_art_description->The door stands a thumb high. For one minute at dusk a thread of light through the keyhole lights the sealed mine again.</li>
+        <li>r_inscription->The evening sun keeps the key.</li>
+        <li>r_image->a miner cutting a tiny doorway into a cliff</li>
+      </rulesStrings>
+    </rulePack>
+  </RulePackDef>
+  <TaleDef>
+    <defName>INH_613a_Starmound_02_Tale</defName>
+    <label>The Back Door of the Mountain</label>
+    <taleClass>Tale_SinglePawn</taleClass>
+    <type>Volatile</type>
+    <baseInterest>1</baseInterest>
+    <usableForArt>true</usableForArt>
+    <rulePack>
+      <rulesStrings>
+        <li>tale_noun->[PAWN_nameDef] carving “The Back Door of the Mountain”</li>
+        <li>image->a miner cutting a tiny doorway into a cliff</li>
+        <li>desc_sentence->The door stands a thumb high. For one minute at dusk a thread of light through the keyhole lights the sealed mine again.</li>
+      </rulesStrings>
+    </rulePack>
+  </TaleDef>
+  <RulePackDef>
+    <defName>INH_613a_Starmound_03_Art</defName>
+    <rulePack>
+      <rulesStrings>
+        <li>r_name->Bride in Stone Dust</li>
+        <li>r_art_description->Two quarry hands have made it to the wedding. Only their shoulders show black. A single white grain is set into the dark stone at the tip of the bride’s nose.</li>
+        <li>r_inscription->Father and my brother both swore they’d changed.</li>
+        <li>r_image->a bride brushing white dust from two pairs of shoulders</li>
+      </rulesStrings>
+    </rulePack>
+  </RulePackDef>
+  <TaleDef>
+    <defName>INH_613a_Starmound_03_Tale</defName>
+    <label>Bride in Stone Dust</label>
+    <taleClass>Tale_SinglePawn</taleClass>
+    <type>Volatile</type>
+    <baseInterest>1</baseInterest>
+    <usableForArt>true</usableForArt>
+    <rulePack>
+      <rulesStrings>
+        <li>tale_noun->[PAWN_nameDef] carving “Bride in Stone Dust”</li>
+        <li>image->a bride brushing white dust from two pairs of shoulders</li>
+        <li>desc_sentence->Two quarry hands have made it to the wedding. Only their shoulders show black. A single white grain is set into the dark stone at the tip of the bride’s nose.</li>
+      </rulesStrings>
+    </rulePack>
+  </TaleDef>
+  <RulePackDef>
+    <defName>INH_613a_Starmound_04_Art</defName>
+    <rulePack>
+      <rulesStrings>
+        <li>r_name->Reading the Rain</li>
+        <li>r_art_description->Rain runs down the shallow grooves of a date of death. One last drop hangs in the deeper cut of a pet name.</li>
+        <li>r_inscription->Here they still call me Little One.</li>
+        <li>r_image->a child cupping both hands beneath a broken tablet</li>
+      </rulesStrings>
+    </rulePack>
+  </RulePackDef>
+  <TaleDef>
+    <defName>INH_613a_Starmound_04_Tale</defName>
+    <label>Reading the Rain</label>
+    <taleClass>Tale_SinglePawn</taleClass>
+    <type>Volatile</type>
+    <baseInterest>1</baseInterest>
+    <usableForArt>true</usableForArt>
+    <rulePack>
+      <rulesStrings>
+        <li>tale_noun->[PAWN_nameDef] carving “Reading the Rain”</li>
+        <li>image->a child cupping both hands beneath a broken tablet</li>
+        <li>desc_sentence->Rain runs down the shallow grooves of a date of death. One last drop hangs in the deeper cut of a pet name.</li>
+      </rulesStrings>
+    </rulePack>
+  </TaleDef>
+  <RulePackDef>
+    <defName>INH_613a_Starmound_05_Art</defName>
+    <rulePack>
+      <rulesStrings>
+        <li>r_name->The Second Dedication</li>
+        <li>r_art_description->The stone marks the morning the Reduction Swarm withdrew. Follow the blue inlay down the crack in the gate and it leads all the way downhill to the new well.</li>
+        <li>r_inscription->Cut the names of those who brought the water first.</li>
+        <li>r_image->masons fitting the halves of a broken gate back together</li>
+      </rulesStrings>
+    </rulePack>
+  </RulePackDef>
+  <TaleDef>
+    <defName>INH_613a_Starmound_05_Tale</defName>
+    <label>The Second Dedication</label>
+    <taleClass>Tale_SinglePawn</taleClass>
+    <type>Volatile</type>
+    <baseInterest>1</baseInterest>
+    <usableForArt>true</usableForArt>
+    <rulePack>
+      <rulesStrings>
+        <li>tale_noun->[PAWN_nameDef] dedicating “The Second Dedication”</li>
+        <li>image->masons fitting the halves of a broken gate back together</li>
+        <li>desc_sentence->The stone marks the morning the Reduction Swarm withdrew. Follow the blue inlay down the crack in the gate and it leads all the way downhill to the new well.</li>
+      </rulesStrings>
+    </rulePack>
+  </TaleDef>
+  <RulePackDef>
+    <defName>INH_613a_Starmound_06_Art</defName>
+    <rulePack>
+      <rulesStrings>
+        <li>r_name->The North Wall Ledger</li>
+        <li>r_art_description->At the ninth course, loaves take the place of figures. Rows of little tooth marks on the back count the hungry mouths behind each course that winter under siege.</li>
+        <li>r_inscription->We had stone enough. Remember the bread.</li>
+        <li>r_image->an apprentice counting courses of stone in a rampart</li>
+      </rulesStrings>
+    </rulePack>
+  </RulePackDef>
+  <TaleDef>
+    <defName>INH_613a_Starmound_06_Tale</defName>
+    <label>The North Wall Ledger</label>
+    <taleClass>Tale_SinglePawn</taleClass>
+    <type>Volatile</type>
+    <baseInterest>1</baseInterest>
+    <usableForArt>true</usableForArt>
+    <rulePack>
+      <rulesStrings>
+        <li>tale_noun->[PAWN_nameDef] dedicating “The North Wall Ledger”</li>
+        <li>image->an apprentice counting courses of stone in a rampart</li>
+        <li>desc_sentence->At the ninth course, loaves take the place of figures. Rows of little tooth marks on the back count the hungry mouths behind each course that winter under siege.</li>
+      </rulesStrings>
+    </rulePack>
+  </TaleDef>
+  <RulePackDef>
+    <defName>INH_613a_Starmound_07_Art</defName>
+    <rulePack>
+      <rulesStrings>
+        <li>r_name->The Hill That Gives Back Names</li>
+        <li>r_art_description->A pipe under the path opens into a pillar at the crest. Call a name at the foot of the hill. By the time you reach the top, the last mourner in line is breathing it back into your ear.</li>
+        <li>r_inscription->Whoever has breath to spare takes the next turn.</li>
+        <li>r_image->mourners climbing a narrow hill in single file</li>
+      </rulesStrings>
+    </rulePack>
+  </RulePackDef>
+  <TaleDef>
+    <defName>INH_613a_Starmound_07_Tale</defName>
+    <label>The Hill That Gives Back Names</label>
+    <taleClass>Tale_SinglePawn</taleClass>
+    <type>Volatile</type>
+    <baseInterest>1</baseInterest>
+    <usableForArt>true</usableForArt>
+    <rulePack>
+      <rulesStrings>
+        <li>tale_noun->[PAWN_nameDef] dedicating “The Hill That Gives Back Names”</li>
+        <li>image->mourners climbing a narrow hill in single file</li>
+        <li>desc_sentence->A pipe under the path opens into a pillar at the crest. Call a name at the foot of the hill. By the time you reach the top, the last mourner in line is breathing it back into your ear.</li>
+      </rulesStrings>
+    </rulePack>
+  </TaleDef>
+  <RulePackDef>
+    <defName>INH_613a_Starmound_08_Art</defName>
+    <rulePack>
+      <rulesStrings>
+        <li>r_name->A Left-Handed Moon</li>
+        <li>r_art_description->Only inside the moon do the chisel marks run the other way. The year the master hurt her right hand, her pupil sat across the bench from her every night.</li>
+        <li>r_inscription->Sit facing me. Your right is my left.</li>
+        <li>r_image->a carver hollowing out a crescent with the left hand</li>
+      </rulesStrings>
+    </rulePack>
+  </RulePackDef>
+  <TaleDef>
+    <defName>INH_613a_Starmound_08_Tale</defName>
+    <label>A Left-Handed Moon</label>
+    <taleClass>Tale_SinglePawn</taleClass>
+    <type>Volatile</type>
+    <baseInterest>1</baseInterest>
+    <usableForArt>true</usableForArt>
+    <rulePack>
+      <rulesStrings>
+        <li>tale_noun->[PAWN_nameDef] cutting the inscription for “A Left-Handed Moon”</li>
+        <li>image->a carver hollowing out a crescent with the left hand</li>
+        <li>desc_sentence->Only inside the moon do the chisel marks run the other way. The year the master hurt her right hand, her pupil sat across the bench from her every night. “Sit facing me. Your right is my left.”</li>
+      </rulesStrings>
+    </rulePack>
+  </TaleDef>
+  <RulePackDef>
+    <defName>INH_613a_Starmound_09_Art</defName>
+    <rulePack>
+      <rulesStrings>
+        <li>r_name->A Threshold at One Hundred</li>
+        <li>r_art_description->The master lined a century of wear with a skin of silver. This morning’s mud has already started work on the next hollow.</li>
+        <li>r_inscription->I leave the finish to every visitor to Starmound.</li>
+        <li>r_image->a traveler stepping over a worn sill</li>
+      </rulesStrings>
+    </rulePack>
+  </RulePackDef>
+  <TaleDef>
+    <defName>INH_613a_Starmound_09_Tale</defName>
+    <label>A Threshold at One Hundred</label>
+    <taleClass>Tale_SinglePawn</taleClass>
+    <type>Volatile</type>
+    <baseInterest>1</baseInterest>
+    <usableForArt>true</usableForArt>
+    <rulePack>
+      <rulesStrings>
+        <li>tale_noun->[PAWN_nameDef] cutting the inscription for “A Threshold at One Hundred”</li>
+        <li>image->a traveler stepping over a worn sill</li>
+        <li>desc_sentence->The master lined a century of wear with a skin of silver. This morning’s mud has already started work on the next hollow. “I leave the finish to every visitor to Starmound.”</li>
+      </rulesStrings>
+    </rulePack>
+  </TaleDef>
+  <RulePackDef>
+    <defName>INH_613a_Starmound_10_Art</defName>
+    <rulePack>
+      <rulesStrings>
+        <li>r_name->Punctuation for the Night Watch</li>
+        <li>r_art_description->Five round holes interrupt the lines. The mason read aloud and set the point wherever his late partner would have stopped for a sip of tea.</li>
+        <li>r_inscription->Tea here. A long way yet.</li>
+        <li>r_image->a watchman hanging a lamp halfway along an inscription</li>
+      </rulesStrings>
+    </rulePack>
+  </RulePackDef>
+  <TaleDef>
+    <defName>INH_613a_Starmound_10_Tale</defName>
+    <label>Punctuation for the Night Watch</label>
+    <taleClass>Tale_SinglePawn</taleClass>
+    <type>Volatile</type>
+    <baseInterest>1</baseInterest>
+    <usableForArt>true</usableForArt>
+    <rulePack>
+      <rulesStrings>
+        <li>tale_noun->[PAWN_nameDef] cutting the inscription for “Punctuation for the Night Watch”</li>
+        <li>image->a watchman hanging a lamp halfway along an inscription</li>
+        <li>desc_sentence->Five round holes interrupt the lines. The mason read aloud and set the point wherever his late partner would have stopped for a sip of tea. “Tea here. A long way yet.”</li>
+      </rulesStrings>
+    </rulePack>
+  </TaleDef>
+  <RulePackDef>
+    <defName>INH_613a_Irontree_01_Art</defName>
+    <rulePack>
+      <rulesStrings>
+        <li>r_name->A Change of Arms</li>
+        <li>r_art_description->Branch and free arm bend in the same arc. Walk around the piece and the baby’s fist has already closed on the tip of the branch.</li>
+        <li>r_inscription->Who took bets on which would stand first?</li>
+        <li>r_image->a parent steadying a baby in one arm and freeing a sapling from its stake with the other</li>
+      </rulesStrings>
+    </rulePack>
+  </RulePackDef>
+  <TaleDef>
+    <defName>INH_613a_Irontree_01_Tale</defName>
+    <label>A Change of Arms</label>
+    <taleClass>Tale_SinglePawn</taleClass>
+    <type>Volatile</type>
+    <baseInterest>1</baseInterest>
+    <usableForArt>true</usableForArt>
+    <rulePack>
+      <rulesStrings>
+        <li>tale_noun->[PAWN_nameDef] carving “A Change of Arms”</li>
+        <li>image->a parent steadying a baby in one arm and freeing a sapling from its stake with the other</li>
+        <li>desc_sentence->Branch and free arm bend in the same arc. Walk around the piece and the baby’s fist has already closed on the tip of the branch.</li>
+      </rulesStrings>
+    </rulePack>
+  </TaleDef>
+  <RulePackDef>
+    <defName>INH_613a_Irontree_02_Art</defName>
+    <rulePack>
+      <rulesStrings>
+        <li>r_name->Bitter Ears</li>
+        <li>r_art_description->One wooden ear bears a healing herb, the other its poisonous twin. Only the undersides of the leaves shine where children have learned them by touch.</li>
+        <li>r_inscription->Tongue in. Listen with your fingers.</li>
+        <li>r_image->an herbalist laying leaves along a rabbit’s ears</li>
+      </rulesStrings>
+    </rulePack>
+  </RulePackDef>
+  <TaleDef>
+    <defName>INH_613a_Irontree_02_Tale</defName>
+    <label>Bitter Ears</label>
+    <taleClass>Tale_SinglePawn</taleClass>
+    <type>Volatile</type>
+    <baseInterest>1</baseInterest>
+    <usableForArt>true</usableForArt>
+    <rulePack>
+      <rulesStrings>
+        <li>tale_noun->[PAWN_nameDef] carving “Bitter Ears”</li>
+        <li>image->an herbalist laying leaves along a rabbit’s ears</li>
+        <li>desc_sentence->One wooden ear bears a healing herb, the other its poisonous twin. Only the undersides of the leaves shine where children have learned them by touch.</li>
+      </rulesStrings>
+    </rulePack>
+  </TaleDef>
+  <RulePackDef>
+    <defName>INH_613a_Irontree_03_Art</defName>
+    <rulePack>
+      <rulesStrings>
+        <li>r_name->Fruit of the Stair</li>
+        <li>r_art_description->Each time the little one stretches, up goes the basket. A knot left in the wood bulges in the old woman’s cheek.</li>
+        <li>r_inscription->A bird took the missing one, dear.</li>
+        <li>r_image->a grandmother lowering a basket from a stair of branches</li>
+      </rulesStrings>
+    </rulePack>
+  </RulePackDef>
+  <TaleDef>
+    <defName>INH_613a_Irontree_03_Tale</defName>
+    <label>Fruit of the Stair</label>
+    <taleClass>Tale_SinglePawn</taleClass>
+    <type>Volatile</type>
+    <baseInterest>1</baseInterest>
+    <usableForArt>true</usableForArt>
+    <rulePack>
+      <rulesStrings>
+        <li>tale_noun->[PAWN_nameDef] carving “Fruit of the Stair”</li>
+        <li>image->a grandmother lowering a basket from a stair of branches</li>
+        <li>desc_sentence->Each time the little one stretches, up goes the basket. A knot left in the wood bulges in the old woman’s cheek.</li>
+      </rulesStrings>
+    </rulePack>
+  </TaleDef>
+  <RulePackDef>
+    <defName>INH_613a_Irontree_04_Art</defName>
+    <rulePack>
+      <rulesStrings>
+        <li>r_name->Visitors Below Ground</li>
+        <li>r_art_description->Bed and tree are cut from a single block. One streak of grain joins the cup by the pillow to the pale root hairs underground.</li>
+        <li>r_inscription->Today it’s my turn to nurse you.</li>
+        <li>r_image->a bedridden child watering a root through a gap in the floor</li>
+      </rulesStrings>
+    </rulePack>
+  </RulePackDef>
+  <TaleDef>
+    <defName>INH_613a_Irontree_04_Tale</defName>
+    <label>Visitors Below Ground</label>
+    <taleClass>Tale_SinglePawn</taleClass>
+    <type>Volatile</type>
+    <baseInterest>1</baseInterest>
+    <usableForArt>true</usableForArt>
+    <rulePack>
+      <rulesStrings>
+        <li>tale_noun->[PAWN_nameDef] carving “Visitors Below Ground”</li>
+        <li>image->a bedridden child watering a root through a gap in the floor</li>
+        <li>desc_sentence->Bed and tree are cut from a single block. One streak of grain joins the cup by the pillow to the pale root hairs underground.</li>
+      </rulesStrings>
+    </rulePack>
+  </TaleDef>
+  <RulePackDef>
+    <defName>INH_613a_Irontree_05_Art</defName>
+    <rulePack>
+      <rulesStrings>
+        <li>r_name->How the Road Got Its Bend</li>
+        <li>r_art_description->Round slices of pear cover the straight line of the old survey. A hole punched for every seed records a vote in favor.</li>
+        <li>r_inscription->Carried unanimously. Lunch here again next year.</li>
+        <li>r_image->a road crew eating lunch around a pear tree</li>
+      </rulesStrings>
+    </rulePack>
+  </RulePackDef>
+  <TaleDef>
+    <defName>INH_613a_Irontree_05_Tale</defName>
+    <label>How the Road Got Its Bend</label>
+    <taleClass>Tale_SinglePawn</taleClass>
+    <type>Volatile</type>
+    <baseInterest>1</baseInterest>
+    <usableForArt>true</usableForArt>
+    <rulePack>
+      <rulesStrings>
+        <li>tale_noun->[PAWN_nameDef] dedicating “How the Road Got Its Bend”</li>
+        <li>image->a road crew eating lunch around a pear tree</li>
+        <li>desc_sentence->Round slices of pear cover the straight line of the old survey. A hole punched for every seed records a vote in favor.</li>
+      </rulesStrings>
+    </rulePack>
+  </TaleDef>
+  <RulePackDef>
+    <defName>INH_613a_Irontree_06_Art</defName>
+    <rulePack>
+      <rulesStrings>
+        <li>r_name->The Spring After the Fire</li>
+        <li>r_art_description->The black post records the heights of those who escaped. Each spring a fresh notch near its foot measures the willow that sprouted from a stick.</li>
+        <li>r_inscription->The woods of Irontree walked here.</li>
+        <li>r_image->villagers planting walking sticks in a burned wood</li>
+      </rulesStrings>
+    </rulePack>
+  </RulePackDef>
+  <TaleDef>
+    <defName>INH_613a_Irontree_06_Tale</defName>
+    <label>The Spring After the Fire</label>
+    <taleClass>Tale_SinglePawn</taleClass>
+    <type>Volatile</type>
+    <baseInterest>1</baseInterest>
+    <usableForArt>true</usableForArt>
+    <rulePack>
+      <rulesStrings>
+        <li>tale_noun->[PAWN_nameDef] dedicating “The Spring After the Fire”</li>
+        <li>image->villagers planting walking sticks in a burned wood</li>
+        <li>desc_sentence->The black post records the heights of those who escaped. Each spring a fresh notch near its foot measures the willow that sprouted from a stick.</li>
+      </rulesStrings>
+    </rulePack>
+  </TaleDef>
+  <RulePackDef>
+    <defName>INH_613a_Irontree_07_Art</defName>
+    <rulePack>
+      <rulesStrings>
+        <li>r_name->The Seed Loan Book</li>
+        <li>r_art_description->Pull out a stone drawer. Beneath the borrower’s name come the wet year, the year of beetles and the year the baby slept through the night.</li>
+        <li>r_inscription->Return with news of the field.</li>
+        <li>r_image->a librarian filing beans one by one in drawers</li>
+      </rulesStrings>
+    </rulePack>
+  </RulePackDef>
+  <TaleDef>
+    <defName>INH_613a_Irontree_07_Tale</defName>
+    <label>The Seed Loan Book</label>
+    <taleClass>Tale_SinglePawn</taleClass>
+    <type>Volatile</type>
+    <baseInterest>1</baseInterest>
+    <usableForArt>true</usableForArt>
+    <rulePack>
+      <rulesStrings>
+        <li>tale_noun->[PAWN_nameDef] dedicating “The Seed Loan Book”</li>
+        <li>image->a librarian filing beans one by one in drawers</li>
+        <li>desc_sentence->Pull out a stone drawer. Beneath the borrower’s name come the wet year, the year of beetles and the year the baby slept through the night.</li>
+      </rulesStrings>
+    </rulePack>
+  </TaleDef>
+  <RulePackDef>
+    <defName>INH_613a_Irontree_08_Art</defName>
+    <rulePack>
+      <rulesStrings>
+        <li>r_name->A Joint with Room to Grow</li>
+        <li>r_art_description->Two grooves remain in the rail. Summer settled whose fingers had been the better gauge, the master’s thick ones or the pupil’s thin ones.</li>
+        <li>r_inscription->Trees can’t read plans. Allow a little extra.</li>
+        <li>r_image->a carpenter slipping two fingers between trunk and rail</li>
+      </rulesStrings>
+    </rulePack>
+  </RulePackDef>
+  <TaleDef>
+    <defName>INH_613a_Irontree_08_Tale</defName>
+    <label>A Joint with Room to Grow</label>
+    <taleClass>Tale_SinglePawn</taleClass>
+    <type>Volatile</type>
+    <baseInterest>1</baseInterest>
+    <usableForArt>true</usableForArt>
+    <rulePack>
+      <rulesStrings>
+        <li>tale_noun->[PAWN_nameDef] cutting the inscription for “A Joint with Room to Grow”</li>
+        <li>image->a carpenter slipping two fingers between trunk and rail</li>
+        <li>desc_sentence->Two grooves remain in the rail. Summer settled whose fingers had been the better gauge, the master’s thick ones or the pupil’s thin ones. “Trees can’t read plans. Allow a little extra.”</li>
+      </rulesStrings>
+    </rulePack>
+  </TaleDef>
+  <RulePackDef>
+    <defName>INH_613a_Irontree_09_Art</defName>
+    <rulePack>
+      <rulesStrings>
+        <li>r_name->Lullaby for a Medicine Chest</li>
+        <li>r_art_description->Each hinge sings a different note. Wool muffles the lowest door in case the child is asleep by then.</li>
+        <li>r_inscription->Hum the last note in your heart.</li>
+        <li>r_image->a mother closing the doors of a medicine chest in turn</li>
+      </rulesStrings>
+    </rulePack>
+  </RulePackDef>
+  <TaleDef>
+    <defName>INH_613a_Irontree_09_Tale</defName>
+    <label>Lullaby for a Medicine Chest</label>
+    <taleClass>Tale_SinglePawn</taleClass>
+    <type>Volatile</type>
+    <baseInterest>1</baseInterest>
+    <usableForArt>true</usableForArt>
+    <rulePack>
+      <rulesStrings>
+        <li>tale_noun->[PAWN_nameDef] cutting the inscription for “Lullaby for a Medicine Chest”</li>
+        <li>image->a mother closing the doors of a medicine chest in turn</li>
+        <li>desc_sentence->Each hinge sings a different note. Wool muffles the lowest door in case the child is asleep by then. “Hum the last note in your heart.”</li>
+      </rulesStrings>
+    </rulePack>
+  </TaleDef>
+  <RulePackDef>
+    <defName>INH_613a_Irontree_10_Art</defName>
+    <rulePack>
+      <rulesStrings>
+        <li>r_name->Supper on a Stump</li>
+        <li>r_art_description->A lone spoon sits at the rim. A child hid it in a crack in the bark a century ago and the tree grew around it, right up to the handle.</li>
+        <li>r_inscription->You’ve waited so nicely. Eat up now.</li>
+        <li>r_image->a family setting plates along the rings of a stump</li>
+      </rulesStrings>
+    </rulePack>
+  </RulePackDef>
+  <TaleDef>
+    <defName>INH_613a_Irontree_10_Tale</defName>
+    <label>Supper on a Stump</label>
+    <taleClass>Tale_SinglePawn</taleClass>
+    <type>Volatile</type>
+    <baseInterest>1</baseInterest>
+    <usableForArt>true</usableForArt>
+    <rulePack>
+      <rulesStrings>
+        <li>tale_noun->[PAWN_nameDef] cutting the inscription for “Supper on a Stump”</li>
+        <li>image->a family setting plates along the rings of a stump</li>
+        <li>desc_sentence->A lone spoon sits at the rim. A child hid it in a crack in the bark a century ago and the tree grew around it, right up to the handle. “You’ve waited so nicely. Eat up now.”</li>
+      </rulesStrings>
+    </rulePack>
+  </TaleDef>
+  <RulePackDef>
+    <defName>INH_613a_Forge_01_Art</defName>
+    <rulePack>
+      <rulesStrings>
+        <li>r_name->The Boss Takes a Day Off</li>
+        <li>r_art_description->An ant crosses a bronze belly. Under the clenched right hand bends a fishing rod the apprentices have quietly slipped into place.</li>
+        <li>r_inscription->Hush. He’s forging a whopper.</li>
+        <li>r_image->a smith napping with a river stone for a pillow</li>
+      </rulesStrings>
+    </rulePack>
+  </RulePackDef>
+  <TaleDef>
+    <defName>INH_613a_Forge_01_Tale</defName>
+    <label>The Boss Takes a Day Off</label>
+    <taleClass>Tale_SinglePawn</taleClass>
+    <type>Volatile</type>
+    <baseInterest>1</baseInterest>
+    <usableForArt>true</usableForArt>
+    <rulePack>
+      <rulesStrings>
+        <li>tale_noun->[PAWN_nameDef] carving “The Boss Takes a Day Off”</li>
+        <li>image->a smith napping with a river stone for a pillow</li>
+        <li>desc_sentence->An ant crosses a bronze belly. Under the clenched right hand bends a fishing rod the apprentices have quietly slipped into place.</li>
+      </rulesStrings>
+    </rulePack>
+  </TaleDef>
+  <RulePackDef>
+    <defName>INH_613a_Forge_02_Art</defName>
+    <rulePack>
+      <rulesStrings>
+        <li>r_name->Blackout in a Major Key</li>
+        <li>r_art_description->Five hammers hang in cast iron at the instant the generator cuts out. The sixth player, mouth wide open, is a beat behind.</li>
+        <li>r_inscription->Power’s coming back. Once more from the top!</li>
+        <li>r_image->workers striking their tools together in a dark shop</li>
+      </rulesStrings>
+    </rulePack>
+  </RulePackDef>
+  <TaleDef>
+    <defName>INH_613a_Forge_02_Tale</defName>
+    <label>Blackout in a Major Key</label>
+    <taleClass>Tale_SinglePawn</taleClass>
+    <type>Volatile</type>
+    <baseInterest>1</baseInterest>
+    <usableForArt>true</usableForArt>
+    <rulePack>
+      <rulesStrings>
+        <li>tale_noun->[PAWN_nameDef] carving “Blackout in a Major Key”</li>
+        <li>image->workers striking their tools together in a dark shop</li>
+        <li>desc_sentence->Five hammers hang in cast iron at the instant the generator cuts out. The sixth player, mouth wide open, is a beat behind.</li>
+      </rulesStrings>
+    </rulePack>
+  </TaleDef>
+  <RulePackDef>
+    <defName>INH_613a_Forge_03_Art</defName>
+    <rulePack>
+      <rulesStrings>
+        <li>r_name->Tailor to the Sparks</li>
+        <li>r_art_description->Tiny copper beads are stitched into the leather hem. A spark bouncing off the floor glints again in the tailor’s spectacles.</li>
+        <li>r_inscription->Knee length. As many stars as you like.</li>
+        <li>r_image->a tailor measuring an apron in a smithy</li>
+      </rulesStrings>
+    </rulePack>
+  </RulePackDef>
+  <TaleDef>
+    <defName>INH_613a_Forge_03_Tale</defName>
+    <label>Tailor to the Sparks</label>
+    <taleClass>Tale_SinglePawn</taleClass>
+    <type>Volatile</type>
+    <baseInterest>1</baseInterest>
+    <usableForArt>true</usableForArt>
+    <rulePack>
+      <rulesStrings>
+        <li>tale_noun->[PAWN_nameDef] carving “Tailor to the Sparks”</li>
+        <li>image->a tailor measuring an apron in a smithy</li>
+        <li>desc_sentence->Tiny copper beads are stitched into the leather hem. A spark bouncing off the floor glints again in the tailor’s spectacles.</li>
+      </rulesStrings>
+    </rulePack>
+  </TaleDef>
+  <RulePackDef>
+    <defName>INH_613a_Forge_04_Art</defName>
+    <rulePack>
+      <rulesStrings>
+        <li>r_name->King Until It Cools</li>
+        <li>r_art_description->An upturned bucket for a throne, a long ladle for a scepter. In the molding sand the stately footprints go barefoot, one foot at a time.</li>
+        <li>r_inscription->Your Majesty, may I have my boots back?</li>
+        <li>r_image->a little king wearing a crown of gears</li>
+      </rulesStrings>
+    </rulePack>
+  </RulePackDef>
+  <TaleDef>
+    <defName>INH_613a_Forge_04_Tale</defName>
+    <label>King Until It Cools</label>
+    <taleClass>Tale_SinglePawn</taleClass>
+    <type>Volatile</type>
+    <baseInterest>1</baseInterest>
+    <usableForArt>true</usableForArt>
+    <rulePack>
+      <rulesStrings>
+        <li>tale_noun->[PAWN_nameDef] carving “King Until It Cools”</li>
+        <li>image->a little king wearing a crown of gears</li>
+        <li>desc_sentence->An upturned bucket for a throne, a long ladle for a scepter. In the molding sand the stately footprints go barefoot, one foot at a time.</li>
+      </rulesStrings>
+    </rulePack>
+  </TaleDef>
+  <RulePackDef>
+    <defName>INH_613a_Forge_05_Art</defName>
+    <rulePack>
+      <rulesStrings>
+        <li>r_name->Order of Lighting</li>
+        <li>r_art_description->A copper plate records the first night of power. Light breaks through in order, clinic, well, bakery. Viewed from behind, the bakery hole is suspiciously large.</li>
+        <li>r_inscription->The wiring was impartial. My stomach wasn’t.</li>
+        <li>r_image->a switchboard operator lighting the town one house at a time</li>
+      </rulesStrings>
+    </rulePack>
+  </RulePackDef>
+  <TaleDef>
+    <defName>INH_613a_Forge_05_Tale</defName>
+    <label>Order of Lighting</label>
+    <taleClass>Tale_SinglePawn</taleClass>
+    <type>Volatile</type>
+    <baseInterest>1</baseInterest>
+    <usableForArt>true</usableForArt>
+    <rulePack>
+      <rulesStrings>
+        <li>tale_noun->[PAWN_nameDef] dedicating “Order of Lighting”</li>
+        <li>image->a switchboard operator lighting the town one house at a time</li>
+        <li>desc_sentence->A copper plate records the first night of power. Light breaks through in order, clinic, well, bakery. Viewed from behind, the bakery hole is suspiciously large.</li>
+      </rulesStrings>
+    </rulePack>
+  </TaleDef>
+  <RulePackDef>
+    <defName>INH_613a_Forge_06_Art</defName>
+    <rulePack>
+      <rulesStrings>
+        <li>r_name->Nail Number One Thousand</li>
+        <li>r_art_description->Nine hundred and ninety-nine round heads gleam along the rail. Two workers met in the middle, one from each bank, and struck the last nail at the very same instant.</li>
+        <li>r_inscription->Here the two banks of Forge first kept time together.</li>
+        <li>r_image->two workers holding a bent nail aloft on a bridge</li>
+      </rulesStrings>
+    </rulePack>
+  </RulePackDef>
+  <TaleDef>
+    <defName>INH_613a_Forge_06_Tale</defName>
+    <label>Nail Number One Thousand</label>
+    <taleClass>Tale_SinglePawn</taleClass>
+    <type>Volatile</type>
+    <baseInterest>1</baseInterest>
+    <usableForArt>true</usableForArt>
+    <rulePack>
+      <rulesStrings>
+        <li>tale_noun->[PAWN_nameDef] dedicating “Nail Number One Thousand”</li>
+        <li>image->two workers holding a bent nail aloft on a bridge</li>
+        <li>desc_sentence->Nine hundred and ninety-nine round heads gleam along the rail. Two workers met in the middle, one from each bank, and struck the last nail at the very same instant.</li>
+      </rulesStrings>
+    </rulePack>
+  </TaleDef>
+  <RulePackDef>
+    <defName>INH_613a_Forge_07_Art</defName>
+    <rulePack>
+      <rulesStrings>
+        <li>r_name->Noon on the Night Shift</li>
+        <li>r_art_description->The clock commemorates the first year of shift work. Identical bowls of soup sit under six and twelve. Three curls of steam for each shift’s noon.</li>
+        <li>r_inscription->Morning. Never mind what the sky says.</li>
+        <li>r_image->a worker advancing the canteen clock by half a turn after a night shift</li>
+      </rulesStrings>
+    </rulePack>
+  </RulePackDef>
+  <TaleDef>
+    <defName>INH_613a_Forge_07_Tale</defName>
+    <label>Noon on the Night Shift</label>
+    <taleClass>Tale_SinglePawn</taleClass>
+    <type>Volatile</type>
+    <baseInterest>1</baseInterest>
+    <usableForArt>true</usableForArt>
+    <rulePack>
+      <rulesStrings>
+        <li>tale_noun->[PAWN_nameDef] dedicating “Noon on the Night Shift”</li>
+        <li>image->a worker advancing the canteen clock by half a turn after a night shift</li>
+        <li>desc_sentence->The clock commemorates the first year of shift work. Identical bowls of soup sit under six and twelve. Three curls of steam for each shift’s noon.</li>
+      </rulesStrings>
+    </rulePack>
+  </TaleDef>
+  <RulePackDef>
+    <defName>INH_613a_Forge_08_Art</defName>
+    <rulePack>
+      <rulesStrings>
+        <li>r_name->A One-Finger Patent</li>
+        <li>r_art_description->Seventeen scratches under the long handle mark the lengths tried. Handle number eighteen is on loan to the next bench.</li>
+        <li>r_inscription->If you copy it, make it a shade lighter.</li>
+        <li>r_image->a one-handed machinist tightening a vise with a little finger</li>
+      </rulesStrings>
+    </rulePack>
+  </RulePackDef>
+  <TaleDef>
+    <defName>INH_613a_Forge_08_Tale</defName>
+    <label>A One-Finger Patent</label>
+    <taleClass>Tale_SinglePawn</taleClass>
+    <type>Volatile</type>
+    <baseInterest>1</baseInterest>
+    <usableForArt>true</usableForArt>
+    <rulePack>
+      <rulesStrings>
+        <li>tale_noun->[PAWN_nameDef] cutting the inscription for “A One-Finger Patent”</li>
+        <li>image->a one-handed machinist tightening a vise with a little finger</li>
+        <li>desc_sentence->Seventeen scratches under the long handle mark the lengths tried. Handle number eighteen is on loan to the next bench. “If you copy it, make it a shade lighter.”</li>
+      </rulesStrings>
+    </rulePack>
+  </TaleDef>
+  <RulePackDef>
+    <defName>INH_613a_Forge_09_Art</defName>
+    <rulePack>
+      <rulesStrings>
+        <li>r_name->The Chipped Fork</li>
+        <li>r_art_description->A date is stamped where one tine was filed down. From that day on, Mother could feel the shop bell through the floor even as her hearing faded.</li>
+        <li>r_inscription->A low note travels far on gentle feet.</li>
+        <li>r_image->a tuner bending an ear to an anvil</li>
+      </rulesStrings>
+    </rulePack>
+  </RulePackDef>
+  <TaleDef>
+    <defName>INH_613a_Forge_09_Tale</defName>
+    <label>The Chipped Fork</label>
+    <taleClass>Tale_SinglePawn</taleClass>
+    <type>Volatile</type>
+    <baseInterest>1</baseInterest>
+    <usableForArt>true</usableForArt>
+    <rulePack>
+      <rulesStrings>
+        <li>tale_noun->[PAWN_nameDef] cutting the inscription for “The Chipped Fork”</li>
+        <li>image->a tuner bending an ear to an anvil</li>
+        <li>desc_sentence->A date is stamped where one tine was filed down. From that day on, Mother could feel the shop bell through the floor even as her hearing faded. “A low note travels far on gentle feet.”</li>
+      </rulesStrings>
+    </rulePack>
+  </TaleDef>
+  <RulePackDef>
+    <defName>INH_613a_Forge_10_Art</defName>
+    <rulePack>
+      <rulesStrings>
+        <li>r_name->One Last Quench</li>
+        <li>r_art_description->Four young hands reach through the openwork steam. Between the jaws of the tongs sits a lunch tin warmed in the tank.</li>
+        <li>r_inscription->The secret’s the layer of onions at the bottom.</li>
+        <li>r_image->an old smith holding out tongs through a cloud of steam</li>
+      </rulesStrings>
+    </rulePack>
+  </RulePackDef>
+  <TaleDef>
+    <defName>INH_613a_Forge_10_Tale</defName>
+    <label>One Last Quench</label>
+    <taleClass>Tale_SinglePawn</taleClass>
+    <type>Volatile</type>
+    <baseInterest>1</baseInterest>
+    <usableForArt>true</usableForArt>
+    <rulePack>
+      <rulesStrings>
+        <li>tale_noun->[PAWN_nameDef] cutting the inscription for “One Last Quench”</li>
+        <li>image->an old smith holding out tongs through a cloud of steam</li>
+        <li>desc_sentence->Four young hands reach through the openwork steam. Between the jaws of the tongs sits a lunch tin warmed in the tank. “The secret’s the layer of onions at the bottom.”</li>
+      </rulesStrings>
+    </rulePack>
+  </TaleDef>
+  <RulePackDef>
+    <defName>INH_613a_Whitecrown_01_Art</defName>
+    <rulePack>
+      <rulesStrings>
+        <li>r_name->The First Guest Seated</li>
+        <li>r_art_description->White marble rounds out the snow against a cloak of black stone. The depth of the bow falls precisely halfway between the customs of the two courts.</li>
+        <li>r_inscription->We yielded the place of honor to Lord Winter.</li>
+        <li>r_image->an envoy bowing to a cushion of snow on a chair</li>
+      </rulesStrings>
+    </rulePack>
+  </RulePackDef>
+  <TaleDef>
+    <defName>INH_613a_Whitecrown_01_Tale</defName>
+    <label>The First Guest Seated</label>
+    <taleClass>Tale_SinglePawn</taleClass>
+    <type>Volatile</type>
+    <baseInterest>1</baseInterest>
+    <usableForArt>true</usableForArt>
+    <rulePack>
+      <rulesStrings>
+        <li>tale_noun->[PAWN_nameDef] carving “The First Guest Seated”</li>
+        <li>image->an envoy bowing to a cushion of snow on a chair</li>
+        <li>desc_sentence->White marble rounds out the snow against a cloak of black stone. The depth of the bow falls precisely halfway between the customs of the two courts.</li>
+      </rulesStrings>
+    </rulePack>
+  </TaleDef>
+  <RulePackDef>
+    <defName>INH_613a_Whitecrown_02_Art</defName>
+    <rulePack>
+      <rulesStrings>
+        <li>r_name->Duel of the Gloves</li>
+        <li>r_art_description->One right glove and one left are offered. A page spreads his frozen fingers. Both gloves are a perfect fit.</li>
+        <li>r_inscription->To the victor, a pair of gloves.</li>
+        <li>r_image->two noblewomen each drawing off a glove</li>
+      </rulesStrings>
+    </rulePack>
+  </RulePackDef>
+  <TaleDef>
+    <defName>INH_613a_Whitecrown_02_Tale</defName>
+    <label>Duel of the Gloves</label>
+    <taleClass>Tale_SinglePawn</taleClass>
+    <type>Volatile</type>
+    <baseInterest>1</baseInterest>
+    <usableForArt>true</usableForArt>
+    <rulePack>
+      <rulesStrings>
+        <li>tale_noun->[PAWN_nameDef] carving “Duel of the Gloves”</li>
+        <li>image->two noblewomen each drawing off a glove</li>
+        <li>desc_sentence->One right glove and one left are offered. A page spreads his frozen fingers. Both gloves are a perfect fit.</li>
+      </rulesStrings>
+    </rulePack>
+  </TaleDef>
+  <RulePackDef>
+    <defName>INH_613a_Whitecrown_03_Art</defName>
+    <rulePack>
+      <rulesStrings>
+        <li>r_name->A Frontier of Steam</li>
+        <li>r_art_description->A silver wisp divides above the map. Until the ink dries on the border, the tips of the clerks’ noses are almost touching.</li>
+        <li>r_inscription->At this distance a whisper will do.</li>
+        <li>r_image->two clerks blowing across a single cup from opposite sides</li>
+      </rulesStrings>
+    </rulePack>
+  </RulePackDef>
+  <TaleDef>
+    <defName>INH_613a_Whitecrown_03_Tale</defName>
+    <label>A Frontier of Steam</label>
+    <taleClass>Tale_SinglePawn</taleClass>
+    <type>Volatile</type>
+    <baseInterest>1</baseInterest>
+    <usableForArt>true</usableForArt>
+    <rulePack>
+      <rulesStrings>
+        <li>tale_noun->[PAWN_nameDef] carving “A Frontier of Steam”</li>
+        <li>image->two clerks blowing across a single cup from opposite sides</li>
+        <li>desc_sentence->A silver wisp divides above the map. Until the ink dries on the border, the tips of the clerks’ noses are almost touching.</li>
+      </rulesStrings>
+    </rulePack>
+  </TaleDef>
+  <RulePackDef>
+    <defName>INH_613a_Whitecrown_04_Art</defName>
+    <rulePack>
+      <rulesStrings>
+        <li>r_name->Bearer of the Train</li>
+        <li>r_art_description->It is the girl’s first embassy. Look behind the minister’s cuff and a small finger is hooked there, holding fast.</li>
+        <li>r_inscription->The book of manners leaves out a few ways to lend support.</li>
+        <li>r_image->an elderly minister lifting a girl’s train clear of the snow</li>
+      </rulesStrings>
+    </rulePack>
+  </RulePackDef>
+  <TaleDef>
+    <defName>INH_613a_Whitecrown_04_Tale</defName>
+    <label>Bearer of the Train</label>
+    <taleClass>Tale_SinglePawn</taleClass>
+    <type>Volatile</type>
+    <baseInterest>1</baseInterest>
+    <usableForArt>true</usableForArt>
+    <rulePack>
+      <rulesStrings>
+        <li>tale_noun->[PAWN_nameDef] carving “Bearer of the Train”</li>
+        <li>image->an elderly minister lifting a girl’s train clear of the snow</li>
+        <li>desc_sentence->It is the girl’s first embassy. Look behind the minister’s cuff and a small finger is hooked there, holding fast.</li>
+      </rulesStrings>
+    </rulePack>
+  </TaleDef>
+  <RulePackDef>
+    <defName>INH_613a_Whitecrown_05_Art</defName>
+    <rulePack>
+      <rulesStrings>
+        <li>r_name->The Width of a Truce</li>
+        <li>r_art_description->Two pillars stand in a pass in Whitecrown. Their spacing allows two stretcher teams to pass without either party giving way.</li>
+        <li>r_inscription->Here we removed one occasion for a dispute over precedence.</li>
+        <li>r_image->tailors from both armies unrolling a length of cloth</li>
+      </rulesStrings>
+    </rulePack>
+  </RulePackDef>
+  <TaleDef>
+    <defName>INH_613a_Whitecrown_05_Tale</defName>
+    <label>The Width of a Truce</label>
+    <taleClass>Tale_SinglePawn</taleClass>
+    <type>Volatile</type>
+    <baseInterest>1</baseInterest>
+    <usableForArt>true</usableForArt>
+    <rulePack>
+      <rulesStrings>
+        <li>tale_noun->[PAWN_nameDef] dedicating “The Width of a Truce”</li>
+        <li>image->tailors from both armies unrolling a length of cloth</li>
+        <li>desc_sentence->Two pillars stand in a pass in Whitecrown. Their spacing allows two stretcher teams to pass without either party giving way.</li>
+      </rulesStrings>
+    </rulePack>
+  </TaleDef>
+  <RulePackDef>
+    <defName>INH_613a_Whitecrown_06_Art</defName>
+    <rulePack>
+      <rulesStrings>
+        <li>r_name->In Praise of Tardiness</li>
+        <li>r_art_description->The stone records a delay of half a day in opening the gates. On the back, every traveler the blizzard would have caught has signed in a steady hand.</li>
+        <li>r_inscription->Discipline deferred until spring. By spring we had forgotten.</li>
+        <li>r_image->a guard breaking ice from the inside of a gate</li>
+      </rulesStrings>
+    </rulePack>
+  </RulePackDef>
+  <TaleDef>
+    <defName>INH_613a_Whitecrown_06_Tale</defName>
+    <label>In Praise of Tardiness</label>
+    <taleClass>Tale_SinglePawn</taleClass>
+    <type>Volatile</type>
+    <baseInterest>1</baseInterest>
+    <usableForArt>true</usableForArt>
+    <rulePack>
+      <rulesStrings>
+        <li>tale_noun->[PAWN_nameDef] dedicating “In Praise of Tardiness”</li>
+        <li>image->a guard breaking ice from the inside of a gate</li>
+        <li>desc_sentence->The stone records a delay of half a day in opening the gates. On the back, every traveler the blizzard would have caught has signed in a steady hand.</li>
+      </rulesStrings>
+    </rulePack>
+  </TaleDef>
+  <RulePackDef>
+    <defName>INH_613a_Whitecrown_07_Art</defName>
+    <rulePack>
+      <rulesStrings>
+        <li>r_name->A Place for the Thirteenth</li>
+        <li>r_art_description->Arcs scored by table legs survive in the marble floor. Once the doorway was clear, the interpreter could finally join the circle, chair and all.</li>
+        <li>r_inscription->This seat belongs to the one who speaks for us all.</li>
+        <li>r_image->twelve delegates edging a round table sideways</li>
+      </rulesStrings>
+    </rulePack>
+  </RulePackDef>
+  <TaleDef>
+    <defName>INH_613a_Whitecrown_07_Tale</defName>
+    <label>A Place for the Thirteenth</label>
+    <taleClass>Tale_SinglePawn</taleClass>
+    <type>Volatile</type>
+    <baseInterest>1</baseInterest>
+    <usableForArt>true</usableForArt>
+    <rulePack>
+      <rulesStrings>
+        <li>tale_noun->[PAWN_nameDef] dedicating “A Place for the Thirteenth”</li>
+        <li>image->twelve delegates edging a round table sideways</li>
+        <li>desc_sentence->Arcs scored by table legs survive in the marble floor. Once the doorway was clear, the interpreter could finally join the circle, chair and all.</li>
+      </rulesStrings>
+    </rulePack>
+  </TaleDef>
+  <RulePackDef>
+    <defName>INH_613a_Whitecrown_08_Art</defName>
+    <rulePack>
+      <rulesStrings>
+        <li>r_name->The Medal Inside the Collar</li>
+        <li>r_art_description->Three stitches of gold show outside. A hundred tiny ones hold the lining. Through the long address, the unseen stitches kept a neck warm.</li>
+        <li>r_inscription->A nod will be thanks enough.</li>
+        <li>r_image->a tailor laying soft fur inside a formal collar</li>
+      </rulesStrings>
+    </rulePack>
+  </RulePackDef>
+  <TaleDef>
+    <defName>INH_613a_Whitecrown_08_Tale</defName>
+    <label>The Medal Inside the Collar</label>
+    <taleClass>Tale_SinglePawn</taleClass>
+    <type>Volatile</type>
+    <baseInterest>1</baseInterest>
+    <usableForArt>true</usableForArt>
+    <rulePack>
+      <rulesStrings>
+        <li>tale_noun->[PAWN_nameDef] cutting the inscription for “The Medal Inside the Collar”</li>
+        <li>image->a tailor laying soft fur inside a formal collar</li>
+        <li>desc_sentence->Three stitches of gold show outside. A hundred tiny ones hold the lining. Through the long address, the unseen stitches kept a neck warm. “A nod will be thanks enough.”</li>
+      </rulesStrings>
+    </rulePack>
+  </TaleDef>
+  <RulePackDef>
+    <defName>INH_613a_Whitecrown_09_Art</defName>
+    <rulePack>
+      <rulesStrings>
+        <li>r_name->A Silver Spoon for Saying No</li>
+        <li>r_art_description->Two dimples sit equally far from either end of the handle. A tap with either hand sounds a clear note and brings the meeting to a close.</li>
+        <li>r_inscription->Allow me to voice your regrets.</li>
+        <li>r_image->a steward balancing a silver spoon across a plate</li>
+      </rulesStrings>
+    </rulePack>
+  </RulePackDef>
+  <TaleDef>
+    <defName>INH_613a_Whitecrown_09_Tale</defName>
+    <label>A Silver Spoon for Saying No</label>
+    <taleClass>Tale_SinglePawn</taleClass>
+    <type>Volatile</type>
+    <baseInterest>1</baseInterest>
+    <usableForArt>true</usableForArt>
+    <rulePack>
+      <rulesStrings>
+        <li>tale_noun->[PAWN_nameDef] cutting the inscription for “A Silver Spoon for Saying No”</li>
+        <li>image->a steward balancing a silver spoon across a plate</li>
+        <li>desc_sentence->Two dimples sit equally far from either end of the handle. A tap with either hand sounds a clear note and brings the meeting to a close. “Allow me to voice your regrets.”</li>
+      </rulesStrings>
+    </rulePack>
+  </TaleDef>
+  <RulePackDef>
+    <defName>INH_613a_Whitecrown_10_Art</defName>
+    <rulePack>
+      <rulesStrings>
+        <li>r_name->A Seal for the Thaw</li>
+        <li>r_art_description->The silver seal was made for a promise with a time limit. Beneath the crest a boat is cut just shallow enough to float free when the river opens.</li>
+        <li>r_inscription->I shall hear the rest aboard.</li>
+        <li>r_image->a seal cutter pressing a crest into clear ice</li>
+      </rulesStrings>
+    </rulePack>
+  </RulePackDef>
+  <TaleDef>
+    <defName>INH_613a_Whitecrown_10_Tale</defName>
+    <label>A Seal for the Thaw</label>
+    <taleClass>Tale_SinglePawn</taleClass>
+    <type>Volatile</type>
+    <baseInterest>1</baseInterest>
+    <usableForArt>true</usableForArt>
+    <rulePack>
+      <rulesStrings>
+        <li>tale_noun->[PAWN_nameDef] cutting the inscription for “A Seal for the Thaw”</li>
+        <li>image->a seal cutter pressing a crest into clear ice</li>
+        <li>desc_sentence->The silver seal was made for a promise with a time limit. Beneath the crest a boat is cut just shallow enough to float free when the river opens. “I shall hear the rest aboard.”</li>
+      </rulesStrings>
+    </rulePack>
+  </TaleDef>
+  <RulePackDef>
+    <defName>INH_613a_Tidering_01_Art</defName>
+    <rulePack>
+      <rulesStrings>
+        <li>r_name->A Second Helping of the Sea</li>
+        <li>r_art_description->A white ring of salt in the top bowl, a trapped fish flashing silver in the lower one. The fine lines of the waves squirm at the child’s ticklish knees.</li>
+        <li>r_inscription->Please, Sea, another bowl of the one with fish.</li>
+        <li>r_image->a child stacking two bowls in the shallows</li>
+      </rulesStrings>
+    </rulePack>
+  </RulePackDef>
+  <TaleDef>
+    <defName>INH_613a_Tidering_01_Tale</defName>
+    <label>A Second Helping of the Sea</label>
+    <taleClass>Tale_SinglePawn</taleClass>
+    <type>Volatile</type>
+    <baseInterest>1</baseInterest>
+    <usableForArt>true</usableForArt>
+    <rulePack>
+      <rulesStrings>
+        <li>tale_noun->[PAWN_nameDef] carving “A Second Helping of the Sea”</li>
+        <li>image->a child stacking two bowls in the shallows</li>
+        <li>desc_sentence->A white ring of salt in the top bowl, a trapped fish flashing silver in the lower one. The fine lines of the waves squirm at the child’s ticklish knees.</li>
+      </rulesStrings>
+    </rulePack>
+  </TaleDef>
+  <RulePackDef>
+    <defName>INH_613a_Tidering_02_Art</defName>
+    <rulePack>
+      <rulesStrings>
+        <li>r_name->The Water Seller’s Shoulder</li>
+        <li>r_art_description->One pail holds river silt, the other water filtered through sand. Only the clear pail returns the seller’s upside-down grin.</li>
+        <li>r_inscription->One copper a dip from the side with the smile.</li>
+        <li>r_image->a water seller shifting a yoke to the other shoulder</li>
+      </rulesStrings>
+    </rulePack>
+  </RulePackDef>
+  <TaleDef>
+    <defName>INH_613a_Tidering_02_Tale</defName>
+    <label>The Water Seller’s Shoulder</label>
+    <taleClass>Tale_SinglePawn</taleClass>
+    <type>Volatile</type>
+    <baseInterest>1</baseInterest>
+    <usableForArt>true</usableForArt>
+    <rulePack>
+      <rulesStrings>
+        <li>tale_noun->[PAWN_nameDef] carving “The Water Seller’s Shoulder”</li>
+        <li>image->a water seller shifting a yoke to the other shoulder</li>
+        <li>desc_sentence->One pail holds river silt, the other water filtered through sand. Only the clear pail returns the seller’s upside-down grin.</li>
+      </rulesStrings>
+    </rulePack>
+  </TaleDef>
+  <RulePackDef>
+    <defName>INH_613a_Tidering_03_Art</defName>
+    <rulePack>
+      <rulesStrings>
+        <li>r_name->House Sitter</li>
+        <li>r_art_description->A whole house dangles from the chain in the crab’s claw. Shake the little shell in the window and real sand rattles inside.</li>
+        <li>r_inscription->Mind the place when the tide comes in. Take it with you if you like.</li>
+        <li>r_image->a great crab hoisting the key to a house on the flats</li>
+      </rulesStrings>
+    </rulePack>
+  </RulePackDef>
+  <TaleDef>
+    <defName>INH_613a_Tidering_03_Tale</defName>
+    <label>House Sitter</label>
+    <taleClass>Tale_SinglePawn</taleClass>
+    <type>Volatile</type>
+    <baseInterest>1</baseInterest>
+    <usableForArt>true</usableForArt>
+    <rulePack>
+      <rulesStrings>
+        <li>tale_noun->[PAWN_nameDef] carving “House Sitter”</li>
+        <li>image->a great crab hoisting the key to a house on the flats</li>
+        <li>desc_sentence->A whole house dangles from the chain in the crab’s claw. Shake the little shell in the window and real sand rattles inside.</li>
+      </rulesStrings>
+    </rulePack>
+  </TaleDef>
+  <RulePackDef>
+    <defName>INH_613a_Tidering_04_Art</defName>
+    <rulePack>
+      <rulesStrings>
+        <li>r_name->Sheet Music for Dried Fish</li>
+        <li>r_art_description->A long fish holds a note, three small ones make a quick run. Under the one empty hook sits a cat with magnificent whiskers.</li>
+        <li>r_inscription->The cat decides where the rests go.</li>
+        <li>r_image->a girl singing her way down a line of drying fish</li>
+      </rulesStrings>
+    </rulePack>
+  </RulePackDef>
+  <TaleDef>
+    <defName>INH_613a_Tidering_04_Tale</defName>
+    <label>Sheet Music for Dried Fish</label>
+    <taleClass>Tale_SinglePawn</taleClass>
+    <type>Volatile</type>
+    <baseInterest>1</baseInterest>
+    <usableForArt>true</usableForArt>
+    <rulePack>
+      <rulesStrings>
+        <li>tale_noun->[PAWN_nameDef] carving “Sheet Music for Dried Fish”</li>
+        <li>image->a girl singing her way down a line of drying fish</li>
+        <li>desc_sentence->A long fish holds a note, three small ones make a quick run. Under the one empty hook sits a cat with magnificent whiskers.</li>
+      </rulesStrings>
+    </rulePack>
+  </TaleDef>
+  <RulePackDef>
+    <defName>INH_613a_Tidering_05_Art</defName>
+    <rulePack>
+      <rulesStrings>
+        <li>r_name->When the Road Sets Sail</li>
+        <li>r_art_description->On the old Tidering road a marker gives the distance to town twice, once at the wheel and again at the masthead.</li>
+        <li>r_inscription->I pushed on the way out. The wind pushed on the way home.</li>
+        <li>r_image->a peddler raising a sail on a cart at the end of a causeway</li>
+      </rulesStrings>
+    </rulePack>
+  </RulePackDef>
+  <TaleDef>
+    <defName>INH_613a_Tidering_05_Tale</defName>
+    <label>When the Road Sets Sail</label>
+    <taleClass>Tale_SinglePawn</taleClass>
+    <type>Volatile</type>
+    <baseInterest>1</baseInterest>
+    <usableForArt>true</usableForArt>
+    <rulePack>
+      <rulesStrings>
+        <li>tale_noun->[PAWN_nameDef] dedicating “When the Road Sets Sail”</li>
+        <li>image->a peddler raising a sail on a cart at the end of a causeway</li>
+        <li>desc_sentence->On the old Tidering road a marker gives the distance to town twice, once at the wheel and again at the masthead.</li>
+      </rulesStrings>
+    </rulePack>
+  </TaleDef>
+  <RulePackDef>
+    <defName>INH_613a_Tidering_06_Art</defName>
+    <rulePack>
+      <rulesStrings>
+        <li>r_name->Birthday of a Well</li>
+        <li>r_art_description->Green bottle bottoms spell out a date on the beach where the last water boat was seen off. In rain a green glimmer runs uphill to the new well.</li>
+        <li>r_inscription->From today, water costs one climb.</li>
+        <li>r_image->islanders lining up empty bottles upside down</li>
+      </rulesStrings>
+    </rulePack>
+  </RulePackDef>
+  <TaleDef>
+    <defName>INH_613a_Tidering_06_Tale</defName>
+    <label>Birthday of a Well</label>
+    <taleClass>Tale_SinglePawn</taleClass>
+    <type>Volatile</type>
+    <baseInterest>1</baseInterest>
+    <usableForArt>true</usableForArt>
+    <rulePack>
+      <rulesStrings>
+        <li>tale_noun->[PAWN_nameDef] dedicating “Birthday of a Well”</li>
+        <li>image->islanders lining up empty bottles upside down</li>
+        <li>desc_sentence->Green bottle bottoms spell out a date on the beach where the last water boat was seen off. In rain a green glimmer runs uphill to the new well.</li>
+      </rulesStrings>
+    </rulePack>
+  </TaleDef>
+  <RulePackDef>
+    <defName>INH_613a_Tidering_07_Art</defName>
+    <rulePack>
+      <rulesStrings>
+        <li>r_name->Bell of the Homeward Tide</li>
+        <li>r_art_description->Here a storm took the pier. Each time the ebb uncovers the bell’s mouth, the old landing across the channel answers half a tone higher.</li>
+        <li>r_inscription->Where both notes carry, you can cross.</li>
+        <li>r_image->a ferryman lowering a bell beneath the waves</li>
+      </rulesStrings>
+    </rulePack>
+  </RulePackDef>
+  <TaleDef>
+    <defName>INH_613a_Tidering_07_Tale</defName>
+    <label>Bell of the Homeward Tide</label>
+    <taleClass>Tale_SinglePawn</taleClass>
+    <type>Volatile</type>
+    <baseInterest>1</baseInterest>
+    <usableForArt>true</usableForArt>
+    <rulePack>
+      <rulesStrings>
+        <li>tale_noun->[PAWN_nameDef] dedicating “Bell of the Homeward Tide”</li>
+        <li>image->a ferryman lowering a bell beneath the waves</li>
+        <li>desc_sentence->Here a storm took the pier. Each time the ebb uncovers the bell’s mouth, the old landing across the channel answers half a tone higher.</li>
+      </rulesStrings>
+    </rulePack>
+  </TaleDef>
+  <RulePackDef>
+    <defName>INH_613a_Tidering_08_Art</defName>
+    <rulePack>
+      <rulesStrings>
+        <li>r_name->An Envelope of Salt</li>
+        <li>r_art_description->A letter is pricked into the leaf between the veins. The address goes by the tail, the postscript by the belly. Whoever opens it will have the scent of homegrown citrus on their fingers.</li>
+        <li>r_inscription->P.S. The best meat hugs the bone.</li>
+        <li>r_image->a sailor wrapping salted fish in a leaf</li>
+      </rulesStrings>
+    </rulePack>
+  </RulePackDef>
+  <TaleDef>
+    <defName>INH_613a_Tidering_08_Tale</defName>
+    <label>An Envelope of Salt</label>
+    <taleClass>Tale_SinglePawn</taleClass>
+    <type>Volatile</type>
+    <baseInterest>1</baseInterest>
+    <usableForArt>true</usableForArt>
+    <rulePack>
+      <rulesStrings>
+        <li>tale_noun->[PAWN_nameDef] cutting the inscription for “An Envelope of Salt”</li>
+        <li>image->a sailor wrapping salted fish in a leaf</li>
+        <li>desc_sentence->A letter is pricked into the leaf between the veins. The address goes by the tail, the postscript by the belly. Whoever opens it will have the scent of homegrown citrus on their fingers. “P.S. The best meat hugs the bone.”</li>
+      </rulesStrings>
+    </rulePack>
+  </TaleDef>
+  <RulePackDef>
+    <defName>INH_613a_Tidering_09_Art</defName>
+    <rulePack>
+      <rulesStrings>
+        <li>r_name->A Share of the Spill</li>
+        <li>r_art_description->A boat carved from the rim of an old measure floats in the channel outside the shop. Every day it put in at a different kitchen.</li>
+        <li>r_inscription->Even rice off the books has a port of call.</li>
+        <li>r_image->a merchant brushing spilled rice from a measure into a toy boat</li>
+      </rulesStrings>
+    </rulePack>
+  </RulePackDef>
+  <TaleDef>
+    <defName>INH_613a_Tidering_09_Tale</defName>
+    <label>A Share of the Spill</label>
+    <taleClass>Tale_SinglePawn</taleClass>
+    <type>Volatile</type>
+    <baseInterest>1</baseInterest>
+    <usableForArt>true</usableForArt>
+    <rulePack>
+      <rulesStrings>
+        <li>tale_noun->[PAWN_nameDef] cutting the inscription for “A Share of the Spill”</li>
+        <li>image->a merchant brushing spilled rice from a measure into a toy boat</li>
+        <li>desc_sentence->A boat carved from the rim of an old measure floats in the channel outside the shop. Every day it put in at a different kitchen. “Even rice off the books has a port of call.”</li>
+      </rulesStrings>
+    </rulePack>
+  </TaleDef>
+  <RulePackDef>
+    <defName>INH_613a_Tidering_10_Art</defName>
+    <rulePack>
+      <rulesStrings>
+        <li>r_name->A Chart That Comes Undone</li>
+        <li>r_art_description->Shoals and reefs are knotted into a chart a hand can read in the dark. A kink is all that remains of the sandbar last year’s storm swept away.</li>
+        <li>r_inscription->When the sea revises, we untie.</li>
+        <li>r_image->a pilot undoing a knot in a thick rope</li>
+      </rulesStrings>
+    </rulePack>
+  </RulePackDef>
+  <TaleDef>
+    <defName>INH_613a_Tidering_10_Tale</defName>
+    <label>A Chart That Comes Undone</label>
+    <taleClass>Tale_SinglePawn</taleClass>
+    <type>Volatile</type>
+    <baseInterest>1</baseInterest>
+    <usableForArt>true</usableForArt>
+    <rulePack>
+      <rulesStrings>
+        <li>tale_noun->[PAWN_nameDef] cutting the inscription for “A Chart That Comes Undone”</li>
+        <li>image->a pilot undoing a knot in a thick rope</li>
+        <li>desc_sentence->Shoals and reefs are knotted into a chart a hand can read in the dark. A kink is all that remains of the sandbar last year’s storm swept away. “When the sea revises, we untie.”</li>
+      </rulesStrings>
+    </rulePack>
+  </TaleDef>
+  <RulePackDef>
+    <defName>INH_613a_Skymark_01_Art</defName>
+    <rulePack>
+      <rulesStrings>
+        <li>r_name->Measuring Up to a Shadow</li>
+        <li>r_art_description->Two shadows are set into the floor in black stone. One bears a mark for noon, the other a trail of shoe prints a little farther out each year.</li>
+        <li>r_inscription->The sun kept our appointment every year.</li>
+        <li>r_image->a girl standing on tiptoe beside a survey rod</li>
+      </rulesStrings>
+    </rulePack>
+  </RulePackDef>
+  <TaleDef>
+    <defName>INH_613a_Skymark_01_Tale</defName>
+    <label>Measuring Up to a Shadow</label>
+    <taleClass>Tale_SinglePawn</taleClass>
+    <type>Volatile</type>
+    <baseInterest>1</baseInterest>
+    <usableForArt>true</usableForArt>
+    <rulePack>
+      <rulesStrings>
+        <li>tale_noun->[PAWN_nameDef] carving “Measuring Up to a Shadow”</li>
+        <li>image->a girl standing on tiptoe beside a survey rod</li>
+        <li>desc_sentence->Two shadows are set into the floor in black stone. One bears a mark for noon, the other a trail of shoe prints a little farther out each year.</li>
+      </rulesStrings>
+    </rulePack>
+  </TaleDef>
+  <RulePackDef>
+    <defName>INH_613a_Skymark_02_Art</defName>
+    <rulePack>
+      <rulesStrings>
+        <li>r_name->The Lining of a Cloud</li>
+        <li>r_art_description->A hairbreadth of sky survives at the mirror’s edge. Across it, from one end of the horizon to the other, a cow takes its time.</li>
+        <li>r_inscription->Nine tenths cloud. The rest is cow.</li>
+        <li>r_image->an observer tilting a convex mirror low over the grass toward the horizon</li>
+      </rulesStrings>
+    </rulePack>
+  </RulePackDef>
+  <TaleDef>
+    <defName>INH_613a_Skymark_02_Tale</defName>
+    <label>The Lining of a Cloud</label>
+    <taleClass>Tale_SinglePawn</taleClass>
+    <type>Volatile</type>
+    <baseInterest>1</baseInterest>
+    <usableForArt>true</usableForArt>
+    <rulePack>
+      <rulesStrings>
+        <li>tale_noun->[PAWN_nameDef] carving “The Lining of a Cloud”</li>
+        <li>image->an observer tilting a convex mirror low over the grass toward the horizon</li>
+        <li>desc_sentence->A hairbreadth of sky survives at the mirror’s edge. Across it, from one end of the horizon to the other, a cow takes its time.</li>
+      </rulesStrings>
+    </rulePack>
+  </TaleDef>
+  <RulePackDef>
+    <defName>INH_613a_Skymark_03_Art</defName>
+    <rulePack>
+      <rulesStrings>
+        <li>r_name->Listening In</li>
+        <li>r_art_description->Two brass ears turn the same way. After a gap, the signal traced on the base leaps twice in short bursts, right to the tip of the tail.</li>
+        <li>r_inscription->The footsteps gave you away before you spoke.</li>
+        <li>r_image->a radio operator sharing a headset with a dog</li>
+      </rulesStrings>
+    </rulePack>
+  </RulePackDef>
+  <TaleDef>
+    <defName>INH_613a_Skymark_03_Tale</defName>
+    <label>Listening In</label>
+    <taleClass>Tale_SinglePawn</taleClass>
+    <type>Volatile</type>
+    <baseInterest>1</baseInterest>
+    <usableForArt>true</usableForArt>
+    <rulePack>
+      <rulesStrings>
+        <li>tale_noun->[PAWN_nameDef] carving “Listening In”</li>
+        <li>image->a radio operator sharing a headset with a dog</li>
+        <li>desc_sentence->Two brass ears turn the same way. After a gap, the signal traced on the base leaps twice in short bursts, right to the tip of the tail.</li>
+      </rulesStrings>
+    </rulePack>
+  </TaleDef>
+  <RulePackDef>
+    <defName>INH_613a_Skymark_04_Art</defName>
+    <rulePack>
+      <rulesStrings>
+        <li>r_name->A Seam in the Night</li>
+        <li>r_art_description->Pinholes follow the ridge. With a light behind them, a single stitch between the lamps passes through the window of a house on the valley floor.</li>
+        <li>r_inscription->Home on This World began with that one stitch.</li>
+        <li>r_image->two surveyors swinging lamps on opposite sides of a valley</li>
+      </rulesStrings>
+    </rulePack>
+  </RulePackDef>
+  <TaleDef>
+    <defName>INH_613a_Skymark_04_Tale</defName>
+    <label>A Seam in the Night</label>
+    <taleClass>Tale_SinglePawn</taleClass>
+    <type>Volatile</type>
+    <baseInterest>1</baseInterest>
+    <usableForArt>true</usableForArt>
+    <rulePack>
+      <rulesStrings>
+        <li>tale_noun->[PAWN_nameDef] carving “A Seam in the Night”</li>
+        <li>image->two surveyors swinging lamps on opposite sides of a valley</li>
+        <li>desc_sentence->Pinholes follow the ridge. With a light behind them, a single stitch between the lamps passes through the window of a house on the valley floor.</li>
+      </rulesStrings>
+    </rulePack>
+  </TaleDef>
+  <RulePackDef>
+    <defName>INH_613a_Skymark_05_Art</defName>
+    <rulePack>
+      <rulesStrings>
+        <li>r_name->The Day Zero Moved</li>
+        <li>r_art_description->Distances on old maps of the Inheritance Sphere begin here. The day after the landslide, zero walked thirty paces. Thirty pairs of boot prints cross the back of the stone.</li>
+        <li>r_inscription->Henceforth this point shall be considered fixed.</li>
+        <li>r_image->a survey team carrying a benchmark stone on their shoulders</li>
+      </rulesStrings>
+    </rulePack>
+  </RulePackDef>
+  <TaleDef>
+    <defName>INH_613a_Skymark_05_Tale</defName>
+    <label>The Day Zero Moved</label>
+    <taleClass>Tale_SinglePawn</taleClass>
+    <type>Volatile</type>
+    <baseInterest>1</baseInterest>
+    <usableForArt>true</usableForArt>
+    <rulePack>
+      <rulesStrings>
+        <li>tale_noun->[PAWN_nameDef] dedicating “The Day Zero Moved”</li>
+        <li>image->a survey team carrying a benchmark stone on their shoulders</li>
+        <li>desc_sentence->Distances on old maps of the Inheritance Sphere begin here. The day after the landslide, zero walked thirty paces. Thirty pairs of boot prints cross the back of the stone.</li>
+      </rulesStrings>
+    </rulePack>
+  </TaleDef>
+  <RulePackDef>
+    <defName>INH_613a_Skymark_06_Art</defName>
+    <rulePack>
+      <rulesStrings>
+        <li>r_name->The Missing Wind Reading</li>
+        <li>r_art_description->One square on the Skymark weather stone has no reading. In the corner reserved for the slender arrow showing wind direction, three eggs are carved life-size.</li>
+        <li>r_inscription->Today’s wind is favorable for brooding.</li>
+        <li>r_image->an observer looking up at a nest among the vanes of a wind gauge</li>
+      </rulesStrings>
+    </rulePack>
+  </RulePackDef>
+  <TaleDef>
+    <defName>INH_613a_Skymark_06_Tale</defName>
+    <label>The Missing Wind Reading</label>
+    <taleClass>Tale_SinglePawn</taleClass>
+    <type>Volatile</type>
+    <baseInterest>1</baseInterest>
+    <usableForArt>true</usableForArt>
+    <rulePack>
+      <rulesStrings>
+        <li>tale_noun->[PAWN_nameDef] dedicating “The Missing Wind Reading”</li>
+        <li>image->an observer looking up at a nest among the vanes of a wind gauge</li>
+        <li>desc_sentence->One square on the Skymark weather stone has no reading. In the corner reserved for the slender arrow showing wind direction, three eggs are carved life-size.</li>
+      </rulesStrings>
+    </rulePack>
+  </TaleDef>
+  <RulePackDef>
+    <defName>INH_613a_Skymark_07_Art</defName>
+    <rulePack>
+      <rulesStrings>
+        <li>r_name->A Second to Spare</li>
+        <li>r_art_description->The dial preserves the last time recorded in an evacuation drill. At the gate the tip of the last walking stick has just caught up with the second hand.</li>
+        <li>r_inscription->Next time we move the gate closer.</li>
+        <li>r_image->a clockmaker setting the town clock back one second</li>
+      </rulesStrings>
+    </rulePack>
+  </RulePackDef>
+  <TaleDef>
+    <defName>INH_613a_Skymark_07_Tale</defName>
+    <label>A Second to Spare</label>
+    <taleClass>Tale_SinglePawn</taleClass>
+    <type>Volatile</type>
+    <baseInterest>1</baseInterest>
+    <usableForArt>true</usableForArt>
+    <rulePack>
+      <rulesStrings>
+        <li>tale_noun->[PAWN_nameDef] dedicating “A Second to Spare”</li>
+        <li>image->a clockmaker setting the town clock back one second</li>
+        <li>desc_sentence->The dial preserves the last time recorded in an evacuation drill. At the gate the tip of the last walking stick has just caught up with the second hand.</li>
+      </rulesStrings>
+    </rulePack>
+  </TaleDef>
+  <RulePackDef>
+    <defName>INH_613a_Skymark_08_Art</defName>
+    <rulePack>
+      <rulesStrings>
+        <li>r_name->Finding Level</li>
+        <li>r_art_description->The scales run equal lengths to left and right. Only the center mark, where the bubble settles, is drawn inside the glass, safe from a lifetime of rubbing.</li>
+        <li>r_inscription->Leave a mark a wandering finger can find again.</li>
+        <li>r_image->Lira, the Inheritor, tracing the bubble in a spirit level</li>
+      </rulesStrings>
+    </rulePack>
+  </RulePackDef>
+  <TaleDef>
+    <defName>INH_613a_Skymark_08_Tale</defName>
+    <label>Finding Level</label>
+    <taleClass>Tale_SinglePawn</taleClass>
+    <type>Volatile</type>
+    <baseInterest>1</baseInterest>
+    <usableForArt>true</usableForArt>
+    <rulePack>
+      <rulesStrings>
+        <li>tale_noun->[PAWN_nameDef] cutting the inscription for “Finding Level”</li>
+        <li>image->Lira, the Inheritor, tracing the bubble in a spirit level</li>
+        <li>desc_sentence->The scales run equal lengths to left and right. Only the center mark, where the bubble settles, is drawn inside the glass, safe from a lifetime of rubbing. “Leave a mark a wandering finger can find again.”</li>
+      </rulesStrings>
+    </rulePack>
+  </TaleDef>
+  <RulePackDef>
+    <defName>INH_613a_Skymark_09_Art</defName>
+    <rulePack>
+      <rulesStrings>
+        <li>r_name->Winter on a Screw Thread</li>
+        <li>r_art_description->A single snowflake rests on a silver slope, a screw thread enlarged a hundredfold. Here is the entire fault that stalled the telescope one morning.</li>
+        <li>r_inscription->One warm breath before you take it apart.</li>
+        <li>r_image->an instrument maker turning a fine screw under a lens</li>
+      </rulesStrings>
+    </rulePack>
+  </RulePackDef>
+  <TaleDef>
+    <defName>INH_613a_Skymark_09_Tale</defName>
+    <label>Winter on a Screw Thread</label>
+    <taleClass>Tale_SinglePawn</taleClass>
+    <type>Volatile</type>
+    <baseInterest>1</baseInterest>
+    <usableForArt>true</usableForArt>
+    <rulePack>
+      <rulesStrings>
+        <li>tale_noun->[PAWN_nameDef] cutting the inscription for “Winter on a Screw Thread”</li>
+        <li>image->an instrument maker turning a fine screw under a lens</li>
+        <li>desc_sentence->A single snowflake rests on a silver slope, a screw thread enlarged a hundredfold. Here is the entire fault that stalled the telescope one morning. “One warm breath before you take it apart.”</li>
+      </rulesStrings>
+    </rulePack>
+  </TaleDef>
+  <RulePackDef>
+    <defName>INH_613a_Skymark_10_Art</defName>
+    <rulePack>
+      <rulesStrings>
+        <li>r_name->A Cap for Seeing Farther</li>
+        <li>r_art_description->Inside the cap are seven stars visible to the naked eye. By the time the smell of supper climbs the hill, the kitchen below shines through an eighth hole.</li>
+        <li>r_inscription->That ends tonight’s observations. That light is mine.</li>
+        <li>r_image->an old observer capping a telescope</li>
+      </rulesStrings>
+    </rulePack>
+  </RulePackDef>
+  <TaleDef>
+    <defName>INH_613a_Skymark_10_Tale</defName>
+    <label>A Cap for Seeing Farther</label>
+    <taleClass>Tale_SinglePawn</taleClass>
+    <type>Volatile</type>
+    <baseInterest>1</baseInterest>
+    <usableForArt>true</usableForArt>
+    <rulePack>
+      <rulesStrings>
+        <li>tale_noun->[PAWN_nameDef] cutting the inscription for “A Cap for Seeing Farther”</li>
+        <li>image->an old observer capping a telescope</li>
+        <li>desc_sentence->Inside the cap are seven stars visible to the naked eye. By the time the smell of supper climbs the hill, the kitchen below shines through an eighth hole. “That ends tonight’s observations. That light is mine.”</li>
+      </rulesStrings>
+    </rulePack>
+  </TaleDef>
+</Defs>

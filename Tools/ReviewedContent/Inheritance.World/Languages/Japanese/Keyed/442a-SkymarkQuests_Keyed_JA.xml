@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <INH_Skymark442a_TowerMast_Title>空標の折れた観測柱</INH_Skymark442a_TowerMast_Title>
+  <INH_Skymark442a_TowerMast_Description>空標から、損傷した高空観測柱の修理を頼まれた。</INH_Skymark442a_TowerMast_Description>
+  <INH_Skymark442a_TowerLens_Title>雲上の観測レンズ</INH_Skymark442a_TowerLens_Title>
+  <INH_Skymark442a_TowerLens_Description>空標の観測塔で、ずれたレンズを調整する必要がある。</INH_Skymark442a_TowerLens_Description>
+  <INH_Skymark442a_AirflowRidge_Title>尾根の気流</INH_Skymark442a_AirflowRidge_Title>
+  <INH_Skymark442a_AirflowRidge_Description>空標は尾根に沿う不安定な気流の観測を求めている。</INH_Skymark442a_AirflowRidge_Description>
+  <INH_Skymark442a_AirflowSeason_Title>移ろう気流</INH_Skymark442a_AirflowSeason_Title>
+  <INH_Skymark442a_AirflowSeason_Description>空標は季節とともに変化する気流の記録を求めている。</INH_Skymark442a_AirflowSeason_Description>
+  <INH_Skymark442a_OrbitalFragments_Title>軌道の断片</INH_Skymark442a_OrbitalFragments_Title>
+  <INH_Skymark442a_OrbitalFragments_Description>空標が軌道信号の断片を受信し、その解読への協力を求めている。</INH_Skymark442a_OrbitalFragments_Description>
+  <INH_Skymark442a_OrbitalEcho_Title>巡る信号</INH_Skymark442a_OrbitalEcho_Title>
+  <INH_Skymark442a_OrbitalEcho_Description>繰り返す軌道信号が空標に届いたが、その規則はまだ解読されていない。</INH_Skymark442a_OrbitalEcho_Description>
+</LanguageData>

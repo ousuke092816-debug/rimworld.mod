@@ -1,0 +1,203 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <INH_445a_forge_L1_Landmark>광석화로 마을의 작은 공동 화로에는 이 고장의 삶이 담겨 있습니다.</INH_445a_forge_L1_Landmark>
+  <INH_445a_forge_L1_Lore>마을 사람들이 돌아가며 화롯불을 지켰다는 이야기가 전해집니다.</INH_445a_forge_L1_Lore>
+  <INH_445a_forge_L1_Specialty>지역 특산품: 광석 덩어리.</INH_445a_forge_L1_Specialty>
+  <INH_445a_forge_L2_Landmark>대장장이길 마을의 화로에는 이 고장의 삶이 담겨 있습니다.</INH_445a_forge_L2_Landmark>
+  <INH_445a_forge_L2_Lore>대장장이들이 나그네들의 연장을 고쳐 주었다는 이야기가 전해집니다.</INH_445a_forge_L2_Lore>
+  <INH_445a_forge_L2_Specialty>지역 특산품: 단조 공구.</INH_445a_forge_L2_Specialty>
+  <INH_445a_forge_L3_Landmark>주조 도시의 굴뚝에는 이 고장의 삶이 담겨 있습니다.</INH_445a_forge_L3_Landmark>
+  <INH_445a_forge_L3_Lore>공방들이 급한 주문을 처리하려고 일감을 나누어 맡았다는 이야기가 전해집니다.</INH_445a_forge_L3_Lore>
+  <INH_445a_forge_L3_Specialty>지역 특산품: 강철 부품.</INH_445a_forge_L3_Specialty>
+  <INH_445a_forge_L4_Landmark>천 개의 화로가 고리를 이룬 천로환의 원형 화로에는 이 고장의 삶이 담겨 있습니다.</INH_445a_forge_L4_Landmark>
+  <INH_445a_forge_L4_Lore>대장장이들이 화롯불 아래에서 강철을 경매에 부쳤다는 이야기가 전해집니다.</INH_445a_forge_L4_Lore>
+  <INH_445a_forge_L4_Specialty>지역 특산품: 정제 강철.</INH_445a_forge_L4_Specialty>
+  <INH_445a_irontree_L1_Landmark>씨뿌리 마을의 계단식 묘목밭에는 이 고장의 삶이 담겨 있습니다.</INH_445a_irontree_L1_Landmark>
+  <INH_445a_irontree_L1_Lore>건기에 마을 사람들이 묘목을 나누어 가졌다는 이야기가 전해집니다.</INH_445a_irontree_L1_Lore>
+  <INH_445a_irontree_L1_Specialty>지역 특산품: 묘목.</INH_445a_irontree_L1_Specialty>
+  <INH_445a_irontree_L2_Landmark>수액 마을의 수액 채취장에는 이 고장의 삶이 담겨 있습니다.</INH_445a_irontree_L2_Landmark>
+  <INH_445a_irontree_L2_Lore>채취꾼들이 나무를 쉬게 하려고 번갈아 수액을 받기로 했다는 이야기가 전해집니다.</INH_445a_irontree_L2_Lore>
+  <INH_445a_irontree_L2_Specialty>지역 특산품: 수액 시럽.</INH_445a_irontree_L2_Specialty>
+  <INH_445a_irontree_L3_Landmark>씨앗고리 도시의 고리 정원에는 이 고장의 삶이 담겨 있습니다.</INH_445a_irontree_L3_Landmark>
+  <INH_445a_irontree_L3_Lore>나그네들이 먼 고장에서 가져온 씨앗을 서로 바꾸었다는 이야기가 전해집니다.</INH_445a_irontree_L3_Lore>
+  <INH_445a_irontree_L3_Specialty>지역 특산품: 보존 종자.</INH_445a_irontree_L3_Specialty>
+  <INH_445a_irontree_L4_Landmark>만근원 나뭇가지 사이에 마련된 찻자리에는 이 고장의 삶이 담겨 있습니다.</INH_445a_irontree_L4_Landmark>
+  <INH_445a_irontree_L4_Lore>관리인들이 큰 나무의 가지 사이에서 손님을 맞았다는 이야기가 전해집니다.</INH_445a_irontree_L4_Lore>
+  <INH_445a_irontree_L4_Specialty>지역 특산품: 나무껍질차.</INH_445a_irontree_L4_Specialty>
+  <INH_445a_skymark_L1_Landmark>먼바라기 마을의 전망 언덕에는 이 고장의 삶이 담겨 있습니다.</INH_445a_skymark_L1_Landmark>
+  <INH_445a_skymark_L1_Lore>망을 보던 이가 호루라기를 불어 나그네의 도착을 알렸다는 이야기가 전해집니다.</INH_445a_skymark_L1_Lore>
+  <INH_445a_skymark_L1_Specialty>지역 특산품: 망보기용 호루라기.</INH_445a_skymark_L1_Specialty>
+  <INH_445a_skymark_L2_Landmark>중계 마을의 신호탑에는 이 고장의 삶이 담겨 있습니다.</INH_445a_skymark_L2_Landmark>
+  <INH_445a_skymark_L2_Lore>파수꾼들이 밤마다 신호 불빛이 끊기지 않도록 지켰다는 이야기가 전해집니다.</INH_445a_skymark_L2_Lore>
+  <INH_445a_skymark_L2_Specialty>지역 특산품: 등잔 기름.</INH_445a_skymark_L2_Specialty>
+  <INH_445a_skymark_L3_Landmark>관측 도시의 관측대에는 이 고장의 삶이 담겨 있습니다.</INH_445a_skymark_L3_Landmark>
+  <INH_445a_skymark_L3_Lore>관측자들이 구름 사이로 드러난 하늘을 살피고 기록했다는 이야기가 전해집니다.</INH_445a_skymark_L3_Lore>
+  <INH_445a_skymark_L3_Specialty>지역 특산품: 측량 기구.</INH_445a_skymark_L3_Specialty>
+  <INH_445a_skymark_L4_Landmark>등불대의 망원경 관측대에는 이 고장의 삶이 담겨 있습니다.</INH_445a_skymark_L4_Landmark>
+  <INH_445a_skymark_L4_Lore>관측자들이 밤하늘을 연구하려고 등잔 기름을 한데 모았다는 이야기가 전해집니다.</INH_445a_skymark_L4_Lore>
+  <INH_445a_skymark_L4_Specialty>지역 특산품: 정밀 부품.</INH_445a_skymark_L4_Specialty>
+  <INH_445a_starmound_L1_Landmark>비석지기 마을의 바람막이 비석에는 이 고장의 삶이 담겨 있습니다.</INH_445a_starmound_L1_Landmark>
+  <INH_445a_starmound_L1_Lore>눈보라 속에서 비석들이 길을 알려 주었다는 이야기가 전해집니다.</INH_445a_starmound_L1_Lore>
+  <INH_445a_starmound_L1_Specialty>지역 특산품: 탁본용 종이.</INH_445a_starmound_L1_Specialty>
+  <INH_445a_starmound_L2_Landmark>돌창고 마을의 창고를 잇는 회랑에는 이 고장의 삶이 담겨 있습니다.</INH_445a_starmound_L2_Landmark>
+  <INH_445a_starmound_L2_Lore>사람들이 기록을 보호하려고 여러 창고에 나누어 보관했다는 이야기가 전해집니다.</INH_445a_starmound_L2_Lore>
+  <INH_445a_starmound_L2_Specialty>지역 특산품: 광물 안료.</INH_445a_starmound_L2_Specialty>
+  <INH_445a_starmound_L3_Landmark>복원 도시의 비석 복원 공방에는 이 고장의 삶이 담겨 있습니다.</INH_445a_starmound_L3_Landmark>
+  <INH_445a_starmound_L3_Lore>장인들이 훼손된 비문의 조각을 서로 대조했다는 이야기가 전해집니다.</INH_445a_starmound_L3_Lore>
+  <INH_445a_starmound_L3_Specialty>지역 특산품: 복원용 석재.</INH_445a_starmound_L3_Specialty>
+  <INH_445a_starmound_L4_Landmark>첫 비석 앞의 별자리 지도 마당에는 이 고장의 삶이 담겨 있습니다.</INH_445a_starmound_L4_Landmark>
+  <INH_445a_starmound_L4_Lore>필경사들이 옛 별자리 지도를 읽는 법을 전수했다는 이야기가 전해집니다.</INH_445a_starmound_L4_Lore>
+  <INH_445a_starmound_L4_Specialty>지역 특산품: 별자리 지도 탁본.</INH_445a_starmound_L4_Specialty>
+  <INH_445a_tidering_L1_Landmark>우물 마을의 공동 우물에는 이 고장의 삶이 담겨 있습니다.</INH_445a_tidering_L1_Landmark>
+  <INH_445a_tidering_L1_Lore>마을 사람들이 차례로 우물물을 나누어 받았다는 이야기가 전해집니다.</INH_445a_tidering_L1_Lore>
+  <INH_445a_tidering_L1_Specialty>지역 특산품: 물통.</INH_445a_tidering_L1_Specialty>
+  <INH_445a_tidering_L2_Landmark>물길 마을의 분배 수로에는 이 고장의 삶이 담겨 있습니다.</INH_445a_tidering_L2_Landmark>
+  <INH_445a_tidering_L2_Lore>수로지기들이 물을 나누어 주는 순서를 기록했다는 이야기가 전해집니다.</INH_445a_tidering_L2_Lore>
+  <INH_445a_tidering_L2_Specialty>지역 특산품: 수로 마개.</INH_445a_tidering_L2_Specialty>
+  <INH_445a_tidering_L3_Landmark>정수 도시의 정수지에는 이 고장의 삶이 담겨 있습니다.</INH_445a_tidering_L3_Landmark>
+  <INH_445a_tidering_L3_Lore>주민들이 깨끗한 물을 확보하려고 여과재를 교체했다는 이야기가 전해집니다.</INH_445a_tidering_L3_Lore>
+  <INH_445a_tidering_L3_Specialty>지역 특산품: 여과용 모래.</INH_445a_tidering_L3_Specialty>
+  <INH_445a_tidering_L4_Landmark>갈래물 도시의 수문과 수로에는 이 고장의 삶이 담겨 있습니다.</INH_445a_tidering_L4_Landmark>
+  <INH_445a_tidering_L4_Lore>밀물이 들 때 뱃사람들이 배를 몰아 경주했다는 이야기가 전해집니다.</INH_445a_tidering_L4_Lore>
+  <INH_445a_tidering_L4_Specialty>지역 특산품: 보존 식량.</INH_445a_tidering_L4_Specialty>
+  <INH_445a_whitecrown_L1_Landmark>뿔깃발 마을의 뿔깃발 광장에는 이 고장의 삶이 담겨 있습니다.</INH_445a_whitecrown_L1_Landmark>
+  <INH_445a_whitecrown_L1_Lore>마을 사람들이 깃발을 올려 나그네들에게 길을 알려 주었다는 이야기가 전해집니다.</INH_445a_whitecrown_L1_Lore>
+  <INH_445a_whitecrown_L1_Specialty>지역 특산품: 직조 깃발.</INH_445a_whitecrown_L1_Specialty>
+  <INH_445a_whitecrown_L2_Landmark>큰길 마을의 길목에 세운 성문에는 이 고장의 삶이 담겨 있습니다.</INH_445a_whitecrown_L2_Landmark>
+  <INH_445a_whitecrown_L2_Lore>폭풍우가 몰아치던 밤에 문지기들이 나그네들에게 피난처를 내주었다는 이야기가 전해집니다.</INH_445a_whitecrown_L2_Lore>
+  <INH_445a_whitecrown_L2_Specialty>지역 특산품: 여행 장비.</INH_445a_whitecrown_L2_Specialty>
+  <INH_445a_whitecrown_L3_Landmark>요새 도시의 망루에는 이 고장의 삶이 담겨 있습니다.</INH_445a_whitecrown_L3_Landmark>
+  <INH_445a_whitecrown_L3_Lore>석공들이 힘을 모아 성벽을 보수했다는 이야기가 전해집니다.</INH_445a_whitecrown_L3_Lore>
+  <INH_445a_whitecrown_L3_Specialty>지역 특산품: 석공 도구.</INH_445a_whitecrown_L3_Specialty>
+  <INH_445a_whitecrown_L4_Landmark>백관 본부의 백악 예배당 앞뜰에는 이 고장의 삶이 담겨 있습니다.</INH_445a_whitecrown_L4_Landmark>
+  <INH_445a_whitecrown_L4_Lore>떠돌이 의사들이 앞뜰에서 방문객들을 돌보았다는 이야기가 전해집니다.</INH_445a_whitecrown_L4_Lore>
+  <INH_445a_whitecrown_L4_Specialty>지역 특산품: 약초 다발.</INH_445a_whitecrown_L4_Specialty>
+  <INH_AgriculturalVillage_Description>농사를 짓는 마을입니다.</INH_AgriculturalVillage_Description>
+  <INH_AgriculturalVillage_Label>농촌 마을</INH_AgriculturalVillage_Label>
+  <INH_AncientRelicSite_Description>고대 유물이 있는 곳입니다.</INH_AncientRelicSite_Description>
+  <INH_AncientRelicSite_Label>고대 유물 유적지</INH_AncientRelicSite_Label>
+  <INH_Art_Forge_Description>화로의 전통을 기리는 작품입니다.</INH_Art_Forge_Description>
+  <INH_Art_Forge_Image>붉게 달아오른 화덕과 모루</INH_Art_Forge_Image>
+  <INH_Art_Forge_Label>화로 기념 예술품</INH_Art_Forge_Label>
+  <INH_Art_Irontree_Description>철수의 전통을 기리는 작품입니다.</INH_Art_Irontree_Description>
+  <INH_Art_Irontree_Image>뿌리를 깊이 내린 쇠나무</INH_Art_Irontree_Image>
+  <INH_Art_Irontree_Label>철수 기념 예술품</INH_Art_Irontree_Label>
+  <INH_Art_Skymark_Description>공표의 전통을 기리는 작품입니다.</INH_Art_Skymark_Description>
+  <INH_Art_Skymark_Image>탁 트인 하늘 아래 우뚝 솟은 표지</INH_Art_Skymark_Image>
+  <INH_Art_Skymark_Label>공표 기념 예술품</INH_Art_Skymark_Label>
+  <INH_Art_Starmound_Description>성묘의 전통을 기리는 작품입니다.</INH_Art_Starmound_Description>
+  <INH_Art_Starmound_Image>돌무더기 위로 원을 이룬 별들</INH_Art_Starmound_Image>
+  <INH_Art_Starmound_Label>성묘 기념 예술품</INH_Art_Starmound_Label>
+  <INH_Art_Tidering_Description>조환의 전통을 기리는 작품입니다.</INH_Art_Tidering_Description>
+  <INH_Art_Tidering_Image>항구를 둘러싼 여러 겹의 물결 고리</INH_Art_Tidering_Image>
+  <INH_Art_Tidering_Label>조환 기념 예술품</INH_Art_Tidering_Label>
+  <INH_Art_Whitecrown_Description>백관의 전통을 기리는 작품입니다.</INH_Art_Whitecrown_Description>
+  <INH_Art_Whitecrown_Image>피난처 위의 하얀 왕관</INH_Art_Whitecrown_Image>
+  <INH_Art_Whitecrown_Label>백관 기념 예술품</INH_Art_Whitecrown_Label>
+  <INH_CityDistrictVisit_Description>도시의 한 구역을 방문합니다.</INH_CityDistrictVisit_Description>
+  <INH_CityDistrictVisit_Label>도시 구역 방문</INH_CityDistrictVisit_Label>
+  <INH_City_Forge_Tier1_Description>화로의 1단계 도시입니다.</INH_City_Forge_Tier1_Description>
+  <INH_City_Forge_Tier1_Label>화로 도시 (1단계)</INH_City_Forge_Tier1_Label>
+  <INH_City_Forge_Tier2_Description>화로의 2단계 도시입니다.</INH_City_Forge_Tier2_Description>
+  <INH_City_Forge_Tier2_Label>화로 도시 (2단계)</INH_City_Forge_Tier2_Label>
+  <INH_City_Forge_Tier3_Description>화로의 3단계 도시입니다.</INH_City_Forge_Tier3_Description>
+  <INH_City_Forge_Tier3_Label>화로 도시 (3단계)</INH_City_Forge_Tier3_Label>
+  <INH_City_Forge_Tier4_Description>화로의 4단계 도시입니다.</INH_City_Forge_Tier4_Description>
+  <INH_City_Forge_Tier4_Label>화로 도시 (4단계)</INH_City_Forge_Tier4_Label>
+  <INH_City_Irontree_Tier1_Description>철수의 1단계 도시입니다.</INH_City_Irontree_Tier1_Description>
+  <INH_City_Irontree_Tier1_Label>철수 도시 (1단계)</INH_City_Irontree_Tier1_Label>
+  <INH_City_Irontree_Tier2_Description>철수의 2단계 도시입니다.</INH_City_Irontree_Tier2_Description>
+  <INH_City_Irontree_Tier2_Label>철수 도시 (2단계)</INH_City_Irontree_Tier2_Label>
+  <INH_City_Irontree_Tier3_Description>철수의 3단계 도시입니다.</INH_City_Irontree_Tier3_Description>
+  <INH_City_Irontree_Tier3_Label>철수 도시 (3단계)</INH_City_Irontree_Tier3_Label>
+  <INH_City_Irontree_Tier4_Description>철수의 4단계 도시입니다.</INH_City_Irontree_Tier4_Description>
+  <INH_City_Irontree_Tier4_Label>철수 도시 (4단계)</INH_City_Irontree_Tier4_Label>
+  <INH_City_Skymark_Tier1_Description>공표의 1단계 도시입니다.</INH_City_Skymark_Tier1_Description>
+  <INH_City_Skymark_Tier1_Label>공표 도시 (1단계)</INH_City_Skymark_Tier1_Label>
+  <INH_City_Skymark_Tier2_Description>공표의 2단계 도시입니다.</INH_City_Skymark_Tier2_Description>
+  <INH_City_Skymark_Tier2_Label>공표 도시 (2단계)</INH_City_Skymark_Tier2_Label>
+  <INH_City_Skymark_Tier3_Description>공표의 3단계 도시입니다.</INH_City_Skymark_Tier3_Description>
+  <INH_City_Skymark_Tier3_Label>공표 도시 (3단계)</INH_City_Skymark_Tier3_Label>
+  <INH_City_Skymark_Tier4_Description>공표의 4단계 도시입니다.</INH_City_Skymark_Tier4_Description>
+  <INH_City_Skymark_Tier4_Label>공표 도시 (4단계)</INH_City_Skymark_Tier4_Label>
+  <INH_City_Starmound_Tier1_Description>성묘의 1단계 도시입니다.</INH_City_Starmound_Tier1_Description>
+  <INH_City_Starmound_Tier1_Label>성묘 도시 (1단계)</INH_City_Starmound_Tier1_Label>
+  <INH_City_Starmound_Tier2_Description>성묘의 2단계 도시입니다.</INH_City_Starmound_Tier2_Description>
+  <INH_City_Starmound_Tier2_Label>성묘 도시 (2단계)</INH_City_Starmound_Tier2_Label>
+  <INH_City_Starmound_Tier3_Description>성묘의 3단계 도시입니다.</INH_City_Starmound_Tier3_Description>
+  <INH_City_Starmound_Tier3_Label>성묘 도시 (3단계)</INH_City_Starmound_Tier3_Label>
+  <INH_City_Starmound_Tier4_Description>성묘의 4단계 도시입니다.</INH_City_Starmound_Tier4_Description>
+  <INH_City_Starmound_Tier4_Label>성묘 도시 (4단계)</INH_City_Starmound_Tier4_Label>
+  <INH_City_Tidering_Tier1_Description>조환의 1단계 도시입니다.</INH_City_Tidering_Tier1_Description>
+  <INH_City_Tidering_Tier1_Label>조환 도시 (1단계)</INH_City_Tidering_Tier1_Label>
+  <INH_City_Tidering_Tier2_Description>조환의 2단계 도시입니다.</INH_City_Tidering_Tier2_Description>
+  <INH_City_Tidering_Tier2_Label>조환 도시 (2단계)</INH_City_Tidering_Tier2_Label>
+  <INH_City_Tidering_Tier3_Description>조환의 3단계 도시입니다.</INH_City_Tidering_Tier3_Description>
+  <INH_City_Tidering_Tier3_Label>조환 도시 (3단계)</INH_City_Tidering_Tier3_Label>
+  <INH_City_Tidering_Tier4_Description>조환의 4단계 도시입니다.</INH_City_Tidering_Tier4_Description>
+  <INH_City_Tidering_Tier4_Label>조환 도시 (4단계)</INH_City_Tidering_Tier4_Label>
+  <INH_City_Whitecrown_Tier1_Description>백관의 1단계 도시입니다.</INH_City_Whitecrown_Tier1_Description>
+  <INH_City_Whitecrown_Tier1_Label>백관 도시 (1단계)</INH_City_Whitecrown_Tier1_Label>
+  <INH_City_Whitecrown_Tier2_Description>백관의 2단계 도시입니다.</INH_City_Whitecrown_Tier2_Description>
+  <INH_City_Whitecrown_Tier2_Label>백관 도시 (2단계)</INH_City_Whitecrown_Tier2_Label>
+  <INH_City_Whitecrown_Tier3_Description>백관의 3단계 도시입니다.</INH_City_Whitecrown_Tier3_Description>
+  <INH_City_Whitecrown_Tier3_Label>백관 도시 (3단계)</INH_City_Whitecrown_Tier3_Label>
+  <INH_City_Whitecrown_Tier4_Description>백관의 4단계 도시입니다.</INH_City_Whitecrown_Tier4_Description>
+  <INH_City_Whitecrown_Tier4_Label>백관 도시 (4단계)</INH_City_Whitecrown_Tier4_Label>
+  <INH_ColonyCustodyChanged>기지 또는 거주자가 변경되었습니다. 기지를 다시 선택하세요.</INH_ColonyCustodyChanged>
+  <INH_ColonyCustodyNoPending>대기 중인 작업이 없습니다.</INH_ColonyCustodyNoPending>
+  <INH_ColonyCustodyPending>이 기지에서 대기 중인 작업</INH_ColonyCustodyPending>
+  <INH_ColonyCustodyPendingRow>{0} · {1} · 대기 중</INH_ColonyCustodyPendingRow>
+  <INH_ColonyCustodyRefused>보관 작업을 완료할 수 없습니다. 대상의 건강 상태, 징집 여부 및 수송 예약을 확인하세요. 사람이 거주하는 각 맵에는 자격을 갖춘 정착민을 최소 한 명 남겨 두고 복귀할 칸을 하나 이상 비워 두세요. 아래에 대기 중인 작업이 있으면 다시 시도하세요.</INH_ColonyCustodyRefused>
+  <INH_ColonyCustodyRelease>맵으로 돌려보내기</INH_ColonyCustodyRelease>
+  <INH_ColonyCustodyRetry>이 작업 다시 시도</INH_ColonyCustodyRetry>
+  <INH_ColonyPrototype>조정자 시제품 0.4.9. 직접 관리하는 등록된 기지 사이에서 정착민, 동물, 화물을 수송합니다. 현지 냉동 보관을 활성화하면 정착민이나 동물을 장비 및 소지품과 함께 개별적으로 보관한 뒤 같은 맵으로 돌려보낼 수 있습니다.</INH_ColonyPrototype>
+  <INH_CulturalRelayBeacon_Description>문화 신호를 중계하는 비콘입니다.</INH_CulturalRelayBeacon_Description>
+  <INH_CulturalRelayBeacon_Label>문화 중계 비콘</INH_CulturalRelayBeacon_Label>
+  <INH_DelegatedAnimal>동물</INH_DelegatedAnimal>
+  <INH_DelegatedCandidates>선택한 카라반의 원래 구성원</INH_DelegatedCandidates>
+  <INH_DelegatedCaravan>플레이어 카라반</INH_DelegatedCaravan>
+  <INH_DelegatedChooseCaravan>원래 카라반 선택</INH_DelegatedChooseCaravan>
+  <INH_DelegatedChooseSite>거점 선택 또는 새 거점 등록</INH_DelegatedChooseSite>
+  <INH_DelegatedCustodyHelp>정지한 플레이어 카라반의 현재 위치에 거점을 등록하세요. 원래 카라반에 속한 정착민이나 동물을 개별적으로 보관하되 카라반에 호위할 사람을 남겨 두세요. 보관한 대상은 원래 카라반으로 돌려보내세요.</INH_DelegatedCustodyHelp>
+  <INH_DelegatedCustodyTitle>위임 관리 거점의 냉동 보관</INH_DelegatedCustodyTitle>
+  <INH_DelegatedDetails>{0} · 소지품: {1}</INH_DelegatedDetails>
+  <INH_DelegatedDisabled>거점을 등록하거나 대상을 추가로 보관하려면 모드 설정에서 위임 관리 거점의 냉동 보관을 활성화하세요. 설정이 꺼져 있어도 보관 중인 대상을 돌려보내거나 미완료 작업을 재개할 수 있습니다.</INH_DelegatedDisabled>
+  <INH_DelegatedEnable>위임 관리 거점 등록 및 냉동 보관 활성화</INH_DelegatedEnable>
+  <INH_DelegatedEnableHint>정지한 플레이어 카라반의 현재 위치를 등록하고 호위할 사람을 남겨 둔 채 원래 구성원인 정착민이나 동물을 보관합니다. 이 설정을 꺼도 보관 중인 대상을 돌려보내거나 미완료 작업을 재개할 수 있습니다. 대상은 냉동 상태로 유지되며 유지 관리 시에는 식량만 정산합니다.</INH_DelegatedEnableHint>
+  <INH_DelegatedFrozenWarning>냉동 보관과 식량 정산만 지원합니다. 보관 중인 정착민과 동물의 허기와 건강 상태는 평소처럼 변하지 않으며 노화와 생산도 중단됩니다. 일상생활은 시뮬레이션하지 않습니다.</INH_DelegatedFrozenWarning>
+  <INH_DelegatedMissingCaravan>찾을 수 없음</INH_DelegatedMissingCaravan>
+  <INH_DelegatedNewSite>새 거점 등록</INH_DelegatedNewSite>
+  <INH_DelegatedNewSiteName>새 거점 이름</INH_DelegatedNewSiteName>
+  <INH_DelegatedNoCandidates>카라반의 정착민과 동물을 확인하려면 위치가 등록된 거점과 카라반을 선택하세요.</INH_DelegatedNoCandidates>
+  <INH_DelegatedNoCaravans>이용 가능한 플레이어 카라반이 없습니다. 원하는 위치에 카라반을 정지시키세요.</INH_DelegatedNoCaravans>
+  <INH_DelegatedNoPending>이 거점에 대기 중인 작업이 없습니다.</INH_DelegatedNoPending>
+  <INH_DelegatedNoResidents>선택한 거점에 보관 중인 대상이 없습니다.</INH_DelegatedNoResidents>
+  <INH_DelegatedOpenMaintenance>식량 관리</INH_DelegatedOpenMaintenance>
+  <INH_DelegatedOpenSupplyPreview>식량 미리 보기</INH_DelegatedOpenSupplyPreview>
+  <INH_DelegatedOriginalCaravan>원래 카라반: {0}</INH_DelegatedOriginalCaravan>
+  <INH_DelegatedPending>미완료 보관 및 복귀 작업</INH_DelegatedPending>
+  <INH_DelegatedPendingRow>{0} · {1} · {2} · 대기 중</INH_DelegatedPendingRow>
+  <INH_DelegatedPerson>정착민</INH_DelegatedPerson>
+  <INH_DelegatedProblem_CaravanAway>원래 카라반이 이 거점의 위치에 정지해 있어야 합니다.</INH_DelegatedProblem_CaravanAway>
+  <INH_DelegatedProblem_CaravanMissing>원래 카라반을 찾을 수 없습니다. 보관 중인 원래 구성원을 다른 카라반으로 돌려보낼 수 없습니다.</INH_DelegatedProblem_CaravanMissing>
+  <INH_DelegatedProblem_CaravanMoving>이 작업을 수행하려면 먼저 카라반을 정지시키세요.</INH_DelegatedProblem_CaravanMoving>
+  <INH_DelegatedProblem_CityLocked>완료되지 않은 다른 작업이 이 거점을 사용 중입니다. 대상을 이동하기 전에 해당 작업을 복구하세요.</INH_DelegatedProblem_CityLocked>
+  <INH_DelegatedProblem_Disabled>새 거점 등록과 추가 보관이 비활성화되었습니다. 기존 대상의 복귀와 작업 복구는 계속 가능합니다.</INH_DelegatedProblem_Disabled>
+  <INH_DelegatedProblem_Ineligible>선택한 원래 구성원은 아직 준비되지 않았습니다. 대상의 건강 상태와 징집 여부, 카라반의 소유자를 확인하세요.</INH_DelegatedProblem_Ineligible>
+  <INH_DelegatedProblem_NoEscort>원래 카라반에 호위 자격을 갖춘 사람을 최소 한 명 남겨 두세요.</INH_DelegatedProblem_NoEscort>
+  <INH_DelegatedProblem_Occupied>이 위치에는 이미 맵이나 정착지 또는 등록된 거점이 있습니다.</INH_DelegatedProblem_Occupied>
+  <INH_DelegatedProblem_PendingCustody>먼저 완료되지 않은 보관 또는 복귀 작업을 다시 시도하세요.</INH_DelegatedProblem_PendingCustody>
+  <INH_DelegatedProblem_PendingRations>먼저 식량 관리 화면에서 완료되지 않은 식량 차감 작업을 복구하세요.</INH_DelegatedProblem_PendingRations>
+  <INH_DelegatedProblem_Reserved>원래 카라반의 이 구성원은 다른 수송이나 작업에 예약되어 있습니다.</INH_DelegatedProblem_Reserved>
+  <INH_DelegatedProblem_Unknown>이 작업은 확인이 필요합니다. 원래 카라반과 대상을 확인하세요.</INH_DelegatedProblem_Unknown>
+  <INH_DelegatedProblem_Unlocated>이전에 만든 이 거점은 세계 지도에 위치가 등록되어 있지 않습니다. 위치가 확인된 거점을 선택하거나 새로 등록하세요.</INH_DelegatedProblem_Unlocated>
+  <INH_DelegatedReadUnavailable>거점 또는 원래 카라반 정보를 읽을 수 없습니다. 게임 상태를 확인하고 이 화면을 다시 여세요.</INH_DelegatedReadUnavailable>
+  <INH_DelegatedRegisterHelp>새 거점을 등록하려면 정지한 카라반을 선택하고 이름을 입력하세요. 기존 맵이나 정착지, 등록된 거점은 대체할 수 없습니다.</INH_DelegatedRegisterHelp>
+  <INH_DelegatedRegisterHere>이 위치 등록</INH_DelegatedRegisterHere>
+  <INH_DelegatedRelease>원래 카라반으로 돌려보내기</INH_DelegatedRelease>
+  <INH_DelegatedResidents>이 거점에 보관 중인 대상</INH_DelegatedResidents>
+  <INH_DelegatedRetry>이 작업 다시 시도</INH_DelegatedRetry>
+  <INH_DelegatedSite>위임 관리 거점</INH_DelegatedSite>
+  <INH_DelegatedStore>보관하기</INH_DelegatedStore>
+</LanguageData>

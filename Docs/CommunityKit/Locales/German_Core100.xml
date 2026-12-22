@@ -1,0 +1,103 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <INH_WorldTitle>Inheritance Sphere – Welt</INH_WorldTitle>
+  <INH_WorldNewWorld>Abstrakte Städte der sechs Nationen zu neuen Welten hinzufügen</INH_WorldNewWorld>
+  <INH_WorldOverview>Übersicht der sechs Nationen</INH_WorldOverview>
+  <INH_WorldPeace>Im Frieden</INH_WorldPeace>
+  <INH_WorldCapital>Hauptstadt</INH_WorldCapital>
+  <INH_WorldTemporary>Provisorische Hauptstadt</INH_WorldTemporary>
+  <INH_WorldLocation>Weltkoordinaten: {0}</INH_WorldLocation>
+  <INH_Culture_starmound>Kultur von Starmound</INH_Culture_starmound>
+  <INH_Culture_irontree>Kultur von Irontree</INH_Culture_irontree>
+  <INH_Culture_forge>Kultur von Forge</INH_Culture_forge>
+  <INH_Culture_whitecrown>Kultur von Whitecrown</INH_Culture_whitecrown>
+  <INH_Culture_tidering>Kultur von Tidering</INH_Culture_tidering>
+  <INH_Culture_skymark>Kultur von Skymark</INH_Culture_skymark>
+  <INH_CoreTitle>Inheritance Sphere – Kern</INH_CoreTitle>
+  <INH_Modules>Geladene Inheritance-Sphere-Module: {0}</INH_Modules>
+  <INH_Diagnostics>Ausführliches Diagnoseprotokoll aktivieren</INH_Diagnostics>
+  <INH_SaveScope>Weltkennung: {0}</INH_SaveScope>
+  <INH_NoWorld>Beim Start eines neuen Spiels wird eine Speicherkennung zugewiesen.</INH_NoWorld>
+  <INH_ColonyTitle>Inheritance Sphere – Kolonie</INH_ColonyTitle>
+  <INH_ColonyRegisterMaps>Aktuelle Spielerkarten beim Koordinator registrieren</INH_ColonyRegisterMaps>
+  <INH_ColonyOverview>Basen und Transporte</INH_ColonyOverview>
+  <INH_ColonyDirect>Direkte Kontrolle</INH_ColonyDirect>
+  <INH_ColonyDelegated>Delegierte Verwaltung</INH_ColonyDelegated>
+  <INH_ColonyNoTransport>Keine Transporte registriert.</INH_ColonyNoTransport>
+  <INH_ColonyMapStock>{0} Kolonisten und {1} Einheiten Stahl auf der Karte</INH_ColonyMapStock>
+  <INH_Transport_Planning>Planung</INH_Transport_Planning>
+  <INH_Transport_Reserved>Reserviert</INH_Transport_Reserved>
+  <INH_Transport_Departing>Abreise läuft</INH_Transport_Departing>
+  <INH_Transport_InTransit>Unterwegs</INH_Transport_InTransit>
+  <INH_Transport_Arriving>Ankunft läuft</INH_Transport_Arriving>
+  <INH_Transport_Arrived>Angekommen</INH_Transport_Arrived>
+  <INH_Transport_Cancelling>Abbruch läuft</INH_Transport_Cancelling>
+  <INH_Transport_Cancelled>Abgebrochen</INH_Transport_Cancelled>
+  <INH_ColonyPhysicalRow>{0} → {1}  |  Physischer Transport: {2} Personen / {3} bestellte Gegenstände  |  {4}</INH_ColonyPhysicalRow>
+  <INH_ColonyPhysicalAttention>Die Reisegruppe oder Ladung hat sich geändert. Der Transport pausiert; überprüfe die ursprünglichen Gegenstände.</INH_ColonyPhysicalAttention>
+  <INH_Physical_Reserved>Reserviert</INH_Physical_Reserved>
+  <INH_Physical_Departing>Abreise wird geprüft</INH_Physical_Departing>
+  <INH_Physical_InTransit>Unterwegs</INH_Physical_InTransit>
+  <INH_Physical_Arriving>Ankunft wird geprüft</INH_Physical_Arriving>
+  <INH_Physical_Arrived>Angekommen</INH_Physical_Arrived>
+  <INH_Physical_Cancelled>Abgebrochen</INH_Physical_Cancelled>
+  <INH_Physical_NeedsAttention>Überprüfung erforderlich</INH_Physical_NeedsAttention>
+  <INH_ColonyEnablePhysical>Prototyp für physischen Transport aktivieren</INH_ColonyEnablePhysical>
+  <INH_ColonyEnablePhysicalHint>Transportiert Personen und Güter zwischen registrierten, direkt kontrollierten Basen. Physischer Transport zu delegierten Basen ist noch nicht verfügbar.</INH_ColonyEnablePhysicalHint>
+  <INH_ColonyNewPhysical>Transport planen</INH_ColonyNewPhysical>
+  <INH_ColonyDispatch>Losschicken</INH_ColonyDispatch>
+  <INH_ColonyCancel>Reservierung aufheben</INH_ColonyCancel>
+  <INH_ColonyResumeRoute>Route fortsetzen</INH_ColonyResumeRoute>
+  <INH_ColonyEnter>Ziel betreten</INH_ColonyEnter>
+  <INH_ColonyCommandRefused>Die Aktion konnte nicht ausgeführt werden. Überprüfe den Transportstatus, die Position der Reisegruppe und die verbleibende Ladung. Eine bereits aufgebrochene Karawane kann ihre Route über die Transportliste fortsetzen.</INH_ColonyCommandRefused>
+  <INH_ColonyOrderHelp>Eine Reservierung bewegt zunächst nichts. Starte die Abreise über die Transportliste, um aus den ausgewählten Personen und Gütern eine Karawane zu bilden.</INH_ColonyOrderHelp>
+  <INH_ColonySource>Herkunft</INH_ColonySource>
+  <INH_ColonyDestination>Ziel</INH_ColonyDestination>
+  <INH_ColonyChooseBase>Basis auswählen</INH_ColonyChooseBase>
+  <INH_ColonyNeedTwoBases>Registriere mindestens zwei direkt vom Spieler kontrollierte Basen beim Koordinator.</INH_ColonyNeedTwoBases>
+  <INH_ColonyChooseSource>Wähle einen Ausgangsort, um Personen und Ladung auszuwählen.</INH_ColonyChooseSource>
+  <INH_ColonyParty>Reisegruppe</INH_ColonyParty>
+  <INH_ColonyCargo>Ladung und Mengen</INH_ColonyCargo>
+  <INH_ColonyNoParty>Keine Person ist zur Abreise bereit. Überprüfe Einberufungen, Verletzungen und andere Reservierungen.</INH_ColonyNoParty>
+  <INH_ColonyNoCargo>Keine Ladung verfügbar. Überprüfe verbotene Gegenstände und andere Reservierungen.</INH_ColonyNoCargo>
+  <INH_ColonyAvailable>Verfügbar: {0}</INH_ColonyAvailable>
+  <INH_ColonyJourneySupply>Reisevorräte</INH_ColonyJourneySupply>
+  <INH_ColonySupplyHint>Reisevorräte dürfen verbraucht werden. Der Transport pausiert, wenn zu liefernde Güter fehlen.</INH_ColonySupplyHint>
+  <INH_ColonyOrderSummary>{0} Personen, {1} Gegenstände ausgewählt</INH_ColonyOrderSummary>
+  <INH_ColonyReserve>Transport reservieren</INH_ColonyReserve>
+  <INH_ColonySearchCargo>Ladung durchsuchen</INH_ColonySearchCargo>
+  <INH_ColonyLossItem>{0}: {1} vorgesehen, {2} verbleibend</INH_ColonyLossItem>
+  <INH_ColonyLossHelp>Vergleiche die vorgesehenen Mengen mit den verbleibenden ursprünglichen Gütern. Wenn du den Verlust akzeptierst, wird der Transport mit dem Rest fortgesetzt; verlorene Gegenstände werden nicht ersetzt. Falls sich die Ladung ändert, überprüfe sie erneut. Eine unterbrochene Route kann über die Transportliste fortgesetzt werden.</INH_ColonyLossHelp>
+  <INH_ColonyAcceptLoss>Verlust akzeptieren und fortfahren</INH_ColonyAcceptLoss>
+  <INH_ColonyInspectLoss>Lieferverluste prüfen</INH_ColonyInspectLoss>
+  <INH_ColonyRecheck>Erneut prüfen</INH_ColonyRecheck>
+  <INH_ColonyLossAccepted>Bestätigte Lieferverluste: {0} Gegenstände</INH_ColonyLossAccepted>
+  <INH_ColonyLossTotal>Neu zu bestätigende Lieferverluste: {0} Gegenstände</INH_ColonyLossTotal>
+  <INH_ColonyKeepHeld>Transport weiterhin pausieren</INH_ColonyKeepHeld>
+  <INH_ColonyAnimals>Tiere (ein Kolonist muss sie begleiten)</INH_ColonyAnimals>
+  <INH_ColonyAnimalParty>Begleitende Tiere: {0}</INH_ColonyAnimalParty>
+  <INH_ColonyAnimalOrderSummary>{0} Kolonisten, {1} Tiere, {2} Gegenstände ausgewählt</INH_ColonyAnimalOrderSummary>
+  <INH_ColonyMass>Masse einschließlich Ausrüstung und getragener Gegenstände: {0} / {1} kg</INH_ColonyMass>
+  <INH_ColonyOverweight>Verringere die Ladung oder füge Träger hinzu</INH_ColonyOverweight>
+  <INH_ColonySelectionChanged>Die ausgewählten Personen oder die Ladung haben sich geändert. Überprüfe deine Auswahl.</INH_ColonySelectionChanged>
+  <INH_ColonyFoodDays>Vorräte am Ausgangsort: ungefähr {0} Tage</INH_ColonyFoodDays>
+  <INH_ColonyFoodUnknown>Wähle eine Reisegruppe, um die Vorräte zu schätzen.</INH_ColonyFoodUnknown>
+  <INH_ColonyFoodUnbounded>Vorräte am Ausgangsort: kurzfristig unbegrenzt</INH_ColonyFoodUnbounded>
+  <INH_ColonyFoodHint>Gelände und Verderb können diese Schätzung verändern. Auch zur Lieferung bestimmte Nahrung kann verbraucht werden; weise Reisevorräte zu, damit deren Verbrauch den Transport nicht pausiert.</INH_ColonyFoodHint>
+  <INH_ColonyEnableCustody>Prototyp für Kryoschlaf-Verwahrung aktivieren</INH_ColonyEnableCustody>
+  <INH_ColonyCustody>Lokale Kryoschlaf-Verwahrung</INH_ColonyCustody>
+  <INH_ColonyCustodyFrozenWarning>Während der Verwahrung ruhen normale Ernährung, biologisches Altern und Produktion. Das chronologische Alter steigt mit der Weltzeit weiter an.</INH_ColonyCustodyFrozenWarning>
+  <INH_ColonyCustodyHelp>Verwahre einen Kolonisten oder ein Tier mitsamt Ausrüstung, Kleidung und getragenen Gegenständen und bringe ihn oder es anschließend auf ein freies Feld derselben geladenen Karte zurück. Auf jeder bewohnten Karte muss mindestens ein geeigneter Kolonist verbleiben.</INH_ColonyCustodyHelp>
+  <INH_ColonyCustodyUnavailable>Aktiviere die Kryoschlaf-Verwahrung in den Mod-Einstellungen und lade einen Spielstand.</INH_ColonyCustodyUnavailable>
+  <INH_ColonyCustodyStoreDisabled>Aktiviere die Kryoschlaf-Verwahrung in den Mod-Einstellungen, um weitere Personen oder Tiere zu verwahren. Bereits Verwahrte können weiterhin auf diese Karte zurückkehren; ausstehende Vorgänge können erneut gestartet werden.</INH_ColonyCustodyStoreDisabled>
+  <INH_ColonyCustodyNoBases>Registriere zuerst eine geladene Spielerbasis beim Koordinator.</INH_ColonyCustodyNoBases>
+  <INH_ColonyCustodyBase>Verwahrungsbasis</INH_ColonyCustodyBase>
+  <INH_ColonyCustodyCandidates>Auf dieser Karte verfügbare Personen und Tiere</INH_ColonyCustodyCandidates>
+  <INH_ColonyCustodyStored>In dieser Basis verwahrte Personen und Tiere</INH_ColonyCustodyStored>
+  <INH_ColonyCustodyNoCandidates>Keine Kolonisten oder Tiere verfügbar. Überprüfe Einberufungen, Gesundheitszustand und Transportreservierungen.</INH_ColonyCustodyNoCandidates>
+  <INH_ColonyCustodyNoStored>Keine Kolonisten oder Tiere in dieser Basis verwahrt.</INH_ColonyCustodyNoStored>
+  <INH_ColonyCustodyPerson>Kolonist</INH_ColonyCustodyPerson>
+  <INH_ColonyCustodyAnimal>Tier</INH_ColonyCustodyAnimal>
+  <INH_ColonyCustodyDetails>{0} · Getragene Gegenstände: {1}</INH_ColonyCustodyDetails>
+  <INH_ColonyCustodyStore>In Verwahrung nehmen</INH_ColonyCustodyStore>
+</LanguageData>

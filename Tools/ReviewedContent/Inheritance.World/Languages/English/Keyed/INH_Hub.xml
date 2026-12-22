@@ -1,0 +1,186 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <INH_Hub_Home>Home</INH_Hub_Home>
+  <INH_Hub_Overview>Overview</INH_Hub_Overview>
+  <INH_Hub_Alerts>Alerts</INH_Hub_Alerts>
+  <INH_Hub_Shortcuts>Shortcuts</INH_Hub_Shortcuts>
+  <INH_Hub_Nations>Six nations</INH_Hub_Nations>
+  <INH_Hub_Powers>Relations</INH_Hub_Powers>
+  <INH_Hub_Exchange>Exchange</INH_Hub_Exchange>
+  <INH_Hub_Treaties>Diplomacy &amp; treaties</INH_Hub_Treaties>
+  <INH_Hub_Borders>Borders</INH_Hub_Borders>
+  <INH_Hub_Allegiance>Allegiance &amp; rank</INH_Hub_Allegiance>
+  <INH_Hub_Colony>Colony &amp; outposts</INH_Hub_Colony>
+  <INH_Hub_Growth>City growth</INH_Hub_Growth>
+  <INH_Hub_Sites>Outposts &amp; transport</INH_Hub_Sites>
+  <INH_Hub_Transport>Routes</INH_Hub_Transport>
+  <INH_Hub_Food>Food</INH_Hub_Food>
+  <INH_Hub_Culture>Culture &amp; records</INH_Hub_Culture>
+  <INH_Hub_Festivals>Festivals &amp; relics</INH_Hub_Festivals>
+  <INH_Hub_Relics>Heirlooms</INH_Hub_Relics>
+  <INH_Hub_Genetics>Genes &amp; building</INH_Hub_Genetics>
+  <INH_Hub_Building>Buildings</INH_Hub_Building>
+  <INH_Hub_Craft>Crafts</INH_Hub_Craft>
+  <INH_Hub_Defense>Swarm and defense</INH_Hub_Defense>
+  <INH_Hub_Threat>Swarm &amp; defense</INH_Hub_Threat>
+  <INH_Hub_Relief>Relief</INH_Hub_Relief>
+  <INH_Hub_Retake>Evacuation</INH_Hub_Retake>
+  <INH_Hub_Records>Chronicles and goals</INH_Hub_Records>
+  <INH_Hub_News>Gazette &amp; chronicle</INH_Hub_News>
+  <INH_Hub_Lira>Stories</INH_Hub_Lira>
+  <INH_Hub_Library>Library</INH_Hub_Library>
+  <INH_Hub_Goals>Victory paths</INH_Hub_Goals>
+  <INH_Hub_Legacy>Legacy</INH_Hub_Legacy>
+  <INH_Hub_Guide>Quick guide</INH_Hub_Guide>
+  <INH_Hub_FourDlcHub>Expansion features</INH_Hub_FourDlcHub>
+  <INH_Hub_CampaignPresetAndBalance>World settings</INH_Hub_CampaignPresetAndBalance>
+  <INH_Hub_FactionSituation>Compare nations</INH_Hub_FactionSituation>
+  <INH_Hub_Intrigue>Investigate intrigue</INH_Hub_Intrigue>
+  <INH_Hub_CulturalQuestBoard>Cultural quests</INH_Hub_CulturalQuestBoard>
+  <INH_Hub_TradeLedgerAndTariff>Trade and tariffs</INH_Hub_TradeLedgerAndTariff>
+  <INH_Hub_CulturalOrderTerminal>Order specialties</INH_Hub_CulturalOrderTerminal>
+  <INH_Hub_SixNationTreaty>Treaties and council</INH_Hub_SixNationTreaty>
+  <INH_Hub_SixNationOfficeAndHonor>Offices and charters</INH_Hub_SixNationOfficeAndHonor>
+  <INH_Hub_WorldAtlasAndSafety>City atlas</INH_Hub_WorldAtlasAndSafety>
+  <INH_Hub_DistrictEncounterAndHospitality>Markets and guests</INH_Hub_DistrictEncounterAndHospitality>
+  <INH_Hub_PlayerCityTier>City benefits</INH_Hub_PlayerCityTier>
+  <INH_Hub_ProsperityOverview>Prosperity</INH_Hub_ProsperityOverview>
+  <INH_Hub_ColonyOverview>Manage settlements</INH_Hub_ColonyOverview>
+  <INH_Hub_DelegatedMaintenance>Upkeep and supply</INH_Hub_DelegatedMaintenance>
+  <INH_Hub_DelegatedCustody>Residents</INH_Hub_DelegatedCustody>
+  <INH_Hub_DelegatedRosterAndCrisis>Staffing and crises</INH_Hub_DelegatedRosterAndCrisis>
+  <INH_Hub_DelegatedMedicalTriage>Medical supplies</INH_Hub_DelegatedMedicalTriage>
+  <INH_Hub_DelegatedFacilityUpgrade>Upgrade facilities</INH_Hub_DelegatedFacilityUpgrade>
+  <INH_Hub_CaravanLogisticsPlanner>Plan a caravan</INH_Hub_CaravanLogisticsPlanner>
+  <INH_Hub_FestivalCalendarAndPlanner>Plan a festival</INH_Hub_FestivalCalendarAndPlanner>
+  <INH_Hub_GeneBrowser>Gene and xenotype guide</INH_Hub_GeneBrowser>
+  <INH_Hub_ArchitectureBlueprintGuide>Building guide</INH_Hub_ArchitectureBlueprintGuide>
+  <INH_Hub_TechExchange>Select joint research</INH_Hub_TechExchange>
+  <INH_Hub_TechAndMasterworkBoard>Technology and masterworks</INH_Hub_TechAndMasterworkBoard>
+  <INH_Hub_OrbitalRelayAndRuins>Orbital relay and ruins</INH_Hub_OrbitalRelayAndRuins>
+  <INH_Hub_SwarmCampaignCommand>Plan joint defense</INH_Hub_SwarmCampaignCommand>
+  <INH_Hub_CityDefense>Send relief</INH_Hub_CityDefense>
+  <INH_Hub_OccupationAndEvacuation>Evacuate or reclaim</INH_Hub_OccupationAndEvacuation>
+  <INH_Hub_RefugeeAndAsylumCenter>Offer asylum</INH_Hub_RefugeeAndAsylumCenter>
+  <INH_Hub_SphereGazette>All issues</INH_Hub_SphereGazette>
+  <INH_Hub_Chronicle>Read the chronicle</INH_Hub_Chronicle>
+  <INH_Hub_LiraStoryTheater>Listen to Lira</INH_Hub_LiraStoryTheater>
+  <INH_Hub_Codex>Browse literature</INH_Hub_Codex>
+  <INH_Hub_HomeOnThisWorld>Home on This World</INH_Hub_HomeOnThisWorld>
+  <INH_Hub_SphereAchievements>Achievements</INH_Hub_SphereAchievements>
+  <INH_Hub_GenerationalLegacyArchive>Generational archive</INH_Hub_GenerationalLegacyArchive>
+  <INH_Hub_ApprenticeshipAndBonds>Apprentices and mentors</INH_Hub_ApprenticeshipAndBonds>
+  <INH_Hub_Title>Inheritance</INH_Hub_Title>
+  <INH_Hub_Tooltip>Review your allegiance, city growth, diplomacy and swarm alerts.</INH_Hub_Tooltip>
+  <INH_Hub_NoData>No records yet.</INH_Hub_NoData>
+  <INH_Hub_Disabled>Currently unavailable.</INH_Hub_Disabled>
+  <INH_Hub_Inactive>Waiting for the campaign to start.</INH_Hub_Inactive>
+  <INH_Hub_Fault>Failed to restore. Keep the original save.</INH_Hub_Fault>
+  <INH_Hub_Day>Day {0}</INH_Hub_Day>
+  <INH_Hub_Identity>Allegiance</INH_Hub_Identity>
+  <INH_Hub_Free>Unaffiliated</INH_Hub_Free>
+  <INH_Hub_Patron>Protected by {0}</INH_Hub_Patron>
+  <INH_Hub_Joined>Member of {0}</INH_Hub_Joined>
+  <INH_Hub_Founded>Independent nation</INH_Hub_Founded>
+  <INH_Hub_Advance>Independence</INH_Hub_Advance>
+  <INH_Hub_Political>Review political choices</INH_Hub_Political>
+  <INH_Hub_City>City rank</INH_Hub_City>
+  <INH_Hub_CurrentRank>{0} · {1}</INH_Hub_CurrentRank>
+  <INH_Hub_NextRank>Next rank · {0}</INH_Hub_NextRank>
+  <INH_Hub_Requirements>{0} settlers, {1} beds, {2} nutrition, {3} work or research stations, {4} cultural buildings, {5} silver</INH_Hub_Requirements>
+  <INH_Hub_Top>Highest rank reached.</INH_Hub_Top>
+  <INH_Hub_Settle>Establish a home.</INH_Hub_Settle>
+  <INH_Hub_Today>Current goals</INH_Hub_Today>
+  <INH_Hub_AimNation>Learn about neighboring nations</INH_Hub_AimNation>
+  <INH_Hub_AimRelief>Relieve a besieged city</INH_Hub_AimRelief>
+  <INH_Hub_AimFood>Check supplies</INH_Hub_AimFood>
+  <INH_Hub_AimDiplomacy>Answer a diplomatic letter</INH_Hub_AimDiplomacy>
+  <INH_Hub_AimGrowth>Review the next promotion</INH_Hub_AimGrowth>
+  <INH_Hub_AimLegacy>Preserve a legacy</INH_Hub_AimLegacy>
+  <INH_Hub_Latest>Latest headlines</INH_Hub_Latest>
+  <INH_Hub_Issue>Issue {0} · {1}</INH_Hub_Issue>
+  <INH_Hub_Urgent>Urgent alerts</INH_Hub_Urgent>
+  <INH_Hub_Calm>No urgent alerts.</INH_Hub_Calm>
+  <INH_Hub_Sieges>Cities under siege · {0}</INH_Hub_Sieges>
+  <INH_Hub_Occupied>Occupied cities · {0}</INH_Hub_Occupied>
+  <INH_Hub_OutpostAlerts>Outpost alerts · {0}</INH_Hub_OutpostAlerts>
+  <INH_Hub_Letters>Pending letters · {0}</INH_Hub_Letters>
+  <INH_Hub_Reply>Read diplomatic letter</INH_Hub_Reply>
+  <INH_Hub_Relation>Mean diplomatic relations · {0}   Cities · {1}</INH_Hub_Relation>
+  <INH_Hub_Capital>Capital · {0}</INH_Hub_Capital>
+  <INH_Hub_Charters>Treaties signed · {0}/18</INH_Hub_Charters>
+  <INH_Hub_Territory>Cycle territory display</INH_Hub_Territory>
+  <INH_Hub_Focus>Locate on map</INH_Hub_Focus>
+  <INH_Hub_Send>Choose a gift</INH_Hub_Send>
+  <INH_Hub_Season>24 seasonal festivals</INH_Hub_Season>
+  <INH_Hub_Collection>Heirlooms · {0}</INH_Hub_Collection>
+  <INH_Hub_Genes>{0} genes and {1} xenotypes</INH_Hub_Genes>
+  <INH_Hub_GenOff>Genetics is disabled.</INH_Hub_GenOff>
+  <INH_Hub_Danger>Threat · {0}/{1}</INH_Hub_Danger>
+  <INH_Hub_Ritual>Home on This World · {0}/{1}</INH_Hub_Ritual>
+  <INH_Hub_AidPlan>Prepare for the swarm</INH_Hub_AidPlan>
+  <INH_Hub_RouteCount>Supply routes · {0}</INH_Hub_RouteCount>
+  <INH_Hub_Forecast>Forecast for {0} days</INH_Hub_Forecast>
+  <INH_Hub_Stock>{0} days of food. Expected nutrition lost to spoilage · {1}.</INH_Hub_Stock>
+  <INH_Hub_NewBase>Establish an outpost</INH_Hub_NewBase>
+  <INH_Hub_Specialty>Change specialty</INH_Hub_Specialty>
+  <INH_Hub_Supply>Send 10 food</INH_Hub_Supply>
+  <INH_Hub_Collect>Collect shipment</INH_Hub_Collect>
+  <INH_Hub_FirstBase>First outpost</INH_Hub_FirstBase>
+  <INH_Hub_NoColony>Outpost information unavailable.</INH_Hub_NoColony>
+  <INH_Hub_Dev>Developer tools</INH_Hub_Dev>
+  <INH_Hub_Sync>Resync cities</INH_Hub_Sync>
+  <INH_Hub_Activate>Start on an older save</INH_Hub_Activate>
+  <INH_Hub_Route>Starting culture · {0}</INH_Hub_Route>
+  <INH_Hub_Trigger>Trigger Lira event</INH_Hub_Trigger>
+  <INH_Hub_Tomorrow>Advance one day</INH_Hub_Tomorrow>
+  <INH_Hub_Register>Register home maps</INH_Hub_Register>
+  <INH_Hub_Safety>Custody audit</INH_Hub_Safety>
+  <INH_Hub_Pending>Pending · {0}   Unresolved · {1}</INH_Hub_Pending>
+  <INH_Hub_Return>Leave district</INH_Hub_Return>
+  <INH_Hub_CloseCity>View current district</INH_Hub_CloseCity>
+  <INH_Hub_Check>Rescue requirements</INH_Hub_Check>
+  <INH_Hub_Done>Complete</INH_Hub_Done>
+  <INH_Hub_Review>Review needed</INH_Hub_Review>
+  <INH_Hub_NoIssue>No issues yet.</INH_Hub_NoIssue>
+  <INH_Hub_GoalText>{0} · {1}</INH_Hub_GoalText>
+  <INH_Hub_Open>Choose a path to autonomy.</INH_Hub_Open>
+  <INH_Hub_Negotiating>Negotiating autonomy.</INH_Hub_Negotiating>
+  <INH_Hub_War>War of independence in progress.</INH_Hub_War>
+  <INH_Hub_Purchased>Autonomy purchased.</INH_Hub_Purchased>
+  <INH_Hub_Defended>War of independence won.</INH_Hub_Defended>
+  <INH_Hub_Relations>Relations with your settlement · {0}</INH_Hub_Relations>
+  <INH_Hub_Spring>Spring</INH_Hub_Spring>
+  <INH_Hub_Summer>Summer</INH_Hub_Summer>
+  <INH_Hub_Autumn>Autumn</INH_Hub_Autumn>
+  <INH_Hub_Winter>Winter</INH_Hub_Winter>
+  <INH_Hub_FestivalRow>{0} · held {1} times</INH_Hub_FestivalRow>
+  <INH_Hub_Local>Territory · {0}</INH_Hub_Local>
+  <INH_Hub_AimStart>Prepare your first settlement</INH_Hub_AimStart>
+  <INH_Hub_Rank1>Settlers</INH_Hub_Rank1>
+  <INH_Hub_Rank2>Settlement</INH_Hub_Rank2>
+  <INH_Hub_Rank3>Town</INH_Hub_Rank3>
+  <INH_Hub_Rank4>City</INH_Hub_Rank4>
+  <INH_Hub_Planning>Planning</INH_Hub_Planning>
+  <INH_Hub_Reserved>Reserved</INH_Hub_Reserved>
+  <INH_Hub_Departing>Departing</INH_Hub_Departing>
+  <INH_Hub_InTransit>In transit</INH_Hub_InTransit>
+  <INH_Hub_Arriving>Arriving</INH_Hub_Arriving>
+  <INH_Hub_Cancelling>Cancelling</INH_Hub_Cancelling>
+  <INH_Hub_Armed>Supply ready</INH_Hub_Armed>
+  <INH_Hub_Previous>Previous reading</INH_Hub_Previous>
+  <INH_Hub_Next>Next reading</INH_Hub_Next>
+  <INH_Hub_Volume>Reading · {0}/{1}</INH_Hub_Volume>
+  <INH_Hub_Delivered>Food delivered.</INH_Hub_Delivered>
+  <INH_Hub_Established>Outpost established.</INH_Hub_Established>
+  <INH_Hub_Outpost>Outpost</INH_Hub_Outpost>
+  <INH_Hub_SafetyCount>Active · {0}   Disposal confirmed · {1}</INH_Hub_SafetyCount>
+  <INH_Hub_Remaining>Unresolved and present · {0}</INH_Hub_Remaining>
+  <INH_Hub_Permit>Ready for a new batch.</INH_Hub_Permit>
+  <INH_Hub_Block>A new batch is blocked.</INH_Hub_Block>
+  <INH_Hub_Rank5>Inheritance city</INH_Hub_Rank5>
+  <INH_Hub_Invite>Invite traders</INH_Hub_Invite>
+  <INH_Hub_Aid>Request reinforcements</INH_Hub_Aid>
+  <INH_Hub_AtLimit>All current promotion stages reached.</INH_Hub_AtLimit>
+  <INH_Hub_DefenseGoals>Defense &amp; victory</INH_Hub_DefenseGoals>
+</LanguageData>

@@ -1,0 +1,507 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+  <ThoughtDef>
+  <defName>INH_FourSeasonFestival_Starmound_Spring_Thought</defName>
+  <durationDays>3</durationDays>
+  <stackLimit>1</stackLimit>
+    <stages><li>  <label>starmound spring festival</label>
+  <description>I took part in the Starmound Spring Festival.</description>
+  <baseMoodEffect>4</baseMoodEffect>
+    </li></stages>
+  </ThoughtDef>
+  <TaleDef>
+  <defName>INH_FourSeasonFestival_Starmound_Spring_Tale</defName>
+  <label>starmound spring festival</label>
+  <taleClass>Tale_SinglePawn</taleClass>
+  <type>Volatile</type>
+  <baseInterest>1.0</baseInterest>
+    <rulePack><rulesStrings>
+  <li>tale_noun-&gt;[PAWN_nameDef] attending the Starmound Spring Festival</li>
+  <li>image-&gt;[PAWN_nameFull] celebrating the Starmound Spring Festival</li>
+  <li>desc_sentence-&gt;The gathering celebrates a season shared together.</li>
+    </rulesStrings></rulePack>
+  </TaleDef>
+  <ThoughtDef>
+  <defName>INH_FourSeasonFestival_Starmound_Summer_Thought</defName>
+  <durationDays>3</durationDays>
+  <stackLimit>1</stackLimit>
+    <stages><li>  <label>starmound summer festival</label>
+  <description>I took part in the Starmound Summer Festival.</description>
+  <baseMoodEffect>4</baseMoodEffect>
+    </li></stages>
+  </ThoughtDef>
+  <TaleDef>
+  <defName>INH_FourSeasonFestival_Starmound_Summer_Tale</defName>
+  <label>starmound summer festival</label>
+  <taleClass>Tale_SinglePawn</taleClass>
+  <type>Volatile</type>
+  <baseInterest>1.0</baseInterest>
+    <rulePack><rulesStrings>
+  <li>tale_noun-&gt;[PAWN_nameDef] attending the Starmound Summer Festival</li>
+  <li>image-&gt;[PAWN_nameFull] celebrating the Starmound Summer Festival</li>
+  <li>desc_sentence-&gt;The gathering celebrates a season shared together.</li>
+    </rulesStrings></rulePack>
+  </TaleDef>
+  <ThoughtDef>
+  <defName>INH_FourSeasonFestival_Starmound_Autumn_Thought</defName>
+  <durationDays>3</durationDays>
+  <stackLimit>1</stackLimit>
+    <stages><li>  <label>starmound autumn festival</label>
+  <description>I took part in the Starmound Autumn Festival.</description>
+  <baseMoodEffect>4</baseMoodEffect>
+    </li></stages>
+  </ThoughtDef>
+  <TaleDef>
+  <defName>INH_FourSeasonFestival_Starmound_Autumn_Tale</defName>
+  <label>starmound autumn festival</label>
+  <taleClass>Tale_SinglePawn</taleClass>
+  <type>Volatile</type>
+  <baseInterest>1.0</baseInterest>
+    <rulePack><rulesStrings>
+  <li>tale_noun-&gt;[PAWN_nameDef] attending the Starmound Autumn Festival</li>
+  <li>image-&gt;[PAWN_nameFull] celebrating the Starmound Autumn Festival</li>
+  <li>desc_sentence-&gt;The gathering celebrates a season shared together.</li>
+    </rulesStrings></rulePack>
+  </TaleDef>
+  <ThoughtDef>
+  <defName>INH_FourSeasonFestival_Starmound_Winter_Thought</defName>
+  <durationDays>3</durationDays>
+  <stackLimit>1</stackLimit>
+    <stages><li>  <label>starmound winter festival</label>
+  <description>I took part in the Starmound Winter Festival.</description>
+  <baseMoodEffect>4</baseMoodEffect>
+    </li></stages>
+  </ThoughtDef>
+  <TaleDef>
+  <defName>INH_FourSeasonFestival_Starmound_Winter_Tale</defName>
+  <label>starmound winter festival</label>
+  <taleClass>Tale_SinglePawn</taleClass>
+  <type>Volatile</type>
+  <baseInterest>1.0</baseInterest>
+    <rulePack><rulesStrings>
+  <li>tale_noun-&gt;[PAWN_nameDef] attending the Starmound Winter Festival</li>
+  <li>image-&gt;[PAWN_nameFull] celebrating the Starmound Winter Festival</li>
+  <li>desc_sentence-&gt;The gathering celebrates a season shared together.</li>
+    </rulesStrings></rulePack>
+  </TaleDef>
+  <ThoughtDef>
+  <defName>INH_FourSeasonFestival_Irontree_Spring_Thought</defName>
+  <durationDays>3</durationDays>
+  <stackLimit>1</stackLimit>
+    <stages><li>  <label>irontree spring festival</label>
+  <description>I took part in the Irontree Spring Festival.</description>
+  <baseMoodEffect>4</baseMoodEffect>
+    </li></stages>
+  </ThoughtDef>
+  <TaleDef>
+  <defName>INH_FourSeasonFestival_Irontree_Spring_Tale</defName>
+  <label>irontree spring festival</label>
+  <taleClass>Tale_SinglePawn</taleClass>
+  <type>Volatile</type>
+  <baseInterest>1.0</baseInterest>
+    <rulePack><rulesStrings>
+  <li>tale_noun-&gt;[PAWN_nameDef] attending the Irontree Spring Festival</li>
+  <li>image-&gt;[PAWN_nameFull] celebrating the Irontree Spring Festival</li>
+  <li>desc_sentence-&gt;The gathering celebrates a season shared together.</li>
+    </rulesStrings></rulePack>
+  </TaleDef>
+  <ThoughtDef>
+  <defName>INH_FourSeasonFestival_Irontree_Summer_Thought</defName>
+  <durationDays>3</durationDays>
+  <stackLimit>1</stackLimit>
+    <stages><li>  <label>irontree summer festival</label>
+  <description>I took part in the Irontree Summer Festival.</description>
+  <baseMoodEffect>4</baseMoodEffect>
+    </li></stages>
+  </ThoughtDef>
+  <TaleDef>
+  <defName>INH_FourSeasonFestival_Irontree_Summer_Tale</defName>
+  <label>irontree summer festival</label>
+  <taleClass>Tale_SinglePawn</taleClass>
+  <type>Volatile</type>
+  <baseInterest>1.0</baseInterest>
+    <rulePack><rulesStrings>
+  <li>tale_noun-&gt;[PAWN_nameDef] attending the Irontree Summer Festival</li>
+  <li>image-&gt;[PAWN_nameFull] celebrating the Irontree Summer Festival</li>
+  <li>desc_sentence-&gt;The gathering celebrates a season shared together.</li>
+    </rulesStrings></rulePack>
+  </TaleDef>
+  <ThoughtDef>
+  <defName>INH_FourSeasonFestival_Irontree_Autumn_Thought</defName>
+  <durationDays>3</durationDays>
+  <stackLimit>1</stackLimit>
+    <stages><li>  <label>irontree autumn festival</label>
+  <description>I took part in the Irontree Autumn Festival.</description>
+  <baseMoodEffect>4</baseMoodEffect>
+    </li></stages>
+  </ThoughtDef>
+  <TaleDef>
+  <defName>INH_FourSeasonFestival_Irontree_Autumn_Tale</defName>
+  <label>irontree autumn festival</label>
+  <taleClass>Tale_SinglePawn</taleClass>
+  <type>Volatile</type>
+  <baseInterest>1.0</baseInterest>
+    <rulePack><rulesStrings>
+  <li>tale_noun-&gt;[PAWN_nameDef] attending the Irontree Autumn Festival</li>
+  <li>image-&gt;[PAWN_nameFull] celebrating the Irontree Autumn Festival</li>
+  <li>desc_sentence-&gt;The gathering celebrates a season shared together.</li>
+    </rulesStrings></rulePack>
+  </TaleDef>
+  <ThoughtDef>
+  <defName>INH_FourSeasonFestival_Irontree_Winter_Thought</defName>
+  <durationDays>3</durationDays>
+  <stackLimit>1</stackLimit>
+    <stages><li>  <label>irontree winter festival</label>
+  <description>I took part in the Irontree Winter Festival.</description>
+  <baseMoodEffect>4</baseMoodEffect>
+    </li></stages>
+  </ThoughtDef>
+  <TaleDef>
+  <defName>INH_FourSeasonFestival_Irontree_Winter_Tale</defName>
+  <label>irontree winter festival</label>
+  <taleClass>Tale_SinglePawn</taleClass>
+  <type>Volatile</type>
+  <baseInterest>1.0</baseInterest>
+    <rulePack><rulesStrings>
+  <li>tale_noun-&gt;[PAWN_nameDef] attending the Irontree Winter Festival</li>
+  <li>image-&gt;[PAWN_nameFull] celebrating the Irontree Winter Festival</li>
+  <li>desc_sentence-&gt;The gathering celebrates a season shared together.</li>
+    </rulesStrings></rulePack>
+  </TaleDef>
+  <ThoughtDef>
+  <defName>INH_FourSeasonFestival_Forge_Spring_Thought</defName>
+  <durationDays>3</durationDays>
+  <stackLimit>1</stackLimit>
+    <stages><li>  <label>forge spring festival</label>
+  <description>I took part in the Forge Spring Festival.</description>
+  <baseMoodEffect>4</baseMoodEffect>
+    </li></stages>
+  </ThoughtDef>
+  <TaleDef>
+  <defName>INH_FourSeasonFestival_Forge_Spring_Tale</defName>
+  <label>forge spring festival</label>
+  <taleClass>Tale_SinglePawn</taleClass>
+  <type>Volatile</type>
+  <baseInterest>1.0</baseInterest>
+    <rulePack><rulesStrings>
+  <li>tale_noun-&gt;[PAWN_nameDef] attending the Forge Spring Festival</li>
+  <li>image-&gt;[PAWN_nameFull] celebrating the Forge Spring Festival</li>
+  <li>desc_sentence-&gt;The gathering celebrates a season shared together.</li>
+    </rulesStrings></rulePack>
+  </TaleDef>
+  <ThoughtDef>
+  <defName>INH_FourSeasonFestival_Forge_Summer_Thought</defName>
+  <durationDays>3</durationDays>
+  <stackLimit>1</stackLimit>
+    <stages><li>  <label>forge summer festival</label>
+  <description>I took part in the Forge Summer Festival.</description>
+  <baseMoodEffect>4</baseMoodEffect>
+    </li></stages>
+  </ThoughtDef>
+  <TaleDef>
+  <defName>INH_FourSeasonFestival_Forge_Summer_Tale</defName>
+  <label>forge summer festival</label>
+  <taleClass>Tale_SinglePawn</taleClass>
+  <type>Volatile</type>
+  <baseInterest>1.0</baseInterest>
+    <rulePack><rulesStrings>
+  <li>tale_noun-&gt;[PAWN_nameDef] attending the Forge Summer Festival</li>
+  <li>image-&gt;[PAWN_nameFull] celebrating the Forge Summer Festival</li>
+  <li>desc_sentence-&gt;The gathering celebrates a season shared together.</li>
+    </rulesStrings></rulePack>
+  </TaleDef>
+  <ThoughtDef>
+  <defName>INH_FourSeasonFestival_Forge_Autumn_Thought</defName>
+  <durationDays>3</durationDays>
+  <stackLimit>1</stackLimit>
+    <stages><li>  <label>forge autumn festival</label>
+  <description>I took part in the Forge Autumn Festival.</description>
+  <baseMoodEffect>4</baseMoodEffect>
+    </li></stages>
+  </ThoughtDef>
+  <TaleDef>
+  <defName>INH_FourSeasonFestival_Forge_Autumn_Tale</defName>
+  <label>forge autumn festival</label>
+  <taleClass>Tale_SinglePawn</taleClass>
+  <type>Volatile</type>
+  <baseInterest>1.0</baseInterest>
+    <rulePack><rulesStrings>
+  <li>tale_noun-&gt;[PAWN_nameDef] attending the Forge Autumn Festival</li>
+  <li>image-&gt;[PAWN_nameFull] celebrating the Forge Autumn Festival</li>
+  <li>desc_sentence-&gt;The gathering celebrates a season shared together.</li>
+    </rulesStrings></rulePack>
+  </TaleDef>
+  <ThoughtDef>
+  <defName>INH_FourSeasonFestival_Forge_Winter_Thought</defName>
+  <durationDays>3</durationDays>
+  <stackLimit>1</stackLimit>
+    <stages><li>  <label>forge winter festival</label>
+  <description>I took part in the Forge Winter Festival.</description>
+  <baseMoodEffect>4</baseMoodEffect>
+    </li></stages>
+  </ThoughtDef>
+  <TaleDef>
+  <defName>INH_FourSeasonFestival_Forge_Winter_Tale</defName>
+  <label>forge winter festival</label>
+  <taleClass>Tale_SinglePawn</taleClass>
+  <type>Volatile</type>
+  <baseInterest>1.0</baseInterest>
+    <rulePack><rulesStrings>
+  <li>tale_noun-&gt;[PAWN_nameDef] attending the Forge Winter Festival</li>
+  <li>image-&gt;[PAWN_nameFull] celebrating the Forge Winter Festival</li>
+  <li>desc_sentence-&gt;The gathering celebrates a season shared together.</li>
+    </rulesStrings></rulePack>
+  </TaleDef>
+  <ThoughtDef>
+  <defName>INH_FourSeasonFestival_Whitecrown_Spring_Thought</defName>
+  <durationDays>3</durationDays>
+  <stackLimit>1</stackLimit>
+    <stages><li>  <label>whitecrown spring festival</label>
+  <description>I took part in the Whitecrown Spring Festival.</description>
+  <baseMoodEffect>4</baseMoodEffect>
+    </li></stages>
+  </ThoughtDef>
+  <TaleDef>
+  <defName>INH_FourSeasonFestival_Whitecrown_Spring_Tale</defName>
+  <label>whitecrown spring festival</label>
+  <taleClass>Tale_SinglePawn</taleClass>
+  <type>Volatile</type>
+  <baseInterest>1.0</baseInterest>
+    <rulePack><rulesStrings>
+  <li>tale_noun-&gt;[PAWN_nameDef] attending the Whitecrown Spring Festival</li>
+  <li>image-&gt;[PAWN_nameFull] celebrating the Whitecrown Spring Festival</li>
+  <li>desc_sentence-&gt;The gathering celebrates a season shared together.</li>
+    </rulesStrings></rulePack>
+  </TaleDef>
+  <ThoughtDef>
+  <defName>INH_FourSeasonFestival_Whitecrown_Summer_Thought</defName>
+  <durationDays>3</durationDays>
+  <stackLimit>1</stackLimit>
+    <stages><li>  <label>whitecrown summer festival</label>
+  <description>I took part in the Whitecrown Summer Festival.</description>
+  <baseMoodEffect>4</baseMoodEffect>
+    </li></stages>
+  </ThoughtDef>
+  <TaleDef>
+  <defName>INH_FourSeasonFestival_Whitecrown_Summer_Tale</defName>
+  <label>whitecrown summer festival</label>
+  <taleClass>Tale_SinglePawn</taleClass>
+  <type>Volatile</type>
+  <baseInterest>1.0</baseInterest>
+    <rulePack><rulesStrings>
+  <li>tale_noun-&gt;[PAWN_nameDef] attending the Whitecrown Summer Festival</li>
+  <li>image-&gt;[PAWN_nameFull] celebrating the Whitecrown Summer Festival</li>
+  <li>desc_sentence-&gt;The gathering celebrates a season shared together.</li>
+    </rulesStrings></rulePack>
+  </TaleDef>
+  <ThoughtDef>
+  <defName>INH_FourSeasonFestival_Whitecrown_Autumn_Thought</defName>
+  <durationDays>3</durationDays>
+  <stackLimit>1</stackLimit>
+    <stages><li>  <label>whitecrown autumn festival</label>
+  <description>I took part in the Whitecrown Autumn Festival.</description>
+  <baseMoodEffect>4</baseMoodEffect>
+    </li></stages>
+  </ThoughtDef>
+  <TaleDef>
+  <defName>INH_FourSeasonFestival_Whitecrown_Autumn_Tale</defName>
+  <label>whitecrown autumn festival</label>
+  <taleClass>Tale_SinglePawn</taleClass>
+  <type>Volatile</type>
+  <baseInterest>1.0</baseInterest>
+    <rulePack><rulesStrings>
+  <li>tale_noun-&gt;[PAWN_nameDef] attending the Whitecrown Autumn Festival</li>
+  <li>image-&gt;[PAWN_nameFull] celebrating the Whitecrown Autumn Festival</li>
+  <li>desc_sentence-&gt;The gathering celebrates a season shared together.</li>
+    </rulesStrings></rulePack>
+  </TaleDef>
+  <ThoughtDef>
+  <defName>INH_FourSeasonFestival_Whitecrown_Winter_Thought</defName>
+  <durationDays>3</durationDays>
+  <stackLimit>1</stackLimit>
+    <stages><li>  <label>whitecrown winter festival</label>
+  <description>I took part in the Whitecrown Winter Festival.</description>
+  <baseMoodEffect>4</baseMoodEffect>
+    </li></stages>
+  </ThoughtDef>
+  <TaleDef>
+  <defName>INH_FourSeasonFestival_Whitecrown_Winter_Tale</defName>
+  <label>whitecrown winter festival</label>
+  <taleClass>Tale_SinglePawn</taleClass>
+  <type>Volatile</type>
+  <baseInterest>1.0</baseInterest>
+    <rulePack><rulesStrings>
+  <li>tale_noun-&gt;[PAWN_nameDef] attending the Whitecrown Winter Festival</li>
+  <li>image-&gt;[PAWN_nameFull] celebrating the Whitecrown Winter Festival</li>
+  <li>desc_sentence-&gt;The gathering celebrates a season shared together.</li>
+    </rulesStrings></rulePack>
+  </TaleDef>
+  <ThoughtDef>
+  <defName>INH_FourSeasonFestival_Tidering_Spring_Thought</defName>
+  <durationDays>3</durationDays>
+  <stackLimit>1</stackLimit>
+    <stages><li>  <label>tidering spring festival</label>
+  <description>I took part in the Tidering Spring Festival.</description>
+  <baseMoodEffect>4</baseMoodEffect>
+    </li></stages>
+  </ThoughtDef>
+  <TaleDef>
+  <defName>INH_FourSeasonFestival_Tidering_Spring_Tale</defName>
+  <label>tidering spring festival</label>
+  <taleClass>Tale_SinglePawn</taleClass>
+  <type>Volatile</type>
+  <baseInterest>1.0</baseInterest>
+    <rulePack><rulesStrings>
+  <li>tale_noun-&gt;[PAWN_nameDef] attending the Tidering Spring Festival</li>
+  <li>image-&gt;[PAWN_nameFull] celebrating the Tidering Spring Festival</li>
+  <li>desc_sentence-&gt;The gathering celebrates a season shared together.</li>
+    </rulesStrings></rulePack>
+  </TaleDef>
+  <ThoughtDef>
+  <defName>INH_FourSeasonFestival_Tidering_Summer_Thought</defName>
+  <durationDays>3</durationDays>
+  <stackLimit>1</stackLimit>
+    <stages><li>  <label>tidering summer festival</label>
+  <description>I took part in the Tidering Summer Festival.</description>
+  <baseMoodEffect>4</baseMoodEffect>
+    </li></stages>
+  </ThoughtDef>
+  <TaleDef>
+  <defName>INH_FourSeasonFestival_Tidering_Summer_Tale</defName>
+  <label>tidering summer festival</label>
+  <taleClass>Tale_SinglePawn</taleClass>
+  <type>Volatile</type>
+  <baseInterest>1.0</baseInterest>
+    <rulePack><rulesStrings>
+  <li>tale_noun-&gt;[PAWN_nameDef] attending the Tidering Summer Festival</li>
+  <li>image-&gt;[PAWN_nameFull] celebrating the Tidering Summer Festival</li>
+  <li>desc_sentence-&gt;The gathering celebrates a season shared together.</li>
+    </rulesStrings></rulePack>
+  </TaleDef>
+  <ThoughtDef>
+  <defName>INH_FourSeasonFestival_Tidering_Autumn_Thought</defName>
+  <durationDays>3</durationDays>
+  <stackLimit>1</stackLimit>
+    <stages><li>  <label>tidering autumn festival</label>
+  <description>I took part in the Tidering Autumn Festival.</description>
+  <baseMoodEffect>4</baseMoodEffect>
+    </li></stages>
+  </ThoughtDef>
+  <TaleDef>
+  <defName>INH_FourSeasonFestival_Tidering_Autumn_Tale</defName>
+  <label>tidering autumn festival</label>
+  <taleClass>Tale_SinglePawn</taleClass>
+  <type>Volatile</type>
+  <baseInterest>1.0</baseInterest>
+    <rulePack><rulesStrings>
+  <li>tale_noun-&gt;[PAWN_nameDef] attending the Tidering Autumn Festival</li>
+  <li>image-&gt;[PAWN_nameFull] celebrating the Tidering Autumn Festival</li>
+  <li>desc_sentence-&gt;The gathering celebrates a season shared together.</li>
+    </rulesStrings></rulePack>
+  </TaleDef>
+  <ThoughtDef>
+  <defName>INH_FourSeasonFestival_Tidering_Winter_Thought</defName>
+  <durationDays>3</durationDays>
+  <stackLimit>1</stackLimit>
+    <stages><li>  <label>tidering winter festival</label>
+  <description>I took part in the Tidering Winter Festival.</description>
+  <baseMoodEffect>4</baseMoodEffect>
+    </li></stages>
+  </ThoughtDef>
+  <TaleDef>
+  <defName>INH_FourSeasonFestival_Tidering_Winter_Tale</defName>
+  <label>tidering winter festival</label>
+  <taleClass>Tale_SinglePawn</taleClass>
+  <type>Volatile</type>
+  <baseInterest>1.0</baseInterest>
+    <rulePack><rulesStrings>
+  <li>tale_noun-&gt;[PAWN_nameDef] attending the Tidering Winter Festival</li>
+  <li>image-&gt;[PAWN_nameFull] celebrating the Tidering Winter Festival</li>
+  <li>desc_sentence-&gt;The gathering celebrates a season shared together.</li>
+    </rulesStrings></rulePack>
+  </TaleDef>
+  <ThoughtDef>
+  <defName>INH_FourSeasonFestival_Skymark_Spring_Thought</defName>
+  <durationDays>3</durationDays>
+  <stackLimit>1</stackLimit>
+    <stages><li>  <label>skymark spring festival</label>
+  <description>I took part in the Skymark Spring Festival.</description>
+  <baseMoodEffect>4</baseMoodEffect>
+    </li></stages>
+  </ThoughtDef>
+  <TaleDef>
+  <defName>INH_FourSeasonFestival_Skymark_Spring_Tale</defName>
+  <label>skymark spring festival</label>
+  <taleClass>Tale_SinglePawn</taleClass>
+  <type>Volatile</type>
+  <baseInterest>1.0</baseInterest>
+    <rulePack><rulesStrings>
+  <li>tale_noun-&gt;[PAWN_nameDef] attending the Skymark Spring Festival</li>
+  <li>image-&gt;[PAWN_nameFull] celebrating the Skymark Spring Festival</li>
+  <li>desc_sentence-&gt;The gathering celebrates a season shared together.</li>
+    </rulesStrings></rulePack>
+  </TaleDef>
+  <ThoughtDef>
+  <defName>INH_FourSeasonFestival_Skymark_Summer_Thought</defName>
+  <durationDays>3</durationDays>
+  <stackLimit>1</stackLimit>
+    <stages><li>  <label>skymark summer festival</label>
+  <description>I took part in the Skymark Summer Festival.</description>
+  <baseMoodEffect>4</baseMoodEffect>
+    </li></stages>
+  </ThoughtDef>
+  <TaleDef>
+  <defName>INH_FourSeasonFestival_Skymark_Summer_Tale</defName>
+  <label>skymark summer festival</label>
+  <taleClass>Tale_SinglePawn</taleClass>
+  <type>Volatile</type>
+  <baseInterest>1.0</baseInterest>
+    <rulePack><rulesStrings>
+  <li>tale_noun-&gt;[PAWN_nameDef] attending the Skymark Summer Festival</li>
+  <li>image-&gt;[PAWN_nameFull] celebrating the Skymark Summer Festival</li>
+  <li>desc_sentence-&gt;The gathering celebrates a season shared together.</li>
+    </rulesStrings></rulePack>
+  </TaleDef>
+  <ThoughtDef>
+  <defName>INH_FourSeasonFestival_Skymark_Autumn_Thought</defName>
+  <durationDays>3</durationDays>
+  <stackLimit>1</stackLimit>
+    <stages><li>  <label>skymark autumn festival</label>
+  <description>I took part in the Skymark Autumn Festival.</description>
+  <baseMoodEffect>4</baseMoodEffect>
+    </li></stages>
+  </ThoughtDef>
+  <TaleDef>
+  <defName>INH_FourSeasonFestival_Skymark_Autumn_Tale</defName>
+  <label>skymark autumn festival</label>
+  <taleClass>Tale_SinglePawn</taleClass>
+  <type>Volatile</type>
+  <baseInterest>1.0</baseInterest>
+    <rulePack><rulesStrings>
+  <li>tale_noun-&gt;[PAWN_nameDef] attending the Skymark Autumn Festival</li>
+  <li>image-&gt;[PAWN_nameFull] celebrating the Skymark Autumn Festival</li>
+  <li>desc_sentence-&gt;The gathering celebrates a season shared together.</li>
+    </rulesStrings></rulePack>
+  </TaleDef>
+  <ThoughtDef>
+  <defName>INH_FourSeasonFestival_Skymark_Winter_Thought</defName>
+  <durationDays>3</durationDays>
+  <stackLimit>1</stackLimit>
+    <stages><li>  <label>skymark winter festival</label>
+  <description>I took part in the Skymark Winter Festival.</description>
+  <baseMoodEffect>4</baseMoodEffect>
+    </li></stages>
+  </ThoughtDef>
+  <TaleDef>
+  <defName>INH_FourSeasonFestival_Skymark_Winter_Tale</defName>
+  <label>skymark winter festival</label>
+  <taleClass>Tale_SinglePawn</taleClass>
+  <type>Volatile</type>
+  <baseInterest>1.0</baseInterest>
+    <rulePack><rulesStrings>
+  <li>tale_noun-&gt;[PAWN_nameDef] attending the Skymark Winter Festival</li>
+  <li>image-&gt;[PAWN_nameFull] celebrating the Skymark Winter Festival</li>
+  <li>desc_sentence-&gt;The gathering celebrates a season shared together.</li>
+    </rulesStrings></rulePack>
+  </TaleDef>
+</Defs>
