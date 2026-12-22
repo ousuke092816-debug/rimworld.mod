@@ -1,0 +1,1190 @@
+﻿[
+    {
+        "ID":  "M1-MBS",
+        "Category":  "種族",
+        "Culture":  "starmound",
+        "Name":  "男性・胴・正面",
+        "DefName":  "INH_Species_Starmound",
+        "TexPath":  "Inheritance/Species/starmound/Body/Male_south",
+        "Status":  "Processed"
+    },
+    {
+        "ID":  "M1-MBE",
+        "Category":  "種族",
+        "Culture":  "starmound",
+        "Name":  "男性・胴・右向き",
+        "DefName":  "INH_Species_Starmound",
+        "TexPath":  "Inheritance/Species/starmound/Body/Male_east",
+        "Status":  "Processed"
+    },
+    {
+        "ID":  "M1-MBN",
+        "Category":  "種族",
+        "Culture":  "starmound",
+        "Name":  "男性・胴・背面",
+        "DefName":  "INH_Species_Starmound",
+        "TexPath":  "Inheritance/Species/starmound/Body/Male_north",
+        "Status":  "Processed"
+    },
+    {
+        "ID":  "M1-MHS",
+        "Category":  "種族",
+        "Culture":  "starmound",
+        "Name":  "男性・頭・正面",
+        "DefName":  "INH_Species_Starmound",
+        "TexPath":  "Inheritance/Species/starmound/Head/Male_AverageNormal_south",
+        "Status":  "Processed"
+    },
+    {
+        "ID":  "M1-MHE",
+        "Category":  "種族",
+        "Culture":  "starmound",
+        "Name":  "男性・頭・右向き",
+        "DefName":  "INH_Species_Starmound",
+        "TexPath":  "Inheritance/Species/starmound/Head/Male_AverageNormal_east",
+        "Status":  "Processed"
+    },
+    {
+        "ID":  "M1-MHN",
+        "Category":  "種族",
+        "Culture":  "starmound",
+        "Name":  "男性・頭・背面",
+        "DefName":  "INH_Species_Starmound",
+        "TexPath":  "Inheritance/Species/starmound/Head/Male_AverageNormal_north",
+        "Status":  "Processed"
+    },
+    {
+        "ID":  "M1-FBS",
+        "Category":  "種族",
+        "Culture":  "starmound",
+        "Name":  "女性・胴・正面",
+        "DefName":  "INH_Species_Starmound",
+        "TexPath":  "Inheritance/Species/starmound/Body/Female_south",
+        "Status":  "Processed"
+    },
+    {
+        "ID":  "M1-FBE",
+        "Category":  "種族",
+        "Culture":  "starmound",
+        "Name":  "女性・胴・右向き",
+        "DefName":  "INH_Species_Starmound",
+        "TexPath":  "Inheritance/Species/starmound/Body/Female_east",
+        "Status":  "Processed"
+    },
+    {
+        "ID":  "M1-FBN",
+        "Category":  "種族",
+        "Culture":  "starmound",
+        "Name":  "女性・胴・背面",
+        "DefName":  "INH_Species_Starmound",
+        "TexPath":  "Inheritance/Species/starmound/Body/Female_north",
+        "Status":  "Processed"
+    },
+    {
+        "ID":  "M1-FHS",
+        "Category":  "種族",
+        "Culture":  "starmound",
+        "Name":  "女性・頭・正面",
+        "DefName":  "INH_Species_Starmound",
+        "TexPath":  "Inheritance/Species/starmound/Head/Female_AverageNormal_south",
+        "Status":  "Processed"
+    },
+    {
+        "ID":  "M1-FHE",
+        "Category":  "種族",
+        "Culture":  "starmound",
+        "Name":  "女性・頭・右向き",
+        "DefName":  "INH_Species_Starmound",
+        "TexPath":  "Inheritance/Species/starmound/Head/Female_AverageNormal_east",
+        "Status":  "Processed"
+    },
+    {
+        "ID":  "M1-FHN",
+        "Category":  "種族",
+        "Culture":  "starmound",
+        "Name":  "女性・頭・背面",
+        "DefName":  "INH_Species_Starmound",
+        "TexPath":  "Inheritance/Species/starmound/Head/Female_AverageNormal_north",
+        "Status":  "Processed"
+    },
+    {
+        "ID":  "M1-A01",
+        "Category":  "建築",
+        "Culture":  "starmound",
+        "Name":  "石碑防壁",
+        "DefName":  "INH_Arch_StarmoundSteleWall",
+        "TexPath":  "Inheritance/Things/starmound/Architecture/INH_Arch_StarmoundSteleWall",
+        "Status":  "Processed"
+    },
+    {
+        "ID":  "M1-A02",
+        "Category":  "建築",
+        "Culture":  "starmound",
+        "Name":  "記録保管庫",
+        "DefName":  "INH_Arch_StarmoundArchive",
+        "TexPath":  "Inheritance/Things/starmound/Architecture/INH_Arch_StarmoundArchive",
+        "Status":  "Processed"
+    },
+    {
+        "ID":  "M1-A03",
+        "Category":  "建築",
+        "Culture":  "starmound",
+        "Name":  "積層修繕台",
+        "DefName":  "INH_Arch_StarmoundRepairBench",
+        "TexPath":  "Inheritance/Things/starmound/Architecture/INH_Arch_StarmoundRepairBench",
+        "Status":  "Processed"
+    },
+    {
+        "ID":  "M1-A04",
+        "Category":  "建築",
+        "Culture":  "starmound",
+        "Name":  "重力アンカー灯",
+        "DefName":  "INH_Arch_StarmoundAnchorLamp",
+        "TexPath":  "Inheritance/Things/starmound/Architecture/INH_Arch_StarmoundAnchorLamp",
+        "Status":  "Processed"
+    },
+    {
+        "ID":  "M1-W01",
+        "Category":  "武器",
+        "Culture":  "starmound",
+        "Name":  "重碑ハンマー",
+        "DefName":  "INH_Wep_StarmoundHammer",
+        "TexPath":  "Inheritance/Things/starmound/Weapon/INH_Wep_StarmoundHammer",
+        "Status":  "Processed"
+    },
+    {
+        "ID":  "M1-W02",
+        "Category":  "武器",
+        "Culture":  "starmound",
+        "Name":  "反響投石銃",
+        "DefName":  "INH_Wep_StarmoundEchoGun",
+        "TexPath":  "Inheritance/Things/starmound/Weapon/INH_Wep_StarmoundEchoGun",
+        "Status":  "Processed"
+    },
+    {
+        "ID":  "M1-C01",
+        "Category":  "衣服",
+        "Culture":  "starmound",
+        "Name":  "鉱層重鎧",
+        "DefName":  "INH_App_StarmoundArmor",
+        "TexPath":  "Inheritance/Things/starmound/Apparel/INH_App_StarmoundArmor",
+        "Status":  "Processed"
+    },
+    {
+        "ID":  "M1-C02",
+        "Category":  "衣服",
+        "Culture":  "starmound",
+        "Name":  "記録官マント",
+        "DefName":  "INH_App_StarmoundMantle",
+        "TexPath":  "Inheritance/Things/starmound/Apparel/INH_App_StarmoundMantle",
+        "Status":  "Processed"
+    },
+    {
+        "ID":  "M1-G01",
+        "Category":  "交易品",
+        "Culture":  "starmound",
+        "Name":  "積層石板",
+        "DefName":  "INH_Good_StarmoundTablet",
+        "TexPath":  "Inheritance/Things/starmound/TradeGood/INH_Good_StarmoundTablet",
+        "Status":  "Processed"
+    },
+    {
+        "ID":  "M1-G02",
+        "Category":  "交易品",
+        "Culture":  "starmound",
+        "Name":  "保存用鉱塩",
+        "DefName":  "INH_Good_StarmoundSalt",
+        "TexPath":  "Inheritance/Things/starmound/TradeGood/INH_Good_StarmoundSalt",
+        "Status":  "Processed"
+    },
+    {
+        "ID":  "M2-MBS",
+        "Category":  "種族",
+        "Culture":  "irontree",
+        "Name":  "男性・胴・正面",
+        "DefName":  "INH_Species_Irontree",
+        "TexPath":  "Inheritance/Species/irontree/Body/Male_south",
+        "Status":  "Processed"
+    },
+    {
+        "ID":  "M2-MBE",
+        "Category":  "種族",
+        "Culture":  "irontree",
+        "Name":  "男性・胴・右向き",
+        "DefName":  "INH_Species_Irontree",
+        "TexPath":  "Inheritance/Species/irontree/Body/Male_east",
+        "Status":  "Processed"
+    },
+    {
+        "ID":  "M2-MBN",
+        "Category":  "種族",
+        "Culture":  "irontree",
+        "Name":  "男性・胴・背面",
+        "DefName":  "INH_Species_Irontree",
+        "TexPath":  "Inheritance/Species/irontree/Body/Male_north",
+        "Status":  "Processed"
+    },
+    {
+        "ID":  "M2-MHS",
+        "Category":  "種族",
+        "Culture":  "irontree",
+        "Name":  "男性・頭・正面",
+        "DefName":  "INH_Species_Irontree",
+        "TexPath":  "Inheritance/Species/irontree/Head/Male_AverageNormal_south",
+        "Status":  "Processed"
+    },
+    {
+        "ID":  "M2-MHE",
+        "Category":  "種族",
+        "Culture":  "irontree",
+        "Name":  "男性・頭・右向き",
+        "DefName":  "INH_Species_Irontree",
+        "TexPath":  "Inheritance/Species/irontree/Head/Male_AverageNormal_east",
+        "Status":  "Processed"
+    },
+    {
+        "ID":  "M2-MHN",
+        "Category":  "種族",
+        "Culture":  "irontree",
+        "Name":  "男性・頭・背面",
+        "DefName":  "INH_Species_Irontree",
+        "TexPath":  "Inheritance/Species/irontree/Head/Male_AverageNormal_north",
+        "Status":  "Processed"
+    },
+    {
+        "ID":  "M2-FBS",
+        "Category":  "種族",
+        "Culture":  "irontree",
+        "Name":  "女性・胴・正面",
+        "DefName":  "INH_Species_Irontree",
+        "TexPath":  "Inheritance/Species/irontree/Body/Female_south",
+        "Status":  "Processed"
+    },
+    {
+        "ID":  "M2-FBE",
+        "Category":  "種族",
+        "Culture":  "irontree",
+        "Name":  "女性・胴・右向き",
+        "DefName":  "INH_Species_Irontree",
+        "TexPath":  "Inheritance/Species/irontree/Body/Female_east",
+        "Status":  "Processed"
+    },
+    {
+        "ID":  "M2-FBN",
+        "Category":  "種族",
+        "Culture":  "irontree",
+        "Name":  "女性・胴・背面",
+        "DefName":  "INH_Species_Irontree",
+        "TexPath":  "Inheritance/Species/irontree/Body/Female_north",
+        "Status":  "Processed"
+    },
+    {
+        "ID":  "M2-FHS",
+        "Category":  "種族",
+        "Culture":  "irontree",
+        "Name":  "女性・頭・正面",
+        "DefName":  "INH_Species_Irontree",
+        "TexPath":  "Inheritance/Species/irontree/Head/Female_AverageNormal_south",
+        "Status":  "Processed"
+    },
+    {
+        "ID":  "M2-FHE",
+        "Category":  "種族",
+        "Culture":  "irontree",
+        "Name":  "女性・頭・右向き",
+        "DefName":  "INH_Species_Irontree",
+        "TexPath":  "Inheritance/Species/irontree/Head/Female_AverageNormal_east",
+        "Status":  "Processed"
+    },
+    {
+        "ID":  "M2-FHN",
+        "Category":  "種族",
+        "Culture":  "irontree",
+        "Name":  "女性・頭・背面",
+        "DefName":  "INH_Species_Irontree",
+        "TexPath":  "Inheritance/Species/irontree/Head/Female_AverageNormal_north",
+        "Status":  "Processed"
+    },
+    {
+        "ID":  "M2-A01",
+        "Category":  "建築",
+        "Culture":  "irontree",
+        "Name":  "共生温室",
+        "DefName":  "INH_Arch_IrontreeGreenhouse",
+        "TexPath":  "Inheritance/Things/irontree/Architecture/INH_Arch_IrontreeGreenhouse",
+        "Status":  "Processed"
+    },
+    {
+        "ID":  "M2-A02",
+        "Category":  "建築",
+        "Culture":  "irontree",
+        "Name":  "根網防柵",
+        "DefName":  "INH_Arch_IrontreeFence",
+        "TexPath":  "Inheritance/Things/irontree/Architecture/INH_Arch_IrontreeFence",
+        "Status":  "Processed"
+    },
+    {
+        "ID":  "M2-A03",
+        "Category":  "建築",
+        "Culture":  "irontree",
+        "Name":  "菌糸治療床",
+        "DefName":  "INH_Arch_IrontreeBed",
+        "TexPath":  "Inheritance/Things/irontree/Architecture/INH_Arch_IrontreeBed",
+        "Status":  "Processed"
+    },
+    {
+        "ID":  "M2-A04",
+        "Category":  "建築",
+        "Culture":  "irontree",
+        "Name":  "樹液発酵槽",
+        "DefName":  "INH_Arch_IrontreeVat",
+        "TexPath":  "Inheritance/Things/irontree/Architecture/INH_Arch_IrontreeVat",
+        "Status":  "Processed"
+    },
+    {
+        "ID":  "M2-W01",
+        "Category":  "武器",
+        "Culture":  "irontree",
+        "Name":  "棘樹槍",
+        "DefName":  "INH_Wep_IrontreeSpear",
+        "TexPath":  "Inheritance/Things/irontree/Weapon/INH_Wep_IrontreeSpear",
+        "Status":  "Processed"
+    },
+    {
+        "ID":  "M2-W02",
+        "Category":  "武器",
+        "Culture":  "irontree",
+        "Name":  "胞子吹矢",
+        "DefName":  "INH_Wep_IrontreeBlowgun",
+        "TexPath":  "Inheritance/Things/irontree/Weapon/INH_Wep_IrontreeBlowgun",
+        "Status":  "Processed"
+    },
+    {
+        "ID":  "M2-C01",
+        "Category":  "衣服",
+        "Culture":  "irontree",
+        "Name":  "樹皮外套",
+        "DefName":  "INH_App_IrontreeCoat",
+        "TexPath":  "Inheritance/Things/irontree/Apparel/INH_App_IrontreeCoat",
+        "Status":  "Processed"
+    },
+    {
+        "ID":  "M2-C02",
+        "Category":  "衣服",
+        "Culture":  "irontree",
+        "Name":  "菌糸防毒頭巾",
+        "DefName":  "INH_App_IrontreeHood",
+        "TexPath":  "Inheritance/Things/irontree/Apparel/INH_App_IrontreeHood",
+        "Status":  "Processed"
+    },
+    {
+        "ID":  "M2-G01",
+        "Category":  "交易品",
+        "Culture":  "irontree",
+        "Name":  "精製樹液",
+        "DefName":  "INH_Good_IrontreeSap",
+        "TexPath":  "Inheritance/Things/irontree/TradeGood/INH_Good_IrontreeSap",
+        "Status":  "Processed"
+    },
+    {
+        "ID":  "M2-G02",
+        "Category":  "交易品",
+        "Culture":  "irontree",
+        "Name":  "乾燥共生菌塊",
+        "DefName":  "INH_Good_IrontreeFungus",
+        "TexPath":  "Inheritance/Things/irontree/TradeGood/INH_Good_IrontreeFungus",
+        "Status":  "Processed"
+    },
+    {
+        "ID":  "M3-MBS",
+        "Category":  "種族",
+        "Culture":  "forge",
+        "Name":  "男性・胴・正面",
+        "DefName":  "INH_Species_Forge",
+        "TexPath":  "Inheritance/Species/forge/Body/Male_south",
+        "Status":  "Processed"
+    },
+    {
+        "ID":  "M3-MBE",
+        "Category":  "種族",
+        "Culture":  "forge",
+        "Name":  "男性・胴・右向き",
+        "DefName":  "INH_Species_Forge",
+        "TexPath":  "Inheritance/Species/forge/Body/Male_east",
+        "Status":  "Processed"
+    },
+    {
+        "ID":  "M3-MBN",
+        "Category":  "種族",
+        "Culture":  "forge",
+        "Name":  "男性・胴・背面",
+        "DefName":  "INH_Species_Forge",
+        "TexPath":  "Inheritance/Species/forge/Body/Male_north",
+        "Status":  "Processed"
+    },
+    {
+        "ID":  "M3-MHS",
+        "Category":  "種族",
+        "Culture":  "forge",
+        "Name":  "男性・頭・正面",
+        "DefName":  "INH_Species_Forge",
+        "TexPath":  "Inheritance/Species/forge/Head/Male_AverageNormal_south",
+        "Status":  "Processed"
+    },
+    {
+        "ID":  "M3-MHE",
+        "Category":  "種族",
+        "Culture":  "forge",
+        "Name":  "男性・頭・右向き",
+        "DefName":  "INH_Species_Forge",
+        "TexPath":  "Inheritance/Species/forge/Head/Male_AverageNormal_east",
+        "Status":  "Processed"
+    },
+    {
+        "ID":  "M3-MHN",
+        "Category":  "種族",
+        "Culture":  "forge",
+        "Name":  "男性・頭・背面",
+        "DefName":  "INH_Species_Forge",
+        "TexPath":  "Inheritance/Species/forge/Head/Male_AverageNormal_north",
+        "Status":  "Processed"
+    },
+    {
+        "ID":  "M3-FBS",
+        "Category":  "種族",
+        "Culture":  "forge",
+        "Name":  "女性・胴・正面",
+        "DefName":  "INH_Species_Forge",
+        "TexPath":  "Inheritance/Species/forge/Body/Female_south",
+        "Status":  "Processed"
+    },
+    {
+        "ID":  "M3-FBE",
+        "Category":  "種族",
+        "Culture":  "forge",
+        "Name":  "女性・胴・右向き",
+        "DefName":  "INH_Species_Forge",
+        "TexPath":  "Inheritance/Species/forge/Body/Female_east",
+        "Status":  "Processed"
+    },
+    {
+        "ID":  "M3-FBN",
+        "Category":  "種族",
+        "Culture":  "forge",
+        "Name":  "女性・胴・背面",
+        "DefName":  "INH_Species_Forge",
+        "TexPath":  "Inheritance/Species/forge/Body/Female_north",
+        "Status":  "Processed"
+    },
+    {
+        "ID":  "M3-FHS",
+        "Category":  "種族",
+        "Culture":  "forge",
+        "Name":  "女性・頭・正面",
+        "DefName":  "INH_Species_Forge",
+        "TexPath":  "Inheritance/Species/forge/Head/Female_AverageNormal_south",
+        "Status":  "Processed"
+    },
+    {
+        "ID":  "M3-FHE",
+        "Category":  "種族",
+        "Culture":  "forge",
+        "Name":  "女性・頭・右向き",
+        "DefName":  "INH_Species_Forge",
+        "TexPath":  "Inheritance/Species/forge/Head/Female_AverageNormal_east",
+        "Status":  "Processed"
+    },
+    {
+        "ID":  "M3-FHN",
+        "Category":  "種族",
+        "Culture":  "forge",
+        "Name":  "女性・頭・背面",
+        "DefName":  "INH_Species_Forge",
+        "TexPath":  "Inheritance/Species/forge/Head/Female_AverageNormal_north",
+        "Status":  "Processed"
+    },
+    {
+        "ID":  "M3-A01",
+        "Category":  "建築",
+        "Culture":  "forge",
+        "Name":  "高熱溶鉱炉",
+        "DefName":  "INH_Arch_ForgeFurnace",
+        "TexPath":  "Inheritance/Things/forge/Architecture/INH_Arch_ForgeFurnace",
+        "Status":  "Processed"
+    },
+    {
+        "ID":  "M3-A02",
+        "Category":  "建築",
+        "Culture":  "forge",
+        "Name":  "耐熱遮蔽壁",
+        "DefName":  "INH_Arch_ForgeShieldWall",
+        "TexPath":  "Inheritance/Things/forge/Architecture/INH_Arch_ForgeShieldWall",
+        "Status":  "Processed"
+    },
+    {
+        "ID":  "M3-A03",
+        "Category":  "建築",
+        "Culture":  "forge",
+        "Name":  "重鍛造作業台",
+        "DefName":  "INH_Arch_ForgeAnvil",
+        "TexPath":  "Inheritance/Things/forge/Architecture/INH_Arch_ForgeAnvil",
+        "Status":  "Processed"
+    },
+    {
+        "ID":  "M3-A04",
+        "Category":  "建築",
+        "Culture":  "forge",
+        "Name":  "排熱発電炉",
+        "DefName":  "INH_Arch_ForgeGenerator",
+        "TexPath":  "Inheritance/Things/forge/Architecture/INH_Arch_ForgeGenerator",
+        "Status":  "Processed"
+    },
+    {
+        "ID":  "M3-W01",
+        "Category":  "武器",
+        "Culture":  "forge",
+        "Name":  "焼鉄大槌",
+        "DefName":  "INH_Wep_ForgeMaul",
+        "TexPath":  "Inheritance/Things/forge/Weapon/INH_Wep_ForgeMaul",
+        "Status":  "Processed"
+    },
+    {
+        "ID":  "M3-W02",
+        "Category":  "武器",
+        "Culture":  "forge",
+        "Name":  "熔滓散弾銃",
+        "DefName":  "INH_Wep_ForgeShotgun",
+        "TexPath":  "Inheritance/Things/forge/Weapon/INH_Wep_ForgeShotgun",
+        "Status":  "Processed"
+    },
+    {
+        "ID":  "M3-C01",
+        "Category":  "衣服",
+        "Culture":  "forge",
+        "Name":  "耐熱鍛冶鎧",
+        "DefName":  "INH_App_ForgeArmor",
+        "TexPath":  "Inheritance/Things/forge/Apparel/INH_App_ForgeArmor",
+        "Status":  "Processed"
+    },
+    {
+        "ID":  "M3-C02",
+        "Category":  "衣服",
+        "Culture":  "forge",
+        "Name":  "防塵溶接面",
+        "DefName":  "INH_App_ForgeMask",
+        "TexPath":  "Inheritance/Things/forge/Apparel/INH_App_ForgeMask",
+        "Status":  "Processed"
+    },
+    {
+        "ID":  "M3-G01",
+        "Category":  "交易品",
+        "Culture":  "forge",
+        "Name":  "高純度鍛鉄塊",
+        "DefName":  "INH_Good_ForgeIron",
+        "TexPath":  "Inheritance/Things/forge/TradeGood/INH_Good_ForgeIron",
+        "Status":  "Processed"
+    },
+    {
+        "ID":  "M3-G02",
+        "Category":  "交易品",
+        "Culture":  "forge",
+        "Name":  "耐熱セラミック板",
+        "DefName":  "INH_Good_ForgeCeramic",
+        "TexPath":  "Inheritance/Things/forge/TradeGood/INH_Good_ForgeCeramic",
+        "Status":  "Processed"
+    },
+    {
+        "ID":  "M4-MBS",
+        "Category":  "種族",
+        "Culture":  "whitecrown",
+        "Name":  "男性・胴・正面",
+        "DefName":  "INH_Species_Whitecrown",
+        "TexPath":  "Inheritance/Species/whitecrown/Body/Male_south",
+        "Status":  "Processed"
+    },
+    {
+        "ID":  "M4-MBE",
+        "Category":  "種族",
+        "Culture":  "whitecrown",
+        "Name":  "男性・胴・右向き",
+        "DefName":  "INH_Species_Whitecrown",
+        "TexPath":  "Inheritance/Species/whitecrown/Body/Male_east",
+        "Status":  "Processed"
+    },
+    {
+        "ID":  "M4-MBN",
+        "Category":  "種族",
+        "Culture":  "whitecrown",
+        "Name":  "男性・胴・背面",
+        "DefName":  "INH_Species_Whitecrown",
+        "TexPath":  "Inheritance/Species/whitecrown/Body/Male_north",
+        "Status":  "Processed"
+    },
+    {
+        "ID":  "M4-MHS",
+        "Category":  "種族",
+        "Culture":  "whitecrown",
+        "Name":  "男性・頭・正面",
+        "DefName":  "INH_Species_Whitecrown",
+        "TexPath":  "Inheritance/Species/whitecrown/Head/Male_AverageNormal_south",
+        "Status":  "Processed"
+    },
+    {
+        "ID":  "M4-MHE",
+        "Category":  "種族",
+        "Culture":  "whitecrown",
+        "Name":  "男性・頭・右向き",
+        "DefName":  "INH_Species_Whitecrown",
+        "TexPath":  "Inheritance/Species/whitecrown/Head/Male_AverageNormal_east",
+        "Status":  "Processed"
+    },
+    {
+        "ID":  "M4-MHN",
+        "Category":  "種族",
+        "Culture":  "whitecrown",
+        "Name":  "男性・頭・背面",
+        "DefName":  "INH_Species_Whitecrown",
+        "TexPath":  "Inheritance/Species/whitecrown/Head/Male_AverageNormal_north",
+        "Status":  "Processed"
+    },
+    {
+        "ID":  "M4-FBS",
+        "Category":  "種族",
+        "Culture":  "whitecrown",
+        "Name":  "女性・胴・正面",
+        "DefName":  "INH_Species_Whitecrown",
+        "TexPath":  "Inheritance/Species/whitecrown/Body/Female_south",
+        "Status":  "Processed"
+    },
+    {
+        "ID":  "M4-FBE",
+        "Category":  "種族",
+        "Culture":  "whitecrown",
+        "Name":  "女性・胴・右向き",
+        "DefName":  "INH_Species_Whitecrown",
+        "TexPath":  "Inheritance/Species/whitecrown/Body/Female_east",
+        "Status":  "Processed"
+    },
+    {
+        "ID":  "M4-FBN",
+        "Category":  "種族",
+        "Culture":  "whitecrown",
+        "Name":  "女性・胴・背面",
+        "DefName":  "INH_Species_Whitecrown",
+        "TexPath":  "Inheritance/Species/whitecrown/Body/Female_north",
+        "Status":  "Processed"
+    },
+    {
+        "ID":  "M4-FHS",
+        "Category":  "種族",
+        "Culture":  "whitecrown",
+        "Name":  "女性・頭・正面",
+        "DefName":  "INH_Species_Whitecrown",
+        "TexPath":  "Inheritance/Species/whitecrown/Head/Female_AverageNormal_south",
+        "Status":  "Processed"
+    },
+    {
+        "ID":  "M4-FHE",
+        "Category":  "種族",
+        "Culture":  "whitecrown",
+        "Name":  "女性・頭・右向き",
+        "DefName":  "INH_Species_Whitecrown",
+        "TexPath":  "Inheritance/Species/whitecrown/Head/Female_AverageNormal_east",
+        "Status":  "Processed"
+    },
+    {
+        "ID":  "M4-FHN",
+        "Category":  "種族",
+        "Culture":  "whitecrown",
+        "Name":  "女性・頭・背面",
+        "DefName":  "INH_Species_Whitecrown",
+        "TexPath":  "Inheritance/Species/whitecrown/Head/Female_AverageNormal_north",
+        "Status":  "Processed"
+    },
+    {
+        "ID":  "M4-A01",
+        "Category":  "建築",
+        "Culture":  "whitecrown",
+        "Name":  "街道見張り台",
+        "DefName":  "INH_Arch_WhitecrownWatchtower",
+        "TexPath":  "Inheritance/Things/whitecrown/Architecture/INH_Arch_WhitecrownWatchtower",
+        "Status":  "Processed"
+    },
+    {
+        "ID":  "M4-A02",
+        "Category":  "建築",
+        "Culture":  "whitecrown",
+        "Name":  "獣侯議事卓",
+        "DefName":  "INH_Arch_WhitecrownTable",
+        "TexPath":  "Inheritance/Things/whitecrown/Architecture/INH_Arch_WhitecrownTable",
+        "Status":  "Processed"
+    },
+    {
+        "ID":  "M4-A03",
+        "Category":  "建築",
+        "Culture":  "whitecrown",
+        "Name":  "毛皮乾燥架",
+        "DefName":  "INH_Arch_WhitecrownRack",
+        "TexPath":  "Inheritance/Things/whitecrown/Architecture/INH_Arch_WhitecrownRack",
+        "Status":  "Processed"
+    },
+    {
+        "ID":  "M4-A04",
+        "Category":  "建築",
+        "Culture":  "whitecrown",
+        "Name":  "護衛宿舎床",
+        "DefName":  "INH_Arch_WhitecrownFloor",
+        "TexPath":  "Inheritance/Things/whitecrown/Architecture/INH_Arch_WhitecrownFloor",
+        "Status":  "Processed"
+    },
+    {
+        "ID":  "M4-W01",
+        "Category":  "武器",
+        "Culture":  "whitecrown",
+        "Name":  "角刃長槍",
+        "DefName":  "INH_Wep_WhitecrownSpear",
+        "TexPath":  "Inheritance/Things/whitecrown/Weapon/INH_Wep_WhitecrownSpear",
+        "Status":  "Processed"
+    },
+    {
+        "ID":  "M4-W02",
+        "Category":  "武器",
+        "Culture":  "whitecrown",
+        "Name":  "長弓連射機構",
+        "DefName":  "INH_Wep_WhitecrownBow",
+        "TexPath":  "Inheritance/Things/whitecrown/Weapon/INH_Wep_WhitecrownBow",
+        "Status":  "Processed"
+    },
+    {
+        "ID":  "M4-C01",
+        "Category":  "衣服",
+        "Culture":  "whitecrown",
+        "Name":  "白毛皮防寒外套",
+        "DefName":  "INH_App_WhitecrownCoat",
+        "TexPath":  "Inheritance/Things/whitecrown/Apparel/INH_App_WhitecrownCoat",
+        "Status":  "Processed"
+    },
+    {
+        "ID":  "M4-C02",
+        "Category":  "衣服",
+        "Culture":  "whitecrown",
+        "Name":  "角飾兜",
+        "DefName":  "INH_App_WhitecrownHelm",
+        "TexPath":  "Inheritance/Things/whitecrown/Apparel/INH_App_WhitecrownHelm",
+        "Status":  "Processed"
+    },
+    {
+        "ID":  "M4-G01",
+        "Category":  "交易品",
+        "Culture":  "whitecrown",
+        "Name":  "上質獣毛織物",
+        "DefName":  "INH_Good_WhitecrownTextile",
+        "TexPath":  "Inheritance/Things/whitecrown/TradeGood/INH_Good_WhitecrownTextile",
+        "Status":  "Processed"
+    },
+    {
+        "ID":  "M4-G02",
+        "Category":  "交易品",
+        "Culture":  "whitecrown",
+        "Name":  "保存燻製肉包",
+        "DefName":  "INH_Good_WhitecrownMeat",
+        "TexPath":  "Inheritance/Things/whitecrown/TradeGood/INH_Good_WhitecrownMeat",
+        "Status":  "Processed"
+    },
+    {
+        "ID":  "M5-MBS",
+        "Category":  "種族",
+        "Culture":  "tidering",
+        "Name":  "男性・胴・正面",
+        "DefName":  "INH_Species_Tidering",
+        "TexPath":  "Inheritance/Species/tidering/Body/Male_south",
+        "Status":  "Processed"
+    },
+    {
+        "ID":  "M5-MBE",
+        "Category":  "種族",
+        "Culture":  "tidering",
+        "Name":  "男性・胴・右向き",
+        "DefName":  "INH_Species_Tidering",
+        "TexPath":  "Inheritance/Species/tidering/Body/Male_east",
+        "Status":  "Processed"
+    },
+    {
+        "ID":  "M5-MBN",
+        "Category":  "種族",
+        "Culture":  "tidering",
+        "Name":  "男性・胴・背面",
+        "DefName":  "INH_Species_Tidering",
+        "TexPath":  "Inheritance/Species/tidering/Body/Male_north",
+        "Status":  "Processed"
+    },
+    {
+        "ID":  "M5-MHS",
+        "Category":  "種族",
+        "Culture":  "tidering",
+        "Name":  "男性・頭・正面",
+        "DefName":  "INH_Species_Tidering",
+        "TexPath":  "Inheritance/Species/tidering/Head/Male_AverageNormal_south",
+        "Status":  "Processed"
+    },
+    {
+        "ID":  "M5-MHE",
+        "Category":  "種族",
+        "Culture":  "tidering",
+        "Name":  "男性・頭・右向き",
+        "DefName":  "INH_Species_Tidering",
+        "TexPath":  "Inheritance/Species/tidering/Head/Male_AverageNormal_east",
+        "Status":  "Processed"
+    },
+    {
+        "ID":  "M5-MHN",
+        "Category":  "種族",
+        "Culture":  "tidering",
+        "Name":  "男性・頭・背面",
+        "DefName":  "INH_Species_Tidering",
+        "TexPath":  "Inheritance/Species/tidering/Head/Male_AverageNormal_north",
+        "Status":  "Processed"
+    },
+    {
+        "ID":  "M5-FBS",
+        "Category":  "種族",
+        "Culture":  "tidering",
+        "Name":  "女性・胴・正面",
+        "DefName":  "INH_Species_Tidering",
+        "TexPath":  "Inheritance/Species/tidering/Body/Female_south",
+        "Status":  "Processed"
+    },
+    {
+        "ID":  "M5-FBE",
+        "Category":  "種族",
+        "Culture":  "tidering",
+        "Name":  "女性・胴・右向き",
+        "DefName":  "INH_Species_Tidering",
+        "TexPath":  "Inheritance/Species/tidering/Body/Female_east",
+        "Status":  "Processed"
+    },
+    {
+        "ID":  "M5-FBN",
+        "Category":  "種族",
+        "Culture":  "tidering",
+        "Name":  "女性・胴・背面",
+        "DefName":  "INH_Species_Tidering",
+        "TexPath":  "Inheritance/Species/tidering/Body/Female_north",
+        "Status":  "Processed"
+    },
+    {
+        "ID":  "M5-FHS",
+        "Category":  "種族",
+        "Culture":  "tidering",
+        "Name":  "女性・頭・正面",
+        "DefName":  "INH_Species_Tidering",
+        "TexPath":  "Inheritance/Species/tidering/Head/Female_AverageNormal_south",
+        "Status":  "Processed"
+    },
+    {
+        "ID":  "M5-FHE",
+        "Category":  "種族",
+        "Culture":  "tidering",
+        "Name":  "女性・頭・右向き",
+        "DefName":  "INH_Species_Tidering",
+        "TexPath":  "Inheritance/Species/tidering/Head/Female_AverageNormal_east",
+        "Status":  "Processed"
+    },
+    {
+        "ID":  "M5-FHN",
+        "Category":  "種族",
+        "Culture":  "tidering",
+        "Name":  "女性・頭・背面",
+        "DefName":  "INH_Species_Tidering",
+        "TexPath":  "Inheritance/Species/tidering/Head/Female_AverageNormal_north",
+        "Status":  "Processed"
+    },
+    {
+        "ID":  "M5-A01",
+        "Category":  "建築",
+        "Culture":  "tidering",
+        "Name":  "塩水浄化槽",
+        "DefName":  "INH_Arch_TideringPurifier",
+        "TexPath":  "Inheritance/Things/tidering/Architecture/INH_Arch_TideringPurifier",
+        "Status":  "Processed"
+    },
+    {
+        "ID":  "M5-A02",
+        "Category":  "建築",
+        "Culture":  "tidering",
+        "Name":  "防潮堤防壁",
+        "DefName":  "INH_Arch_TideringSeawall",
+        "TexPath":  "Inheritance/Things/tidering/Architecture/INH_Arch_TideringSeawall",
+        "Status":  "Processed"
+    },
+    {
+        "ID":  "M5-A03",
+        "Category":  "建築",
+        "Culture":  "tidering",
+        "Name":  "干満蓄水盤",
+        "DefName":  "INH_Arch_TideringBasin",
+        "TexPath":  "Inheritance/Things/tidering/Architecture/INH_Arch_TideringBasin",
+        "Status":  "Processed"
+    },
+    {
+        "ID":  "M5-A04",
+        "Category":  "建築",
+        "Culture":  "tidering",
+        "Name":  "沿岸乾燥棚",
+        "DefName":  "INH_Arch_TideringRack",
+        "TexPath":  "Inheritance/Things/tidering/Architecture/INH_Arch_TideringRack",
+        "Status":  "Processed"
+    },
+    {
+        "ID":  "M5-W01",
+        "Category":  "武器",
+        "Culture":  "tidering",
+        "Name":  "潮刃銛",
+        "DefName":  "INH_Wep_TideringHarpoon",
+        "TexPath":  "Inheritance/Things/tidering/Weapon/INH_Wep_TideringHarpoon",
+        "Status":  "Processed"
+    },
+    {
+        "ID":  "M5-W02",
+        "Category":  "武器",
+        "Culture":  "tidering",
+        "Name":  "高圧水噴射器",
+        "DefName":  "INH_Wep_TideringWaterJet",
+        "TexPath":  "Inheritance/Things/tidering/Weapon/INH_Wep_TideringWaterJet",
+        "Status":  "Processed"
+    },
+    {
+        "ID":  "M5-C01",
+        "Category":  "衣服",
+        "Culture":  "tidering",
+        "Name":  "撥水膜外套",
+        "DefName":  "INH_App_TideringCoat",
+        "TexPath":  "Inheritance/Things/tidering/Apparel/INH_App_TideringCoat",
+        "Status":  "Processed"
+    },
+    {
+        "ID":  "M5-C02",
+        "Category":  "衣服",
+        "Culture":  "tidering",
+        "Name":  "耐塩作業靴",
+        "DefName":  "INH_App_TideringBoots",
+        "TexPath":  "Inheritance/Things/tidering/Apparel/INH_App_TideringBoots",
+        "Status":  "Processed"
+    },
+    {
+        "ID":  "M5-G01",
+        "Category":  "交易品",
+        "Culture":  "tidering",
+        "Name":  "精製海塩結晶",
+        "DefName":  "INH_Good_TideringSalt",
+        "TexPath":  "Inheritance/Things/tidering/TradeGood/INH_Good_TideringSalt",
+        "Status":  "Processed"
+    },
+    {
+        "ID":  "M5-G02",
+        "Category":  "交易品",
+        "Culture":  "tidering",
+        "Name":  "防水膜布",
+        "DefName":  "INH_Good_TideringMembrane",
+        "TexPath":  "Inheritance/Things/tidering/TradeGood/INH_Good_TideringMembrane",
+        "Status":  "Processed"
+    },
+    {
+        "ID":  "M6-MBS",
+        "Category":  "種族",
+        "Culture":  "skymark",
+        "Name":  "男性・胴・正面",
+        "DefName":  "INH_Species_Skymark",
+        "TexPath":  "Inheritance/Species/skymark/Body/Male_south",
+        "Status":  "Processed"
+    },
+    {
+        "ID":  "M6-MBE",
+        "Category":  "種族",
+        "Culture":  "skymark",
+        "Name":  "男性・胴・右向き",
+        "DefName":  "INH_Species_Skymark",
+        "TexPath":  "Inheritance/Species/skymark/Body/Male_east",
+        "Status":  "Processed"
+    },
+    {
+        "ID":  "M6-MBN",
+        "Category":  "種族",
+        "Culture":  "skymark",
+        "Name":  "男性・胴・背面",
+        "DefName":  "INH_Species_Skymark",
+        "TexPath":  "Inheritance/Species/skymark/Body/Male_north",
+        "Status":  "Processed"
+    },
+    {
+        "ID":  "M6-MHS",
+        "Category":  "種族",
+        "Culture":  "skymark",
+        "Name":  "男性・頭・正面",
+        "DefName":  "INH_Species_Skymark",
+        "TexPath":  "Inheritance/Species/skymark/Head/Male_AverageNormal_south",
+        "Status":  "Processed"
+    },
+    {
+        "ID":  "M6-MHE",
+        "Category":  "種族",
+        "Culture":  "skymark",
+        "Name":  "男性・頭・右向き",
+        "DefName":  "INH_Species_Skymark",
+        "TexPath":  "Inheritance/Species/skymark/Head/Male_AverageNormal_east",
+        "Status":  "Processed"
+    },
+    {
+        "ID":  "M6-MHN",
+        "Category":  "種族",
+        "Culture":  "skymark",
+        "Name":  "男性・頭・背面",
+        "DefName":  "INH_Species_Skymark",
+        "TexPath":  "Inheritance/Species/skymark/Head/Male_AverageNormal_north",
+        "Status":  "Processed"
+    },
+    {
+        "ID":  "M6-FBS",
+        "Category":  "種族",
+        "Culture":  "skymark",
+        "Name":  "女性・胴・正面",
+        "DefName":  "INH_Species_Skymark",
+        "TexPath":  "Inheritance/Species/skymark/Body/Female_south",
+        "Status":  "Processed"
+    },
+    {
+        "ID":  "M6-FBE",
+        "Category":  "種族",
+        "Culture":  "skymark",
+        "Name":  "女性・胴・右向き",
+        "DefName":  "INH_Species_Skymark",
+        "TexPath":  "Inheritance/Species/skymark/Body/Female_east",
+        "Status":  "Processed"
+    },
+    {
+        "ID":  "M6-FBN",
+        "Category":  "種族",
+        "Culture":  "skymark",
+        "Name":  "女性・胴・背面",
+        "DefName":  "INH_Species_Skymark",
+        "TexPath":  "Inheritance/Species/skymark/Body/Female_north",
+        "Status":  "Processed"
+    },
+    {
+        "ID":  "M6-FHS",
+        "Category":  "種族",
+        "Culture":  "skymark",
+        "Name":  "女性・頭・正面",
+        "DefName":  "INH_Species_Skymark",
+        "TexPath":  "Inheritance/Species/skymark/Head/Female_AverageNormal_south",
+        "Status":  "Processed"
+    },
+    {
+        "ID":  "M6-FHE",
+        "Category":  "種族",
+        "Culture":  "skymark",
+        "Name":  "女性・頭・右向き",
+        "DefName":  "INH_Species_Skymark",
+        "TexPath":  "Inheritance/Species/skymark/Head/Female_AverageNormal_east",
+        "Status":  "Processed"
+    },
+    {
+        "ID":  "M6-FHN",
+        "Category":  "種族",
+        "Culture":  "skymark",
+        "Name":  "女性・頭・背面",
+        "DefName":  "INH_Species_Skymark",
+        "TexPath":  "Inheritance/Species/skymark/Head/Female_AverageNormal_north",
+        "Status":  "Processed"
+    },
+    {
+        "ID":  "M6-A01",
+        "Category":  "建築",
+        "Culture":  "skymark",
+        "Name":  "高地観測塔",
+        "DefName":  "INH_Arch_SkymarkTower",
+        "TexPath":  "Inheritance/Things/skymark/Architecture/INH_Arch_SkymarkTower",
+        "Status":  "Processed"
+    },
+    {
+        "ID":  "M6-A02",
+        "Category":  "建築",
+        "Culture":  "skymark",
+        "Name":  "風向通信柱",
+        "DefName":  "INH_Arch_SkymarkSignal",
+        "TexPath":  "Inheritance/Things/skymark/Architecture/INH_Arch_SkymarkSignal",
+        "Status":  "Processed"
+    },
+    {
+        "ID":  "M6-A03",
+        "Category":  "建築",
+        "Culture":  "skymark",
+        "Name":  "軽量滑空架",
+        "DefName":  "INH_Arch_SkymarkFrame",
+        "TexPath":  "Inheritance/Things/skymark/Architecture/INH_Arch_SkymarkFrame",
+        "Status":  "Processed"
+    },
+    {
+        "ID":  "M6-A04",
+        "Category":  "建築",
+        "Culture":  "skymark",
+        "Name":  "精密整備台",
+        "DefName":  "INH_Arch_SkymarkBench",
+        "TexPath":  "Inheritance/Things/skymark/Architecture/INH_Arch_SkymarkBench",
+        "Status":  "Processed"
+    },
+    {
+        "ID":  "M6-W01",
+        "Category":  "武器",
+        "Culture":  "skymark",
+        "Name":  "長距離精密銃",
+        "DefName":  "INH_Wep_SkymarkRifle",
+        "TexPath":  "Inheritance/Things/skymark/Weapon/INH_Wep_SkymarkRifle",
+        "Status":  "Processed"
+    },
+    {
+        "ID":  "M6-W02",
+        "Category":  "武器",
+        "Culture":  "skymark",
+        "Name":  "軽量信号剣",
+        "DefName":  "INH_Wep_SkymarkSword",
+        "TexPath":  "Inheritance/Things/skymark/Weapon/INH_Wep_SkymarkSword",
+        "Status":  "Processed"
+    },
+    {
+        "ID":  "M6-C01",
+        "Category":  "衣服",
+        "Culture":  "skymark",
+        "Name":  "防風軽量外套",
+        "DefName":  "INH_App_SkymarkCoat",
+        "TexPath":  "Inheritance/Things/skymark/Apparel/INH_App_SkymarkCoat",
+        "Status":  "Processed"
+    },
+    {
+        "ID":  "M6-C02",
+        "Category":  "衣服",
+        "Culture":  "skymark",
+        "Name":  "聴覚保護ゴーグル",
+        "DefName":  "INH_App_SkymarkGoggles",
+        "TexPath":  "Inheritance/Things/skymark/Apparel/INH_App_SkymarkGoggles",
+        "Status":  "Processed"
+    },
+    {
+        "ID":  "M6-G01",
+        "Category":  "交易品",
+        "Culture":  "skymark",
+        "Name":  "精密光学レンズ",
+        "DefName":  "INH_Good_SkymarkLens",
+        "TexPath":  "Inheritance/Things/skymark/TradeGood/INH_Good_SkymarkLens",
+        "Status":  "Processed"
+    },
+    {
+        "ID":  "M6-G02",
+        "Category":  "交易品",
+        "Culture":  "skymark",
+        "Name":  "軽量合金フレーム",
+        "DefName":  "INH_Good_SkymarkFrameGood",
+        "TexPath":  "Inheritance/Things/skymark/TradeGood/INH_Good_SkymarkFrameGood",
+        "Status":  "Processed"
+    }
+]
